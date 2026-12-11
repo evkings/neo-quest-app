@@ -3,6 +3,23 @@
 <meta name="theme-color" content="#17172d"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Neo Quest">
 <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png">
-<title>Neo Quest</title>  <script type="module" crossorigin src="/neo-quest-app/assets/index-Bgfw31Vf.js"></script>
+<title>Neo Quest</title>
+<script>
+/* Self-repair: if the app files fail to load (for example an old saved copy after an update), clear the saved copies and reload once. */
+(function(){
+  var K='neo-quest-recover';
+  function recover(){
+    try{ var t=+sessionStorage.getItem(K)||0; if(Date.now()-t<60000) return; sessionStorage.setItem(K,String(Date.now())); }catch(e){}
+    var jobs=[];
+    try{ if(navigator.serviceWorker) jobs.push(navigator.serviceWorker.getRegistrations().then(function(rs){return Promise.all(rs.map(function(r){return r.unregister();}));})); }catch(e){}
+    try{ if(window.caches) jobs.push(caches.keys().then(function(ks){return Promise.all(ks.map(function(k){return caches.delete(k);}));})); }catch(e){}
+    Promise.all(jobs).catch(function(){}).then(function(){ location.reload(); });
+  }
+  window.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='SCRIPT'&&t.src&&t.src.indexOf('/assets/')>-1)recover();},true);
+  window.addEventListener('vite:preloadError',function(e){if(e.preventDefault)e.preventDefault();recover();});
+  window.addEventListener('unhandledrejection',function(e){var m=String(e.reason&&e.reason.message||e.reason||'');if(/dynamically imported module|Importing a module script failed|Failed to fetch dynamically/i.test(m))recover();});
+  setTimeout(function(){var r=document.getElementById('root');if(r&&!r.firstChild)recover();},8000);
+})();
+</script>  <script type="module" crossorigin src="/neo-quest-app/assets/index-Bgfw31Vf.js"></script>
   <link rel="stylesheet" crossorigin href="/neo-quest-app/assets/index-7gBGbKbt.css">
 </head><body><div id="root"></div></body></html>
