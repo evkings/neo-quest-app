@@ -1,0 +1,460 @@
+﻿body:has(.mission-flow) {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+#root:has(> main > .mission-flow) {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+#root:has(> main > .mission-flow) > :is(header, nav) {
+  display: none;
+}
+
+#root > main:has(> .mission-flow) {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  padding: 0;
+}
+
+body:has(.mission-flow) #update-banner-root:has(.update-banner) {
+  padding: 8px 12px;
+}
+
+body:has(.mission-flow) .update-banner {
+  position: static;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 auto;
+  transform: none;
+  animation: none;
+}
+
+.mission-flow {
+  --flow-ink: #e2def3;
+  --flow-quiet: #302d49;
+  --flow-edge: clamp(16px, 5vw, 36px);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: min(100%, 680px);
+  min-width: 0;
+  margin-inline: auto;
+  overflow-wrap: anywhere;
+}
+
+.flow-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 60px;
+  padding: 4px var(--flow-edge);
+}
+
+.mission-flow .flow-icon {
+  width: 48px;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0;
+  border-color: transparent;
+  font-size: 1.15rem;
+}
+
+.flow-timer {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 0;
+  margin-inline-start: auto;
+}
+
+.flow-clock {
+  font: 700 .88rem ui-monospace, monospace;
+  color: var(--flow-ink);
+  white-space: nowrap;
+}
+
+.flow-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin: auto;
+}
+
+.flow-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+  background: #77718f;
+}
+
+.flow-dots .past {
+  background: #aba3c8;
+}
+
+.flow-dots .current {
+  width: 18px;
+  border-radius: 10px;
+  background: var(--lime);
+}
+
+.flow-body {
+  min-width: 0;
+  padding: 20px var(--flow-edge) 16px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.flow-body > [hidden] {
+  display: none;
+}
+
+.flow-body [data-flow-focus]:focus {
+  outline: none;
+}
+
+.flow-footer {
+  display: grid;
+  align-items: end;
+  min-height: 80px;
+  padding: 8px var(--flow-edge) 16px;
+}
+
+.flow-footer > .primary {
+  width: 100%;
+  min-height: 56px;
+  font-size: 1.15rem;
+  color: #17172d;
+  background: var(--lime);
+  border-color: var(--lime);
+  border-radius: 14px;
+}
+
+.flow-footer > .primary:disabled {
+  color: var(--flow-ink);
+  background: var(--flow-quiet);
+  border-color: transparent;
+  opacity: 1;
+}
+
+.flow-intro {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  padding-top: clamp(12px, 6vh, 58px);
+}
+
+.flow-intro .mission-type {
+  gap: 8px;
+  font-size: .95rem;
+  white-space: normal;
+}
+
+.flow-intro .mission-type > span {
+  font-size: 1.55rem;
+}
+
+.flow-intro h1 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 3.2rem);
+  line-height: 1.08;
+}
+
+.flow-goal {
+  max-width: 100%;
+  margin: 0;
+  color: var(--flow-ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flow-safety {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  color: #ffdfb6;
+  font-size: .95rem;
+  line-height: 1.45;
+}
+
+.flow-tools,
+.flow-plan-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.flow-tools .quiet {
+  font-size: .91rem;
+}
+
+.flow-tools .speak {
+  min-height: 48px;
+  padding-inline: 10px;
+}
+
+.flow-guess {
+  width: 100%;
+}
+
+.flow-guess p {
+  margin-bottom: 6px;
+  color: var(--flow-ink);
+  font-weight: 700;
+}
+
+.flow-guess p span {
+  font-weight: 500;
+}
+
+.flow-guess > div {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 5px;
+}
+
+.flow-guess button {
+  padding-inline: 1px;
+  white-space: nowrap;
+  font-size: .85rem;
+}
+
+.flow-guess button[aria-pressed=true],
+.flow-plan-options button[aria-pressed=true],
+.mission-flow button[aria-pressed=true]:not(:disabled):is(.option, .token, .chip) {
+  background: #4a4264;
+  border-color: #bfb2df;
+  color: #fff;
+}
+
+.flow-popover {
+  width: min(420px, calc(100% - 32px));
+  max-height: min(560px, 76dvh);
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #292540;
+  color: #fff;
+  overflow: auto;
+}
+
+.flow-popover::backdrop {
+  background: #1310249c;
+}
+
+.flow-popover-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.flow-popover-head h2 {
+  margin: 0;
+}
+
+.flow-plan-options {
+  align-items: stretch;
+  flex-direction: column;
+}
+
+.flow-plan-options button {
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.flow-plan-options button span {
+  font-weight: 500;
+}
+
+.flow-story-head,
+.flow-instruction,
+.flow-finish {
+  display: grid;
+  gap: 12px;
+}
+
+.flow-story-head h2,
+.flow-instruction h2,
+.flow-finish h2 {
+  margin: 0;
+  font-size: clamp(1.45rem, 5vw, 2rem);
+}
+
+.flow-story .flow-tools {
+  margin: 12px 0 16px;
+}
+
+.flow-story-text {
+  min-height: 180px;
+  touch-action: pan-y;
+}
+
+.flow-story-text p,
+.flow-instruction > :is(p, ul) {
+  margin: 0 0 .7em;
+  font-size: 1.28rem;
+  line-height: 1.6;
+}
+
+.flow-instruction > .speak {
+  justify-self: start;
+  min-height: 48px;
+}
+
+.flow-result {
+  color: var(--lime);
+  font-size: 1.5rem;
+  font-weight: 850;
+}
+
+.flow-finish {
+  margin: clamp(12px, 5vh, 44px) 0 0;
+}
+
+.flow-finish .offscreen-photo {
+  width: auto;
+  max-height: min(40dvh, 320px);
+  object-fit: contain;
+}
+
+.mission-flow .question {
+  gap: 12px;
+}
+
+.mission-flow .prompt {
+  margin: 0;
+  font-size: clamp(1.25rem, 5vw, 1.7rem);
+  line-height: 1.25;
+}
+
+.mission-flow .option {
+  min-height: 52px;
+  text-align: left;
+}
+
+.mission-flow .boss-hud {
+  background: transparent;
+  gap: 4px;
+}
+
+.mission-flow :is(input, textarea, .order-text, .reason-row) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.mission-flow :is(input, .chip) {
+  min-height: 48px;
+}
+
+.mission-flow .order-list li {
+  grid-template-columns: auto auto minmax(0, 1fr) auto;
+  gap: 6px;
+  padding-inline: 6px;
+}
+
+.mission-flow .order-btns button {
+  min-width: 48px;
+  min-height: 48px;
+}
+
+.mission-flow .match {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mission-flow .match button {
+  min-height: 48px;
+  padding: 8px;
+}
+
+.mission-flow .match button.linked {
+  background: #4a4264;
+  border-color: #bfb2df;
+}
+
+.mission-flow .timer-bar {
+  height: 16px;
+}
+
+.mission-flow .timer-bar span {
+  top: 0;
+  color: #fff;
+  text-shadow: 0 0 3px #000, 0 1px 3px #000;
+}
+
+.mission-flow .cardsort {
+  gap: 12px;
+}
+
+.mission-flow .card-stage {
+  height: min(290px, 38dvh);
+}
+
+.mission-flow .sort-card {
+  height: min(260px, 34dvh);
+}
+
+.flow-footer .bucket-row {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.flow-footer .bucket {
+  min-height: 56px;
+  padding: 4px;
+  font-size: .86rem;
+  line-height: 1.15;
+}
+
+.flow-footer .bucket span {
+  font-size: 1.25rem;
+}
+
+.mission-flow .top-pick .chip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.mission-flow .top-pick .chip {
+  min-height: 48px;
+  padding: 6px;
+  font-size: .94rem;
+}
+
+@media (max-width: 365px) {
+  .flow-top {
+    padding-inline: 8px;
+  }
+
+  .flow-guess button {
+    font-size: .75rem;
+  }
+}
+
+@media (max-height: 650px) {
+  .flow-intro,
+  .flow-body {
+    padding-top: 8px;
+  }
+}
+
+body.flow-print {
+  max-width: 680px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font: 20px/1.6 Georgia, serif;
+  color: #000;
+  background: #fff;
+}
