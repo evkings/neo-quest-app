@@ -1,5 +1,5 @@
-const cacheName = 'neo-quest-97fced064b6e9f81';
-const files = ["./assets/index-C3aXQPrv.js","./assets/index-kRYcw7U7.css","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest"];
+const cacheName = 'neo-quest-e75192f0a8eaa57b';
+const files = ["./assets/index-Birx6QCC.css","./assets/index-DEM9AkUq.js","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest"];
 const shell = new URL('./index.html', self.registration.scope).href;
 self.addEventListener('install', event => {
   self.skipWaiting();
