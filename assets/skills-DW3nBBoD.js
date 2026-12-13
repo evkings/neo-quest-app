@@ -1,0 +1,1 @@
+import{l as n}from"./ladder-CvR8WxF9.js";const r=Object.assign({"../curriculum/ladder.json":n}),l=r["../curriculum/ladder.json"],d=new Map(l?.strands.map(s=>[s.id,s])),e=new Map(l?.strands.flatMap(s=>s.steps.flatMap(t=>t.skills.map(a=>[a.id,a])))),c=(s,t)=>e.get(s)?.title[t]??s,i=s=>e.get(s)?.strand??s.split(".")[0],p=(s,t)=>d.get(s)?.title[t]??s;export{p as a,c as b,i as s};
