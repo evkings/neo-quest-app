@@ -1,0 +1,1380 @@
+{
+  "unit": "day3.science.alloys-karats",
+  "interests": [
+    "precious-metals"
+  ],
+  "lessons": [
+    {
+      "id": "day3.science.alloys-karats",
+      "subject": "science",
+      "unit": "day3.science.alloys-karats",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-comp.evidence.support",
+        "read-comp.causes.connect"
+      ],
+      "prerequisites": [],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Chemistry"
+      },
+      "title": {
+        "en": "Alloys & Karats",
+        "sv": "Legeringar och karat"
+      },
+      "summary": {
+        "en": "Read gold marks and compare alloys using fractions and percentages.",
+        "sv": "Tolka guldstämplar och jämför legeringar med hjälp av bråk och procent."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day3.science.alloys-karats.idea-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day3.science.alloys-karats.gallery-game",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day3.science.alloys-karats.maths-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day3.science.alloys-karats.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day3.science.alloys-karats.idea-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Alloys",
+                  "sv": "Legeringar"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "An alloy is a mixture with at least one metal. Jewellers can mix gold with other elements to change its colour or hardness.",
+                "sv": "En legering är en blandning som innehåller minst en metall. Guldsmeder kan blanda guld med andra grundämnen för att ändra färg eller hårdhet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.idea-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Karats",
+                  "sv": "Karat"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Gold karats tell how many parts out of 24 are gold by mass. 24k represents pure gold. A mark of 18k means 18 parts gold out of 24.",
+                "sv": "Karat säger hur många av 24 delar som är guld, räknat efter massa. 24 karat är rent guld. 18 karat betyder att 18 av 24 delar är guld."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.idea-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Percent",
+                  "sv": "Procent"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Percent means parts out of 100. Divide the karats by 24 and multiply by 100. So 18 ÷ 24 = 0.75, or 75%.",
+                "sv": "Procent betyder delar av 100. Dela antalet karat med 24 och multiplicera med 100. Då blir 18 ÷ 24 = 0,75, alltså 75 %."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.idea-4",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mass and colour",
+                  "sv": "Massa och färg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "An 18k ring has 75% gold by mass. Different metals can make up the other 25%, so rings with the same karat mark can look different.",
+                "sv": "I en ring på 18 karat är 75 % av massan guld. De andra 25 procenten kan bestå av olika metaller. Därför kan ringar med samma karathalt se olika ut."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.example",
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The virtual label says 18k and 12 g.",
+                "sv": "Den virtuella etiketten visar 18 karat och 12 g."
+              }
+            },
+            {
+              "show": {
+                "en": "18/24 simplifies to 3/4. The gold makes up 75% of the mass.",
+                "sv": "18/24 kan förkortas till 3/4. Guldet utgör 75 % av massan."
+              }
+            },
+            {
+              "show": {
+                "en": "A quarter of 12 g is 3 g. Three quarters is 9 g of gold. The remaining 3 g is other material.",
+                "sv": "En fjärdedel av 12 g är 3 g. Tre fjärdedelar är 9 g guld. De sista 3 g är annat material."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.gallery-game",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Read the virtual exhibit and choose the matching label.",
+            "sv": "Titta på utställningen på skärmen och välj rätt etikett."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which mark represents pure gold?",
+                  "sv": "Vilken stämpel står för rent guld?"
+                },
+                "options": [
+                  {
+                    "en": "24k",
+                    "sv": "24k"
+                  },
+                  {
+                    "en": "18k",
+                    "sv": "18k"
+                  },
+                  {
+                    "en": "12k",
+                    "sv": "12k"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "24 out of 24 parts are gold.",
+                  "sv": "24 av 24 delar är guld."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is 18/24 as a percentage?",
+                  "sv": "Hur många procent är 18/24?"
+                },
+                "options": [
+                  {
+                    "en": "18%",
+                    "sv": "18 %"
+                  },
+                  {
+                    "en": "75%",
+                    "sv": "75 %"
+                  },
+                  {
+                    "en": "50%",
+                    "sv": "50 %"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "18 out of 24 is three quarters, which is 75%.",
+                  "sv": "18 av 24 är tre fjärdedelar, alltså 75 %."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "The gold fraction is 12/24. Which percentage is that?",
+                  "sv": "Andelen guld är 12/24. Hur många procent är det?"
+                },
+                "options": [
+                  {
+                    "en": "12%",
+                    "sv": "12 %"
+                  },
+                  {
+                    "en": "75%",
+                    "sv": "75 %"
+                  },
+                  {
+                    "en": "50%",
+                    "sv": "50 %"
+                  }
+                ],
+                "answer": 2,
+                "feedback": {
+                  "en": "Half is 50 out of 100.",
+                  "sv": "Hälften är 50 av 100."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Why can two 18k rings differ in colour?",
+                  "sv": "Varför kan två ringar på 18 karat ha olika färg?"
+                },
+                "options": [
+                  {
+                    "en": "Their other metals may differ",
+                    "sv": "De kan innehålla olika andra metaller"
+                  },
+                  {
+                    "en": "One must have no gold",
+                    "sv": "En måste sakna guld"
+                  },
+                  {
+                    "en": "18k specifies only the size",
+                    "sv": "18 karat anger bara storleken"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "The mark gives the gold share. The remaining metals can vary.",
+                  "sv": "Stämpeln anger guldets andel. De andra metallerna kan variera."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.case-files",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open the virtual case files and compare the clues.",
+            "sv": "Öppna mapparna på skärmen och jämför ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Alloys",
+                  "sv": "Legeringar"
+                },
+                {
+                  "en": "Karats",
+                  "sv": "Karat"
+                },
+                {
+                  "en": "Percent",
+                  "sv": "Procent"
+                },
+                {
+                  "en": "Mass and colour",
+                  "sv": "Massa och färg"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "How much gold is in an 8 g, 18k piece?",
+                "sv": "Hur mycket guld finns i ett föremål på 8 g och 18 karat?"
+              },
+              "reveal": {
+                "en": "Three of the four 2 g parts are gold.",
+                "sv": "Tre av de fyra delarna på 2 g är guld."
+              }
+            },
+            {
+              "label": {
+                "en": "What share of an 18k alloy is other material?",
+                "sv": "Hur stor andel av en legering på 18 karat är annat material?"
+              },
+              "reveal": {
+                "en": "100% − 75% = 25%.",
+                "sv": "100 % − 75 % = 25 %."
+              }
+            },
+            {
+              "label": {
+                "en": "Two samples both weigh 12 g. Which contains more gold?",
+                "sv": "Två prover väger båda 12 g. Vilket innehåller mer guld?"
+              },
+              "reveal": {
+                "en": "All 12 g in the 24k sample is gold.",
+                "sv": "Alla 12 g i provet på 24 karat är guld."
+              }
+            },
+            {
+              "label": {
+                "en": "When can a lower-karat piece contain more gold?",
+                "sv": "När kan ett föremål med lägre karathalt innehålla mer guld?"
+              },
+              "reveal": {
+                "en": "Half of 30 g exceeds all of 10 g.",
+                "sv": "Hälften av 30 g är mer än hela 10 g."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.maths-1",
+          "type": "check",
+          "tier": "warm-up",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A virtual block is 3 cm × 2 cm × 2 cm. What is its volume?",
+              "sv": "Ett virtuellt block är 3 cm × 2 cm × 2 cm. Vilken volym har det?"
+            },
+            "options": [
+              {
+                "en": "6 cm³",
+                "sv": "6 cm³"
+              },
+              {
+                "en": "12 cm³",
+                "sv": "12 cm³"
+              },
+              {
+                "en": "7 cm³",
+                "sv": "7 cm³"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Count the cubes in one layer, then count the layers.",
+              "sv": "Räkna kuberna i ett lager och sedan antalet lager."
+            },
+            {
+              "en": "Multiply length by width and height.",
+              "sv": "Multiplicera längd med bredd och höjd."
+            },
+            {
+              "en": "12 cm³",
+              "sv": "12 cm³"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.reading-1",
+          "type": "check",
+          "tier": "warm-up",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did Noor do first?",
+              "sv": "Vad gjorde Noor först?"
+            },
+            "options": [
+              {
+                "en": "Noor read the label",
+                "sv": "Noor read the label"
+              },
+              {
+                "en": "Both actions at once",
+                "sv": "Both actions at once"
+              },
+              {
+                "en": "Noor closed the cabinet",
+                "sv": "Noor closed the cabinet"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Find the sentence with “before”.",
+              "sv": "Leta upp meningen med ”before”."
+            },
+            {
+              "en": "The clause starting with “before” names the later action.",
+              "sv": "Satsen som börjar med ”before” anger det som hände senare."
+            },
+            {
+              "en": "Noor closed the cabinet",
+              "sv": "Noor closed the cabinet"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "text": {
+            "en": "Noor closed the cabinet before Noor read the label.",
+            "sv": "Noor closed the cabinet before Noor read the label."
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.english-1",
+          "type": "check",
+          "tier": "warm-up",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is the past tense of “keep”?",
+              "sv": "Vilken är dåtidsformen av ”keep”?"
+            },
+            "options": [
+              {
+                "en": "kept",
+                "sv": "kept"
+              },
+              {
+                "en": "keeped",
+                "sv": "keeped"
+              },
+              {
+                "en": "keeps",
+                "sv": "keeps"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Try the word in a sentence that starts with “Yesterday”.",
+              "sv": "Prova ordet i en mening som börjar med ”Yesterday”."
+            },
+            {
+              "en": "This irregular verb changes to kept in the past.",
+              "sv": "Det oregelbundna verbet får formen kept i dåtid."
+            },
+            {
+              "en": "kept",
+              "sv": "kept"
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 1
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.swedish-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Varför stängde Mira skåpet?",
+              "sv": "Varför stängde Mira skåpet?"
+            },
+            "options": [
+              {
+                "en": "Visningen var slut.",
+                "sv": "Visningen var slut."
+              },
+              {
+                "en": "Visningen skulle börja.",
+                "sv": "Visningen skulle börja."
+              },
+              {
+                "en": "Det började regna.",
+                "sv": "Det började regna."
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Look for the clause starting with “eftersom”.",
+              "sv": "Leta efter satsen som börjar med ”eftersom”."
+            },
+            {
+              "en": "“Eftersom” introduces the reason, even when it comes first.",
+              "sv": "Satsen med ”eftersom” berättar varför något hände, även när den står först."
+            },
+            {
+              "en": "Visningen skulle börja.",
+              "sv": "Visningen skulle börja."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          },
+          "text": {
+            "en": "Eftersom visningen skulle börja stängde Mira skåpet.",
+            "sv": "Eftersom visningen skulle börja stängde Mira skåpet."
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.geography-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "On a north-up map a marker is below the showroom. Which way is it from the showroom?",
+              "sv": "På en karta med norr uppåt är märket nedanför visningssalen. I vilket väderstreck ligger märket från visningssalen?"
+            },
+            "options": [
+              {
+                "en": "north",
+                "sv": "norr"
+              },
+              {
+                "en": "southwest",
+                "sv": "sydväst"
+              },
+              {
+                "en": "south",
+                "sv": "söder"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Start at the showroom and follow the direction on the map.",
+              "sv": "Börja vid visningssalen och följ riktningen på kartan."
+            },
+            {
+              "en": "With north at the top, this direction is south.",
+              "sv": "Nedåt på kartan är söder."
+            },
+            {
+              "en": "south",
+              "sv": "söder"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.logic-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which order fits both clues?",
+              "sv": "Vilken ordning passar båda ledtrådarna?"
+            },
+            "options": [
+              {
+                "en": "copper → bronze → gold → silver",
+                "sv": "koppar → brons → guld → silver"
+              },
+              {
+                "en": "bronze → copper → gold → silver",
+                "sv": "brons → koppar → guld → silver"
+              },
+              {
+                "en": "copper → silver → bronze → gold",
+                "sv": "koppar → silver → brons → guld"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Check the position of each label against the first clue.",
+              "sv": "Kontrollera etiketternas placering mot den första ledtråden."
+            },
+            {
+              "en": "Now check that gold comes before silver.",
+              "sv": "Kontrollera nu att guld kommer före silver."
+            },
+            {
+              "en": "copper → bronze → gold → silver",
+              "sv": "koppar → brons → guld → silver"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "text": {
+            "en": "The copper label is before bronze and gold. The gold label is before silver.",
+            "sv": "Etiketten för koppar kommer före brons och guld. Etiketten för guld kommer före silver."
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.science-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How much gold is in an 8 g, 18k piece?",
+              "sv": "Hur mycket guld finns i ett föremål på 8 g och 18 karat?"
+            },
+            "options": [
+              {
+                "en": "2 g",
+                "sv": "2 g"
+              },
+              {
+                "en": "6 g",
+                "sv": "6 g"
+              },
+              {
+                "en": "8 g",
+                "sv": "8 g"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Divide 8 g into four equal parts.",
+              "sv": "Dela 8 g i fyra lika delar."
+            },
+            {
+              "en": "Three of the four 2 g parts are gold.",
+              "sv": "Tre av de fyra delarna på 2 g är guld."
+            },
+            {
+              "en": "6 g",
+              "sv": "6 g"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.practice-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two samples both weigh 12 g. Which contains more gold?",
+              "sv": "Två prover väger båda 12 g. Vilket innehåller mer guld?"
+            },
+            "options": [
+              {
+                "en": "The 12k sample",
+                "sv": "Provet på 12 karat"
+              },
+              {
+                "en": "Both contain the same",
+                "sv": "Båda innehåller lika mycket"
+              },
+              {
+                "en": "The 24k sample",
+                "sv": "Provet på 24 karat"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Their masses match, so compare fractions.",
+              "sv": "Massorna är lika, så jämför andelarna."
+            },
+            {
+              "en": "All 12 g in the 24k sample is gold.",
+              "sv": "Alla 12 g i provet på 24 karat är guld."
+            },
+            {
+              "en": "The 24k sample",
+              "sv": "Provet på 24 karat"
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.maths-2",
+          "type": "check",
+          "tier": "core",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A virtual block is 4 cm × 3 cm × 2 cm. What is its volume?",
+              "sv": "Ett virtuellt block är 4 cm × 3 cm × 2 cm. Vilken volym har det?"
+            },
+            "options": [
+              {
+                "en": "24 cm³",
+                "sv": "24 cm³"
+              },
+              {
+                "en": "12 cm³",
+                "sv": "12 cm³"
+              },
+              {
+                "en": "9 cm³",
+                "sv": "9 cm³"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Count the cubes in one layer, then count the layers.",
+              "sv": "Räkna kuberna i ett lager och sedan antalet lager."
+            },
+            {
+              "en": "Multiply length by width and height.",
+              "sv": "Multiplicera längd med bredd och höjd."
+            },
+            {
+              "en": "24 cm³",
+              "sv": "24 cm³"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.reading-2",
+          "type": "check",
+          "tier": "core",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did Kim do first?",
+              "sv": "Vad gjorde Kim först?"
+            },
+            "options": [
+              {
+                "en": "Kim marked the mine",
+                "sv": "Kim marked the mine"
+              },
+              {
+                "en": "Kim checked the map",
+                "sv": "Kim checked the map"
+              },
+              {
+                "en": "Both actions at once",
+                "sv": "Both actions at once"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Find the sentence with “before”.",
+              "sv": "Leta upp meningen med ”before”."
+            },
+            {
+              "en": "The clause starting with “before” names the later action.",
+              "sv": "Satsen som börjar med ”before” anger det som hände senare."
+            },
+            {
+              "en": "Kim checked the map",
+              "sv": "Kim checked the map"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "text": {
+            "en": "Kim checked the map before Kim marked the mine.",
+            "sv": "Kim checked the map before Kim marked the mine."
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.english-2",
+          "type": "check",
+          "tier": "core",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is the past tense of “hold”?",
+              "sv": "Vilken är dåtidsformen av ”hold”?"
+            },
+            "options": [
+              {
+                "en": "holded",
+                "sv": "holded"
+              },
+              {
+                "en": "holds",
+                "sv": "holds"
+              },
+              {
+                "en": "held",
+                "sv": "held"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Try the word in a sentence that starts with “Yesterday”.",
+              "sv": "Prova ordet i en mening som börjar med ”Yesterday”."
+            },
+            {
+              "en": "This irregular verb changes to held in the past.",
+              "sv": "Det oregelbundna verbet får formen held i dåtid."
+            },
+            {
+              "en": "held",
+              "sv": "held"
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 1
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.swedish-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Varför tittade Sam på kartan?",
+              "sv": "Varför tittade Sam på kartan?"
+            },
+            "options": [
+              {
+                "en": "Visningen skulle börja.",
+                "sv": "Visningen skulle börja."
+              },
+              {
+                "en": "Visningen var slut.",
+                "sv": "Visningen var slut."
+              },
+              {
+                "en": "Det började regna.",
+                "sv": "Det började regna."
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Look for the clause starting with “eftersom”.",
+              "sv": "Leta efter satsen som börjar med ”eftersom”."
+            },
+            {
+              "en": "“Eftersom” introduces the reason, even when it comes first.",
+              "sv": "Satsen med ”eftersom” berättar varför något hände, även när den står först."
+            },
+            {
+              "en": "Visningen skulle börja.",
+              "sv": "Visningen skulle börja."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          },
+          "text": {
+            "en": "Eftersom visningen skulle börja tittade Sam på kartan.",
+            "sv": "Eftersom visningen skulle börja tittade Sam på kartan."
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.geography-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "On a north-up map a marker is left of the workshop. Which way is it from the workshop?",
+              "sv": "På en karta med norr uppåt är märket till vänster om verkstaden. I vilket väderstreck ligger märket från verkstaden?"
+            },
+            "options": [
+              {
+                "en": "east",
+                "sv": "öster"
+              },
+              {
+                "en": "west",
+                "sv": "väster"
+              },
+              {
+                "en": "southwest",
+                "sv": "sydväst"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Start at the workshop and follow the direction on the map.",
+              "sv": "Börja vid verkstaden och följ riktningen på kartan."
+            },
+            {
+              "en": "With north at the top, this direction is west.",
+              "sv": "Åt vänster på kartan är väster."
+            },
+            {
+              "en": "west",
+              "sv": "väster"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.logic-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which order fits both clues?",
+              "sv": "Vilken ordning passar båda ledtrådarna?"
+            },
+            "options": [
+              {
+                "en": "silver → gold → copper → bronze",
+                "sv": "silver → guld → koppar → brons"
+              },
+              {
+                "en": "silver → copper → bronze → gold",
+                "sv": "silver → koppar → brons → guld"
+              },
+              {
+                "en": "copper → silver → bronze → gold",
+                "sv": "koppar → silver → brons → guld"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Check the position of each label against the first clue.",
+              "sv": "Kontrollera etiketternas placering mot den första ledtråden."
+            },
+            {
+              "en": "Now check that bronze comes before gold.",
+              "sv": "Kontrollera nu att brons kommer före guld."
+            },
+            {
+              "en": "silver → copper → bronze → gold",
+              "sv": "silver → koppar → brons → guld"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "text": {
+            "en": "The silver label is before copper and bronze. The bronze label is before gold.",
+            "sv": "Etiketten för silver kommer före koppar och brons. Etiketten för brons kommer före guld."
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.science-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What share of an 18k alloy is other material?",
+              "sv": "Hur stor andel av en legering på 18 karat är annat material?"
+            },
+            "options": [
+              {
+                "en": "25%",
+                "sv": "25 %"
+              },
+              {
+                "en": "18%",
+                "sv": "18 %"
+              },
+              {
+                "en": "75%",
+                "sv": "75 %"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Subtract the gold percentage from the whole.",
+              "sv": "Dra bort guldets procentandel från helheten."
+            },
+            {
+              "en": "100% − 75% = 25%.",
+              "sv": "100 % − 75 % = 25 %."
+            },
+            {
+              "en": "25%",
+              "sv": "25 %"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day3.science.alloys-karats.practice-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "When can a lower-karat piece contain more gold?",
+              "sv": "När kan ett föremål med lägre karathalt innehålla mer guld?"
+            },
+            "options": [
+              {
+                "en": "Whenever it is paler",
+                "sv": "När det är blekare"
+              },
+              {
+                "en": "When its mass is large enough",
+                "sv": "När dess massa är tillräckligt stor"
+              },
+              {
+                "en": "Only when the marks are equal",
+                "sv": "Bara när stämplarna är lika"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Calculate gold mass from share and total mass together.",
+              "sv": "Räkna ut guldmassan med både andelen och den totala massan."
+            },
+            {
+              "en": "Half of 30 g exceeds all of 10 g.",
+              "sv": "Hälften av 30 g är mer än hela 10 g."
+            },
+            {
+              "en": "When its mass is large enough",
+              "sv": "När dess massa är tillräckligt stor"
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.practice-3",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which note is best for another learner checking your virtual result?",
+              "sv": "Vilken anteckning hjälper en annan elev att kontrollera ditt resultat från försöket på skärmen?"
+            },
+            "options": [
+              {
+                "en": "Only a favourite result",
+                "sv": "Bara favoritresultatet"
+              },
+              {
+                "en": "An empty record",
+                "sv": "En tom anteckning"
+              },
+              {
+                "en": "A sample label, observation and reason",
+                "sv": "Provets etikett, en observation och en motivering"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Think about what someone needs to trace the result back to its sample.",
+              "sv": "Tänk på vad någon behöver för att koppla resultatet till rätt prov."
+            },
+            {
+              "en": "Connecting the label, observation and reason makes the claim checkable.",
+              "sv": "När etikett, observation och motivering hör ihop går det att kontrollera påståendet."
+            },
+            {
+              "en": "A sample label, observation and reason",
+              "sv": "Provets etikett, en observation och en motivering"
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.boss-1",
+          "type": "check",
+          "tier": "boss",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What fraction of a 6k alloy is gold?",
+              "sv": "Hur stor bråkdel av en legering på 6 karat är guld?"
+            },
+            "options": [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Start with six gold parts out of 24.",
+              "sv": "Börja med sex delar guld av 24."
+            },
+            {
+              "en": "Dividing both terms of 6/24 by 6 gives 1/4.",
+              "sv": "Dela båda talen i 6/24 med 6 så får du 1/4."
+            },
+            {
+              "en": "1/4",
+              "sv": "1/4"
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.boss-2",
+          "type": "check",
+          "tier": "boss",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A 20 g piece is 18k. How much is material other than gold?",
+              "sv": "Ett föremål på 20 g är 18 karat. Hur mycket är annat material än guld?"
+            },
+            "options": [
+              {
+                "en": "15 g",
+                "sv": "15 g"
+              },
+              {
+                "en": "5 g",
+                "sv": "5 g"
+              },
+              {
+                "en": "18 g",
+                "sv": "18 g"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Find one quarter of 20 g.",
+              "sv": "Räkna ut en fjärdedel av 20 g."
+            },
+            {
+              "en": "One quarter is the share other than gold in an 18k alloy.",
+              "sv": "En fjärdedel är andelen annat material i en legering på 18 karat."
+            },
+            {
+              "en": "5 g",
+              "sv": "5 g"
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.boss-3",
+          "type": "check",
+          "tier": "boss",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A mark indicates 50% gold by mass. Which karat mark fits?",
+              "sv": "En stämpel anger 50 % guld räknat i massa. Vilken karathalt stämmer?"
+            },
+            "options": [
+              {
+                "en": "24k",
+                "sv": "24k"
+              },
+              {
+                "en": "18k",
+                "sv": "18k"
+              },
+              {
+                "en": "12k",
+                "sv": "12k"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Take half of the 24 total parts.",
+              "sv": "Ta hälften av de 24 delarna."
+            },
+            {
+              "en": "12/24 = 1/2 = 50%.",
+              "sv": "12/24 = 1/2 = 50 %."
+            },
+            {
+              "en": "12k",
+              "sv": "12k"
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.boss-4",
+          "type": "check",
+          "tier": "boss",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A virtual jeweller mixes solid gold and copper into a uniform metal mixture. What is the mixture called?",
+              "sv": "En virtuell guldsmed blandar guld och koppar till en jämn metallblandning. Vad kallas blandningen?"
+            },
+            "options": [
+              {
+                "en": "An alloy",
+                "sv": "En legering"
+              },
+              {
+                "en": "A pure element",
+                "sv": "Ett rent grundämne"
+              },
+              {
+                "en": "An ore deposit",
+                "sv": "En malmfyndighet"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Look for the name of a mixture containing metal.",
+              "sv": "Leta efter namnet på en blandning som innehåller metall."
+            },
+            {
+              "en": "Gold and copper together can form an alloy.",
+              "sv": "Guld och koppar kan tillsammans bilda en legering."
+            },
+            {
+              "en": "An alloy",
+              "sv": "En legering"
+            }
+          ]
+        },
+        {
+          "id": "day3.science.alloys-karats.boss-5",
+          "type": "check",
+          "tier": "boss",
+          "why": "day3.science.alloys-karats.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which pair contains the same mass of gold?",
+              "sv": "Vilket par har samma massa guld?"
+            },
+            "options": [
+              {
+                "en": "8 g at 18k and 8 g at 24k",
+                "sv": "8 g på 18 karat och 8 g på 24 karat"
+              },
+              {
+                "en": "8 g at 18k and 6 g at 24k",
+                "sv": "8 g på 18 karat och 6 g på 24 karat"
+              },
+              {
+                "en": "6 g at 12k and 6 g at 24k",
+                "sv": "6 g på 12 karat och 6 g på 24 karat"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Multiply each total mass by its gold fraction.",
+              "sv": "Multiplicera föremålets totala massa med andelen guld. Gör det för båda föremålen."
+            },
+            {
+              "en": "Three quarters of 8 g is 6 g. Pure gold makes up all of the other 6 g.",
+              "sv": "Tre fjärdedelar av 8 g är 6 g, lika mycket som hela 6 g."
+            },
+            {
+              "en": "8 g at 18k and 6 g at 24k",
+              "sv": "8 g på 18 karat och 6 g på 24 karat"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}

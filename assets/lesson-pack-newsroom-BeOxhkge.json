@@ -1,0 +1,1384 @@
+{
+  "unit": "day4.newsroom",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day4.english.reading.newsroom",
+      "subject": "reading",
+      "unit": "day4.newsroom",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-comp.claims.evaluate",
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "reading"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Newsroom: Fact or Opinion?",
+        "sv": "Nyhetsredaktionen: fakta eller åsikt?"
+      },
+      "summary": {
+        "en": "Check claims before they reach the harbour news board.",
+        "sv": "Granska påståenden innan de hamnar på hamnens nyhetstavla."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day4.english.reading.newsroom.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day4.english.reading.newsroom.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day4.english.reading.newsroom.maths-pair-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day4.english.reading.newsroom.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day4.english.reading.newsroom.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The gate opened at noon.",
+                  "sv": "The gate opened at noon."
+                },
+                {
+                  "en": "The gate looks amazing.",
+                  "sv": "The gate looks amazing."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A factual claim can be checked against evidence.",
+                "sv": "Ett faktapåstående går att kontrollera med hjälp av belägg."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An opinion tells you what someone thinks or feels.",
+                "sv": "En åsikt visar vad någon tycker eller känner."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.english.reading.newsroom.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Harbour log",
+                  "sv": "Hamnlogg"
+                },
+                {
+                  "en": "I think…",
+                  "sv": "I think…"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Use a record, a count or a reliable source to check a claim.",
+                "sv": "Kolla i en loggbok, räkna själv eller använd en källa du kan lita på."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Words like “best” can signal a judgment.",
+                "sv": "Ord som ”best” kan signalera ett omdöme."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.english.reading.newsroom.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“The pier is too narrow,” says Kim.",
+                  "sv": "“The pier is too narrow,” says Kim."
+                },
+                {
+                  "en": "Kim spoke to the reporter.",
+                  "sv": "Kim spoke to the reporter."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A report can quote an opinion inside a factual sentence.",
+                "sv": "En nyhet kan återge någons åsikt i en mening som går att faktakolla."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Separate what happened from what the speaker thinks.",
+                "sv": "Skilj mellan vad som hände och vad personen tycker."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.english.reading.newsroom.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The log lists 8 boats.",
+                  "sv": "The log lists 8 boats."
+                },
+                {
+                  "en": "The blue boat is the prettiest.",
+                  "sv": "The blue boat is the prettiest."
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Check the first claim against the log.",
+                "sv": "Kontrollera det första påståendet mot loggen."
+              }
+            },
+            {
+              "show": {
+                "en": "Ask what evidence would settle “prettiest”.",
+                "sv": "Fundera på vilka belägg som skulle kunna avgöra ”prettiest”."
+              }
+            },
+            {
+              "show": {
+                "en": "People can disagree about looks. File it as opinion.",
+                "sv": "Folk kan tycka olika om utseende. Sortera det som en åsikt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.english.reading.newsroom.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each card to inspect the clues.",
+            "sv": "Öppna varje kort och granska ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Log",
+                  "sv": "Logg"
+                },
+                {
+                  "en": "Review",
+                  "sv": "Recension"
+                },
+                {
+                  "en": "Caption",
+                  "sv": "Bildtext"
+                },
+                {
+                  "en": "Quote",
+                  "sv": "Citat"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Log",
+                "sv": "Logg"
+              },
+              "reveal": {
+                "en": "The ferry arrived before lunch. A harbour log can support the claim.",
+                "sv": "Färjan kom fram före lunch. Du kan kolla uppgiften i hamnloggen."
+              }
+            },
+            {
+              "label": {
+                "en": "Review",
+                "sv": "Recension"
+              },
+              "reveal": {
+                "en": "“The festival was brilliant” tells us the writer’s opinion.",
+                "sv": "”The festival was brilliant” berättar vad skribenten tyckte."
+              }
+            },
+            {
+              "label": {
+                "en": "Caption",
+                "sv": "Bildtext"
+              },
+              "reveal": {
+                "en": "A photo can show a red sail. It cannot settle which sail looks best.",
+                "sv": "Ett foto kan visa ett rött segel. Vilket som är snyggast är en åsikt."
+              }
+            },
+            {
+              "label": {
+                "en": "Quote",
+                "sv": "Citat"
+              },
+              "reveal": {
+                "en": "“It felt crowded” tells us how someone experienced the event.",
+                "sv": "”It felt crowded” berättar hur någon upplevde evenemanget."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.english.reading.newsroom.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Fact desk",
+                    "sv": "Faktakoll"
+                  },
+                  {
+                    "en": "Opinion desk",
+                    "sv": "Åsikter"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "“Three ferries left the port.” Which desk should check this?",
+                  "sv": "”Three ferries left the port.” Vilken redaktion ska granska det?"
+                },
+                "feedback": {
+                  "en": "A departure log can verify the count.",
+                  "sv": "En avgångslogg kan styrka antalet."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "A measured result",
+                    "sv": "Ett mätresultat"
+                  },
+                  {
+                    "en": "An opinion",
+                    "sv": "En åsikt"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "“The old ferry looks better.” What does this express?",
+                  "sv": "”The old ferry looks better.” Vad uttrycker meningen?"
+                },
+                "feedback": {
+                  "en": "“Better” expresses a judgment here.",
+                  "sv": "”Better” uttrycker ett omdöme här."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "A visitor’s favourite gate",
+                    "sv": "A visitor’s favourite gate"
+                  },
+                  {
+                    "en": "A sketch of a boat",
+                    "sv": "A sketch of a boat"
+                  },
+                  {
+                    "en": "A gate log",
+                    "sv": "A gate log"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "Which is stronger evidence that a gate closed?",
+                  "sv": "Vad styrker bäst att en grind stängdes?"
+                },
+                "feedback": {
+                  "en": "The gate log records what happened.",
+                  "sv": "Grindloggen dokumenterar händelsen."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "The route felt easy",
+                    "sv": "The route felt easy"
+                  },
+                  {
+                    "en": "Ava said something",
+                    "sv": "Ava said something"
+                  },
+                  {
+                    "en": "The route exists",
+                    "sv": "The route exists"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "“Ava said the route felt easy.” Which part is her opinion?",
+                  "sv": "”Ava said the route felt easy.” Vilken del är hennes åsikt?"
+                },
+                "feedback": {
+                  "en": "“Felt easy” describes Ava’s experience.",
+                  "sv": "”Felt easy” beskriver hur Ava upplevde vägen."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.maths-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 3.0,
+            "prompt": {
+              "en": "Find half of 6.",
+              "sv": "Räkna ut hälften av 6."
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Split the whole equally.",
+              "sv": "Dela det hela i lika delar."
+            },
+            {
+              "en": "Divide by 2.",
+              "sv": "Dela med 2."
+            },
+            {
+              "en": "6 ÷ 2 = 3.",
+              "sv": "6 ÷ 2 = 3."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.swedish-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "innan",
+                "sv": "innan"
+              },
+              {
+                "en": "medan",
+                "sv": "medan"
+              },
+              {
+                "en": "eftersom",
+                "sv": "eftersom"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Mira gick tillbaka till kajen ___ hon hade glömt väskan.",
+              "sv": "Fyll i luckan. Mira gick tillbaka till kajen ___ hon hade glömt väskan."
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "Den glömda väskan förklarar varför Mira gick tillbaka.",
+              "sv": "Den glömda väskan förklarar varför Mira gick tillbaka."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.logic-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 15.0,
+            "prompt": {
+              "en": "Continue the rule: 3, 6, 9, 12, __",
+              "sv": "Fortsätt enligt regeln: 3, 6, 9, 12, __"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Add 3 each step.",
+              "sv": "Lägg till 3 i varje steg."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The helmets look cool",
+                "sv": "The helmets look cool"
+              },
+              {
+                "en": "Four helmets hang by the gate",
+                "sv": "Four helmets hang by the gate"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Which line can you check by counting?",
+              "sv": "Vilken rad kan du kontrollera genom att räkna?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "A count can check the number of helmets.",
+              "sv": "Antalet hjälmar går att kontrollera."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day4.english.reading.newsroom.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Checkable fact claim",
+                "sv": "Faktapåstående"
+              },
+              {
+                "en": "Opinion",
+                "sv": "Åsikt"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "“The new path is boring.” What kind of claim is this?",
+              "sv": "”The new path is boring.” Vilken sorts påstående är det?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "“Boring” is a personal judgment.",
+              "sv": "”Boring” är ett personligt omdöme."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day4.english.reading.newsroom.maths-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 4.0,
+            "prompt": {
+              "en": "Find half of 8.",
+              "sv": "Räkna ut hälften av 8."
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Split the whole equally.",
+              "sv": "Dela det hela i lika delar."
+            },
+            {
+              "en": "Divide by 2.",
+              "sv": "Dela med 2."
+            },
+            {
+              "en": "8 ÷ 2 = 4.",
+              "sv": "8 ÷ 2 = 4."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.swedish-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "tills",
+                "sv": "tills"
+              },
+              {
+                "en": "medan",
+                "sv": "medan"
+              },
+              {
+                "en": "eftersom",
+                "sv": "eftersom"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Jon tog på sig vantarna ___ det var kallt.",
+              "sv": "Fyll i luckan. Jon tog på sig vantarna ___ det var kallt."
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "Kylan är orsaken till att Jon tar på vantarna.",
+              "sv": "Kylan är orsaken till att Jon tar på vantarna."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.logic-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 16.0,
+            "prompt": {
+              "en": "Continue the rule: 4, 7, 10, 13, __",
+              "sv": "Fortsätt enligt regeln: 4, 7, 10, 13, __"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Add 3 each step.",
+              "sv": "Lägg till 3 i varje steg."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.reading-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The drain was blocked",
+                "sv": "The drain was blocked"
+              },
+              {
+                "en": "She lost the helmet",
+                "sv": "She lost the helmet"
+              },
+              {
+                "en": "She had been outside",
+                "sv": "She had been outside"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Rain dripped from Inez’s helmet. She shook it over the drain. What can you tell?",
+              "sv": "Rain dripped from Inez’s helmet. She shook it over the drain. Vad kan du lista ut?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "The wet helmet suggests she had been outside.",
+              "sv": "The wet helmet suggests she had been outside."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.science-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "3 g",
+                "sv": "3 g"
+              },
+              {
+                "en": "Same density",
+                "sv": "Samma densitet"
+              },
+              {
+                "en": "5 g",
+                "sv": "5 g"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Blocks have the same volume. Their masses are 3 g and 5 g. Which is denser?",
+              "sv": "Blocken har samma volym. Deras massor är 3 g och 5 g. Vilket har högst densitet?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Check what is equal.",
+              "sv": "Se vad som är lika."
+            },
+            {
+              "en": "Compare mass when volume stays fixed.",
+              "sv": "Jämför massan när volymen är lika."
+            },
+            {
+              "en": "5 g puts more mass in the same volume.",
+              "sv": "5 g innebär större massa i samma volym."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.core-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The market’s schedule",
+                "sv": "The market’s schedule"
+              },
+              {
+                "en": "A review of the snacks",
+                "sv": "A review of the snacks"
+              },
+              {
+                "en": "A photo of a kite",
+                "sv": "A photo of a kite"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which source could verify “The market opens on Friday”?",
+              "sv": "Vilken källa kan styrka ”The market opens on Friday”?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "The schedule lists opening days.",
+              "sv": "Schemat anger öppetdagarna."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day4.english.reading.newsroom.core-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "I think the quay looks great",
+                "sv": "I think the quay looks great"
+              },
+              {
+                "en": "The quay has a gate",
+                "sv": "The quay has a gate"
+              },
+              {
+                "en": "The ferry stopped at the quay",
+                "sv": "The ferry stopped at the quay"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which wording makes the author’s judgment clear?",
+              "sv": "Vilken formulering markerar skribentens åsikt?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "“I think” introduces the judgment.",
+              "sv": "”I think” inleder omdömet."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day4.english.reading.newsroom.reading-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The socks were muddy",
+                "sv": "The socks were muddy"
+              },
+              {
+                "en": "He was barefoot",
+                "sv": "He was barefoot"
+              },
+              {
+                "en": "The mud was on his shoes",
+                "sv": "The mud was on his shoes"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Omar slipped off his muddy shoes. Clean socks showed underneath. What can you tell?",
+              "sv": "Omar slipped off his muddy shoes. Clean socks showed underneath. Vad kan du lista ut?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "The text calls the shoes muddy and the socks clean.",
+              "sv": "The text calls the shoes muddy and the socks clean."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.science-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "4 g",
+                "sv": "4 g"
+              },
+              {
+                "en": "Same density",
+                "sv": "Samma densitet"
+              },
+              {
+                "en": "6 g",
+                "sv": "6 g"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Blocks have the same volume. Their masses are 4 g and 6 g. Which is denser?",
+              "sv": "Blocken har samma volym. Deras massor är 4 g och 6 g. Vilket har högst densitet?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Check what is equal.",
+              "sv": "Se vad som är lika."
+            },
+            {
+              "en": "Compare mass when volume stays fixed.",
+              "sv": "Jämför massan när volymen är lika."
+            },
+            {
+              "en": "6 g puts more mass in the same volume.",
+              "sv": "6 g innebär större massa i samma volym."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.english-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "came",
+                "sv": "came"
+              },
+              {
+                "en": "comed",
+                "sv": "comed"
+              },
+              {
+                "en": "come",
+                "sv": "come"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Choose the past participle of “come” after “has”.",
+              "sv": "Välj formen av ”come” som passar efter ”has”."
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Read the helper verb first.",
+              "sv": "Läs hjälpverbet först."
+            },
+            {
+              "en": "The form after “has” can differ from simple past.",
+              "sv": "Formen efter ”has” kan skilja sig från vanlig dåtid."
+            },
+            {
+              "en": "Use “has come”.",
+              "sv": "Skriv ”has come”."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 3
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.geography-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 6.0,
+            "prompt": {
+              "en": "A map uses 1 cm for 2 km. How many kilometres are 3 cm?",
+              "sv": "På en karta motsvarar 1 cm 2 km. Hur många kilometer motsvarar 3 cm?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the value of one map centimetre.",
+              "sv": "Se vad en centimeter på kartan motsvarar."
+            },
+            {
+              "en": "Multiply the map length by 2.",
+              "sv": "Multiplicera kartlängden med 2."
+            },
+            {
+              "en": "3 × 2 = 6 km.",
+              "sv": "3 × 2 = 6 km."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "What Lee said",
+                "sv": "What Lee said"
+              },
+              {
+                "en": "The climb’s measured slope",
+                "sv": "The climb’s measured slope"
+              },
+              {
+                "en": "A comparison of all climbs",
+                "sv": "A comparison of all climbs"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "“Lee called this the hardest climb.” What is directly reported?",
+              "sv": "”Lee called this the hardest climb.” Vad återger texten direkt?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "The sentence reports Lee’s words.",
+              "sv": "Meningen återger Lees ord."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day4.english.reading.newsroom.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "A measurement",
+                "sv": "En mätning"
+              },
+              {
+                "en": "A favourite colour",
+                "sv": "En favoritfärg"
+              },
+              {
+                "en": "A guess",
+                "sv": "En gissning"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "A report claims the ramp is 2 m wide. What should the editor ask for?",
+              "sv": "En text säger att rampen är 2 m bred. Vad bör redaktören be om?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "A width can be measured.",
+              "sv": "Bredd går att mäta."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day4.english.reading.newsroom.english-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "gave",
+                "sv": "gave"
+              },
+              {
+                "en": "gived",
+                "sv": "gived"
+              },
+              {
+                "en": "given",
+                "sv": "given"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Choose the past participle of “give” after “has”.",
+              "sv": "Välj formen av ”give” som passar efter ”has”."
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Read the helper verb first.",
+              "sv": "Läs hjälpverbet först."
+            },
+            {
+              "en": "The form after “has” can differ from simple past.",
+              "sv": "Formen efter ”has” kan skilja sig från vanlig dåtid."
+            },
+            {
+              "en": "Use “has given”.",
+              "sv": "Skriv ”has given”."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 3
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.geography-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 8.0,
+            "prompt": {
+              "en": "A map uses 1 cm for 2 km. How many kilometres are 4 cm?",
+              "sv": "På en karta motsvarar 1 cm 2 km. Hur många kilometer motsvarar 4 cm?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the value of one map centimetre.",
+              "sv": "Se vad en centimeter på kartan motsvarar."
+            },
+            {
+              "en": "Multiply the map length by 2.",
+              "sv": "Multiplicera kartlängden med 2."
+            },
+            {
+              "en": "4 × 2 = 8 km.",
+              "sv": "4 × 2 = 8 km."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "beautiful",
+                "sv": "beautiful"
+              },
+              {
+                "en": "deck",
+                "sv": "deck"
+              },
+              {
+                "en": "blue",
+                "sv": "blue"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "“The blue deck is beautiful.” Which word signals a judgment?",
+              "sv": "Vilket ord signalerar ett omdöme i ”The blue deck is beautiful”?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "“Beautiful” tells us what someone thinks of its looks.",
+              "sv": "”Beautiful” berättar vad någon tycker om utseendet."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The bridge reopened",
+                "sv": "The bridge reopened"
+              },
+              {
+                "en": "The greatest bridge ever",
+                "sv": "The greatest bridge ever"
+              },
+              {
+                "en": "Our coolest bridge",
+                "sv": "Our coolest bridge"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which heading reports a checkable claim?",
+              "sv": "Vilken rubrik gör ett påstående som går att kontrollera?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "Opening records can confirm a reopening.",
+              "sv": "Öppningsuppgifter kan bekräfta att bron öppnade igen."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Its route map",
+                "sv": "Its route map"
+              },
+              {
+                "en": "A snack menu",
+                "sv": "A snack menu"
+              },
+              {
+                "en": "A passenger’s favourite seat",
+                "sv": "A passenger’s favourite seat"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which evidence best checks a claim about a ferry’s route?",
+              "sv": "Vad ger bäst belägg för en uppgift om färjans rutt?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "The route map lists stops along the journey.",
+              "sv": "Ruttkartan visar stoppen längs vägen."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "How the harbour feels to him",
+                "sv": "How the harbour feels to him"
+              },
+              {
+                "en": "How many boats arrived",
+                "sv": "How many boats arrived"
+              },
+              {
+                "en": "When the harbour opened",
+                "sv": "When the harbour opened"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "“Noah says the harbour is lovely.” What does Noah judge?",
+              "sv": "Vad bedömer Noah i ”Noah says the harbour is lovely”?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "“Lovely” expresses Noah’s personal view.",
+              "sv": "”Lovely” uttrycker Noahs personliga åsikt."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "typed",
+            "answers": [
+              "fact",
+              "factual claim",
+              "fact claim",
+              "faktapåstående"
+            ],
+            "prompt": {
+              "en": "“Five reporters visited.” Is it a factual claim or an opinion?",
+              "sv": "Är ”Five reporters visited” ett faktapåstående eller en åsikt?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "A visitor list could confirm the count.",
+              "sv": "En besökslista kan styrka antalet."
+            }
+          ],
+          "tier": "boss"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1497 @@
+{
+  "unit": "day4.density",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day4.science.density",
+      "subject": "science",
+      "unit": "day4.density",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "operations.division.share",
+        "measurement.volume.prisms"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "science"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Float or Sink? Density Lab",
+        "sv": "Flyta eller sjunka? Densitetslabbet"
+      },
+      "summary": {
+        "en": "Test virtual samples and compare their average density with water.",
+        "sv": "Undersök proverna i labbet på skärmen. Jämför deras genomsnittliga densitet med vattnets."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day4.science.density.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day4.science.density.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day4.science.density.maths-pair-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day4.science.density.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day4.science.density.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mass: 12 g",
+                  "sv": "Massa: 12 g"
+                },
+                {
+                  "en": "Volume: 4 cm³",
+                  "sv": "Volym: 4 cm³"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Mass tells how much matter a sample contains.",
+                "sv": "Massan anger hur mycket materia ett prov innehåller."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Volume tells how much space it takes up.",
+                "sv": "Volymen anger hur stor plats det tar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.density.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mass ÷ volume",
+                  "sv": "Massa ÷ volym"
+                },
+                {
+                  "en": "12 ÷ 4 = 3 g/cm³",
+                  "sv": "12 ÷ 4 = 3 g/cm³"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Density describes how much mass fits in each unit of volume.",
+                "sv": "Densiteten säger hur stor massan är per volymenhet."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "To find density, divide mass by volume.",
+                "sv": "Dela massan med volymen för att få densiteten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.density.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Below 1: floats",
+                  "sv": "Under 1: flyter"
+                },
+                {
+                  "en": "Above 1: sinks",
+                  "sv": "Över 1: sjunker"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "The virtual tank uses fresh water at 1 g/cm³.",
+                "sv": "Tanken på skärmen innehåller sötvatten med densiteten 1 g/cm³."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An object with lower average density floats. Higher average density makes it sink.",
+                "sv": "Ett föremål flyter om dess genomsnittliga densitet är lägre än vattnets. Är den högre sjunker föremålet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.density.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mass: 6 g",
+                  "sv": "Massa: 6 g"
+                },
+                {
+                  "en": "Volume: 12 cm³",
+                  "sv": "Volym: 12 cm³"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Keep the units in view: grams and cubic centimetres.",
+                "sv": "Håll reda på enheterna gram och kubikcentimeter."
+              }
+            },
+            {
+              "show": {
+                "en": "Calculate 6 ÷ 12 = 0.5 g/cm³.",
+                "sv": "Räkna ut 6 ÷ 12 = 0,5 g/cm³."
+              }
+            },
+            {
+              "show": {
+                "en": "Compare 0.5 with 1. This object floats in the tank.",
+                "sv": "Jämför 0,5 med 1. Föremålet flyter i tanken."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.density.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each card to inspect the clues.",
+            "sv": "Öppna varje kort och granska ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Drop A: 4 g, 8 cm³",
+                  "sv": "Släpp A: 4 g, 8 cm³"
+                },
+                {
+                  "en": "Drop B: 12 g, 8 cm³",
+                  "sv": "Släpp B: 12 g, 8 cm³"
+                },
+                {
+                  "en": "Drop C: 12 g, 24 cm³",
+                  "sv": "Släpp C: 12 g, 24 cm³"
+                },
+                {
+                  "en": "Drop D: 12 g, 6 cm³",
+                  "sv": "Släpp D: 12 g, 6 cm³"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Drop A: 4 g, 8 cm³",
+                "sv": "Släpp A: 4 g, 8 cm³"
+              },
+              "reveal": {
+                "en": "A floats. Its density is 0.5 g/cm³.",
+                "sv": "A flyter. Densiteten är 0,5 g/cm³."
+              },
+              "scene": {
+                "kit": "dataChart",
+                "props": {
+                  "chart": {
+                    "kind": "bar",
+                    "labels": [
+                      {
+                        "en": "Water",
+                        "sv": "Vatten"
+                      },
+                      {
+                        "en": "Sample",
+                        "sv": "Prov"
+                      }
+                    ],
+                    "values": [
+                      1,
+                      0.5
+                    ],
+                    "xLabel": {
+                      "en": "Tank comparison",
+                      "sv": "Jämförelse i tanken"
+                    },
+                    "yLabel": {
+                      "en": "Density (g/cm³)",
+                      "sv": "Densitet (g/cm³)"
+                    },
+                    "yMin": 0,
+                    "yMax": 2,
+                    "yStep": 0.5
+                  }
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Drop B: 12 g, 8 cm³",
+                "sv": "Släpp B: 12 g, 8 cm³"
+              },
+              "reveal": {
+                "en": "B sinks. Its density is 1.5 g/cm³.",
+                "sv": "B sjunker. Densiteten är 1,5 g/cm³."
+              },
+              "scene": {
+                "kit": "dataChart",
+                "props": {
+                  "chart": {
+                    "kind": "bar",
+                    "labels": [
+                      {
+                        "en": "Water",
+                        "sv": "Vatten"
+                      },
+                      {
+                        "en": "Sample",
+                        "sv": "Prov"
+                      }
+                    ],
+                    "values": [
+                      1,
+                      1.5
+                    ],
+                    "xLabel": {
+                      "en": "Tank comparison",
+                      "sv": "Jämförelse i tanken"
+                    },
+                    "yLabel": {
+                      "en": "Density (g/cm³)",
+                      "sv": "Densitet (g/cm³)"
+                    },
+                    "yMin": 0,
+                    "yMax": 2,
+                    "yStep": 0.5
+                  }
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Drop C: 12 g, 24 cm³",
+                "sv": "Släpp C: 12 g, 24 cm³"
+              },
+              "reveal": {
+                "en": "C floats. Its density is 0.5 g/cm³.",
+                "sv": "C flyter. Densiteten är 0,5 g/cm³."
+              },
+              "scene": {
+                "kit": "dataChart",
+                "props": {
+                  "chart": {
+                    "kind": "bar",
+                    "labels": [
+                      {
+                        "en": "Water",
+                        "sv": "Vatten"
+                      },
+                      {
+                        "en": "Sample",
+                        "sv": "Prov"
+                      }
+                    ],
+                    "values": [
+                      1,
+                      0.5
+                    ],
+                    "xLabel": {
+                      "en": "Tank comparison",
+                      "sv": "Jämförelse i tanken"
+                    },
+                    "yLabel": {
+                      "en": "Density (g/cm³)",
+                      "sv": "Densitet (g/cm³)"
+                    },
+                    "yMin": 0,
+                    "yMax": 2,
+                    "yStep": 0.5
+                  }
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Drop D: 12 g, 6 cm³",
+                "sv": "Släpp D: 12 g, 6 cm³"
+              },
+              "reveal": {
+                "en": "D sinks. Its density is 2 g/cm³.",
+                "sv": "D sjunker. Densiteten är 2 g/cm³."
+              },
+              "scene": {
+                "kit": "dataChart",
+                "props": {
+                  "chart": {
+                    "kind": "bar",
+                    "labels": [
+                      {
+                        "en": "Water",
+                        "sv": "Vatten"
+                      },
+                      {
+                        "en": "Sample",
+                        "sv": "Prov"
+                      }
+                    ],
+                    "values": [
+                      1,
+                      2
+                    ],
+                    "xLabel": {
+                      "en": "Tank comparison",
+                      "sv": "Jämförelse i tanken"
+                    },
+                    "yLabel": {
+                      "en": "Density (g/cm³)",
+                      "sv": "Densitet (g/cm³)"
+                    },
+                    "yMin": 0,
+                    "yMax": 2,
+                    "yStep": 0.5
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.density.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Mass",
+                    "sv": "Massa"
+                  },
+                  {
+                    "en": "Volume",
+                    "sv": "Volym"
+                  },
+                  {
+                    "en": "Water density",
+                    "sv": "Vattnets densitet"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "A and B have equal volume. What changes?",
+                  "sv": "A och B har samma volym. Vad skiljer dem åt?"
+                },
+                "feedback": {
+                  "en": "B puts more mass into the same volume.",
+                  "sv": "B har större massa i samma volym."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Smaller volume",
+                    "sv": "Mindre volym"
+                  },
+                  {
+                    "en": "Larger volume",
+                    "sv": "Större volym"
+                  },
+                  {
+                    "en": "Warmer water",
+                    "sv": "Varmare vatten"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "B and C have equal mass. What makes C less dense?",
+                  "sv": "B och C har samma massa. Vad ger C lägre densitet?"
+                },
+                "feedback": {
+                  "en": "The same mass fills more space.",
+                  "sv": "Samma massa tar upp mer plats."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Floats",
+                    "sv": "Flyter"
+                  },
+                  {
+                    "en": "Sinks",
+                    "sv": "Sjunker"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "Predict the result for 8 g and 4 cm³.",
+                  "sv": "Förutsäg vad som händer med 8 g och 4 cm³."
+                },
+                "feedback": {
+                  "en": "8 ÷ 4 = 2 g/cm³, above water’s density.",
+                  "sv": "8 ÷ 4 = 2 g/cm³, högre än vattnets densitet."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Floats",
+                    "sv": "Flyter"
+                  },
+                  {
+                    "en": "Sinks",
+                    "sv": "Sjunker"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "Predict the result for 5 g and 10 cm³.",
+                  "sv": "Förutsäg vad som händer med 5 g och 10 cm³."
+                },
+                "feedback": {
+                  "en": "5 ÷ 10 = 0.5 g/cm³, below water’s density.",
+                  "sv": "5 ÷ 10 = 0,5 g/cm³, lägre än vattnets densitet."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day4.science.density.maths-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 9.0,
+            "prompt": {
+              "en": "Find half of 18.",
+              "sv": "Räkna ut hälften av 18."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Split the whole equally.",
+              "sv": "Dela det hela i lika delar."
+            },
+            {
+              "en": "Divide by 2.",
+              "sv": "Dela med 2."
+            },
+            {
+              "en": "18 ÷ 2 = 9.",
+              "sv": "18 ÷ 2 = 9."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.science.density.swedish-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Dessutom",
+                "sv": "Dessutom"
+              },
+              {
+                "en": "Samtidigt",
+                "sv": "Samtidigt"
+              },
+              {
+                "en": "Därför",
+                "sv": "Därför"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Bron var avstängd. ___ tog vi vägen genom parken.",
+              "sv": "Fyll i luckan. Bron var avstängd. ___ tog vi vägen genom parken."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "Avstängningen gör att vi väljer en annan väg.",
+              "sv": "Avstängningen gör att vi väljer en annan väg."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.science.density.logic-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 21.0,
+            "prompt": {
+              "en": "Continue the rule: 9, 12, 15, 18, __",
+              "sv": "Fortsätt enligt regeln: 9, 12, 15, 18, __"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Add 3 each step.",
+              "sv": "Lägg till 3 i varje steg."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.science.density.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Volume",
+                "sv": "Volym"
+              },
+              {
+                "en": "Mass",
+                "sv": "Massa"
+              },
+              {
+                "en": "Temperature",
+                "sv": "Temperatur"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which measurement tells how much space a block takes up?",
+              "sv": "Vilket mått anger hur mycket plats ett block tar?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "Volume measures occupied space.",
+              "sv": "Volym mäter hur stor plats något tar."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day4.science.density.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The block with more mass",
+                "sv": "Blocket med större massa"
+              },
+              {
+                "en": "The block with less mass",
+                "sv": "Blocket med mindre massa"
+              },
+              {
+                "en": "Both must be equal",
+                "sv": "Båda har samma densitet"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which is denser when both blocks have the same volume?",
+              "sv": "Vilket har högst densitet när båda blocken har samma volym?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "More mass in the same volume means greater density.",
+              "sv": "Större massa i samma volym innebär högre densitet."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day4.science.density.maths-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 10.0,
+            "prompt": {
+              "en": "Find half of 20.",
+              "sv": "Räkna ut hälften av 20."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Split the whole equally.",
+              "sv": "Dela det hela i lika delar."
+            },
+            {
+              "en": "Divide by 2.",
+              "sv": "Dela med 2."
+            },
+            {
+              "en": "20 ÷ 2 = 10.",
+              "sv": "20 ÷ 2 = 10."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.science.density.swedish-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Däremot",
+                "sv": "Däremot"
+              },
+              {
+                "en": "Dessutom",
+                "sv": "Dessutom"
+              },
+              {
+                "en": "Därför",
+                "sv": "Därför"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Det började regna. ___ flyttade vi spelet under tak.",
+              "sv": "Fyll i luckan. Det började regna. ___ flyttade vi spelet under tak."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "Regnet förklarar varför vi flyttar spelet.",
+              "sv": "Regnet förklarar varför vi flyttar spelet."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.science.density.logic-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 22.0,
+            "prompt": {
+              "en": "Continue the rule: 10, 13, 16, 19, __",
+              "sv": "Fortsätt enligt regeln: 10, 13, 16, 19, __"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Add 3 each step.",
+              "sv": "Lägg till 3 i varje steg."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          }
+        },
+        {
+          "id": "day4.science.density.reading-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "She disliked the notebook",
+                "sv": "She disliked the notebook"
+              },
+              {
+                "en": "She was waiting for food",
+                "sv": "She was waiting for food"
+              },
+              {
+                "en": "She wanted somewhere to work in peace",
+                "sv": "She wanted somewhere to work in peace"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Ada left the noisy deck and sat under a quiet stair. She reopened her notebook. What can you tell?",
+              "sv": "Ada left the noisy deck and sat under a quiet stair. She reopened her notebook. Vad kan du lista ut?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "The quiet spot lets her get back to her notebook.",
+              "sv": "The quiet spot lets her get back to her notebook."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          }
+        },
+        {
+          "id": "day4.science.density.science-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "9 g",
+                "sv": "9 g"
+              },
+              {
+                "en": "Same density",
+                "sv": "Samma densitet"
+              },
+              {
+                "en": "11 g",
+                "sv": "11 g"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Blocks have the same volume. Their masses are 9 g and 11 g. Which is denser?",
+              "sv": "Blocken har samma volym. Deras massor är 9 g och 11 g. Vilket har högst densitet?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Check what is equal.",
+              "sv": "Se vad som är lika."
+            },
+            {
+              "en": "Compare mass when volume stays fixed.",
+              "sv": "Jämför massan när volymen är lika."
+            },
+            {
+              "en": "11 g puts more mass in the same volume.",
+              "sv": "11 g innebär större massa i samma volym."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day4.science.density.core-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 3.0,
+            "prompt": {
+              "en": "Find density for 15 g and 5 cm³. Give your answer in g/cm³.",
+              "sv": "Räkna ut densiteten för 15 g och 5 cm³. Svara i g/cm³."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "15 ÷ 5 = 3 g/cm³.",
+              "sv": "15 ÷ 5 = 3 g/cm³."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day4.science.density.core-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "It sinks",
+                "sv": "Det sjunker"
+              },
+              {
+                "en": "It floats",
+                "sv": "Det flyter"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "A block has density 0.8 g/cm³. What happens in the tank?",
+              "sv": "Ett block har densiteten 0,8 g/cm³. Vad händer i tanken?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "0.8 is below 1.",
+              "sv": "0,8 är mindre än 1."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day4.science.density.reading-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The lamp was lost",
+                "sv": "The lamp was lost"
+              },
+              {
+                "en": "The markers had moved",
+                "sv": "The markers had moved"
+              },
+              {
+                "en": "The lamp was no longer needed",
+                "sv": "The lamp was no longer needed"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Ren put the lamp back on the shelf. “We can see the channel markers now,” he said. What can you tell?",
+              "sv": "Ren put the lamp back on the shelf. “We can see the channel markers now,” he said. Vad kan du lista ut?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "Ren puts the lamp away once they can see the markers.",
+              "sv": "Ren puts the lamp away once they can see the markers."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          }
+        },
+        {
+          "id": "day4.science.density.science-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "10 g",
+                "sv": "10 g"
+              },
+              {
+                "en": "Same density",
+                "sv": "Samma densitet"
+              },
+              {
+                "en": "12 g",
+                "sv": "12 g"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Blocks have the same volume. Their masses are 10 g and 12 g. Which is denser?",
+              "sv": "Blocken har samma volym. Deras massor är 10 g och 12 g. Vilket har högst densitet?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Check what is equal.",
+              "sv": "Se vad som är lika."
+            },
+            {
+              "en": "Compare mass when volume stays fixed.",
+              "sv": "Jämför massan när volymen är lika."
+            },
+            {
+              "en": "12 g puts more mass in the same volume.",
+              "sv": "12 g innebär större massa i samma volym."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day4.science.density.english-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "forgot",
+                "sv": "forgot"
+              },
+              {
+                "en": "forgetted",
+                "sv": "forgetted"
+              },
+              {
+                "en": "forgotten",
+                "sv": "forgotten"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Choose the past participle of “forget” after “has”.",
+              "sv": "Välj formen av ”forget” som passar efter ”has”."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Read the helper verb first.",
+              "sv": "Läs hjälpverbet först."
+            },
+            {
+              "en": "The form after “has” can differ from simple past.",
+              "sv": "Formen efter ”has” kan skilja sig från vanlig dåtid."
+            },
+            {
+              "en": "Use “has forgotten”.",
+              "sv": "Skriv ”has forgotten”."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 3
+          }
+        },
+        {
+          "id": "day4.science.density.geography-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 18.0,
+            "prompt": {
+              "en": "A map uses 1 cm for 2 km. How many kilometres are 9 cm?",
+              "sv": "På en karta motsvarar 1 cm 2 km. Hur många kilometer motsvarar 9 cm?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the value of one map centimetre.",
+              "sv": "Se vad en centimeter på kartan motsvarar."
+            },
+            {
+              "en": "Multiply the map length by 2.",
+              "sv": "Multiplicera kartlängden med 2."
+            },
+            {
+              "en": "9 × 2 = 18 km.",
+              "sv": "9 × 2 = 18 km."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          }
+        },
+        {
+          "id": "day4.science.density.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Average density falls",
+                "sv": "Medeldensiteten sjunker"
+              },
+              {
+                "en": "Average density rises",
+                "sv": "Medeldensiteten stiger"
+              },
+              {
+                "en": "Average density must stay fixed",
+                "sv": "Medeldensiteten är oförändrad"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "A hull encloses air. Mass barely changes and volume grows. What changes?",
+              "sv": "Ett skrov omsluter luft. Massan ändras knappt och volymen ökar. Vad händer?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "Nearly the same mass takes up more space.",
+              "sv": "Nästan samma massa upptar större volym."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day4.science.density.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The one with greater volume",
+                "sv": "Det som har större volym"
+              },
+              {
+                "en": "The one with smaller volume",
+                "sv": "Det som har mindre volym"
+              },
+              {
+                "en": "Both must have equal density",
+                "sv": "Båda måste ha samma densitet"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "The blocks have equal mass. Which has lower density?",
+              "sv": "Blocken har samma massa. Vilket har lägre densitet?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "Dividing equal mass by a larger volume gives lower density.",
+              "sv": "Samma massa delad med en större volym ger lägre densitet."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day4.science.density.english-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "ate",
+                "sv": "ate"
+              },
+              {
+                "en": "eated",
+                "sv": "eated"
+              },
+              {
+                "en": "eaten",
+                "sv": "eaten"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Choose the past participle of “eat” after “has”.",
+              "sv": "Välj formen av ”eat” som passar efter ”has”."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Read the helper verb first.",
+              "sv": "Läs hjälpverbet först."
+            },
+            {
+              "en": "The form after “has” can differ from simple past.",
+              "sv": "Formen efter ”has” kan skilja sig från vanlig dåtid."
+            },
+            {
+              "en": "Use “has eaten”.",
+              "sv": "Skriv ”has eaten”."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 3
+          }
+        },
+        {
+          "id": "day4.science.density.geography-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 20.0,
+            "prompt": {
+              "en": "A map uses 1 cm for 2 km. How many kilometres are 10 cm?",
+              "sv": "På en karta motsvarar 1 cm 2 km. Hur många kilometer motsvarar 10 cm?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the value of one map centimetre.",
+              "sv": "Se vad en centimeter på kartan motsvarar."
+            },
+            {
+              "en": "Multiply the map length by 2.",
+              "sv": "Multiplicera kartlängden med 2."
+            },
+            {
+              "en": "10 × 2 = 20 km.",
+              "sv": "10 × 2 = 20 km."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          }
+        },
+        {
+          "id": "day4.science.density.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Mass",
+                "sv": "Massa"
+              },
+              {
+                "en": "Length",
+                "sv": "Längd"
+              },
+              {
+                "en": "Temperature",
+                "sv": "Temperatur"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "What do you divide by volume to find density?",
+              "sv": "Vad delar du med volymen för att få densiteten?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "Density is mass divided by volume.",
+              "sv": "Densitet är massa delad med volym."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.science.density.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 4.0,
+            "prompt": {
+              "en": "Find density for 24 g and 6 cm³. Give your answer in g/cm³.",
+              "sv": "Räkna ut densiteten för 24 g och 6 cm³. Svara i g/cm³."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "24 ÷ 6 = 4 g/cm³.",
+              "sv": "24 ÷ 6 = 4 g/cm³."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.science.density.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "0.6 g/cm³",
+                "sv": "0,6 g/cm³"
+              },
+              {
+                "en": "1.4 g/cm³",
+                "sv": "1,4 g/cm³"
+              },
+              {
+                "en": "2 g/cm³",
+                "sv": "2 g/cm³"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which average density would float in fresh water?",
+              "sv": "Vilken medeldensitet får ett föremål att flyta i sötvatten?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "0.6 is below 1.",
+              "sv": "0,6 är mindre än 1."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.science.density.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "It goes down",
+                "sv": "Den sjunker"
+              },
+              {
+                "en": "It goes up",
+                "sv": "Den stiger"
+              },
+              {
+                "en": "It must stay the same",
+                "sv": "Den förblir densamma"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "A sealed shell gets wider with very little extra mass. What happens to average density?",
+              "sv": "Ett slutet skal blir bredare medan massan knappt ökar. Vad händer med medeldensiteten?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "The shell encloses more volume for nearly equal mass.",
+              "sv": "Skalet omsluter större volym med nästan samma massa."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.science.density.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Floats",
+                "sv": "Flyter"
+              },
+              {
+                "en": "Sinks",
+                "sv": "Sjunker"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "A 6 g object occupies 4 cm³. What does it do in the tank?",
+              "sv": "Ett föremål på 6 g upptar 4 cm³. Vad händer i tanken?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "6 ÷ 4 = 1.5 g/cm³. That exceeds water’s density.",
+              "sv": "6 ÷ 4 = 1,5 g/cm³. Det är högre än vattnets densitet."
+            }
+          ],
+          "tier": "boss"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "unit": "day2.creative",
+  "lessons": [
+    {
+      "id": "day2.creative.buildsnap",
+      "subject": "design",
+      "unit": "day2.creative",
+      "level": 6,
+      "minutes": 25,
+      "skills": [
+        "measurement.length.metric",
+        "read-comp.events.sequence",
+        "english-lang.sentences.past",
+        "english-lang.clauses.connect"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "design"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Build & Snap",
+        "sv": "Bygg och fota"
+      },
+      "summary": {
+        "en": "Build a model obstacle and write an English build log.",
+        "sv": "Bygg ett hinder i miniformat och skriv en bygglogg på engelska."
+      },
+      "beats": [
+        {
+          "id": "day2.creative.buildsnap.design",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 25,
+              "mode": "triangle",
+              "ramp": true,
+              "typeColors": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "triangle",
+              "caption": {
+                "en": "A prototype is a model you can test. Choose a ramp or a low obstacle for a toy or paper rider.",
+                "sv": "En prototyp är en modell du kan testa. Välj en ramp eller ett lågt hinder åt en leksak."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "triangle",
+              "caption": {
+                "en": "A wide base can make a model steadier. A fold can support the raised end of a ramp.",
+                "sv": "En bred bas kan göra modellen stadigare. Ett veck kan stötta rampens höga ände."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.creative.buildsnap.measure",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start at 0",
+                  "sv": "Börja vid 0"
+                },
+                {
+                  "en": "Read cm",
+                  "sv": "Läs av cm"
+                },
+                {
+                  "en": "Record",
+                  "sv": "Skriv ner"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Line up the object with the ruler’s zero mark. Read the other end in centimetres.",
+                "sv": "Lägg sakens ena ände vid linjalens nollstreck. Läs av den andra änden i centimeter."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Measure height straight up from the table. Follow the flat base to measure its length.",
+                "sv": "Mät höjden rakt upp från bordet. Mät längden längs den platta basen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.creative.buildsnap.build-log",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "I built…",
+                  "sv": "I built…"
+                },
+                {
+                  "en": "It is… cm high.",
+                  "sv": "It is… cm high."
+                },
+                {
+                  "en": "I tested…",
+                  "sv": "I tested…"
+                },
+                {
+                  "en": "I changed…",
+                  "sv": "I changed…"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Write what you built, what you measured and what happened. Use words such as ramp, base or beside.",
+                "sv": "Skriv vad du byggde, mätte och såg. Använd engelska ord som ramp, base eller beside."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use past verbs for your actions: built, made, took or tested.",
+                "sv": "Använd verb i dåtid för det du gjorde: built, made, took eller tested."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.creative.buildsnap.example",
+          "type": "worked",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 25,
+              "mode": "triangle",
+              "ramp": true,
+              "typeColors": true
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "I built a small cardboard ramp. Its base is 12 cm long.",
+                "sv": "”I built a small cardboard ramp. Its base is 12 cm long.” Här beskrivs modellen och basens längd."
+              }
+            },
+            {
+              "show": {
+                "en": "I rolled a toy down the ramp. The base slid.",
+                "sv": "”I rolled a toy down the ramp. The base slid.” Här beskrivs testet och resultatet."
+              }
+            },
+            {
+              "show": {
+                "en": "I taped the base down, and it stayed in place.",
+                "sv": "”I taped the base down, and it stayed in place.” Här ser du ändringen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.creative.buildsnap.zero",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Where do you line up the first end when using a ruler?",
+              "sv": "Var lägger du den första änden när du mäter med linjal?"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "At 1 cm",
+                "sv": "Vid 1 cm"
+              },
+              {
+                "en": "At the zero mark",
+                "sv": "Vid nollstrecket"
+              },
+              {
+                "en": "At the last mark",
+                "sv": "Vid sista strecket"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Start where the distance begins.",
+              "sv": "Börja där sträckan börjar."
+            },
+            {
+              "en": "Look for the mark that counts no distance yet.",
+              "sv": "Leta efter strecket där avståndet ännu är noll."
+            },
+            {
+              "en": "Start at the zero mark, then read the other end.",
+              "sv": "Börja vid nollstrecket och läs av den andra änden."
+            }
+          ],
+          "why": "day2.creative.buildsnap.example",
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          }
+        },
+        {
+          "id": "day2.creative.buildsnap.prototype",
+          "type": "realWorld",
+          "place": {
+            "en": "Make your model",
+            "sv": "Bygg din modell"
+          },
+          "steps": [
+            {
+              "en": "Choose a small ramp or low obstacle. Sketch the side or fold a paper model first.",
+              "sv": "Välj en liten ramp eller ett lågt hinder. Rita sidan eller vik en pappersmodell först."
+            },
+            {
+              "en": "Fold and tape paper or cardboard into shape. Ask an adult for help if anything needs cutting.",
+              "sv": "Vik och tejpa papper eller kartong till rätt form. Be en vuxen om hjälp om något behöver klippas."
+            },
+            {
+              "en": "Measure the base and height in centimetres. Test with a toy or a paper rider.",
+              "sv": "Mät basen och höjden i centimeter. Testa med en leksak eller en pappersfigur."
+            },
+            {
+              "en": "Try one change if you want. Take an optional photo with a parent or keep a sketch.",
+              "sv": "Prova gärna en ändring. Om du vill, fota med en förälder eller behåll skissen."
+            },
+            {
+              "en": "Keep any photo on your device. Write 3–5 English sentences here or on paper.",
+              "sv": "Behåll eventuella foton på din enhet. Skriv 3–5 engelska meningar här eller på papper."
+            },
+            {
+              "en": "Include your model, one measurement and what happened in the test. Use two words from today.",
+              "sv": "Ta med din modell, ett mått och vad som hände under försöket. Använd två ord från i dag."
+            }
+          ],
+          "kit": [
+            {
+              "en": "Paper or cardboard",
+              "sv": "Papper eller kartong"
+            },
+            {
+              "en": "Tape and ruler",
+              "sv": "Tejp och linjal"
+            },
+            {
+              "en": "Toy or paper rider",
+              "sv": "Leksak eller pappersfigur"
+            }
+          ],
+          "adult": false,
+          "evidence": "note"
+        },
+        {
+          "id": "day2.creative.buildsnap.past",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "typed",
+            "prompt": {
+              "en": "Complete the build log: I ___ a ramp yesterday. Use the past of build.",
+              "sv": "Fyll i dåtidsformen av build: I ___ a ramp yesterday."
+            },
+            "answers": [
+              "built"
+            ]
+          },
+          "hints": [
+            {
+              "en": "Build is an irregular verb.",
+              "sv": "Build är ett oregelbundet verb."
+            },
+            {
+              "en": "The past form ends in -t.",
+              "sv": "Dåtidsformen slutar på -t."
+            },
+            {
+              "en": "Build becomes built: I built a ramp yesterday.",
+              "sv": "Build becomes built: I built a ramp yesterday."
+            }
+          ],
+          "why": "day2.creative.buildsnap.example",
+          "placement": {
+            "zone": "english",
+            "band": 2
+          }
+        },
+        {
+          "id": "day2.creative.buildsnap.test",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which build log sentence gives the clearest evidence from a test?",
+              "sv": "Vilken mening i byggloggen visar tydligast vad som hände under testet?"
+            },
+            "answer": 2,
+            "options": [
+              {
+                "en": "The ramp is cool.",
+                "sv": "The ramp is cool."
+              },
+              {
+                "en": "I think it works.",
+                "sv": "I think it works."
+              },
+              {
+                "en": "The toy rolled down, and the base stayed in place.",
+                "sv": "The toy rolled down, and the base stayed in place."
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Choose a detail someone could see.",
+              "sv": "Välj en detalj som någon kan se."
+            },
+            {
+              "en": "Look for what the toy and the base did.",
+              "sv": "Leta efter vad som hände med leksaken och basen."
+            },
+            {
+              "en": "The toy rolled down, and the base stayed in place. Both details describe what happened.",
+              "sv": "The toy rolled down, and the base stayed in place. Both details describe what happened."
+            }
+          ],
+          "why": "day2.creative.buildsnap.example",
+          "placement": {
+            "zone": "english",
+            "band": 3
+          }
+        },
+        {
+          "id": "day2.creative.buildsnap.plan-order",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "drag",
+            "prompt": {
+              "en": "Put these build log steps in order.",
+              "sv": "Lägg byggloggens steg i ordning."
+            },
+            "order": [
+              1,
+              2,
+              0
+            ],
+            "items": [
+              {
+                "en": "Record how the model did.",
+                "sv": "Skriv ner hur det gick."
+              },
+              {
+                "en": "Build the model.",
+                "sv": "Bygg modellen."
+              },
+              {
+                "en": "Test the model.",
+                "sv": "Testa modellen."
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Which step gives you an object to test?",
+              "sv": "Vilket steg ger dig något att testa?"
+            },
+            {
+              "en": "Test before writing down what happened.",
+              "sv": "Testa innan du skriver ner vad som hände."
+            },
+            {
+              "en": "Build first, then test, then record the result.",
+              "sv": "Bygg först, testa sedan och skriv till sist ner resultatet."
+            }
+          ],
+          "why": "day2.creative.buildsnap.example"
+        },
+        {
+          "id": "day2.creative.buildsnap.height",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which measurement gives ramp height?",
+              "sv": "Vilket mått anger rampens höjd?"
+            },
+            "answer": 0,
+            "options": [
+              {
+                "en": "Straight up from table to top",
+                "sv": "Rakt upp från bordet till toppen"
+              },
+              {
+                "en": "Along the sloping surface",
+                "sv": "Längs rampens lutning"
+              },
+              {
+                "en": "Along the base",
+                "sv": "Längs basen"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Imagine an upright ruler beside the ramp.",
+              "sv": "Tänk dig en linjal som står upprätt bredvid rampen."
+            },
+            {
+              "en": "Height goes upwards from the table.",
+              "sv": "Höjden mäts uppåt från bordet."
+            },
+            {
+              "en": "Measure straight up from the table to the top.",
+              "sv": "Mät rakt upp från bordet till toppen."
+            }
+          ],
+          "why": "day2.creative.buildsnap.example"
+        },
+        {
+          "id": "day2.creative.buildsnap.connector",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word joins two events? “I tested the ramp, ___ the toy rolled down.”",
+              "sv": "Vilket ord binder ihop händelserna? ”I tested the ramp, ___ the toy rolled down.”"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "under",
+                "sv": "under"
+              },
+              {
+                "en": "and",
+                "sv": "and"
+              },
+              {
+                "en": "beside",
+                "sv": "beside"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Choose a word that connects two complete ideas.",
+              "sv": "Välj ett ord som binder samman två hela tankar."
+            },
+            {
+              "en": "Under and beside give places. Look for an English word like och.",
+              "sv": "Under och beside visar plats. Vilket engelskt ord betyder och?"
+            },
+            {
+              "en": "And joins the ideas: I tested the ramp, and the toy rolled down.",
+              "sv": "And joins the ideas: I tested the ramp, and the toy rolled down."
+            }
+          ],
+          "why": "day2.creative.buildsnap.example"
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}

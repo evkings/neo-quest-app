@@ -1,0 +1,545 @@
+{
+  "unit": "english.english-lang.ramp-show-and-tell",
+  "lessons": [
+    {
+      "id": "english.english-lang.ramp-show-and-tell.plan-the-talk",
+      "subject": "english",
+      "unit": "english.english-lang.ramp-show-and-tell",
+      "skills": [
+        "english-lang.speech.present"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Open, show, explain"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Open, show, explain",
+        "sv": "Inled, visa och förklara"
+      },
+      "summary": {
+        "en": "Open with a question or a surprising finding. Then tell the audience what you tested.",
+        "sv": "Börja med en fråga eller ett oväntat resultat. Berätta sedan vad du testade."
+      },
+      "beats": [
+        {
+          "id": "ramp-show-and-tell-plan-the-talk-model",
+          "type": "explainer",
+          "skill": "english-lang.speech.present",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Hook",
+                  "sv": "Inledning"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Test"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Open with a question or a surprising finding. Then tell the audience what you tested.",
+                "sv": "Börja med en fråga eller ett oväntat resultat. Berätta sedan vad du testade."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use your keywords to explain the test in your own words. Show one measurement and its unit.",
+                "sv": "Använd stödorden för att berätta om testet med egna ord. Visa ett mätvärde och dess enhet."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which opening invites the audience to make a guess?",
+                "sv": "Vilken inledning får publiken att vilja gissa?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which opening invites the audience to make a guess?",
+                    "sv": "Vilken inledning får publiken att vilja gissa?"
+                  },
+                  "options": [
+                    {
+                      "en": "Can a paper bridge hold a mug?",
+                      "sv": "Can a paper bridge hold a mug?",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Here is my full equipment list.",
+                      "sv": "Here is my full equipment list.",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Point to the part your result describes. Say the number and its unit.",
+                  "sv": "Peka på delen som resultatet gäller. Säg både talet och enheten."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-show-and-tell-plan-the-talk-match",
+          "type": "match",
+          "skill": "english-lang.speech.present",
+          "pairs": [
+            [
+              {
+                "en": "Hook",
+                "sv": "Inledning som väcker nyfikenhet"
+              },
+              {
+                "en": "Can a paper bridge hold a mug?",
+                "sv": "Can a paper bridge hold a mug?",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "What I tested",
+                "sv": "Vad jag testade"
+              },
+              {
+                "en": "I compared flat and folded paper.",
+                "sv": "I compared flat and folded paper.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Measured result",
+                "sv": "Uppmätt resultat"
+              },
+              {
+                "en": "The folded bridge held 180 g on average.",
+                "sv": "The folded bridge held 180 g on average.",
+                "englishPractice": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ramp-show-and-tell-plan-the-talk-worked",
+          "type": "worked",
+          "skill": "english-lang.speech.present",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Folded paper",
+                  "sv": "Folded paper",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Average",
+                  "sv": "Average",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Point to the folded paper as you explain the test.",
+            "sv": "Peka på det vikta pappret när du förklarar hur du gjorde testet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Point to the folded paper as you explain the test.",
+                "sv": "Peka på det vikta pappret när du förklarar hur du gjorde testet."
+              }
+            },
+            {
+              "show": {
+                "en": "Keyword on your card: “average”.",
+                "sv": "På ditt kort står stödordet ”average”."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "How can you use that keyword while keeping the audience involved?",
+                  "sv": "Hur kan du använda stödordet och samtidigt få med dig publiken?"
+                },
+                "options": [
+                  {
+                    "en": "Use the card as a reminder and explain the average in your own words.",
+                    "sv": "Use the card as a reminder and explain the average in your own words.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "Read the whole results table aloud from your notes.",
+                    "sv": "Läs upp hela resultattabellen från dina anteckningar."
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Point to the part your result describes. Say the number and its unit.",
+                "sv": "Peka på delen som resultatet gäller. Säg både talet och enheten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-show-and-tell-plan-the-talk-check",
+          "type": "check",
+          "skill": "english-lang.speech.present",
+          "why": "ramp-show-and-tell-plan-the-talk-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You tested toy boats. Which line gives a clear result?",
+              "sv": "Du testade leksaksbåtar. Vilken mening ger ett tydligt resultat?"
+            },
+            "options": [
+              {
+                "en": "This hull carried more on average: 90 g.",
+                "sv": "This hull carried more on average: 90 g.",
+                "englishPractice": true
+              },
+              {
+                "en": "One boat was really good.",
+                "sv": "One boat was really good.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Point to the part your result describes. Say the number and its unit.",
+            "sv": "Peka på delen som resultatet gäller. Säg både talet och enheten."
+          }
+        },
+        {
+          "id": "ramp-show-and-tell-plan-the-talk-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Write three keywords you could glance at during your talk.",
+            "sv": "Skriv tre stödord som du kan titta på under presentationen."
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.ramp-show-and-tell.questions-and-notes",
+      "subject": "english",
+      "unit": "english.english-lang.ramp-show-and-tell",
+      "skills": [
+        "english-lang.speech.present",
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Audience questions and reflection"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Audience questions and reflection",
+        "sv": "Publikfrågor och reflektion"
+      },
+      "summary": {
+        "en": "Listen to the whole question. If you are unsure, say what you could test.",
+        "sv": "Lyssna på hela frågan. Om du är osäker, säg vad du skulle kunna testa."
+      },
+      "beats": [
+        {
+          "id": "ramp-show-and-tell-questions-and-notes-model",
+          "type": "explainer",
+          "skill": "english-lang.speech.present",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Worked",
+                  "sv": "Fungerade"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Question",
+                  "sv": "Fråga"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Listen to the whole question. If you are unsure, say what you could test.",
+                "sv": "Lyssna på hela frågan. Om du är osäker, säg vad du skulle kunna testa."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Afterwards, recall what worked, one change and the question someone asked.",
+                "sv": "Tänk efter efteråt. Vad fungerade? Vad vill du ändra? Vilken fråga fick du?"
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which line records what the audience asked?",
+                "sv": "Vilken rad återger publikens fråga?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which line records what the audience asked?",
+                    "sv": "Vilken rad återger publikens fråga?"
+                  },
+                  "options": [
+                    {
+                      "en": "Would a heavier boat still float?",
+                      "sv": "Would a heavier boat still float?",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Everyone could see the model.",
+                      "sv": "Everyone could see the model.",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Record the question as you heard it. Name one action you could change in the presentation.",
+                  "sv": "Skriv ner frågan som du hörde den. Nämn något konkret du kan ändra i presentationen."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-show-and-tell-questions-and-notes-match",
+          "type": "match",
+          "skill": "english-lang.speech.present",
+          "pairs": [
+            [
+              {
+                "en": "What worked",
+                "sv": "Vad som fungerade"
+              },
+              {
+                "en": "Everyone could see the model.",
+                "sv": "Everyone could see the model.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "One change",
+                "sv": "En sak att ändra"
+              },
+              {
+                "en": "I would point to the result on my chart.",
+                "sv": "I would point to the result on my chart.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Audience question",
+                "sv": "Publikens fråga"
+              },
+              {
+                "en": "Would a heavier boat still float?",
+                "sv": "Would a heavier boat still float?",
+                "englishPractice": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ramp-show-and-tell-questions-and-notes-worked",
+          "type": "worked",
+          "skill": "english-lang.speech.present",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What if?",
+                  "sv": "What if?",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Compare sails",
+                  "sv": "Compare sails",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Would a wider sail help? I would test two sail widths to find out.",
+            "sv": "Would a wider sail help? I would test two sail widths to find out.",
+            "englishPractice": true
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Would a wider sail help? I would test two sail widths to find out.",
+                "sv": "Would a wider sail help? I would test two sail widths to find out.",
+                "englishPractice": true
+              }
+            },
+            {
+              "show": {
+                "en": "Would a wider sail help?",
+                "sv": "Would a wider sail help?",
+                "englishPractice": true
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which answer stays honest and gives a next step?",
+                  "sv": "Vilket svar visar vad du ännu är osäker på och föreslår något att testa?"
+                },
+                "options": [
+                  {
+                    "en": "It definitely would.",
+                    "sv": "It definitely would.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "I could compare two sail widths to find out.",
+                    "sv": "I could compare two sail widths to find out.",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Record the question as you heard it. Name one action you could change in the presentation.",
+                "sv": "Skriv ner frågan som du hörde den. Nämn något konkret du kan ändra i presentationen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-show-and-tell-questions-and-notes-check",
+          "type": "check",
+          "skill": "english-lang.speech.present",
+          "why": "ramp-show-and-tell-questions-and-notes-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which note tells what you would change in your talk?",
+              "sv": "Vilken anteckning säger vad du skulle ändra i presentationen?"
+            },
+            "options": [
+              {
+                "en": "I would show the chart while naming the result.",
+                "sv": "I would show the chart while naming the result.",
+                "englishPractice": true
+              },
+              {
+                "en": "My audience asked about the wheels.",
+                "sv": "My audience asked about the wheels.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Record the question as you heard it. Name one action you could change in the presentation.",
+            "sv": "Skriv ner frågan som du hörde den. Nämn något konkret du kan ändra i presentationen."
+          }
+        },
+        {
+          "id": "ramp-show-and-tell-questions-and-notes-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would you say if someone asked about a surface you had never tested?",
+            "sv": "Vad säger du om någon frågar om ett underlag som du aldrig har testat?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "9-11",
+      "lessons": [
+        "english.english-lang.ramp-show-and-tell.plan-the-talk",
+        "english.english-lang.ramp-show-and-tell.questions-and-notes"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "9-11",
+      "q": 0,
+      "beat": "ramp-show-and-tell-plan-the-talk-worked",
+      "skill": "english-lang.speech.present"
+    },
+    {
+      "mission": "9-11",
+      "q": 1,
+      "beat": "ramp-show-and-tell-plan-the-talk-worked",
+      "skill": "english-lang.speech.present"
+    },
+    {
+      "mission": "9-11",
+      "q": 2,
+      "beat": "ramp-show-and-tell-plan-the-talk-worked",
+      "skill": "english-lang.speech.present"
+    },
+    {
+      "mission": "9-11",
+      "q": 3,
+      "beat": "ramp-show-and-tell-questions-and-notes-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-11",
+      "q": 4,
+      "beat": "ramp-show-and-tell-questions-and-notes-worked",
+      "skill": "english-lang.speech.present"
+    }
+  ]
+}

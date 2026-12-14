@@ -1,0 +1,789 @@
+{
+  "unit": "design.world.design-cycle",
+  "lessons": [
+    {
+      "id": "design.world.design-cycle.inquire",
+      "subject": "design",
+      "unit": "design.world.design-cycle",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Design cycle"
+      },
+      "level": 1,
+      "prerequisites": [],
+      "title": {
+        "en": "Start with the user",
+        "sv": "Börja med användaren"
+      },
+      "summary": {
+        "en": "Research the user’s needs and existing designs before planning a solution.",
+        "sv": "Undersök användarens behov och befintliga lösningar innan du planerar en egen."
+      },
+      "beats": [
+        {
+          "id": "design-cycle-inquire-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "User",
+                  "sv": "Användare"
+                },
+                {
+                  "en": "Need",
+                  "sv": "Behov"
+                },
+                {
+                  "en": "Brief",
+                  "sv": "Uppdrag"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Research the user’s needs and existing designs before planning a solution.",
+                "sv": "Undersök användarens behov och befintliga lösningar innan du planerar en egen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "For a toy ramp, the user is the person who operates it.",
+                "sv": "Den som släpper bilarna på rampen är en användare."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A design brief names the problem, the user and what you will make.",
+                "sv": "Ett designuppdrag beskriver problemet, vem det gäller och vad du ska göra."
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-cycle-inquire-try",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "text": {
+            "en": "Match each clue to the part of the brief it informs.",
+            "sv": "Para ihop varje ledtråd med rätt del av designuppdraget."
+          },
+          "pairs": [
+            [
+              {
+                "en": "A child sends cars down a ramp.",
+                "sv": "Ett barn släpper leksaksbilar nedför rampen."
+              },
+              {
+                "en": "Who uses it",
+                "sv": "Vem som använder den"
+              }
+            ],
+            [
+              {
+                "en": "Cars fall off the edge.",
+                "sv": "Bilarna ramlar av banan."
+              },
+              {
+                "en": "The problem",
+                "sv": "Problemet"
+              }
+            ],
+            [
+              {
+                "en": "A track with side guides",
+                "sv": "En bana med kanter som styr bilen"
+              },
+              {
+                "en": "What you will make",
+                "sv": "Vad du ska göra"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "design-cycle-inquire-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Toy car",
+                  "sv": "Leksaksbil"
+                },
+                {
+                  "en": "One release mark",
+                  "sv": "En släppunkt"
+                },
+                {
+                  "en": "Tabletop ramp",
+                  "sv": "Bordsramp"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A player wants to let toy cars go from one marked point.",
+            "sv": "En spelare vill släppa leksaksbilar från en bestämd markering."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A player wants to let toy cars go from one marked point.",
+                "sv": "En spelare vill släppa leksaksbilar från en bestämd markering."
+              }
+            },
+            {
+              "show": {
+                "en": "A tabletop ramp with a visible start line could help that player.",
+                "sv": "En bordsramp med en tydlig startlinje skulle kunna hjälpa spelaren."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Who should this brief focus on?",
+                  "sv": "Vem ska designuppdraget fokusera på?"
+                },
+                "options": [
+                  {
+                    "en": "The player releasing the cars",
+                    "sv": "Spelaren som släpper bilarna"
+                  },
+                  {
+                    "en": "The shop supplying the paper",
+                    "sv": "Butiken som säljer papperet"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "The user operates the ramp. Their need guides what you make.",
+                "sv": "Den som släpper bilarna är användaren. Utgå från vad den personen behöver när du planerar rampen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-cycle-inquire-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "design-cycle-inquire-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What should you do when investigating a wobbly toy ramp?",
+              "sv": "Vad kan du göra när du undersöker en ostadig leksaksramp?"
+            },
+            "options": [
+              {
+                "en": "Look at how other ramps stay steady.",
+                "sv": "Se hur andra ramper står stadigt."
+              },
+              {
+                "en": "Paint the ramp before looking at it.",
+                "sv": "Måla rampen innan du undersöker den."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Explore existing products to see how they address the user’s needs.",
+            "sv": "Undersök hur lösningar som redan finns hjälper användaren med det den behöver."
+          }
+        },
+        {
+          "id": "design-cycle-inquire-reflect",
+          "type": "reflect",
+          "skill": "read-comp.detail.locate",
+          "prompt": {
+            "en": "How might the brief change if the ramp were used on a narrow table?",
+            "sv": "Hur kan designuppdraget ändras om rampen ska användas på ett smalt bord?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "design.world.design-cycle.develop",
+      "subject": "design",
+      "unit": "design.world.design-cycle",
+      "skills": [
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Design cycle"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Sketch against criteria",
+        "sv": "Skissa efter kriterier"
+      },
+      "summary": {
+        "en": "Success criteria state what a design must do to meet the brief.",
+        "sv": "Kriterier anger vad en lösning måste klara för att uppfylla uppdraget."
+      },
+      "beats": [
+        {
+          "id": "design-cycle-develop-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Set criteria",
+                  "sv": "Bestäm kriterier"
+                },
+                {
+                  "en": "Compare sketches",
+                  "sv": "Jämför skisser"
+                },
+                {
+                  "en": "Label dimensions",
+                  "sv": "Märk ut mått"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Success criteria state what a design must do to meet the brief.",
+                "sv": "Kriterier anger vad en lösning måste klara för att uppfylla uppdraget."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A measurable criterion gives you a clear test, such as a maximum width.",
+                "sv": "Ett mätbart kriterium är lätt att kontrollera. Du kan till exempel bestämma hur bred rampen får vara som mest."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare several sketches against the criteria. Label dimensions so someone can build your chosen idea accurately.",
+                "sv": "Jämför flera skisser med kriterierna. Sätt ut mått så att någon kan bygga enligt skissen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-cycle-develop-try",
+          "type": "match",
+          "skill": "read-comp.evidence.support",
+          "text": {
+            "en": "Match each design choice to what it helps you do.",
+            "sv": "Para ihop varje val med det som valet hjälper dig att göra."
+          },
+          "pairs": [
+            [
+              {
+                "en": "Set a maximum width.",
+                "sv": "Bestäm hur bred rampen får vara som mest."
+              },
+              {
+                "en": "Check whether the ramp fits.",
+                "sv": "Kontrollera om rampen får plats."
+              }
+            ],
+            [
+              {
+                "en": "Draw several options.",
+                "sv": "Rita flera förslag."
+              },
+              {
+                "en": "Compare ways to meet the brief.",
+                "sv": "Jämför olika sätt att lösa uppgiften."
+              }
+            ],
+            [
+              {
+                "en": "Label height and length.",
+                "sv": "Sätt ut höjd och längd."
+              },
+              {
+                "en": "Build to the planned dimensions.",
+                "sv": "Bygg efter måtten i skissen."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "design-cycle-develop-work",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Limit · 25 cm",
+                  "sv": "Gräns · 25 cm"
+                },
+                {
+                  "en": "Sketch A · 20 cm",
+                  "sv": "Skiss A · 20 cm"
+                },
+                {
+                  "en": "Sketch B · 30 cm",
+                  "sv": "Skiss B · 30 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A toy ramp must fit inside a space that is 25 cm wide.",
+            "sv": "En leksaksramp ska få plats på en yta som är 25 cm bred."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A toy ramp must fit inside a space that is 25 cm wide.",
+                "sv": "En leksaksramp ska få plats på en yta som är 25 cm bred."
+              }
+            },
+            {
+              "show": {
+                "en": "Compare each labelled base width with 25 cm before you choose a sketch.",
+                "sv": "Jämför bredden på rampens nederdel i båda skisserna med gränsen på 25 cm."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which sketch meets this criterion?",
+                  "sv": "Vilken skiss uppfyller kriteriet?"
+                },
+                "options": [
+                  {
+                    "en": "Sketch B",
+                    "sv": "Skiss B"
+                  },
+                  {
+                    "en": "Sketch A",
+                    "sv": "Skiss A"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "20 cm fits within the 25 cm limit. The labels let you check before building.",
+                "sv": "20 cm ryms inom gränsen på 25 cm. När måtten står på skissen kan du kontrollera bredden innan du bygger."
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-cycle-develop-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "design-cycle-develop-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which note helps someone build your planned ramp accurately?",
+              "sv": "Vilken anteckning hjälper någon att bygga rampen enligt skissen?"
+            },
+            "options": [
+              {
+                "en": "Top sits 10 cm above the base.",
+                "sv": "Toppen är 10 cm ovanför basen."
+              },
+              {
+                "en": "Make it look interesting.",
+                "sv": "Gör så att den ser spännande ut."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Dimensions communicate how large to build each part of the ramp.",
+            "sv": "Måtten visar hur stora rampens olika delar ska vara."
+          }
+        },
+        {
+          "id": "design-cycle-develop-reflect",
+          "type": "reflect",
+          "skill": "read-comp.evidence.support",
+          "prompt": {
+            "en": "What could you label to help a builder reproduce your idea?",
+            "sv": "Vad kan du märka ut så att någon kan bygga enligt din idé?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "design.world.design-cycle.cycle",
+      "subject": "design",
+      "unit": "design.world.design-cycle",
+      "skills": [
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Design cycle"
+      },
+      "level": 2,
+      "prerequisites": [],
+      "title": {
+        "en": "Build, test and improve",
+        "sv": "Bygg, testa och förbättra"
+      },
+      "summary": {
+        "en": "The design cycle moves from research to ideas, building and evaluation.",
+        "sv": "Designcykeln går från undersökning till idéer, bygge och utvärdering."
+      },
+      "beats": [
+        {
+          "id": "design-cycle-cycle-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Investigate",
+                  "sv": "Undersök"
+                },
+                {
+                  "en": "Develop ideas",
+                  "sv": "Utveckla idéer"
+                },
+                {
+                  "en": "Build",
+                  "sv": "Bygg"
+                },
+                {
+                  "en": "Evaluate",
+                  "sv": "Utvärdera"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The design cycle moves from research to ideas, building and evaluation.",
+                "sv": "Designcykeln går från undersökning till idéer, bygge och utvärdering."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Evaluate by testing the build against your success criteria.",
+                "sv": "Utvärdera genom att testa bygget mot kriterierna."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A missed criterion shows where to investigate and improve. Then test the change.",
+                "sv": "Om rampen inte uppfyller ett kriterium vet du vad du ska undersöka och försöka förbättra. Testa sedan ändringen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-cycle-cycle-try",
+          "type": "dragSort",
+          "skill": "read-comp.events.sequence",
+          "text": {
+            "en": "Order the stages from the first user question to testing the build.",
+            "sv": "Ordna stegen från första frågan om användaren till testet av bygget."
+          },
+          "items": [
+            {
+              "en": "Create the solution",
+              "sv": "Bygg lösningen"
+            },
+            {
+              "en": "Investigate and analyse",
+              "sv": "Undersök och analysera"
+            },
+            {
+              "en": "Evaluate the solution",
+              "sv": "Utvärdera lösningen"
+            },
+            {
+              "en": "Develop ideas",
+              "sv": "Utveckla idéer"
+            }
+          ],
+          "order": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": {
+            "en": "Research guides ideas. A chosen idea guides the build. Testing gives evidence for improvements.",
+            "sv": "Undersök problemet för att få idéer. Välj en idé att bygga. Testa bygget för att se vad som kan bli bättre."
+          }
+        },
+        {
+          "id": "design-cycle-cycle-work",
+          "type": "worked",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Must stay still",
+                  "sv": "Ska stå stilla"
+                },
+                {
+                  "en": "Base slides",
+                  "sv": "Basen glider"
+                },
+                {
+                  "en": "Add grip",
+                  "sv": "Ge bättre grepp"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "You build a toy ramp and release a car. The ramp slides across the floor.",
+            "sv": "Du bygger en leksaksramp och släpper en bil. Rampen glider över golvet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "You build a toy ramp and release a car. The ramp slides across the floor.",
+                "sv": "Du bygger en leksaksramp och släpper en bil. Rampen glider över golvet."
+              }
+            },
+            {
+              "show": {
+                "en": "The ramp should stay still. Add a grippy pad under the base.",
+                "sv": "Rampen ska stå stilla. Lägg ett underlägg med bra grepp under basen."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "How can you see whether the change helped?",
+                  "sv": "Hur kan du se om ändringen hjälpte?"
+                },
+                "options": [
+                  {
+                    "en": "Repeat the same test.",
+                    "sv": "Gör om samma test."
+                  },
+                  {
+                    "en": "Remove the criterion.",
+                    "sv": "Ta bort kriteriet."
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Testing the revised design checks whether the pad solved the problem.",
+                "sv": "När du testar den ändrade rampen ser du om underlägget löste problemet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-cycle-cycle-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "design-cycle-cycle-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A car falls off during evaluation. What helps you choose a useful change?",
+              "sv": "En bil faller av rampen under testet. Vad hjälper dig att välja en förbättring?"
+            },
+            "options": [
+              {
+                "en": "Choose a different name.",
+                "sv": "Välj ett annat namn."
+              },
+              {
+                "en": "Check where it fell and why.",
+                "sv": "Undersök var den föll och varför."
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Use observed results to identify what the new design should improve.",
+            "sv": "Använd det du såg i testet för att välja vad som ska förbättras."
+          }
+        },
+        {
+          "id": "design-cycle-cycle-apply",
+          "type": "realWorld",
+          "skill": "read-comp.events.sequence",
+          "place": {
+            "en": "At a table",
+            "sv": "Vid ett bord"
+          },
+          "kit": [
+            {
+              "en": "Paper, pencil and ruler",
+              "sv": "Papper, penna och linjal"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Sit with an adult. Ask what a toy ramp would need to fit on your table.",
+              "sv": "Fråga en vuxen vad som behövs för att rampen ska få plats på bordet."
+            },
+            {
+              "en": "Draw two layouts. Give each a width and mark where the car would stop.",
+              "sv": "Rita två förslag. Skriv bredden och markera var bilen skulle stanna."
+            },
+            {
+              "en": "Compare their widths with the available space. Note one detail to improve.",
+              "sv": "Jämför förslagens bredd med hur mycket plats ni har. Anteckna en detalj att förbättra."
+            }
+          ],
+          "adult": true,
+          "evidence": "note"
+        },
+        {
+          "id": "design-cycle-cycle-reflect",
+          "type": "reflect",
+          "skill": "read-comp.events.sequence",
+          "prompt": {
+            "en": "When does evidence send you back to an earlier stage of the cycle?",
+            "sv": "När kan ett testresultat få dig att gå tillbaka i designcykeln?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "7-8",
+      "lessons": [
+        "design.world.design-cycle.inquire",
+        "design.world.design-cycle.develop",
+        "design.world.design-cycle.cycle"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "7-8",
+      "q": 0,
+      "beat": "design-cycle-cycle-model",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "7-8",
+      "q": 1,
+      "beat": "design-cycle-inquire-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "7-8",
+      "q": 2,
+      "beat": "design-cycle-inquire-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "7-8",
+      "q": 3,
+      "beat": "design-cycle-develop-model",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "7-8",
+      "q": 4,
+      "beat": "design-cycle-develop-model",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "7-8",
+      "q": 5,
+      "beat": "design-cycle-cycle-model",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "7-8",
+      "q": 6,
+      "beat": "design-cycle-cycle-model",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "7-8",
+      "q": 7,
+      "beat": "design-cycle-cycle-model",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "7-8",
+      "q": 8,
+      "beat": "design-cycle-inquire-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "7-8",
+      "q": 9,
+      "beat": "design-cycle-inquire-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "7-8",
+      "q": 10,
+      "beat": "design-cycle-develop-model",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "7-8",
+      "q": 11,
+      "beat": "design-cycle-develop-model",
+      "skill": "read-comp.evidence.support"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "unit": "writing.writing.obby-level-pitch",
+  "lessons": [
+    {
+      "id": "writing.writing.obby-level-pitch.route",
+      "subject": "writing",
+      "unit": "writing.writing.obby-level-pitch",
+      "skills": [
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Writing"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Describe a level players can picture",
+        "sv": "Beskriv spelbanan"
+      },
+      "summary": {
+        "en": "Name the level and describe three obstacles in route order. Finish with what players can win and why the level is worth trying.",
+        "sv": "Namnge banan och beskriv tre hinder i den ordning spelaren möter dem. Berätta vad spelaren får och varför banan är värd att prova."
+      },
+      "beats": [
+        {
+          "id": "obby-level-pitch-route-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Level name",
+                  "sv": "Banans namn"
+                },
+                {
+                  "en": "Three obstacles",
+                  "sv": "Tre hinder"
+                },
+                {
+                  "en": "Prize and reason to play",
+                  "sv": "Pris och varför banan lockar"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Name the level and describe three obstacles in route order. Finish with what players can win and why the level is worth trying.",
+                "sv": "Namnge banan och beskriv tre hinder i den ordning spelaren möter dem. Berätta vad spelaren får och varför banan är värd att prova."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Lantern Lanes starts with a curved ramp. Zigzag past cones, then duck under a swinging gate.",
+                "sv": "Lyktbanan börjar med en böjd ramp. Sicksacka mellan konerna och huka dig sedan under en svängande port."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which detail helps a player picture the ramp?",
+                "sv": "Vilken detalj hjälper spelaren att föreställa sig rampen?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which detail helps a player picture the ramp?",
+                    "sv": "Vilken detalj hjälper spelaren att föreställa sig rampen?"
+                  },
+                  "options": [
+                    {
+                      "en": "A curved ramp with glowing edges",
+                      "sv": "En böjd ramp med lysande kanter"
+                    },
+                    {
+                      "en": "A ramp that is there",
+                      "sv": "En ramp som finns där"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Name the level and describe three obstacles in route order. Finish with what players can win and why the level is worth trying.",
+                  "sv": "Namnge banan och beskriv tre hinder i den ordning spelaren möter dem. Berätta vad spelaren får och varför banan är värd att prova."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "obby-level-pitch-route-match",
+          "type": "match",
+          "skill": "read-comp.events.sequence",
+          "pairs": [
+            [
+              {
+                "en": "Name",
+                "sv": "Namn"
+              },
+              {
+                "en": "Lantern Lanes",
+                "sv": "Lyktbanan"
+              }
+            ],
+            [
+              {
+                "en": "Obstacle",
+                "sv": "Hinder"
+              },
+              {
+                "en": "Duck under a swinging foam gate.",
+                "sv": "Huka dig under en svängande port av skumplast."
+              }
+            ],
+            [
+              {
+                "en": "Prize",
+                "sv": "Pris"
+              },
+              {
+                "en": "A lantern sticker for your scooter",
+                "sv": "Ett klistermärke med en lykta till sparkcykeln"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "obby-level-pitch-route-work",
+          "type": "worked",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Level name",
+                  "sv": "Banans namn"
+                },
+                {
+                  "en": "Three obstacles",
+                  "sv": "Tre hinder"
+                },
+                {
+                  "en": "Prize and reason to play",
+                  "sv": "Pris och varför banan lockar"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Lantern Lanes starts with a curved ramp. Zigzag past cones, then duck under a swinging gate.",
+            "sv": "Lyktbanan börjar med en böjd ramp. Sicksacka mellan konerna och huka dig sedan under en svängande port."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Lantern Lanes starts with a curved ramp. Zigzag past cones, then duck under a swinging gate.",
+                "sv": "Lyktbanan börjar med en böjd ramp. Sicksacka mellan konerna och huka dig sedan under en svängande port."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Finish by naming the prize and giving players a reason to try the course.",
+                "sv": "Avsluta med att nämna priset och ge spelarna en anledning att prova banan."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which ending gives both a prize and a reason to play?",
+                  "sv": "Vilken avslutning nämner priset och ger en anledning att prova banan?"
+                },
+                "options": [
+                  {
+                    "en": "The course ends by the striped cones.",
+                    "sv": "Banan slutar vid de randiga konerna."
+                  },
+                  {
+                    "en": "Complete the course to earn a lantern sticker. Each obstacle asks you to steer in a different way.",
+                    "sv": "Du får ett klistermärke med en lykta när du klarar banan. Du behöver styra på olika sätt för att klara de olika hindren."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Name the level and describe three obstacles in route order. Finish with what players can win and why the level is worth trying.",
+                "sv": "Namnge banan och beskriv tre hinder i den ordning spelaren möter dem. Berätta vad spelaren får och varför banan är värd att prova."
+              }
+            }
+          ]
+        },
+        {
+          "id": "obby-level-pitch-route-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "obby-level-pitch-route-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Your route is ramp, bridge, tunnel. Which sentence helps the reader picture the middle obstacle?",
+              "sv": "På din bana möter spelaren först en ramp, sedan en bro och sist en tunnel. Vilken mening hjälper läsaren att föreställa sig hindret i mitten?"
+            },
+            "options": [
+              {
+                "en": "Cross a wobbly bridge with striped planks.",
+                "sv": "Ta dig över en vinglig bro med randiga plankor."
+              },
+              {
+                "en": "Duck into the dark tunnel.",
+                "sv": "Huka dig när du åker in i den mörka tunneln."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Name the level and describe three obstacles in route order. Finish with what players can win and why the level is worth trying.",
+            "sv": "Namnge banan och beskriv tre hinder i den ordning spelaren möter dem. Berätta vad spelaren får och varför banan är värd att prova."
+          }
+        },
+        {
+          "id": "obby-level-pitch-route-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Sketch three obstacles in order. What detail makes each one easy to picture?",
+            "sv": "Skissa tre hinder i den ordning spelaren möter dem. Vilken detalj gör varje hinder lätt att föreställa sig?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "1-9",
+      "lessons": [
+        "writing.writing.obby-level-pitch.route"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "1-9",
+      "q": 0,
+      "beat": "obby-level-pitch-route-work",
+      "skill": "read-comp.events.sequence"
+    }
+  ]
+}

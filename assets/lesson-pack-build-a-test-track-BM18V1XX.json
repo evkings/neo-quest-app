@@ -1,0 +1,816 @@
+{
+  "unit": "physics.world.build-a-test-track",
+  "lessons": [
+    {
+      "id": "physics.world.build-a-test-track.mark-the-track",
+      "subject": "physics",
+      "unit": "physics.world.build-a-test-track",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Set a shared start line",
+        "sv": "Gemensam startlinje"
+      },
+      "summary": {
+        "en": "Mark the ramp’s base as the zero point. Release the marble from the marked spot without pushing.",
+        "sv": "Markera rampens fot som nollpunkt. Släpp kulan från markeringen utan att knuffa den."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Release mark",
+                  "sv": "Släppunkt"
+                },
+                {
+                  "en": "Zero line",
+                  "sv": "Nollinje"
+                },
+                {
+                  "en": "Stopped marble",
+                  "sv": "Kulan har stannat"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Mark the ramp’s base as the zero point.",
+                "sv": "Markera rampens fot som nollpunkt."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Release the marble from the marked spot without pushing.",
+                "sv": "Släpp kulan från markeringen utan att knuffa den."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "An obstacle can stop a roll early. Note the collision and repeat that trial.",
+                "sv": "Ett hinder kan få kulan att stanna tidigare. Anteckna vad den träffade och gör om försöket."
+              }
+            }
+          ],
+          "id": "build-a-test-track-mark-the-track-explainer",
+          "skill": "read-comp.causes.connect"
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Release mark",
+                "sv": "Släppunkt"
+              },
+              {
+                "en": "Keeps the starting position the same",
+                "sv": "Gör att kulan startar på samma ställe varje gång"
+              }
+            ],
+            [
+              {
+                "en": "Base line",
+                "sv": "Linje vid rampens fot"
+              },
+              {
+                "en": "Gives every roll a shared measuring origin",
+                "sv": "Visar var du börjar mäta varje rullsträcka"
+              }
+            ],
+            [
+              {
+                "en": "Clear floor",
+                "sv": "Fritt golv"
+              },
+              {
+                "en": "Lets the marble roll without hitting anything",
+                "sv": "Låter kulan rulla utan att krocka"
+              }
+            ]
+          ],
+          "id": "build-a-test-track-mark-the-track-match"
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 100,
+              "value": 95
+            }
+          },
+          "previewText": {
+            "en": "Zero marks the ramp base. The marker at 95 shows the roll distance in centimetres.",
+            "sv": "Noll markerar rampens nederkant. Markören vid 95 visar rullsträckan i centimeter."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Zero marks the ramp base. The marker at 95 shows the roll distance in centimetres.",
+                "sv": "Noll markerar rampens nederkant. Markören vid 95 visar rullsträckan i centimeter."
+              },
+              "highlight": "marker"
+            },
+            {
+              "show": {
+                "en": "The marble hits a box during the next run.",
+                "sv": "Kulan träffar en låda i nästa försök."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Release mark unchanged",
+                      "sv": "Samma släppunkt"
+                    },
+                    {
+                      "en": "Marble hits a box",
+                      "sv": "Kulan träffar en låda"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What should you do with this result?",
+                  "sv": "Vad gör du med det här resultatet?"
+                },
+                "options": [
+                  {
+                    "en": "Use that distance in the mean.",
+                    "sv": "Räkna med sträckan i medelvärdet."
+                  },
+                  {
+                    "en": "Record the collision, clear the path and redo that roll.",
+                    "sv": "Anteckna att kulan träffade lådan, flytta undan lådan och gör om försöket."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "A collision changes how the marble stops. Repeat the trial on a clear path.",
+                "sv": "Om kulan träffar något påverkar det var den stannar. Ta bort hindret och gör om försöket."
+              }
+            }
+          ],
+          "id": "build-a-test-track-mark-the-track-worked",
+          "skill": "read-comp.causes.connect"
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why let go without a push?",
+              "sv": "Varför släpper du kulan utan att knuffa den?"
+            },
+            "options": [
+              {
+                "en": "A push adds another force and changes the release.",
+                "sv": "En knuff tillför en kraft och ändrar starten."
+              },
+              {
+                "en": "A push makes the marble heavier.",
+                "sv": "En knuff gör kulan tyngre."
+              }
+            ],
+            "answer": 0
+          },
+          "why": "build-a-test-track-mark-the-track-worked",
+          "feedback": {
+            "en": "Release in the same way so the results compare the track setups.",
+            "sv": "Släpp på samma sätt så att resultaten går att jämföra."
+          },
+          "id": "build-a-test-track-mark-the-track-check",
+          "skill": "read-comp.causes.connect"
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "Which two marks serve different jobs on this track?",
+            "sv": "Vilka två markeringar har olika uppgifter på banan?"
+          },
+          "mode": "text",
+          "id": "build-a-test-track-mark-the-track-reflect"
+        }
+      ]
+    },
+    {
+      "id": "physics.world.build-a-test-track.change-track-height",
+      "subject": "physics",
+      "unit": "physics.world.build-a-test-track",
+      "skills": [
+        "measurement.length.metric",
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 3,
+      "prerequisites": [],
+      "title": {
+        "en": "Raise the ramp",
+        "sv": "Höj rampen"
+      },
+      "summary": {
+        "en": "Measure the height vertically. Adding a flat book under the support raises that end by the book’s thickness.",
+        "sv": "Mät höjden lodrätt. En bok som ligger plant under stödet höjer den änden med bokens tjocklek."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Floor",
+                  "sv": "Golv"
+                },
+                {
+                  "en": "Book stack",
+                  "sv": "Bokhög"
+                },
+                {
+                  "en": "Ramp top",
+                  "sv": "Rampens överkant"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Measure the height vertically.",
+                "sv": "Mät höjden lodrätt."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Adding a flat book under the support raises that end by the book’s thickness.",
+                "sv": "En bok som ligger plant under stödet höjer den änden med bokens tjocklek."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A higher release usually gives a longer roll. Keep the surface and marble the same.",
+                "sv": "En högre släppunkt ger oftast längre rullsträcka. Det gäller om underlaget och kulan är desamma."
+              }
+            }
+          ],
+          "id": "build-a-test-track-change-track-height-explainer",
+          "skill": "measurement.length.metric"
+        },
+        {
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Vertical measure",
+                  "sv": "Lodrätt mått"
+                },
+                {
+                  "en": "Higher release",
+                  "sv": "Högre släppunkt"
+                },
+                {
+                  "en": "Same surface",
+                  "sv": "Samma underlag"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Vertical measure",
+                "sv": "Lodrätt mått"
+              },
+              "reveal": {
+                "en": "Height above the floor",
+                "sv": "Höjd över golvet"
+              }
+            },
+            {
+              "label": {
+                "en": "Higher release",
+                "sv": "Högre släppunkt"
+              },
+              "reveal": {
+                "en": "More gravitational potential energy",
+                "sv": "Mer lägesenergi"
+              }
+            },
+            {
+              "label": {
+                "en": "Same surface",
+                "sv": "Samma underlag"
+              },
+              "reveal": {
+                "en": "Makes distances easier to compare",
+                "sv": "Gör sträckorna lättare att jämföra"
+              }
+            }
+          ],
+          "id": "build-a-test-track-change-track-height-tapReveal"
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Top: 11 cm",
+                  "sv": "Överkant: 11 cm"
+                },
+                {
+                  "en": "Added book: 3 cm",
+                  "sv": "Extra bok: 3 cm"
+                },
+                {
+                  "en": "New top: 14 cm",
+                  "sv": "Ny höjd: 14 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The 3 cm book raises the 11 cm support to 14 cm.",
+            "sv": "Boken är 3 cm tjock och höjer stödet från 11 cm till 14 cm."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The 3 cm book raises the 11 cm support to 14 cm.",
+                "sv": "Boken är 3 cm tjock och höjer stödet från 11 cm till 14 cm."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Slide in a book that adds 2 cm of vertical support.",
+                "sv": "Lägg dit en bok som höjer stödet med 2 cm."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Top: 14 cm",
+                      "sv": "Överkant: 14 cm"
+                    },
+                    {
+                      "en": "Added book: 2 cm",
+                      "sv": "Extra bok: 2 cm"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the new height?",
+                  "sv": "Vilken är den nya höjden?"
+                },
+                "options": [
+                  {
+                    "en": "16 cm",
+                    "sv": "16 cm"
+                  },
+                  {
+                    "en": "12 cm",
+                    "sv": "12 cm"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "The support rose, so add 2 cm to 14 cm.",
+                "sv": "Stödet blev högre, så lägg 2 cm till 14 cm."
+              }
+            }
+          ],
+          "id": "build-a-test-track-change-track-height-worked",
+          "skill": "measurement.length.metric"
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "On the same track, what do you predict for a higher release?",
+              "sv": "Vad tror du händer om du släpper kulan högre upp på samma bana?"
+            },
+            "options": [
+              {
+                "en": "The marble always stops at the base line.",
+                "sv": "Kulan stannar alltid vid linjen längst ner."
+              },
+              {
+                "en": "The marble usually rolls farther.",
+                "sv": "Kulan brukar rulla längre."
+              }
+            ],
+            "answer": 1
+          },
+          "why": "build-a-test-track-change-track-height-worked",
+          "feedback": {
+            "en": "Extra height gives more energy that can turn into motion.",
+            "sv": "Större höjd ger mer energi som kan bli rörelseenergi."
+          },
+          "id": "build-a-test-track-change-track-height-check",
+          "skill": "measurement.length.metric"
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "Which measurement would you check again after adding a book?",
+            "sv": "Vilken mätning skulle du göra om när du lagt till en bok?"
+          },
+          "mode": "text",
+          "id": "build-a-test-track-change-track-height-reflect"
+        }
+      ]
+    },
+    {
+      "id": "physics.world.build-a-test-track.track-log",
+      "subject": "physics",
+      "unit": "physics.world.build-a-test-track",
+      "skills": [
+        "data.summary.centre",
+        "measurement.units.convert"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Record and compare your rolls",
+        "sv": "Jämför rullsträckorna"
+      },
+      "summary": {
+        "en": "Write one row per height. Include each roll and the mean, all with units.",
+        "sv": "Skriv en rad per höjd. Skriv upp alla rullsträckor och medelvärdet. Ange enheten för varje mått."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Height in cm",
+                  "sv": "Höjd i cm"
+                },
+                {
+                  "en": "Three rolls (cm)",
+                  "sv": "Tre försök (cm)"
+                },
+                {
+                  "en": "Mean in cm",
+                  "sv": "Medelvärde i cm"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Write one row per height.",
+                "sv": "Skriv en rad per höjd."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Include each roll and the mean, all with units.",
+                "sv": "Skriv upp alla rullsträckor och medelvärdet. Ange enheten för varje mått."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare the mean for each setup. Divide centimetres by 100 to write the same distance in metres.",
+                "sv": "Jämför medelvärdena för de olika uppställningarna. Dela antalet centimeter med 100 för att få samma sträcka i meter."
+              }
+            }
+          ],
+          "id": "build-a-test-track-track-log-explainer",
+          "skill": "data.summary.centre"
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Row label",
+                "sv": "Radens rubrik"
+              },
+              {
+                "en": "Measured ramp height",
+                "sv": "Rampens uppmätta höjd"
+              }
+            ],
+            [
+              {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              {
+                "en": "Sum of rolls divided by their count",
+                "sv": "Summan av sträckorna delad med antalet försök"
+              }
+            ],
+            [
+              {
+                "en": "125 cm",
+                "sv": "125 cm"
+              },
+              {
+                "en": "1.25 m",
+                "sv": "1,25 m"
+              }
+            ]
+          ],
+          "id": "build-a-test-track-track-log-match"
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Height: 16 cm",
+                  "sv": "Höjd: 16 cm"
+                },
+                {
+                  "en": "110, 125, 140 cm",
+                  "sv": "110, 125, 140 cm"
+                },
+                {
+                  "en": "Mean: 125 cm",
+                  "sv": "Medelvärde: 125 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The total is 375 cm. Divide by three for the mean, then divide by 100 for metres.",
+            "sv": "Summan är 375 cm. Dela med tre för att få medelvärdet. Dela sedan med 100 för att få sträckan i meter."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The total is 375 cm. Divide by three for the mean, then divide by 100 for metres.",
+                "sv": "Summan är 375 cm. Dela med tre för att få medelvärdet. Dela sedan med 100 för att få sträckan i meter."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Find the mean in centimetres first. Then express it in metres.",
+                "sv": "Räkna först ut medelvärdet i centimeter. Skriv det sedan i meter."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "130, 140, 150 cm",
+                      "sv": "130, 140, 150 cm"
+                    },
+                    {
+                      "en": "Total: 420 cm",
+                      "sv": "Summa: 420 cm"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the mean in metres?",
+                  "sv": "Vad blir medelvärdet i meter?"
+                },
+                "options": [
+                  {
+                    "en": "4.2 m",
+                    "sv": "4,2 m"
+                  },
+                  {
+                    "en": "1.4 m",
+                    "sv": "1,4 m"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Divide 420 by three to get 140 cm. Divide by 100 to get 1.4 m.",
+                "sv": "Dela 420 med tre så får du 140 cm. Dela med 100 så får du 1,4 m."
+              }
+            }
+          ],
+          "id": "build-a-test-track-track-log-worked",
+          "skill": "data.summary.centre"
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two heights give means of 90 cm and 130 cm. Which row has the longer typical roll?",
+              "sv": "Två höjder ger medelvärdena 90 cm och 130 cm. Vilken rad visar den längsta rullsträckan i genomsnitt?"
+            },
+            "options": [
+              {
+                "en": "The row with 130 cm",
+                "sv": "Raden med 130 cm"
+              },
+              {
+                "en": "The row with 90 cm",
+                "sv": "Raden med 90 cm"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "build-a-test-track-track-log-worked",
+          "feedback": {
+            "en": "Both means use centimetres. Compare the numbers directly.",
+            "sv": "Båda medelvärdena är i centimeter. Jämför talen direkt."
+          },
+          "id": "build-a-test-track-track-log-check",
+          "skill": "data.summary.centre"
+        },
+        {
+          "type": "realWorld",
+          "place": {
+            "en": "Clear hallway",
+            "sv": "Fri golvyta i hallen"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "Tray and books",
+              "sv": "Bricka och böcker"
+            },
+            {
+              "en": "Marble and tape",
+              "sv": "Kula och tejp"
+            },
+            {
+              "en": "Tape measure and notebook",
+              "sv": "Måttband och anteckningsbok"
+            }
+          ],
+          "steps": [
+            {
+              "en": "With an adult, brace a low tray on books. Clear the path and tape a floor line.",
+              "sv": "Bygg en låg ramp av en bricka och böcker tillsammans med en vuxen. Ta bort hinder och tejpa en linje på golvet."
+            },
+            {
+              "en": "Mark the release spot on the tray. After each height change, align the ramp’s base with the line.",
+              "sv": "Markera släppunkten på brickan. Kontrollera att rampens fot ligger vid linjen efter varje höjdändring."
+            },
+            {
+              "en": "Measure three heights. Release the marble three times per height without pushing.",
+              "sv": "Mät tre höjder. Släpp kulan tre gånger per höjd utan att knuffa."
+            },
+            {
+              "en": "Record all rolls from the floor line. Circle the height with the largest mean.",
+              "sv": "Skriv upp alla sträckor du mätte från linjen på golvet. Ringa in höjden som gav störst medelvärde."
+            }
+          ],
+          "evidence": "note",
+          "id": "build-a-test-track-track-log-realWorld"
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "What headings would let someone read your table without asking you?",
+            "sv": "Vilka rubriker gör att någon kan läsa tabellen utan att fråga dig?"
+          },
+          "mode": "text",
+          "id": "build-a-test-track-track-log-reflect"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "5-7",
+      "lessons": [
+        "physics.world.build-a-test-track.mark-the-track",
+        "physics.world.build-a-test-track.change-track-height",
+        "physics.world.build-a-test-track.track-log"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "5-7",
+      "q": 0,
+      "beat": "build-a-test-track-track-log-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "5-7",
+      "q": 1,
+      "beat": "build-a-test-track-mark-the-track-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "5-7",
+      "q": 2,
+      "beat": "build-a-test-track-mark-the-track-worked",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "5-7",
+      "q": 3,
+      "beat": "build-a-test-track-change-track-height-worked",
+      "skill": "measurement.length.metric"
+    },
+    {
+      "mission": "5-7",
+      "q": 4,
+      "beat": "build-a-test-track-track-log-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "5-7",
+      "q": 5,
+      "beat": "build-a-test-track-track-log-worked",
+      "skill": "measurement.units.convert"
+    },
+    {
+      "mission": "5-7",
+      "q": 6,
+      "beat": "build-a-test-track-mark-the-track-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "5-7",
+      "q": 7,
+      "beat": "build-a-test-track-change-track-height-explainer",
+      "skill": "read-comp.causes.connect"
+    }
+  ]
+}

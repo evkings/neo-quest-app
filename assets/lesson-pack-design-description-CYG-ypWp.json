@@ -1,0 +1,263 @@
+{
+  "unit": "writing.writing.design-description",
+  "lessons": [
+    {
+      "id": "writing.writing.design-description.specs",
+      "subject": "writing",
+      "unit": "writing.writing.design-description",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Writing"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Turn a sketch into a design description",
+        "sv": "Från skiss till beskrivning"
+      },
+      "summary": {
+        "en": "Label dimensions with units. Describe the material and location, then explain a safety feature and what makes it fun.",
+        "sv": "Sätt ut mått och enheter. Berätta vilket material du vill använda och var bygget ska stå. Förklara vad som gör bygget säkert och roligt."
+      },
+      "beats": [
+        {
+          "id": "design-description-specs-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Size and unit",
+                  "sv": "Mått och enhet"
+                },
+                {
+                  "en": "Material and location",
+                  "sv": "Material och plats"
+                },
+                {
+                  "en": "Safety and fun",
+                  "sv": "Säkert och roligt"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Label dimensions with units. Describe the material and location, then explain a safety feature and what makes it fun.",
+                "sv": "Sätt ut mått och enheter. Berätta vilket material du vill använda och var bygget ska stå. Förklara vad som gör bygget säkert och roligt."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The plywood platform is 120 cm long and 60 cm wide. It sits beside the practice area.",
+                "sv": "Plywoodplattformen är 120 cm lång och 60 cm bred. Den står bredvid övningsområdet."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which label gives a usable measurement?",
+                "sv": "Vilken text på skissen anger ett mått?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which label gives a usable measurement?",
+                    "sv": "Vilken text på skissen anger ett mått?"
+                  },
+                  "options": [
+                    {
+                      "en": "120 cm long",
+                      "sv": "120 cm lång"
+                    },
+                    {
+                      "en": "Quite long",
+                      "sv": "Ganska lång"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Label dimensions with units. Describe the material and location, then explain a safety feature and what makes it fun.",
+                  "sv": "Sätt ut mått och enheter. Berätta vilket material du vill använda och var bygget ska stå. Förklara vad som gör bygget säkert och roligt."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-description-specs-match",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "pairs": [
+            [
+              {
+                "en": "Size",
+                "sv": "Storlek"
+              },
+              {
+                "en": "120 cm long and 60 cm wide",
+                "sv": "120 cm lång och 60 cm bred"
+              }
+            ],
+            [
+              {
+                "en": "Material and location",
+                "sv": "Material och plats"
+              },
+              {
+                "en": "A plywood deck beside the practice area",
+                "sv": "En plattform i plywood bredvid övningsområdet"
+              }
+            ],
+            [
+              {
+                "en": "Safety feature",
+                "sv": "Säkerhetsdetalj"
+              },
+              {
+                "en": "A grippy top surface",
+                "sv": "En ovansida med bra grepp"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "design-description-specs-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Size and unit",
+                  "sv": "Mått och enhet"
+                },
+                {
+                  "en": "Material and location",
+                  "sv": "Material och plats"
+                },
+                {
+                  "en": "Safety and fun",
+                  "sv": "Säkert och roligt"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The plywood platform is 120 cm long and 60 cm wide. It sits beside the practice area.",
+            "sv": "Plywoodplattformen är 120 cm lång och 60 cm bred. Den står bredvid övningsområdet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The plywood platform is 120 cm long and 60 cm wide. It sits beside the practice area.",
+                "sv": "Plywoodplattformen är 120 cm lång och 60 cm bred. Den står bredvid övningsområdet."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Add a safety feature and explain how it helps.",
+                "sv": "Beskriv en detalj som gör bygget säkrare och förklara hur den hjälper."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which sentence explains how a feature helps?",
+                  "sv": "Vilken mening förklarar hur en detalj gör bygget säkrare?"
+                },
+                "options": [
+                  {
+                    "en": "The platform looks fantastic in blue.",
+                    "sv": "Plattformen ser fantastisk ut i blått."
+                  },
+                  {
+                    "en": "The surface has texture because grip helps riders stay steady.",
+                    "sv": "Ytan har struktur och ger bra grepp så att åkarna lättare kan hålla balansen."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Label dimensions with units. Describe the material and location, then explain a safety feature and what makes it fun.",
+                "sv": "Sätt ut mått och enheter. Berätta vilket material du vill använda och var bygget ska stå. Förklara vad som gör bygget säkert och roligt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-description-specs-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "design-description-specs-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Your top view shows a bend in the path. Which line explains why it would be fun?",
+              "sv": "På skissen uppifrån syns en sväng. Vilken mening förklarar vad som gör svängen rolig?"
+            },
+            "options": [
+              {
+                "en": "The bend is fun because riders can practise smooth turns.",
+                "sv": "Svängen är rolig eftersom åkarna kan öva på att svänga mjukt."
+              },
+              {
+                "en": "The bend is beside the entrance.",
+                "sv": "Svängen ligger vid ingången."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Label dimensions with units. Describe the material and location, then explain a safety feature and what makes it fun.",
+            "sv": "Sätt ut mått och enheter. Berätta vilket material du vill använda och var bygget ska stå. Förklara vad som gör bygget säkert och roligt."
+          }
+        },
+        {
+          "id": "design-description-specs-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which dimensions belong on the side view? Which belong on the view from above?",
+            "sv": "Vilka mått ska du visa på skissen från sidan? Vilka ska du visa på skissen uppifrån?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "4-9",
+      "lessons": [
+        "writing.writing.design-description.specs"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "4-9",
+      "q": 0,
+      "beat": "design-description-specs-work",
+      "skill": "read-comp.detail.locate"
+    }
+  ]
+}

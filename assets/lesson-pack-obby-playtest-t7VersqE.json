@@ -1,0 +1,797 @@
+{
+  "unit": "reading.read-comp.obby-playtest",
+  "lessons": [
+    {
+      "id": "reading.read-comp.obby-playtest.locate-build-details",
+      "subject": "reading",
+      "unit": "reading.read-comp.obby-playtest",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Read details from a playtest",
+        "sv": "Detaljer från speltestet"
+      },
+      "summary": {
+        "en": "Track which detail belongs to which version. Keep counts, locations and changes separate.",
+        "sv": "Håll reda på vilken detalj som hör till vilken version. Skilj på antal, platser och ändringar."
+      },
+      "beats": [
+        {
+          "id": "locate-build-details-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Version",
+                  "sv": "Version"
+                },
+                {
+                  "en": "Count",
+                  "sv": "Antal"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Two players reached the flag in the first test. Six reached it after Ada added a landing pad.",
+                "sv": "Två spelare nådde flaggan i första testet. Sex nådde den när Ada hade lagt till en landningsplatta."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Track which detail belongs to which version. Keep counts, locations and changes separate.",
+                "sv": "Håll reda på vilken detalj som hör till vilken version. Skilj på antal, platser och ändringar."
+              }
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Two players reached the flag in the first test. Six reached it after Ada added a landing pad.",
+                "sv": "Två spelare nådde flaggan i första testet. Sex nådde den när Ada hade lagt till en landningsplatta."
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "How many reached the flag in the first test?",
+                    "sv": "Hur många nådde flaggan i första testet?"
+                  },
+                  "options": [
+                    {
+                      "en": "Two",
+                      "sv": "Två"
+                    },
+                    {
+                      "en": "Six",
+                      "sv": "Sex"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Track which detail belongs to which version. Keep counts, locations and changes separate.",
+                  "sv": "Håll reda på vilken detalj som hör till vilken version. Skilj på antal, platser och ändringar."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "locate-build-details-interact",
+          "skill": "read-comp.detail.locate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "First test",
+                "sv": "Första testet"
+              },
+              {
+                "en": "Two players reached the flag.",
+                "sv": "Två spelare nådde flaggan."
+              }
+            ],
+            [
+              {
+                "en": "After the change",
+                "sv": "Efter ändringen"
+              },
+              {
+                "en": "Six players reached the flag.",
+                "sv": "Sex spelare nådde flaggan."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "locate-build-details-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Version",
+                  "sv": "Version"
+                },
+                {
+                  "en": "Count",
+                  "sv": "Antal"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Keep the versions apart. The lift opened by the gate in version one.",
+            "sv": "Håll isär versionerna. I den första versionen öppnades hissen vid grinden."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "In version one, the lift opened by the gate. In version two, it opened beside a green lamp.",
+                "sv": "I första versionen öppnades hissen vid grinden. I andra versionen öppnades den bredvid en grön lampa."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Keep the versions apart. The lift opened by the gate in version one.",
+                "sv": "Håll isär versionerna. I den första versionen öppnades hissen vid grinden."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "In version one, the lift opened by the gate. In version two, it opened beside a green lamp.",
+                "sv": "I första versionen öppnades hissen vid grinden. I andra versionen öppnades den bredvid en grön lampa."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Where did the lift open in version two?",
+                  "sv": "Var öppnades hissen i andra versionen?"
+                },
+                "options": [
+                  {
+                    "en": "By the gate",
+                    "sv": "Vid grinden"
+                  },
+                  {
+                    "en": "Beside a green lamp",
+                    "sv": "Bredvid en grön lampa"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Keep the versions apart. The lift opened by the gate in version one.",
+                "sv": "Håll isär versionerna. I den första versionen öppnades hissen vid grinden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "locate-build-details-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "locate-build-details-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The original bridge had no lights. After the test, Pia added lights to its edges. What changed?",
+              "sv": "Bron hade inga lampor från början. Efter testet satte Pia lampor längs kanterna. Vad ändrades?"
+            },
+            "options": [
+              {
+                "en": "The bridge got lights along its edges.",
+                "sv": "Bron fick lampor längs kanterna."
+              },
+              {
+                "en": "The bridge got a new exit gate.",
+                "sv": "Bron fick en ny grind vid utgången."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Look after “After the test”. Pia adds lights along the bridge's edges.",
+            "sv": "Läs vidare från ”Efter testet”. Pia sätter lampor längs brons kanter."
+          }
+        },
+        {
+          "id": "locate-build-details-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How did you keep the two versions apart?",
+            "sv": "Hur höll du isär de två versionerna?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "reading.read-comp.obby-playtest.fairness-evidence",
+      "subject": "reading",
+      "unit": "reading.read-comp.obby-playtest",
+      "skills": [
+        "read-comp.evidence.support",
+        "read-comp.causes.connect",
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Support a verdict with evidence",
+        "sv": "Motivera omdömet"
+      },
+      "summary": {
+        "en": "Follow what changes from test to revision. Use a specific change to support your verdict.",
+        "sv": "Se vad som ändrades efter testet. Nämn en av ändringarna när du förklarar vad du tycker."
+      },
+      "beats": [
+        {
+          "id": "fairness-evidence-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Test",
+                  "sv": "Test"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Evidence",
+                  "sv": "Belägg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Only builders could see the trapdoor switch. Pat drew an arrow that all players could see.",
+                "sv": "Bara byggarna kunde se knappen till falluckan. Pat ritade en pil som alla spelare kunde se."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Follow what changes from test to revision. Use a specific change to support your verdict.",
+                "sv": "Se vad som ändrades efter testet. Nämn en av ändringarna när du förklarar vad du tycker."
+              }
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Only builders could see the trapdoor switch. Pat drew an arrow that all players could see.",
+                "sv": "Bara byggarna kunde se knappen till falluckan. Pat ritade en pil som alla spelare kunde se."
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which detail shows the revised level is fairer?",
+                    "sv": "Vilken detalj visar att banan blev rättvisare efter ändringen?"
+                  },
+                  "options": [
+                    {
+                      "en": "The level still has a trapdoor.",
+                      "sv": "Banan har kvar en fallucka."
+                    },
+                    {
+                      "en": "All players can see the arrow.",
+                      "sv": "Alla spelare kan se pilen."
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Follow what changes from test to revision. Use a specific change to support your verdict.",
+                  "sv": "Se vad som ändrades efter testet. Nämn en av ändringarna när du förklarar vad du tycker."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fairness-evidence-interact",
+          "skill": "read-comp.evidence.support",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Players can see where to look.",
+              "sv": "Spelarna ser var de ska leta."
+            },
+            {
+              "en": "Pat adds an arrow.",
+              "sv": "Pat lägger till en pil."
+            },
+            {
+              "en": "Players miss a hidden switch.",
+              "sv": "Spelarna missar en dold knapp."
+            }
+          ],
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "feedback": {
+            "en": "Follow what changes from test to revision. Use a specific change to support your verdict.",
+            "sv": "Se vad som ändrades efter testet. Nämn en av ändringarna när du förklarar vad du tycker."
+          }
+        },
+        {
+          "id": "fairness-evidence-work",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Test",
+                  "sv": "Test"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Evidence",
+                  "sv": "Belägg"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Builders had a clue players lacked. The warning stripe gives players information for the same challenge.",
+            "sv": "Byggarna hade en ledtråd som spelarna saknade. Med varningsranden får spelarna en ledtråd till samma utmaning."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Builders saw every moving tile outlined in yellow. Players saw plain tiles. Teo added a warning stripe.",
+                "sv": "För byggarna hade alla plattor som rörde sig gula kanter. För spelarna såg plattorna ut som vanligt. Teo lade till en varningsrand."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Builders had a clue players lacked. The warning stripe gives players information for the same challenge.",
+                "sv": "Byggarna hade en ledtråd som spelarna saknade. Med varningsranden får spelarna en ledtråd till samma utmaning."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Builders saw every moving tile outlined in yellow. Players saw plain tiles. Teo added a warning stripe.",
+                "sv": "För byggarna hade alla plattor som rörde sig gula kanter. För spelarna såg plattorna ut som vanligt. Teo lade till en varningsrand."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Why did builders have an easier test?",
+                  "sv": "Varför var banan lättare för byggarna när de testade den?"
+                },
+                "options": [
+                  {
+                    "en": "They could see which tiles moved.",
+                    "sv": "De kunde se vilka plattor som rörde sig."
+                  },
+                  {
+                    "en": "They had fewer tiles to cross.",
+                    "sv": "De behövde ta sig över färre plattor."
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Builders had a clue players lacked. The warning stripe gives players information for the same challenge.",
+                "sv": "Byggarna hade en ledtråd som spelarna saknade. Med varningsranden får spelarna en ledtråd till samma utmaning."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fairness-evidence-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "fairness-evidence-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The jumps stayed wide. New signs marked where to jump. Which verdict fits both details?",
+              "sv": "Hoppen var lika långa som tidigare. Nya skyltar visade var man skulle hoppa. Vilket omdöme passar båda detaljerna?"
+            },
+            "options": [
+              {
+                "en": "All the jumps became easier.",
+                "sv": "Alla hopp blev lättare."
+              },
+              {
+                "en": "Still challenging, but clearer",
+                "sv": "Fortfarande svår, men tydligare"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The wide jumps keep the challenge. The signs make it clearer where to jump.",
+            "sv": "De långa hoppen är kvar. Skyltarna gör det tydligare var spelarna ska hoppa."
+          }
+        },
+        {
+          "id": "fairness-evidence-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which detail matters when you judge whether a challenge is fair?",
+            "sv": "Vilken detalj spelar roll när du bedömer om en utmaning är rättvis?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "reading.read-comp.obby-playtest.read-the-playtester",
+      "subject": "reading",
+      "unit": "reading.read-comp.obby-playtest",
+      "skills": [
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Infer feelings from a response",
+        "sv": "Tolka känslor"
+      },
+      "summary": {
+        "en": "Read what happened and how the person responded. Put those details together to infer a feeling.",
+        "sv": "Läs vad som hände och hur personen reagerade. Vad tror du att personen kände?"
+      },
+      "beats": [
+        {
+          "id": "read-the-playtester-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Comment",
+                  "sv": "Kommentar"
+                },
+                {
+                  "en": "Response",
+                  "sv": "Reaktion"
+                },
+                {
+                  "en": "Feeling",
+                  "sv": "Känsla"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "“I couldn't see the exit,” said a tester. Ed looked down and hid his sketch.",
+                "sv": "”Jag såg inte utgången”, sa en testare. Ed tittade ner och gömde sin skiss."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Read what happened and how the person responded. Put those details together to infer a feeling.",
+                "sv": "Läs vad som hände och hur personen reagerade. Vad tror du att personen kände?"
+              }
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "“I couldn't see the exit,” said a tester. Ed looked down and hid his sketch.",
+                "sv": "”Jag såg inte utgången”, sa en testare. Ed tittade ner och gömde sin skiss."
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "How did Ed probably feel?",
+                    "sv": "Hur kände sig Ed, tror du?"
+                  },
+                  "options": [
+                    {
+                      "en": "Embarrassed",
+                      "sv": "Generad"
+                    },
+                    {
+                      "en": "Proud",
+                      "sv": "Stolt"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Read what happened and how the person responded. Put those details together to infer a feeling.",
+                  "sv": "Läs vad som hände och hur personen reagerade. Vad tror du att personen kände?"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "read-the-playtester-interact",
+          "skill": "read-comp.clues.infer",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Ed hides his sketch after criticism.",
+                "sv": "Ed gömmer skissen efter kritiken."
+              },
+              {
+                "en": "He may feel embarrassed.",
+                "sv": "Han kanske känner sig generad."
+              }
+            ],
+            [
+              {
+                "en": "Ed grins as a tester finds the exit.",
+                "sv": "Ed ler brett när en testare hittar utgången."
+              },
+              {
+                "en": "He may feel pleased.",
+                "sv": "Han kanske känner sig nöjd."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "read-the-playtester-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Comment",
+                  "sv": "Kommentar"
+                },
+                {
+                  "en": "Response",
+                  "sv": "Reaktion"
+                },
+                {
+                  "en": "Feeling",
+                  "sv": "Känsla"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Lio relaxes after hearing the comment. The breath and smile suggest relief.",
+            "sv": "Lio slappnar av efter kommentaren. Att han andas ut och ler tyder på lättnad."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“We can see the path now,” said a tester. Lio let out a breath and smiled.",
+                "sv": "”Nu ser vi vägen”, sa en testare. Lio andades ut och log."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Lio relaxes after hearing the comment. The breath and smile suggest relief.",
+                "sv": "Lio slappnar av efter kommentaren. Att han andas ut och ler tyder på lättnad."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "“We can see the path now,” said a tester. Lio let out a breath and smiled.",
+                "sv": "”Nu ser vi vägen”, sa en testare. Lio andades ut och log."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which detail best shows how Lio feels?",
+                  "sv": "Vilken detalj visar bäst hur Lio känner sig?"
+                },
+                "options": [
+                  {
+                    "en": "The path is visible.",
+                    "sv": "Vägen syns."
+                  },
+                  {
+                    "en": "He lets out a breath and smiles.",
+                    "sv": "Han andas ut och ler."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Lio relaxes after hearing the comment. The breath and smile suggest relief.",
+                "sv": "Lio slappnar av efter kommentaren. Att han andas ut och ler tyder på lättnad."
+              }
+            }
+          ]
+        },
+        {
+          "id": "read-the-playtester-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "read-the-playtester-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Someone called the course confusing. Uma looked away and closed her notebook. How might Uma feel?",
+              "sv": "Någon sa att banan var svår att förstå. Uma tittade bort och slog igen sitt block. Hur tror du att Uma kände sig?"
+            },
+            "options": [
+              {
+                "en": "Upset by the comment",
+                "sv": "Ledsen över kommentaren"
+              },
+              {
+                "en": "Thrilled with the comment",
+                "sv": "Överlycklig över kommentaren"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The comment is criticism. Looking away and closing the notebook suggest it bothered Uma.",
+            "sv": "Uma får kritik och reagerar genom att titta bort och slå igen blocket. Det tyder på att hon tog illa vid sig."
+          }
+        },
+        {
+          "id": "read-the-playtester-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which action helped you infer a feeling?",
+            "sv": "Vilken handling hjälpte dig att tolka en känsla?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "3-2",
+      "lessons": [
+        "reading.read-comp.obby-playtest.locate-build-details",
+        "reading.read-comp.obby-playtest.fairness-evidence",
+        "reading.read-comp.obby-playtest.read-the-playtester"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "3-2",
+      "q": 0,
+      "beat": "locate-build-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-2",
+      "q": 1,
+      "beat": "locate-build-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-2",
+      "q": 2,
+      "beat": "locate-build-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-2",
+      "q": 3,
+      "beat": "fairness-evidence-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "3-2",
+      "q": 4,
+      "beat": "fairness-evidence-work",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "3-2",
+      "q": 5,
+      "beat": "locate-build-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-2",
+      "q": 6,
+      "beat": "locate-build-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-2",
+      "q": 7,
+      "beat": "read-the-playtester-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "3-2",
+      "q": 8,
+      "beat": "fairness-evidence-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "3-2",
+      "q": 9,
+      "beat": "fairness-evidence-work",
+      "skill": "read-comp.evidence.support"
+    }
+  ]
+}

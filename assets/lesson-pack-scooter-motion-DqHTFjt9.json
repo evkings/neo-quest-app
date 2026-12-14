@@ -1,0 +1,2171 @@
+{
+  "unit": "maths.measurement.scooter-motion",
+  "lessons": [
+    {
+      "id": "maths.measurement.scooter-motion.per-step",
+      "subject": "maths",
+      "unit": "maths.measurement.scooter-motion",
+      "skills": [
+        "measurement.rates.speed"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Measurement"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Find distance per equal step",
+        "sv": "Sträcka per steg"
+      },
+      "summary": {
+        "en": "Divide total distance by the number of equal steps. Keep both units when you write a rate.",
+        "sv": "Dividera hela sträckan med antalet lika långa steg. Skriv svaret med båda enheterna, till exempel meter per steg."
+      },
+      "beats": [
+        {
+          "id": "scooter-motion-per-step-model",
+          "type": "explainer",
+          "skill": "measurement.rates.speed",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                5,
+                5,
+                5,
+                5
+              ],
+              "filled": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Picture a scooter track split into equal pieces. Each piece represents one step in the motion model.",
+                "sv": "Tänk dig en sparkcykelbana som är delad i lika långa delar. Varje del motsvarar ett steg i modellen."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Divide total distance by the number of equal steps. Keep both units when you write a rate.",
+                "sv": "Dividera hela sträckan med antalet lika långa steg. Skriv svaret med båda enheterna, till exempel meter per steg."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-per-step-model-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The track shows 20 m over four steps. How many metres per step?",
+              "sv": "Banan är 20 m lång och delad i fyra steg. Hur många meter blir det per steg?"
+            },
+            "options": [
+              {
+                "en": "4",
+                "sv": "4"
+              },
+              {
+                "en": "5",
+                "sv": "5"
+              },
+              {
+                "en": "20",
+                "sv": "20"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "scooter-motion-per-step-model",
+          "feedback": {
+            "en": "Divide total distance by the number of equal steps. Keep both units when you write a rate.",
+            "sv": "Dividera hela sträckan med antalet lika långa steg. Skriv svaret med båda enheterna, till exempel meter per steg."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                5,
+                5,
+                5,
+                5
+              ],
+              "filled": 4
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-per-step-try",
+          "type": "match",
+          "skill": "measurement.rates.speed",
+          "pairs": [
+            [
+              {
+                "en": "24 m over 3 steps",
+                "sv": "24 m på 3 steg"
+              },
+              {
+                "en": "8 m per step",
+                "sv": "8 m per steg"
+              }
+            ],
+            [
+              {
+                "en": "24 m over 6 steps",
+                "sv": "24 m på 6 steg"
+              },
+              {
+                "en": "4 m per step",
+                "sv": "4 m per steg"
+              }
+            ],
+            [
+              {
+                "en": "24 m over 12 steps",
+                "sv": "24 m på 12 steg"
+              },
+              {
+                "en": "2 m per step",
+                "sv": "2 m per steg"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "scooter-motion-per-step-worked",
+          "type": "worked",
+          "skill": "measurement.rates.speed",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Route A",
+                  "sv": "Sträcka A"
+                },
+                {
+                  "en": "60 ÷ 12",
+                  "sv": "60 ÷ 12"
+                },
+                {
+                  "en": "Route B",
+                  "sv": "Sträcka B"
+                },
+                {
+                  "en": "60 ÷ 10",
+                  "sv": "60 ÷ 10"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Divide 60 m by 12 steps for route A. Route B covers the same distance in ten steps.",
+            "sv": "För sträcka A dividerar du 60 m med 12 steg. Sträcka B är lika lång och delad i tio steg."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Divide 60 m by 12 steps for route A. Route B covers the same distance in ten steps.",
+                "sv": "För sträcka A dividerar du 60 m med 12 steg. Sträcka B är lika lång och delad i tio steg."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-per-step-worked-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which gives greater distance per step?",
+              "sv": "Vilken sträcka ger flest meter per steg?"
+            },
+            "options": [
+              {
+                "en": "A",
+                "sv": "A"
+              },
+              {
+                "en": "B",
+                "sv": "B"
+              },
+              {
+                "en": "Equal",
+                "sv": "Lika"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "scooter-motion-per-step-worked",
+          "feedback": {
+            "en": "Divide 60 m by 12 steps for route A. Route B covers the same distance in ten steps.",
+            "sv": "För sträcka A dividerar du 60 m med 12 steg. Sträcka B är lika lång och delad i tio steg."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Route A",
+                  "sv": "Sträcka A"
+                },
+                {
+                  "en": "60 ÷ 12",
+                  "sv": "60 ÷ 12"
+                },
+                {
+                  "en": "Route B",
+                  "sv": "Sträcka B"
+                },
+                {
+                  "en": "60 ÷ 10",
+                  "sv": "60 ÷ 10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-per-step-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A path is 84 m over 14 equal steps. How many metres per step?",
+              "sv": "En sträcka på 84 m är delad i 14 lika långa steg. Hur många meter blir det per steg?"
+            },
+            "answer": 6
+          },
+          "why": "scooter-motion-per-step-worked",
+          "feedback": {
+            "en": "Divide total distance by the number of equal steps. Keep both units when you write a rate.",
+            "sv": "Dividera hela sträckan med antalet lika långa steg. Skriv svaret med båda enheterna, till exempel meter per steg."
+          }
+        },
+        {
+          "id": "scooter-motion-per-step-reflect",
+          "type": "reflect",
+          "skill": "measurement.rates.speed",
+          "prompt": {
+            "en": "Why must you compare rates in the same units?",
+            "sv": "Varför behöver du använda samma enheter för att kunna jämföra sträckan per steg?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.measurement.scooter-motion.track-distance",
+      "subject": "maths",
+      "unit": "maths.measurement.scooter-motion",
+      "skills": [
+        "operations.multiplication.multi"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Measurement"
+      },
+      "level": 7,
+      "prerequisites": [
+        "maths.measurement.scooter-motion.per-step"
+      ],
+      "title": {
+        "en": "Build the whole track from equal steps",
+        "sv": "Bygg banan stegvis"
+      },
+      "summary": {
+        "en": "Multiply distance per step by step count. Divide total distance by distance per step to recover the count.",
+        "sv": "Multiplicera sträckan per steg med antalet steg för att få hela sträckan. För att få antalet steg delar du hela sträckan med sträckan per steg."
+      },
+      "beats": [
+        {
+          "id": "scooter-motion-track-distance-model",
+          "type": "explainer",
+          "skill": "operations.multiplication.multi",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                6,
+                6,
+                6
+              ],
+              "filled": 3
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Picture equal strips marking the distance covered in each step.",
+                "sv": "Tänk dig lika långa remsor som markerar sträckan för varje steg."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Multiply distance per step by step count. Divide total distance by distance per step to recover the count.",
+                "sv": "Multiplicera sträckan per steg med antalet steg för att få hela sträckan. För att få antalet steg delar du hela sträckan med sträckan per steg."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-track-distance-model-check",
+          "type": "check",
+          "skill": "operations.multiplication.multi",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How far do three 6 m steps go altogether?",
+              "sv": "Hur lång blir sträckan med tre steg på 6 m?"
+            },
+            "options": [
+              {
+                "en": "9 m",
+                "sv": "9 m"
+              },
+              {
+                "en": "18 m",
+                "sv": "18 m"
+              },
+              {
+                "en": "36 m",
+                "sv": "36 m"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "scooter-motion-track-distance-model",
+          "feedback": {
+            "en": "Multiply distance per step by step count. Divide total distance by distance per step to recover the count.",
+            "sv": "Multiplicera sträckan per steg med antalet steg för att få hela sträckan. För att få antalet steg delar du hela sträckan med sträckan per steg."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                6,
+                6,
+                6
+              ],
+              "filled": 3
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-track-distance-try",
+          "type": "match",
+          "skill": "operations.multiplication.multi",
+          "pairs": [
+            [
+              {
+                "en": "3 laps of 20 m",
+                "sv": "3 varv på 20 m"
+              },
+              {
+                "en": "60 m",
+                "sv": "60 m"
+              }
+            ],
+            [
+              {
+                "en": "4 laps of 25 m",
+                "sv": "4 varv på 25 m"
+              },
+              {
+                "en": "100 m",
+                "sv": "100 m"
+              }
+            ],
+            [
+              {
+                "en": "5 laps of 30 m",
+                "sv": "5 varv på 30 m"
+              },
+              {
+                "en": "150 m",
+                "sv": "150 m"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "scooter-motion-track-distance-worked",
+          "type": "worked",
+          "skill": "operations.multiplication.multi",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 steps",
+                  "sv": "4 steg"
+                },
+                {
+                  "en": "7 m each",
+                  "sv": "7 m per steg"
+                },
+                {
+                  "en": "4 × 7 = 28",
+                  "sv": "4 × 7 = 28"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Four steps at 7 m give 28 m. Double the distance per step and keep four steps.",
+            "sv": "Fyra steg på 7 m blir 28 m. Dubbla sträckan per steg och räkna fortfarande med fyra steg."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Four steps at 7 m give 28 m. Double the distance per step and keep four steps.",
+                "sv": "Fyra steg på 7 m blir 28 m. Dubbla sträckan per steg och räkna fortfarande med fyra steg."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-track-distance-worked-check",
+          "type": "check",
+          "skill": "operations.multiplication.multi",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many metres is the new distance?",
+              "sv": "Hur lång blir den nya sträckan i meter?"
+            },
+            "answer": 56
+          },
+          "why": "scooter-motion-track-distance-worked",
+          "feedback": {
+            "en": "Four steps at 7 m give 28 m. Double the distance per step and keep four steps.",
+            "sv": "Fyra steg på 7 m blir 28 m. Dubbla sträckan per steg och räkna fortfarande med fyra steg."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 steps",
+                  "sv": "4 steg"
+                },
+                {
+                  "en": "7 m each",
+                  "sv": "7 m per steg"
+                },
+                {
+                  "en": "4 × 7 = 28",
+                  "sv": "4 × 7 = 28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-track-distance-check",
+          "type": "check",
+          "skill": "operations.multiplication.multi",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A model covers 72 m in steps of 8 m. How many steps does it show?",
+              "sv": "Modellen visar en sträcka på 72 m med steg på 8 m. Hur många steg är det?"
+            },
+            "answer": 9
+          },
+          "why": "scooter-motion-track-distance-worked",
+          "feedback": {
+            "en": "Multiply distance per step by step count. Divide total distance by distance per step to recover the count.",
+            "sv": "Multiplicera sträckan per steg med antalet steg för att få hela sträckan. För att få antalet steg delar du hela sträckan med sträckan per steg."
+          }
+        },
+        {
+          "id": "scooter-motion-track-distance-reflect",
+          "type": "reflect",
+          "skill": "operations.multiplication.multi",
+          "prompt": {
+            "en": "When do you multiply, and when do you divide?",
+            "sv": "När multiplicerar du och när dividerar du?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.measurement.scooter-motion.compare-tracks",
+      "subject": "maths",
+      "unit": "maths.measurement.scooter-motion",
+      "skills": [
+        "measurement.rates.speed"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Measurement"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.measurement.scooter-motion.track-distance"
+      ],
+      "title": {
+        "en": "Read and compare motion tracks",
+        "sv": "Jämför rörelser"
+      },
+      "summary": {
+        "en": "A steeper rising line adds more distance per step. For the same distance, fewer steps means more distance per step.",
+        "sv": "Ju brantare linjen stiger, desto längre är sträckan per steg. Om banorna är lika långa ger färre steg en längre sträcka per steg."
+      },
+      "beats": [
+        {
+          "id": "scooter-motion-compare-tracks-model",
+          "type": "explainer",
+          "skill": "measurement.rates.speed",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Step",
+                  "sv": "Steg"
+                },
+                {
+                  "en": "0",
+                  "sv": "0"
+                },
+                {
+                  "en": "1",
+                  "sv": "1"
+                },
+                {
+                  "en": "2",
+                  "sv": "2"
+                },
+                {
+                  "en": "Track A",
+                  "sv": "Bana A"
+                },
+                {
+                  "en": "0 m",
+                  "sv": "0 m"
+                },
+                {
+                  "en": "4 m",
+                  "sv": "4 m"
+                },
+                {
+                  "en": "8 m",
+                  "sv": "8 m"
+                },
+                {
+                  "en": "Track B",
+                  "sv": "Bana B"
+                },
+                {
+                  "en": "0 m",
+                  "sv": "0 m"
+                },
+                {
+                  "en": "6 m",
+                  "sv": "6 m"
+                },
+                {
+                  "en": "12 m",
+                  "sv": "12 m"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The cards show two tracks at matching step marks.",
+                "sv": "Korten visar sträckan på båda banorna efter samma antal steg."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A steeper rising line adds more distance per step. For the same distance, fewer steps means more distance per step.",
+                "sv": "Ju brantare linjen stiger, desto längre är sträckan per steg. Om banorna är lika långa ger färre steg en längre sträcka per steg."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-compare-tracks-model-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which track would make the steeper line?",
+              "sv": "Vilken bana skulle ge den brantare linjen?"
+            },
+            "options": [
+              {
+                "en": "A",
+                "sv": "A"
+              },
+              {
+                "en": "B",
+                "sv": "B"
+              },
+              {
+                "en": "Same",
+                "sv": "Lika"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "scooter-motion-compare-tracks-model",
+          "feedback": {
+            "en": "A steeper rising line adds more distance per step. For the same distance, fewer steps means more distance per step.",
+            "sv": "Ju brantare linjen stiger, desto längre är sträckan per steg. Om banorna är lika långa ger färre steg en längre sträcka per steg."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Step",
+                  "sv": "Steg"
+                },
+                {
+                  "en": "0",
+                  "sv": "0"
+                },
+                {
+                  "en": "1",
+                  "sv": "1"
+                },
+                {
+                  "en": "2",
+                  "sv": "2"
+                },
+                {
+                  "en": "Track A",
+                  "sv": "Bana A"
+                },
+                {
+                  "en": "0 m",
+                  "sv": "0 m"
+                },
+                {
+                  "en": "4 m",
+                  "sv": "4 m"
+                },
+                {
+                  "en": "8 m",
+                  "sv": "8 m"
+                },
+                {
+                  "en": "Track B",
+                  "sv": "Bana B"
+                },
+                {
+                  "en": "0 m",
+                  "sv": "0 m"
+                },
+                {
+                  "en": "6 m",
+                  "sv": "6 m"
+                },
+                {
+                  "en": "12 m",
+                  "sv": "12 m"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-compare-tracks-try",
+          "type": "dragSort",
+          "skill": "measurement.rates.speed",
+          "items": [
+            {
+              "en": "2 m per step",
+              "sv": "2 m per steg"
+            },
+            {
+              "en": "4 m per step",
+              "sv": "4 m per steg"
+            },
+            {
+              "en": "7 m per step",
+              "sv": "7 m per steg"
+            }
+          ],
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "A steeper rising line adds more distance per step. For the same distance, fewer steps means more distance per step.",
+            "sv": "Ju brantare linjen stiger, desto längre är sträckan per steg. Om banorna är lika långa ger färre steg en längre sträcka per steg."
+          },
+          "text": {
+            "en": "Order the distances per step from shortest to longest. Use the up and down buttons.",
+            "sv": "Ordna sträckorna per steg från kortast till längst. Använd knapparna för upp och ner."
+          }
+        },
+        {
+          "id": "scooter-motion-compare-tracks-worked",
+          "type": "worked",
+          "skill": "measurement.rates.speed",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Same distance",
+                  "sv": "Samma sträcka"
+                },
+                {
+                  "en": "80 m",
+                  "sv": "80 m"
+                },
+                {
+                  "en": "Track A",
+                  "sv": "Bana A"
+                },
+                {
+                  "en": "10 steps",
+                  "sv": "10 steg"
+                },
+                {
+                  "en": "Track B",
+                  "sv": "Bana B"
+                },
+                {
+                  "en": "16 steps",
+                  "sv": "16 steg"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Both tracks cover 80 m. Compare step counts by subtracting 10 from 16.",
+            "sv": "Båda banorna är 80 m långa. Dra bort 10 från 16 för att se hur många steg som skiljer banorna åt."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Both tracks cover 80 m. Compare step counts by subtracting 10 from 16.",
+                "sv": "Båda banorna är 80 m långa. Dra bort 10 från 16 för att se hur många steg som skiljer banorna åt."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-compare-tracks-worked-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many fewer steps does A take?",
+              "sv": "Hur många färre steg har bana A?"
+            },
+            "answer": 6
+          },
+          "why": "scooter-motion-compare-tracks-worked",
+          "feedback": {
+            "en": "Both tracks cover 80 m. Compare step counts by subtracting 10 from 16.",
+            "sv": "Båda banorna är 80 m långa. Dra bort 10 från 16 för att se hur många steg som skiljer banorna åt."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Same distance",
+                  "sv": "Samma sträcka"
+                },
+                {
+                  "en": "80 m",
+                  "sv": "80 m"
+                },
+                {
+                  "en": "Track A",
+                  "sv": "Bana A"
+                },
+                {
+                  "en": "10 steps",
+                  "sv": "10 steg"
+                },
+                {
+                  "en": "Track B",
+                  "sv": "Bana B"
+                },
+                {
+                  "en": "16 steps",
+                  "sv": "16 steg"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-compare-tracks-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A distance graph rises 3 m per step, then 5 m per step. Which section is steeper?",
+              "sv": "I ett sträckdiagram stiger linjen först 3 m per steg och sedan 5 m per steg. Vilken del är brantare?"
+            },
+            "options": [
+              {
+                "en": "First",
+                "sv": "Första"
+              },
+              {
+                "en": "Later section",
+                "sv": "Andra"
+              },
+              {
+                "en": "Same",
+                "sv": "Lika"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "scooter-motion-compare-tracks-worked",
+          "feedback": {
+            "en": "A steeper rising line adds more distance per step. For the same distance, fewer steps means more distance per step.",
+            "sv": "Ju brantare linjen stiger, desto längre är sträckan per steg. Om banorna är lika långa ger färre steg en längre sträcka per steg."
+          }
+        },
+        {
+          "id": "scooter-motion-compare-tracks-reflect",
+          "type": "reflect",
+          "skill": "measurement.rates.speed",
+          "prompt": {
+            "en": "What can you read from a flat line in a distance graph?",
+            "sv": "Vad kan du läsa ut av en vågrät linje i ett sträckdiagram?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.measurement.scooter-motion.mean-laps",
+      "subject": "maths",
+      "unit": "maths.measurement.scooter-motion",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Measurement"
+      },
+      "level": 6,
+      "prerequisites": [
+        "maths.measurement.scooter-motion.compare-tracks"
+      ],
+      "title": {
+        "en": "Combine and average lap results",
+        "sv": "Medelvärde för varven"
+      },
+      "summary": {
+        "en": "Add all the results for the total. Divide that total by the number of laps for the mean.",
+        "sv": "Lägg ihop alla resultat. Dividera summan med antalet varv för att få medelvärdet."
+      },
+      "beats": [
+        {
+          "id": "scooter-motion-mean-laps-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                21,
+                24,
+                27
+              ],
+              "filled": 3
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Picture a strip for each lap result. Join the strips end to end to see the total.",
+                "sv": "Tänk dig en remsa som visar resultatet för varje varv. Lägg remsorna efter varandra för att se summan."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Add all the results for the total. Divide that total by the number of laps for the mean.",
+                "sv": "Lägg ihop alla resultat. Dividera summan med antalet varv för att få medelvärdet."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-mean-laps-model-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the total of these three results?",
+              "sv": "Vad är summan av de tre resultaten?"
+            },
+            "options": [
+              {
+                "en": "24",
+                "sv": "24"
+              },
+              {
+                "en": "72",
+                "sv": "72"
+              },
+              {
+                "en": "73",
+                "sv": "73"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "scooter-motion-mean-laps-model",
+          "feedback": {
+            "en": "Add all the results for the total. Divide that total by the number of laps for the mean.",
+            "sv": "Lägg ihop alla resultat. Dividera summan med antalet varv för att få medelvärdet."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                21,
+                24,
+                27
+              ],
+              "filled": 3
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-mean-laps-try",
+          "type": "match",
+          "skill": "data.summary.centre",
+          "pairs": [
+            [
+              {
+                "en": "Three laps",
+                "sv": "Tre varv"
+              },
+              {
+                "en": "Divide total by three",
+                "sv": "Dividera summan med tre"
+              }
+            ],
+            [
+              {
+                "en": "Four laps",
+                "sv": "Fyra varv"
+              },
+              {
+                "en": "Divide total by four",
+                "sv": "Dividera summan med fyra"
+              }
+            ],
+            [
+              {
+                "en": "Five laps",
+                "sv": "Fem varv"
+              },
+              {
+                "en": "Divide total by five",
+                "sv": "Dividera summan med fem"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "scooter-motion-mean-laps-worked",
+          "type": "worked",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "26",
+                  "sv": "26"
+                },
+                {
+                  "en": "28",
+                  "sv": "28"
+                },
+                {
+                  "en": "30",
+                  "sv": "30"
+                },
+                {
+                  "en": "Total 84",
+                  "sv": "Summa 84"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The sum of these three lap results is 84. Share it equally between three.",
+            "sv": "Summan av de tre varvens resultat är 84. Dela upp summan i tre lika stora delar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The sum of these three lap results is 84. Share it equally between three.",
+                "sv": "Summan av de tre varvens resultat är 84. Dela upp summan i tre lika stora delar."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-mean-laps-worked-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the mean lap result?",
+              "sv": "Vad är medelvärdet för varven?"
+            },
+            "answer": 28
+          },
+          "why": "scooter-motion-mean-laps-worked",
+          "feedback": {
+            "en": "The sum of these three lap results is 84. Share it equally between three.",
+            "sv": "Summan av de tre varvens resultat är 84. Dela upp summan i tre lika stora delar."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "26",
+                  "sv": "26"
+                },
+                {
+                  "en": "28",
+                  "sv": "28"
+                },
+                {
+                  "en": "30",
+                  "sv": "30"
+                },
+                {
+                  "en": "Total 84",
+                  "sv": "Summa 84"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-mean-laps-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the mean of 15, 17 and 19?",
+              "sv": "Vad är medelvärdet av 15, 17 och 19?"
+            },
+            "answer": 17
+          },
+          "why": "scooter-motion-mean-laps-worked",
+          "feedback": {
+            "en": "Add all the results for the total. Divide that total by the number of laps for the mean.",
+            "sv": "Lägg ihop alla resultat. Dividera summan med antalet varv för att få medelvärdet."
+          }
+        },
+        {
+          "id": "scooter-motion-mean-laps-reflect",
+          "type": "reflect",
+          "skill": "data.summary.centre",
+          "prompt": {
+            "en": "How could the mean help you check the sum?",
+            "sv": "Hur kan medelvärdet hjälpa dig att kontrollera summan?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.measurement.scooter-motion.garden-record",
+      "subject": "maths",
+      "unit": "maths.measurement.scooter-motion",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Measurement"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Compare garden run records",
+        "sv": "Jämför trädgårdsbanans mätvärden"
+      },
+      "summary": {
+        "en": "Use the same start and finish for each run. Divide the sum of the records by their count.",
+        "sv": "Använd samma startlinje och mållinje vid varje åk. Lägg ihop mätvärdena och dividera summan med antalet mätvärden."
+      },
+      "beats": [
+        {
+          "id": "scooter-motion-garden-record-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Start"
+                },
+                {
+                  "en": "Finish",
+                  "sv": "Mål"
+                },
+                {
+                  "en": "Run A",
+                  "sv": "Åk A"
+                },
+                {
+                  "en": "24 steps",
+                  "sv": "24 steg"
+                },
+                {
+                  "en": "Run B",
+                  "sv": "Åk B"
+                },
+                {
+                  "en": "27 steps",
+                  "sv": "27 steg"
+                },
+                {
+                  "en": "Run C",
+                  "sv": "Åk C"
+                },
+                {
+                  "en": "30 steps",
+                  "sv": "30 steg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Imagine three records for the same garden route. Each record starts where the front wheel crosses the line.",
+                "sv": "Tänk dig tre åk på samma bana i trädgården. Börja mäta när framhjulet passerar startlinjen."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use the same start and finish for each run. Divide the sum of the records by their count.",
+                "sv": "Använd samma startlinje och mållinje vid varje åk. Lägg ihop mätvärdena och dividera summan med antalet mätvärden."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-garden-record-model-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which boundary should you use every run?",
+              "sv": "Vilken linje ska du utgå från vid varje åk?"
+            },
+            "options": [
+              {
+                "en": "A different line",
+                "sv": "En annan linje"
+              },
+              {
+                "en": "The marked line",
+                "sv": "Den markerade linjen"
+              },
+              {
+                "en": "Wherever the rider stops",
+                "sv": "Där åkaren stannar"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "scooter-motion-garden-record-model",
+          "feedback": {
+            "en": "Use the same start and finish for each run. Divide the sum of the records by their count.",
+            "sv": "Använd samma startlinje och mållinje vid varje åk. Lägg ihop mätvärdena och dividera summan med antalet mätvärden."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Start"
+                },
+                {
+                  "en": "Finish",
+                  "sv": "Mål"
+                },
+                {
+                  "en": "Run A",
+                  "sv": "Åk A"
+                },
+                {
+                  "en": "24 steps",
+                  "sv": "24 steg"
+                },
+                {
+                  "en": "Run B",
+                  "sv": "Åk B"
+                },
+                {
+                  "en": "27 steps",
+                  "sv": "27 steg"
+                },
+                {
+                  "en": "Run C",
+                  "sv": "Åk C"
+                },
+                {
+                  "en": "30 steps",
+                  "sv": "30 steg"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-garden-record-try",
+          "type": "match",
+          "skill": "data.summary.centre",
+          "pairs": [
+            [
+              {
+                "en": "Start rule",
+                "sv": "Startregel"
+              },
+              {
+                "en": "Front wheel at the start line",
+                "sv": "Framhjulet vid startlinjen"
+              }
+            ],
+            [
+              {
+                "en": "Finish rule",
+                "sv": "Målregel"
+              },
+              {
+                "en": "Front wheel at the finish line",
+                "sv": "Framhjulet vid mållinjen"
+              }
+            ],
+            [
+              {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              {
+                "en": "Total divided by run count",
+                "sv": "Summan dividerad med antalet åk"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "scooter-motion-garden-record-worked",
+          "type": "worked",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "16",
+                  "sv": "16"
+                },
+                {
+                  "en": "18",
+                  "sv": "18"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                },
+                {
+                  "en": "54 total",
+                  "sv": "Summa 54"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Add all three run records to get 54. Then take an equal share for each run.",
+            "sv": "Lägg ihop de tre mätvärdena. Summan blir 54. Dela sedan upp summan i lika stora delar, en för varje åk."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Add all three run records to get 54. Then take an equal share for each run.",
+                "sv": "Lägg ihop de tre mätvärdena. Summan blir 54. Dela sedan upp summan i lika stora delar, en för varje åk."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-garden-record-worked-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the mean record?",
+              "sv": "Vad är medelvärdet av mätvärdena?"
+            },
+            "answer": 18
+          },
+          "why": "scooter-motion-garden-record-worked",
+          "feedback": {
+            "en": "Add all three run records to get 54. Then take an equal share for each run.",
+            "sv": "Lägg ihop de tre mätvärdena. Summan blir 54. Dela sedan upp summan i lika stora delar, en för varje åk."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "16",
+                  "sv": "16"
+                },
+                {
+                  "en": "18",
+                  "sv": "18"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                },
+                {
+                  "en": "54 total",
+                  "sv": "Summa 54"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-garden-record-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which change would make the comparison unfair?",
+              "sv": "Vilken förändring skulle göra jämförelsen orättvis?"
+            },
+            "options": [
+              {
+                "en": "Mark both lines",
+                "sv": "Markera båda linjerna"
+              },
+              {
+                "en": "Record all runs",
+                "sv": "Skriv upp resultatet för varje åk"
+              },
+              {
+                "en": "Move the finish for one run",
+                "sv": "Flytta mållinjen för ett åk"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "scooter-motion-garden-record-worked",
+          "feedback": {
+            "en": "Use the same start and finish for each run. Divide the sum of the records by their count.",
+            "sv": "Använd samma startlinje och mållinje vid varje åk. Lägg ihop mätvärdena och dividera summan med antalet mätvärden."
+          }
+        },
+        {
+          "id": "scooter-motion-garden-record-reflect",
+          "type": "reflect",
+          "skill": "data.summary.centre",
+          "prompt": {
+            "en": "What would you write down so someone could repeat your measurements?",
+            "sv": "Vad skulle du skriva upp för att någon annan ska kunna upprepa dina mätningar?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.measurement.scooter-motion.distance-per-step",
+      "subject": "maths",
+      "unit": "maths.measurement.scooter-motion",
+      "skills": [
+        "measurement.rates.speed"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Measurement"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.measurement.scooter-motion.garden-record"
+      ],
+      "title": {
+        "en": "Use distance per step",
+        "sv": "Använd sträcka per steg"
+      },
+      "summary": {
+        "en": "Divide distance by step count for metres per step. Multiply to find distance, or divide by metres per step to find step count.",
+        "sv": "Sträcka ÷ antal steg ger meter per steg. Meter per steg × antal steg ger sträckan. Sträcka ÷ meter per steg ger antal steg."
+      },
+      "beats": [
+        {
+          "id": "scooter-motion-distance-per-step-model",
+          "type": "explainer",
+          "skill": "measurement.rates.speed",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "filled": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Four equal pieces show a model of motion along the garden path.",
+                "sv": "Fyra lika långa delar bildar en modell av rörelsen längs trädgårdsgången."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Divide distance by step count for metres per step. Multiply to find distance, or divide by metres per step to find step count.",
+                "sv": "Sträcka ÷ antal steg ger meter per steg. Meter per steg × antal steg ger sträckan. Sträcka ÷ meter per steg ger antal steg."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-distance-per-step-model-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many metres per step are shown?",
+              "sv": "Hur många meter per steg visas?"
+            },
+            "options": [
+              {
+                "en": "4",
+                "sv": "4"
+              },
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "8",
+                "sv": "8"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "scooter-motion-distance-per-step-model",
+          "feedback": {
+            "en": "Divide distance by step count for metres per step. Multiply to find distance, or divide by metres per step to find step count.",
+            "sv": "Sträcka ÷ antal steg ger meter per steg. Meter per steg × antal steg ger sträckan. Sträcka ÷ meter per steg ger antal steg."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "filled": 4
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-distance-per-step-try",
+          "type": "match",
+          "skill": "measurement.rates.speed",
+          "pairs": [
+            [
+              {
+                "en": "12 m over 4 steps",
+                "sv": "12 m på 4 steg"
+              },
+              {
+                "en": "3 m per step",
+                "sv": "3 m per steg"
+              }
+            ],
+            [
+              {
+                "en": "12 m at 2 m per step",
+                "sv": "12 m med 2 m per steg"
+              },
+              {
+                "en": "6 steps",
+                "sv": "6 steg"
+              }
+            ],
+            [
+              {
+                "en": "4 steps at 4 m each",
+                "sv": "4 steg på 4 m vardera"
+              },
+              {
+                "en": "16 m",
+                "sv": "16 m"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "scooter-motion-distance-per-step-worked",
+          "type": "worked",
+          "skill": "measurement.rates.speed",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "10 m",
+                  "sv": "10 m"
+                },
+                {
+                  "en": "4 equal steps",
+                  "sv": "4 lika långa steg"
+                },
+                {
+                  "en": "10 ÷ 4",
+                  "sv": "10 ÷ 4"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A model covers 10 m in four equal steps. Divide ten by four to find distance per step.",
+            "sv": "Modellen visar en sträcka på 10 m delad i fyra lika långa steg. Dividera tio med fyra för att få sträckan per steg."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A model covers 10 m in four equal steps. Divide ten by four to find distance per step.",
+                "sv": "Modellen visar en sträcka på 10 m delad i fyra lika långa steg. Dividera tio med fyra för att få sträckan per steg."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-distance-per-step-worked-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many metres per step?",
+              "sv": "Hur många meter per steg?"
+            },
+            "answer": 2.5
+          },
+          "why": "scooter-motion-distance-per-step-worked",
+          "feedback": {
+            "en": "A model covers 10 m in four equal steps. Divide ten by four to find distance per step.",
+            "sv": "Modellen visar en sträcka på 10 m delad i fyra lika långa steg. Dividera tio med fyra för att få sträckan per steg."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "10 m",
+                  "sv": "10 m"
+                },
+                {
+                  "en": "4 equal steps",
+                  "sv": "4 lika långa steg"
+                },
+                {
+                  "en": "10 ÷ 4",
+                  "sv": "10 ÷ 4"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-distance-per-step-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "At 3 m per step, how far does the model go in 40 steps?",
+              "sv": "Hur lång blir sträckan efter 40 steg om varje steg är 3 m?"
+            },
+            "answer": 120
+          },
+          "why": "scooter-motion-distance-per-step-worked",
+          "feedback": {
+            "en": "Divide distance by step count for metres per step. Multiply to find distance, or divide by metres per step to find step count.",
+            "sv": "Sträcka ÷ antal steg ger meter per steg. Meter per steg × antal steg ger sträckan. Sträcka ÷ meter per steg ger antal steg."
+          }
+        },
+        {
+          "id": "scooter-motion-distance-per-step-reflect",
+          "type": "reflect",
+          "skill": "measurement.rates.speed",
+          "prompt": {
+            "en": "How does an equal-parts strip show the division?",
+            "sv": "Hur visar remsan divisionen när den är delad i lika stora delar?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.measurement.scooter-motion.garden-units",
+      "subject": "maths",
+      "unit": "maths.measurement.scooter-motion",
+      "skills": [
+        "measurement.units.convert"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Measurement"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.measurement.scooter-motion.distance-per-step"
+      ],
+      "title": {
+        "en": "Compare motion in matching units",
+        "sv": "Jämför rörelse med samma enheter"
+      },
+      "summary": {
+        "en": "For m/s to km/h, multiply by 3,600 and divide by 1,000. Together that is multiplying by 3.6.",
+        "sv": "Från m/s till km/h: multiplicera med 3 600 och dividera med 1 000. Det är som att multiplicera med 3,6."
+      },
+      "beats": [
+        {
+          "id": "scooter-motion-garden-units-model",
+          "type": "explainer",
+          "skill": "measurement.units.convert",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 km = 1 000 m",
+                  "sv": "1 km = 1 000 m"
+                },
+                {
+                  "en": "1 h = 3 600 s",
+                  "sv": "1 h = 3 600 s"
+                },
+                {
+                  "en": "m/s",
+                  "sv": "m/s"
+                },
+                {
+                  "en": "km/h",
+                  "sv": "km/h"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Imagine relabeling the same track using kilometres instead of metres. The distance stays the same.",
+                "sv": "Tänk dig att du märker ut sträckan i kilometer i stället för meter. Sträckan är fortfarande lika lång."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "For m/s to km/h, multiply by 3,600 and divide by 1,000. Together that is multiplying by 3.6.",
+                "sv": "Från m/s till km/h: multiplicera med 3 600 och dividera med 1 000. Det är som att multiplicera med 3,6."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-garden-units-model-check",
+          "type": "check",
+          "skill": "measurement.units.convert",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the conversion factor from m/s to km/h?",
+              "sv": "Vilken faktor multiplicerar du med för att gå från m/s till km/h?"
+            },
+            "options": [
+              {
+                "en": "3.6",
+                "sv": "3,6"
+              },
+              {
+                "en": "360",
+                "sv": "360"
+              },
+              {
+                "en": "0.36",
+                "sv": "0,36"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "scooter-motion-garden-units-model",
+          "feedback": {
+            "en": "For m/s to km/h, multiply by 3,600 and divide by 1,000. Together that is multiplying by 3.6.",
+            "sv": "Från m/s till km/h: multiplicera med 3 600 och dividera med 1 000. Det är som att multiplicera med 3,6."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 km = 1 000 m",
+                  "sv": "1 km = 1 000 m"
+                },
+                {
+                  "en": "1 h = 3 600 s",
+                  "sv": "1 h = 3 600 s"
+                },
+                {
+                  "en": "m/s",
+                  "sv": "m/s"
+                },
+                {
+                  "en": "km/h",
+                  "sv": "km/h"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-garden-units-try",
+          "type": "match",
+          "skill": "measurement.units.convert",
+          "pairs": [
+            [
+              {
+                "en": "1 m/s",
+                "sv": "1 m/s"
+              },
+              {
+                "en": "3.6 km/h",
+                "sv": "3,6 km/h"
+              }
+            ],
+            [
+              {
+                "en": "2 m/s",
+                "sv": "2 m/s"
+              },
+              {
+                "en": "7.2 km/h",
+                "sv": "7,2 km/h"
+              }
+            ],
+            [
+              {
+                "en": "3 m/s",
+                "sv": "3 m/s"
+              },
+              {
+                "en": "10.8 km/h",
+                "sv": "10,8 km/h"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "scooter-motion-garden-units-worked",
+          "type": "worked",
+          "skill": "measurement.units.convert",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 m/s",
+                  "sv": "4 m/s"
+                },
+                {
+                  "en": "4 × 3.6",
+                  "sv": "4 × 3,6"
+                },
+                {
+                  "en": "? km/h",
+                  "sv": "? km/h"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "To express 4 m/s in km/h, multiply 4 by 3.6.",
+            "sv": "Omvandla 4 m/s till km/h. Multiplicera 4 med 3,6."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "To express 4 m/s in km/h, multiply 4 by 3.6.",
+                "sv": "Omvandla 4 m/s till km/h. Multiplicera 4 med 3,6."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "scooter-motion-garden-units-worked-check",
+          "type": "check",
+          "skill": "measurement.units.convert",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the value in km/h?",
+              "sv": "Hur stor är hastigheten i km/h?"
+            },
+            "answer": 14.4
+          },
+          "why": "scooter-motion-garden-units-worked",
+          "feedback": {
+            "en": "To express 4 m/s in km/h, multiply 4 by 3.6.",
+            "sv": "Omvandla 4 m/s till km/h. Multiplicera 4 med 3,6."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 m/s",
+                  "sv": "4 m/s"
+                },
+                {
+                  "en": "4 × 3.6",
+                  "sv": "4 × 3,6"
+                },
+                {
+                  "en": "? km/h",
+                  "sv": "? km/h"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "scooter-motion-garden-units-check",
+          "type": "check",
+          "skill": "measurement.units.convert",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which value is greater after conversion?",
+              "sv": "Vilken hastighet är störst när du har räknat om till samma enhet?"
+            },
+            "options": [
+              {
+                "en": "2 m/s",
+                "sv": "2 m/s"
+              },
+              {
+                "en": "8 km/h",
+                "sv": "8 km/h"
+              },
+              {
+                "en": "They are equal",
+                "sv": "De är lika"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "scooter-motion-garden-units-worked",
+          "feedback": {
+            "en": "Multiply 2 m/s by 3.6 to get 7.2 km/h. Compare that with 8 km/h.",
+            "sv": "Multiplicera 2 m/s med 3,6 för att få 7,2 km/h. Jämför med 8 km/h."
+          }
+        },
+        {
+          "id": "scooter-motion-garden-units-reflect",
+          "type": "reflect",
+          "skill": "measurement.units.convert",
+          "prompt": {
+            "en": "Why compare values in the same units?",
+            "sv": "Varför behöver du använda samma enhet när du jämför hastigheter?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "0-5",
+      "lessons": [
+        "maths.measurement.scooter-motion.per-step",
+        "maths.measurement.scooter-motion.track-distance",
+        "maths.measurement.scooter-motion.compare-tracks",
+        "maths.measurement.scooter-motion.mean-laps"
+      ]
+    },
+    {
+      "mission": "7-6",
+      "lessons": [
+        "maths.measurement.scooter-motion.garden-record",
+        "maths.measurement.scooter-motion.distance-per-step",
+        "maths.measurement.scooter-motion.garden-units"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "0-5",
+      "q": 0,
+      "beat": "scooter-motion-per-step-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 1,
+      "beat": "scooter-motion-per-step-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 2,
+      "beat": "scooter-motion-per-step-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 5,
+      "beat": "scooter-motion-per-step-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 8,
+      "beat": "scooter-motion-per-step-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 16,
+      "beat": "scooter-motion-per-step-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 17,
+      "beat": "scooter-motion-per-step-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 3,
+      "beat": "scooter-motion-track-distance-worked",
+      "skill": "operations.multiplication.multi"
+    },
+    {
+      "mission": "0-5",
+      "q": 4,
+      "beat": "scooter-motion-track-distance-worked",
+      "skill": "operations.multiplication.multi"
+    },
+    {
+      "mission": "0-5",
+      "q": 9,
+      "beat": "scooter-motion-track-distance-worked",
+      "skill": "operations.multiplication.multi"
+    },
+    {
+      "mission": "0-5",
+      "q": 13,
+      "beat": "scooter-motion-track-distance-model",
+      "skill": "operations.multiplication.multi"
+    },
+    {
+      "mission": "0-5",
+      "q": 14,
+      "beat": "scooter-motion-track-distance-model",
+      "skill": "operations.multiplication.multi"
+    },
+    {
+      "mission": "0-5",
+      "q": 15,
+      "beat": "scooter-motion-track-distance-worked",
+      "skill": "operations.multiplication.multi"
+    },
+    {
+      "mission": "0-5",
+      "q": 10,
+      "beat": "scooter-motion-compare-tracks-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 11,
+      "beat": "scooter-motion-compare-tracks-worked",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 12,
+      "beat": "scooter-motion-compare-tracks-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-5",
+      "q": 6,
+      "beat": "scooter-motion-mean-laps-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "0-5",
+      "q": 7,
+      "beat": "scooter-motion-mean-laps-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "7-6",
+      "q": 0,
+      "beat": "scooter-motion-garden-record-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "7-6",
+      "q": 2,
+      "beat": "scooter-motion-garden-record-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "7-6",
+      "q": 5,
+      "beat": "scooter-motion-garden-record-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "7-6",
+      "q": 1,
+      "beat": "scooter-motion-distance-per-step-model",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "7-6",
+      "q": 3,
+      "beat": "scooter-motion-distance-per-step-worked",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "7-6",
+      "q": 4,
+      "beat": "scooter-motion-distance-per-step-worked",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "7-6",
+      "q": 6,
+      "beat": "scooter-motion-garden-units-model",
+      "skill": "measurement.units.convert"
+    },
+    {
+      "mission": "7-6",
+      "q": 7,
+      "beat": "scooter-motion-garden-units-model",
+      "skill": "measurement.units.convert"
+    }
+  ]
+}

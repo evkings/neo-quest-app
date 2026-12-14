@@ -1,0 +1,304 @@
+{
+  "unit": "english.english-lang.control-discourse-links",
+  "lessons": [
+    {
+      "id": "english.english-lang.control-discourse-links.lesson",
+      "subject": "english",
+      "unit": "english.english-lang.control-discourse-links",
+      "skills": [
+        "english-lang.discourse.cohesion"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "phaseOrYear": "MYP4",
+        "strand": "English as an additional language"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Connect clauses and arguments",
+        "sv": "Bind ihop resonemang"
+      },
+      "summary": {
+        "en": "“Although” introduces a dependent clause. “However” can link separate sentences.",
+        "sv": "”Although” inleder en bisats. ”However” kan binda ihop självständiga meningar."
+      },
+      "beats": [
+        {
+          "id": "control-discourse-links-explainer",
+          "type": "explainer",
+          "skill": "english-lang.discourse.cohesion",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Although demand rose, funding remained unchanged.",
+                  "sv": "Although demand rose, funding remained unchanged.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Demand rose. However, funding remained unchanged.",
+                  "sv": "Demand rose. However, funding remained unchanged.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "“Although” introduces a dependent clause. “However” can link separate sentences.",
+                "sv": "”Although” inleder en bisats. ”However” kan binda ihop självständiga meningar."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Both tiles contrast two facts. Notice where the commas and full stop go.",
+                "sv": "Båda rutorna ställer två fakta mot varandra. Lägg märke till kommatecknen och punkten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "control-discourse-links-model-check",
+          "type": "check",
+          "skill": "english-lang.discourse.cohesion",
+          "why": "control-discourse-links-explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Demand rose. ___, funding remained unchanged.",
+                  "sv": "Demand rose. ___, funding remained unchanged.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Demand rose. ___, funding remained unchanged.\nWhich connector fits the contrast?",
+              "sv": "Demand rose. ___, funding remained unchanged.\nVilket engelskt sambandsord visar motsatsen?"
+            },
+            "options": [
+              {
+                "en": "However",
+                "sv": "However",
+                "englishPractice": true
+              },
+              {
+                "en": "Therefore",
+                "sv": "Therefore",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "“However” marks a contrast between the two complete sentences.",
+            "sv": "”However” markerar en kontrast mellan de två fullständiga meningarna."
+          }
+        },
+        {
+          "id": "control-discourse-links-match",
+          "type": "match",
+          "skill": "english-lang.discourse.cohesion",
+          "pairs": [
+            [
+              {
+                "en": "Concession within a sentence",
+                "sv": "Oväntad motsats i meningen"
+              },
+              {
+                "en": "although",
+                "sv": "although",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Contrast across sentences",
+                "sv": "Kontrast mellan meningar"
+              },
+              {
+                "en": "however",
+                "sv": "however",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Consequence",
+                "sv": "Följd"
+              },
+              {
+                "en": "therefore",
+                "sv": "therefore",
+                "englishPractice": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "control-discourse-links-worked",
+          "type": "worked",
+          "skill": "english-lang.discourse.cohesion",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Although the report identifies savings, it leaves several costs unmeasured.",
+                  "sv": "Although the report identifies savings, it leaves several costs unmeasured.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Read the clauses first. The opening clause starts with Although and sets up the contrast.",
+            "sv": "Läs satserna först. Bisatsen börjar med ”Although” och ställer besparingarna mot de kostnader som rapporten inte mäter."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Although the report identifies savings, it leaves several costs unmeasured.",
+                "sv": "Although the report identifies savings, it leaves several costs unmeasured.",
+                "englishPractice": true
+              }
+            },
+            {
+              "show": {
+                "en": "Read the clauses first. The opening clause starts with Although and sets up the contrast.",
+                "sv": "Läs satserna först. Bisatsen börjar med ”Although” och ställer besparingarna mot de kostnader som rapporten inte mäter."
+              }
+            }
+          ]
+        },
+        {
+          "id": "control-discourse-links-worked-check",
+          "type": "check",
+          "skill": "english-lang.discourse.cohesion",
+          "why": "control-discourse-links-worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "___ the report identifies savings, it leaves several costs unmeasured.",
+                  "sv": "___ the report identifies savings, it leaves several costs unmeasured.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word introduces the opening clause?",
+              "sv": "Vilket engelskt ord kan inleda bisatsen?"
+            },
+            "options": [
+              {
+                "en": "However",
+                "sv": "However",
+                "englishPractice": true
+              },
+              {
+                "en": "Although",
+                "sv": "Although",
+                "englishPractice": true
+              },
+              {
+                "en": "Therefore",
+                "sv": "Therefore",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "“Although” subordinates the first clause and sets up the contrast.",
+            "sv": "”Although” inleder en bisats och visar att det som följer är oväntat."
+          }
+        },
+        {
+          "id": "control-discourse-links-check",
+          "type": "check",
+          "skill": "english-lang.discourse.cohesion",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The figures cover one branch. The report makes a claim about all branches.",
+                  "sv": "The figures cover one branch. The report makes a claim about all branches.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The figures cover one branch. The report makes a claim about all branches.\nWhich revision preserves the contrast and controls punctuation?",
+              "sv": "The figures cover one branch. The report makes a claim about all branches.\nVilken engelsk formulering behåller kontrasten och har rätt skiljetecken?"
+            },
+            "options": [
+              {
+                "en": "The figures cover one branch, however the report makes a claim about all branches.",
+                "sv": "The figures cover one branch, however the report makes a claim about all branches.",
+                "englishPractice": true
+              },
+              {
+                "en": "The figures cover one branch. However, the report makes a claim about all branches.",
+                "sv": "The figures cover one branch. However, the report makes a claim about all branches.",
+                "englishPractice": true
+              },
+              {
+                "en": "The figures cover one branch. Therefore, the report makes a claim about all branches.",
+                "sv": "The figures cover one branch. Therefore, the report makes a claim about all branches.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "A full stop separates the two statements. “However” signals the contrast.",
+            "sv": "En punkt skiljer påståendena åt. ”However” markerar kontrasten."
+          }
+        },
+        {
+          "id": "control-discourse-links-reflect",
+          "type": "reflect",
+          "skill": "english-lang.discourse.cohesion",
+          "prompt": {
+            "en": "How could a connector change the relationship a reader infers between two claims?",
+            "sv": "Hur kan ett sambandsord ändra vilket samband läsaren uppfattar mellan två påståenden?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "102-7",
+      "lessons": [
+        "english.english-lang.control-discourse-links.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

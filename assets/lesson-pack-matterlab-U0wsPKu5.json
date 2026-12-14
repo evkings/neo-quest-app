@@ -1,0 +1,1663 @@
+{
+  "unit": "day2.science",
+  "lessons": [
+    {
+      "id": "day2.science.matterlab",
+      "subject": "science",
+      "unit": "day2.science",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-vocab.context.simple",
+        "read-comp.causes.connect",
+        "read-comp.evidence.support",
+        "data.count.tally"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "science"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Matter Lab",
+        "sv": "Materielabbet"
+      },
+      "summary": {
+        "en": "Run virtual trials. See how matter changes and plan a fair test.",
+        "sv": "Gör försök i labbet på skärmen. Se hur ämnen förändras och planera ett rättvist försök."
+      },
+      "beats": [
+        {
+          "id": "day2.science.matterlab.states",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ice",
+                  "sv": "Is"
+                },
+                {
+                  "en": "Liquid water",
+                  "sv": "Flytande vatten"
+                },
+                {
+                  "en": "Water vapour",
+                  "sv": "Vattenånga"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Ice holds its shape. Liquid water takes the shape of its container. Water vapour spreads as a gas.",
+                "sv": "Is behåller sin form. Flytande vatten tar formen av kärlet det är i. Vattenånga sprider sig som en gas."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Melting turns ice into liquid water. Freezing turns liquid water into ice. Each can undo the other.",
+                "sv": "När is smälter blir den flytande vatten. När vatten fryser blir det is. De två förändringarna går att vända."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.matterlab.changes",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Dissolve",
+                  "sv": "Lös upp"
+                },
+                {
+                  "en": "Evaporate",
+                  "sv": "Avdunsta"
+                },
+                {
+                  "en": "Recover crystals",
+                  "sv": "Få tillbaka kristaller"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Sugar dissolves when it spreads through water in particles too small to see. The sugar is still there.",
+                "sv": "Socker löses upp när det sprids i vattnet som partiklar vi inte ser. Sockret finns kvar."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Water can evaporate and leave sugar crystals. A cooked egg cannot turn back into a raw egg.",
+                "sv": "Vattnet kan avdunsta och lämna sockerkristaller. Ett kokt ägg kan inte bli rått igen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.matterlab.fair-test",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Change temperature",
+                  "sv": "Ändra temperatur"
+                },
+                {
+                  "en": "Keep the amounts",
+                  "sv": "Behåll mängderna"
+                },
+                {
+                  "en": "Compare",
+                  "sv": "Jämför"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "In a fair test, change one thing. Keep other conditions the same.",
+                "sv": "Ändra en sak i taget när du gör ett rättvist försök. Låt allt annat vara likadant."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare cold and lukewarm water. Use matching cups, amounts and stirring.",
+                "sv": "Jämför kallt och ljummet vatten med likadana koppar. Använd lika mycket vatten och socker och rör om likadant."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.matterlab.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Predict",
+                  "sv": "Förutsäg"
+                },
+                {
+                  "en": "Observe",
+                  "sv": "Observera"
+                },
+                {
+                  "en": "Explain",
+                  "sv": "Förklara"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Predict: I think sugar will dissolve sooner in lukewarm water.",
+                "sv": "Förutsäg: Jag tror att sockret löser sig först i ljummet vatten."
+              }
+            },
+            {
+              "show": {
+                "en": "Virtual trial: After ten stirs, grains remain in cold water. I see none in the other cup.",
+                "sv": "Virtuellt försök: Efter tio varv finns korn kvar i kallt vatten. Jag ser inga i den andra koppen."
+              }
+            },
+            {
+              "show": {
+                "en": "Explain: This trial supports the prediction for these conditions.",
+                "sv": "Förklara: Försöket stöder gissningen under de här villkoren."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.matterlab.experiment",
+          "type": "tapReveal",
+          "text": {
+            "en": "Run the virtual changes. Compare the sample before and after each one.",
+            "sv": "Gör försöken på skärmen. Jämför provet före och efter varje förändring."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Warm the ice",
+                  "sv": "Värm isen"
+                },
+                {
+                  "en": "Cool the water",
+                  "sv": "Kyl vattnet"
+                },
+                {
+                  "en": "Add sugar to water",
+                  "sv": "Tillsätt socker i vatten"
+                },
+                {
+                  "en": "Let water evaporate",
+                  "sv": "Låt vattnet avdunsta"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Warm the ice",
+                "sv": "Värm isen"
+              },
+              "reveal": {
+                "en": "The virtual sample loses its solid shape and spreads as liquid water.",
+                "sv": "Det virtuella provet förlorar sin form och breder ut sig som vatten."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Liquid water",
+                      "sv": "Flytande vatten"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Cool the water",
+                "sv": "Kyl vattnet"
+              },
+              "reveal": {
+                "en": "The virtual sample freezes. Its solid shape stays in place.",
+                "sv": "Provet fryser i simuleringen. När det har stelnat behåller det sin form."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Ice",
+                      "sv": "Is"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Add sugar to water",
+                "sv": "Tillsätt socker i vatten"
+              },
+              "reveal": {
+                "en": "The virtual grains vanish from view. The sugar is mixed through the water.",
+                "sv": "Kornen syns inte längre på skärmen. Sockret har spridits i vattnet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Sugar solution",
+                      "sv": "Sockerlösning"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Let water evaporate",
+                "sv": "Låt vattnet avdunsta"
+              },
+              "reveal": {
+                "en": "The virtual water leaves as vapour. Sugar crystals remain.",
+                "sv": "I simuleringen avdunstar vattnet. Sockerkristaller blir kvar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Sugar crystals",
+                      "sv": "Sockerkristaller"
+                    },
+                    {
+                      "en": "Water vapour",
+                      "sv": "Vattenånga"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.matterlab.cup-trials",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Predict, set up and read the virtual cup trials.",
+            "sv": "Gissa vad som händer. Ställ in försöken med kopparna och läs av resultaten."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Set up the two virtual cups. What should differ to test temperature?",
+                  "sv": "Ställ in de virtuella kopparna. Vad ska skilja sig om du testar temperatur?"
+                },
+                "options": [
+                  {
+                    "en": "Water temperature",
+                    "sv": "Vattnets temperatur"
+                  },
+                  {
+                    "en": "Sugar amount",
+                    "sv": "Sockermängd"
+                  },
+                  {
+                    "en": "Cup size",
+                    "sv": "Koppstorlek"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Vary water temperature and keep the rest the same.",
+                  "sv": "Ändra vattnets temperatur och låt resten vara likadant."
+                },
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Water temperature",
+                        "sv": "Vattnets temperatur"
+                      },
+                      {
+                        "en": "Sugar amount",
+                        "sv": "Sockermängd"
+                      },
+                      {
+                        "en": "Cup size",
+                        "sv": "Koppstorlek"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Both virtual cups have the same sugar and water amounts. How should the stirrers move?",
+                  "sv": "De virtuella kopparna har lika mycket socker och vatten. Hur ska du röra om?"
+                },
+                "options": [
+                  {
+                    "en": "Stir only the cold cup",
+                    "sv": "Rör bara om i den kalla"
+                  },
+                  {
+                    "en": "Stir both equally",
+                    "sv": "Rör om lika mycket i båda"
+                  },
+                  {
+                    "en": "Stir the warm cup twice as much",
+                    "sv": "Rör dubbelt så mycket i den varma"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "Equal stirring keeps the comparison fair.",
+                  "sv": "Rör om lika mycket i båda kopparna för en rättvis jämförelse."
+                },
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Stir both equally",
+                        "sv": "Rör om lika mycket i båda"
+                      },
+                      {
+                        "en": "Stir only the cold cup",
+                        "sv": "Rör bara om i den kalla"
+                      },
+                      {
+                        "en": "Stir the warm cup twice as much",
+                        "sv": "Rör dubbelt så mycket i den varma"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "After ten equal stirs, grains remain in the cold cup only. Where did the sugar dissolve sooner?",
+                  "sv": "Efter tio lika omrörningar finns korn bara kvar i den kalla koppen. Var löstes sockret upp först?"
+                },
+                "options": [
+                  {
+                    "en": "In the colder cup",
+                    "sv": "I den kallare koppen"
+                  },
+                  {
+                    "en": "They tied",
+                    "sv": "Samtidigt i båda"
+                  },
+                  {
+                    "en": "In the warmer cup",
+                    "sv": "I den varmare koppen"
+                  }
+                ],
+                "answer": 2,
+                "feedback": {
+                  "en": "No visible grains remain in the warmer cup in this run.",
+                  "sv": "I det här försöket syns inga sockerkorn i den varmare koppen."
+                },
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "In the warmer cup",
+                        "sv": "I den varmare koppen"
+                      },
+                      {
+                        "en": "In the colder cup",
+                        "sv": "I den kallare koppen"
+                      },
+                      {
+                        "en": "They tied",
+                        "sv": "Samtidigt i båda"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "In the next run you change temperature and sugar amount. Can the result isolate the effect of temperature?",
+                  "sv": "I nästa försök ändrar du både temperatur och sockermängd. Går det att avgöra vad temperaturen påverkade?"
+                },
+                "options": [
+                  {
+                    "en": "No, two conditions changed",
+                    "sv": "Nej, två saker ändrades"
+                  },
+                  {
+                    "en": "Yes, if the cups match",
+                    "sv": "Ja, om kopparna är likadana"
+                  },
+                  {
+                    "en": "Yes, if both were stirred",
+                    "sv": "Ja, om båda rördes om"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Either difference could affect the outcome.",
+                  "sv": "Båda skillnaderna kan påverka resultatet."
+                },
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "No, two conditions changed",
+                        "sv": "Nej, två saker ändrades"
+                      },
+                      {
+                        "en": "Yes, if the cups match",
+                        "sv": "Ja, om kopparna är likadana"
+                      },
+                      {
+                        "en": "Yes, if both were stirred",
+                        "sv": "Ja, om båda rördes om"
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day2.science.matterlab.english-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the past simple form of “break”.",
+              "sv": "Välj dåtidsformen av “break”."
+            },
+            "options": [
+              {
+                "en": "broke",
+                "sv": "broke"
+              },
+              {
+                "en": "breaked",
+                "sv": "breaked"
+              },
+              {
+                "en": "broken",
+                "sv": "broken"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Think of an action that happened yesterday.",
+              "sv": "Tänk på något som hände i går."
+            },
+            {
+              "en": "This verb changes form in the past.",
+              "sv": "Det här verbet ändrar form i dåtid."
+            },
+            {
+              "en": "Past simple: break → broke.",
+              "sv": "Dåtid: break → broke."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.geography-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The lighthouse is above the port on a north-up map. From the port, which way is that?",
+              "sv": "Fyren ligger ovanför hamnen på en karta med norr uppåt. Åt vilket håll är det från hamnen?"
+            },
+            "options": [
+              {
+                "en": "South",
+                "sv": "Söder"
+              },
+              {
+                "en": "West",
+                "sv": "Väster"
+              },
+              {
+                "en": "North",
+                "sv": "Norr"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Find the start and the destination.",
+              "sv": "Hitta starten och målet."
+            },
+            {
+              "en": "Use north at the top to name each part of the move.",
+              "sv": "Norr är uppåt på kartan. Vilket väderstreck motsvarar varje del av vägen?"
+            },
+            {
+              "en": "Up points north.",
+              "sv": "Uppåt är norr."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Start"
+                },
+                {
+                  "en": "Destination",
+                  "sv": "Mål"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.melt",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Ice becomes liquid water. Which change happened?",
+              "sv": "Is blir flytande vatten. Vilken förändring har hänt?"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "Freezing",
+                "sv": "Frysning"
+              },
+              {
+                "en": "Melting",
+                "sv": "Smältning"
+              },
+              {
+                "en": "Dissolving",
+                "sv": "Upplösning"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Name the change from solid to liquid.",
+              "sv": "Vad kallas förändringen från is till vätska?"
+            },
+            {
+              "en": "Think of an ice cube left on a plate.",
+              "sv": "Tänk på en isbit som ligger på en tallrik."
+            },
+            {
+              "en": "Melting changes solid ice to liquid water.",
+              "sv": "När is smälter blir den flytande vatten."
+            }
+          ],
+          "why": "day2.science.matterlab.example"
+        },
+        {
+          "id": "day2.science.matterlab.english-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the past simple form of “choose”.",
+              "sv": "Välj dåtidsformen av “choose”."
+            },
+            "options": [
+              {
+                "en": "choosed",
+                "sv": "choosed"
+              },
+              {
+                "en": "chose",
+                "sv": "chose"
+              },
+              {
+                "en": "chosen",
+                "sv": "chosen"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Think of an action that happened yesterday.",
+              "sv": "Tänk på något som hände i går."
+            },
+            {
+              "en": "This verb changes form in the past.",
+              "sv": "Det här verbet ändrar form i dåtid."
+            },
+            {
+              "en": "Past simple: choose → chose.",
+              "sv": "Dåtid: choose → chose."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.geography-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The beach is to the right of the pier on a north-up map. Which way from the pier?",
+              "sv": "Stranden ligger till höger om piren på en karta med norr uppåt. Vilket håll från piren?"
+            },
+            "options": [
+              {
+                "en": "East",
+                "sv": "Öster"
+              },
+              {
+                "en": "West",
+                "sv": "Väster"
+              },
+              {
+                "en": "South",
+                "sv": "Söder"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Find the start and the destination.",
+              "sv": "Hitta starten och målet."
+            },
+            {
+              "en": "Use north at the top to name each part of the move.",
+              "sv": "Norr är uppåt på kartan. Vilket väderstreck motsvarar varje del av vägen?"
+            },
+            {
+              "en": "Right points east.",
+              "sv": "Höger är öster."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Start"
+                },
+                {
+                  "en": "Destination",
+                  "sv": "Mål"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.maths-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular deck is 12 m long and 5 m wide. What is its perimeter in metres?",
+              "sv": "Ett rektangulärt däck är 12 m långt och 5 m brett. Vad är omkretsen i meter?"
+            },
+            "answer": 34
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Perimeter goes around the edge.",
+              "sv": "Omkretsen är sträckan runt kanten."
+            },
+            {
+              "en": "Add two long sides and two short sides.",
+              "sv": "Addera två långa och två korta sidor."
+            },
+            {
+              "en": "2 × (12 + 5) = 34 m.",
+              "sv": "2 × (12 + 5) = 34 m."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sketch",
+                  "sv": "Skissa"
+                },
+                {
+                  "en": "Calculate",
+                  "sv": "Räkna"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.swedish-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the Swedish connector. Eli lade nyckeln synligt ___ nästa person skulle hitta den.",
+              "sv": "Välj det svenska bindeordet. Eli lade nyckeln synligt ___ nästa person skulle hitta den."
+            },
+            "options": [
+              {
+                "en": "trots att",
+                "sv": "trots att"
+              },
+              {
+                "en": "så att",
+                "sv": "så att"
+              },
+              {
+                "en": "medan",
+                "sv": "medan"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Read both parts of the sentence.",
+              "sv": "Läs båda delarna av meningen."
+            },
+            {
+              "en": "Ask how the clause after the gap explains the action.",
+              "sv": "Fråga hur den andra delen förklarar handlingen."
+            },
+            {
+              "en": "Att nästa person kan hitta nyckeln är syftet.",
+              "sv": "Att nästa person kan hitta nyckeln är syftet."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.logic-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Continue the same rule: 6, 12, 24, 48, __",
+              "sv": "Fortsätt med samma regel: 6, 12, 24, 48, __"
+            },
+            "answer": 96
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Compare the first two numbers.",
+              "sv": "Jämför de två första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Double each number. The next number is 96.",
+              "sv": "Dubbla varje tal. Nästa tal är 96."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find the rule",
+                  "sv": "Hitta regeln"
+                },
+                {
+                  "en": "Check it",
+                  "sv": "Pröva den"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.fair",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "To test water temperature, which setup keeps the test fair?",
+              "sv": "Vilket upplägg ger en rättvis jämförelse mellan vattnets olika temperaturer?"
+            },
+            "answer": 2,
+            "options": [
+              {
+                "en": "More sugar in the cold cup",
+                "sv": "Mer socker i den kalla koppen"
+              },
+              {
+                "en": "More stirs in the warm cup",
+                "sv": "Fler varv i den varma koppen"
+              },
+              {
+                "en": "Equal sugar and equal stirs",
+                "sv": "Lika mycket socker och lika många varv"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Choose one thing to change.",
+              "sv": "Välj en sak att ändra."
+            },
+            {
+              "en": "Only the temperature should differ.",
+              "sv": "Bara temperaturen ska skilja sig."
+            },
+            {
+              "en": "Equal amounts and stirring let you compare temperature.",
+              "sv": "Lika mängder och lika många varv gör att du kan jämföra temperaturen."
+            }
+          ],
+          "why": "day2.science.matterlab.example"
+        },
+        {
+          "id": "day2.science.matterlab.maths-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular deck is 13 m long and 5 m wide. What is its perimeter in metres?",
+              "sv": "Ett rektangulärt däck är 13 m långt och 5 m brett. Vad är omkretsen i meter?"
+            },
+            "answer": 36
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Perimeter goes around the edge.",
+              "sv": "Omkretsen är sträckan runt kanten."
+            },
+            {
+              "en": "Add two long sides and two short sides.",
+              "sv": "Addera två långa och två korta sidor."
+            },
+            {
+              "en": "2 × (13 + 5) = 36 m.",
+              "sv": "2 × (13 + 5) = 36 m."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sketch",
+                  "sv": "Skissa"
+                },
+                {
+                  "en": "Calculate",
+                  "sv": "Räkna"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.swedish-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the Swedish connector. Vi skrev stora bokstäver ___ skylten skulle gå att läsa på håll.",
+              "sv": "Välj det svenska bindeordet. Vi skrev stora bokstäver ___ skylten skulle gå att läsa på håll."
+            },
+            "options": [
+              {
+                "en": "fastän",
+                "sv": "fastän"
+              },
+              {
+                "en": "medan",
+                "sv": "medan"
+              },
+              {
+                "en": "så att",
+                "sv": "så att"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Read both parts of the sentence.",
+              "sv": "Läs båda delarna av meningen."
+            },
+            {
+              "en": "Ask how the clause after the gap explains the action.",
+              "sv": "Fråga hur den andra delen förklarar handlingen."
+            },
+            {
+              "en": "Läsbarhet på håll är syftet med de stora bokstäverna.",
+              "sv": "Läsbarhet på håll är syftet med de stora bokstäverna."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.logic-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Continue the same rule: 7, 14, 28, 56, __",
+              "sv": "Fortsätt med samma regel: 7, 14, 28, 56, __"
+            },
+            "answer": 112
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Compare the first two numbers.",
+              "sv": "Jämför de två första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Double each number. The next number is 112.",
+              "sv": "Dubbla varje tal. Nästa tal är 112."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find the rule",
+                  "sv": "Hitta regeln"
+                },
+                {
+                  "en": "Check it",
+                  "sv": "Pröva den"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.reading-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The rope tightened. The small boat drifted until the rope was straight, then stopped drifting away. What can you infer?",
+              "sv": "The rope tightened. The small boat drifted until the rope was straight, then stopped drifting away. Vad kan du lista ut?"
+            },
+            "options": [
+              {
+                "en": "The wind stopped exactly then",
+                "sv": "The wind stopped exactly then"
+              },
+              {
+                "en": "The boat was tied to another boat",
+                "sv": "The boat was tied to another boat"
+              },
+              {
+                "en": "The rope held the boat near the dock",
+                "sv": "The rope held the boat near the dock"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Find the detail that changes what you know.",
+              "sv": "Hitta detaljen som ändrar vad du vet."
+            },
+            {
+              "en": "Use both sentences as evidence.",
+              "sv": "Använd båda meningarna som ledtrådar."
+            },
+            {
+              "en": "The boat stopped moving away when the rope pulled tight.",
+              "sv": "The boat stopped moving away when the rope pulled tight."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.science-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two virtual cups have equal water and sugar. The left cup is warmer. Both are stirred equally. What changed?",
+              "sv": "Två virtuella koppar har lika mycket vatten och socker. Den vänstra är varmare. Båda rörs om lika mycket. Vad ändrades?"
+            },
+            "options": [
+              {
+                "en": "Amount of sugar",
+                "sv": "Sockermängd"
+              },
+              {
+                "en": "Stirring",
+                "sv": "Omrörning"
+              },
+              {
+                "en": "Temperature",
+                "sv": "Temperatur"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Compare the two cups line by line.",
+              "sv": "Jämför de två kopparna rad för rad."
+            },
+            {
+              "en": "Cross off any condition that is the same.",
+              "sv": "Stryk det som är likadant i båda kopparna."
+            },
+            {
+              "en": "The water temperature is the only difference.",
+              "sv": "Vattnets temperatur är den enda skillnaden."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Before",
+                  "sv": "Före"
+                },
+                {
+                  "en": "After",
+                  "sv": "Efter"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.tie",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You see equal grains in both cups. Which conclusion fits this result?",
+              "sv": "Du ser lika många korn i båda kopparna. Vilken slutsats passar resultatet?"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "Cold water always dissolves sugar first.",
+                "sv": "Kallt vatten löser alltid upp socker först."
+              },
+              {
+                "en": "This trial showed no clear difference.",
+                "sv": "Det här försöket visade ingen tydlig skillnad."
+              },
+              {
+                "en": "All the sugar turned into water.",
+                "sv": "Allt socker blev vatten."
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Report what these two cups showed.",
+              "sv": "Berätta vad de två kopparna visade."
+            },
+            {
+              "en": "A tie gives you no winner in this trial.",
+              "sv": "Om resultatet blev lika visade försöket ingen skillnad mellan kopparna."
+            },
+            {
+              "en": "This trial showed no clear difference. You can try it again.",
+              "sv": "Det här försöket visade ingen tydlig skillnad. Du kan testa igen."
+            }
+          ],
+          "why": "day2.science.matterlab.example"
+        },
+        {
+          "id": "day2.science.matterlab.reading-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A cold railing was dry at first. Soon tiny drops appeared where warm air blew from the cabin. What can you infer?",
+              "sv": "A cold railing was dry at first. Soon tiny drops appeared where warm air blew from the cabin. Vad kan du lista ut?"
+            },
+            "options": [
+              {
+                "en": "Moisture in the air made drops on the cold rail",
+                "sv": "Moisture in the air made drops on the cold rail"
+              },
+              {
+                "en": "The rail leaked water from inside",
+                "sv": "The rail leaked water from inside"
+              },
+              {
+                "en": "The drops came from a bucket",
+                "sv": "The drops came from a bucket"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Find the detail that changes what you know.",
+              "sv": "Hitta detaljen som ändrar vad du vet."
+            },
+            {
+              "en": "Use both sentences as evidence.",
+              "sv": "Använd båda meningarna som ledtrådar."
+            },
+            {
+              "en": "The drops appeared where warm air met the cold rail.",
+              "sv": "The drops appeared where warm air met the cold rail."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.science-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two virtual cups have equal amounts and temperatures. Only the right cup is stirred. What changed?",
+              "sv": "Två virtuella koppar har lika mängder och temperatur. Bara den högra rörs om. Vad ändrades?"
+            },
+            "options": [
+              {
+                "en": "Stirring",
+                "sv": "Omrörning"
+              },
+              {
+                "en": "Temperature",
+                "sv": "Temperatur"
+              },
+              {
+                "en": "Amount of water",
+                "sv": "Vattenmängd"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Compare the two cups line by line.",
+              "sv": "Jämför de två kopparna rad för rad."
+            },
+            {
+              "en": "Cross off any condition that is the same.",
+              "sv": "Stryk det som är likadant i båda kopparna."
+            },
+            {
+              "en": "Stirring is the only difference.",
+              "sv": "Omrörningen är den enda skillnaden."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Before",
+                  "sv": "Före"
+                },
+                {
+                  "en": "After",
+                  "sv": "Efter"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.science.matterlab.recover",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How could you recover sugar crystals from sugar water?",
+              "sv": "Hur kan du få tillbaka sockerkristaller från sockervatten?"
+            },
+            "answer": 2,
+            "options": [
+              {
+                "en": "Add more water.",
+                "sv": "Tillsätt mer vatten."
+              },
+              {
+                "en": "Stir in a larger cup.",
+                "sv": "Rör om i en större kopp."
+              },
+              {
+                "en": "Let the water evaporate.",
+                "sv": "Låt vattnet avdunsta."
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Think about removing the water.",
+              "sv": "Tänk på hur du kan ta bort vattnet."
+            },
+            {
+              "en": "Water can leave as vapour.",
+              "sv": "Vatten kan försvinna som vattenånga."
+            },
+            {
+              "en": "Water can evaporate and leave sugar crystals behind.",
+              "sv": "Vattnet kan avdunsta och lämna sockerkristaller kvar."
+            }
+          ],
+          "why": "day2.science.matterlab.example"
+        },
+        {
+          "id": "day2.science.matterlab.freeze",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Name the change from liquid water to ice.",
+              "sv": "Vad heter det när flytande vatten blir is?"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "Melting",
+                "sv": "Smältning"
+              },
+              {
+                "en": "Freezing",
+                "sv": "Frysning"
+              },
+              {
+                "en": "Dissolving",
+                "sv": "Upplösning"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Think of making ice cubes.",
+              "sv": "Tänk på hur isbitar bildas."
+            },
+            {
+              "en": "The English word starts with fr.",
+              "sv": "Det svenska ordet börjar med fr."
+            },
+            {
+              "en": "Water becomes ice by freezing.",
+              "sv": "Vatten blir till is genom frysning."
+            }
+          ],
+          "why": "day2.science.matterlab.example"
+        },
+        {
+          "id": "day2.science.matterlab.irreversible",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which change cannot be reversed in the kitchen?",
+              "sv": "Vilken förändring kan du inte vända i köket?"
+            },
+            "answer": 0,
+            "options": [
+              {
+                "en": "Cooking an egg",
+                "sv": "Koka ett ägg"
+              },
+              {
+                "en": "Melting ice",
+                "sv": "Smälta is"
+              },
+              {
+                "en": "Freezing water",
+                "sv": "Frysa vatten"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Ask which starting material you could get back.",
+              "sv": "Fråga dig vilket ursprungsmaterial du kan få tillbaka."
+            },
+            {
+              "en": "Water and ice can change into each other.",
+              "sv": "Is kan smälta till vatten, och vatten kan frysa till is igen."
+            },
+            {
+              "en": "A cooked egg cannot turn back into a raw egg.",
+              "sv": "Ett kokt ägg kan inte bli rått igen."
+            }
+          ],
+          "why": "day2.science.matterlab.example"
+        },
+        {
+          "id": "day2.science.matterlab.apply-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A virtual test uses equal sugar and equal stirring, but twice as much water in the warm cup. What must you fix?",
+              "sv": "I ett virtuellt test är sockermängd och omrörning lika, men den varma koppen har dubbelt så mycket vatten. Vad behöver du ändra?"
+            },
+            "options": [
+              {
+                "en": "Use equal water amounts",
+                "sv": "Använd lika mycket vatten"
+              },
+              {
+                "en": "Stir the cold cup less",
+                "sv": "Rör om mindre i den kalla"
+              },
+              {
+                "en": "Use more sugar in the cold cup",
+                "sv": "Använd mer socker i den kalla"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "day2.science.matterlab.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "Keep the water amounts equal so temperature is the only change.",
+              "sv": "Använd lika mycket vatten i båda kopparna. Bara temperaturen ska skilja sig."
+            }
+          ]
+        },
+        {
+          "id": "day2.science.matterlab.apply-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "After sugar dissolves, the simulation lets the water evaporate. What evidence shows that the sugar stayed in the cup?",
+              "sv": "När sockret lösts upp får vattnet avdunsta i simuleringen. Vad visar att sockret fanns kvar i koppen?"
+            },
+            "options": [
+              {
+                "en": "Crystals remain",
+                "sv": "Kristaller finns kvar"
+              },
+              {
+                "en": "The cup has no drops",
+                "sv": "Koppen har inga droppar"
+              },
+              {
+                "en": "The water became warmer",
+                "sv": "Vattnet blev varmare"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "day2.science.matterlab.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "The crystals are sugar left behind as the water evaporates.",
+              "sv": "Kristallerna är socker som blir kvar när vattnet avdunstar."
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day2.science.matterlab.states",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day2.science.matterlab.experiment",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day2.science.matterlab.english-pair-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day2.science.matterlab.recover",
+          "minutes": 10
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}

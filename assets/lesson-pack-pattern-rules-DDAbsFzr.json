@@ -1,0 +1,862 @@
+{
+  "unit": "maths.operations.pattern-rules",
+  "lessons": [
+    {
+      "id": "maths.operations.pattern-rules.next-term",
+      "subject": "maths",
+      "unit": "maths.operations.pattern-rules",
+      "skills": [
+        "operations.expressions.evaluate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 10,
+      "prerequisites": [],
+      "title": {
+        "en": "Find what changes each step",
+        "sv": "Mönster steg för steg"
+      },
+      "summary": {
+        "en": "Check each difference. If the differences change, check whether you multiply by the same number each step.",
+        "sv": "Jämför skillnaden mellan talen i varje steg. Om skillnaden varierar, undersök om du multiplicerar med samma tal varje gång."
+      },
+      "beats": [
+        {
+          "id": "pattern-rules-next-term-model",
+          "type": "explainer",
+          "skill": "operations.expressions.evaluate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "12",
+                  "sv": "12"
+                },
+                {
+                  "en": "16",
+                  "sv": "16"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Imagine ramp sections lined up. Each section adds the same number of blocks.",
+                "sv": "Tänk dig flera rampdelar på rad. För varje ny rampdel lägger du till lika många klossar."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Check each difference. If the differences change, check whether you multiply by the same number each step.",
+                "sv": "Jämför skillnaden mellan talen i varje steg. Om skillnaden varierar, undersök om du multiplicerar med samma tal varje gång."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "What rule fits these tiles?",
+                "sv": "Vilken regel passar talen på brickorna?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "What rule fits these tiles?",
+                    "sv": "Vilken regel passar talen på brickorna?"
+                  },
+                  "options": [
+                    {
+                      "en": "Add 4",
+                      "sv": "Addera 4"
+                    },
+                    {
+                      "en": "Double",
+                      "sv": "Dubbla"
+                    },
+                    {
+                      "en": "Subtract 4",
+                      "sv": "Dra av 4"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Check each difference. If the differences change, check whether you multiply by the same number each step.",
+                  "sv": "Jämför skillnaden mellan talen i varje steg. Om skillnaden varierar, undersök om du multiplicerar med samma tal varje gång."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "pattern-rules-next-term-try",
+          "type": "match",
+          "skill": "operations.expressions.evaluate",
+          "pairs": [
+            [
+              {
+                "en": "5, 10, 15",
+                "sv": "5, 10, 15"
+              },
+              {
+                "en": "Add 5",
+                "sv": "Addera 5"
+              }
+            ],
+            [
+              {
+                "en": "33, 30, 27",
+                "sv": "33, 30, 27"
+              },
+              {
+                "en": "Subtract 3",
+                "sv": "Dra av 3"
+              }
+            ],
+            [
+              {
+                "en": "3, 6, 12",
+                "sv": "3, 6, 12"
+              },
+              {
+                "en": "Double",
+                "sv": "Dubbla"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "pattern-rules-next-term-worked",
+          "type": "worked",
+          "skill": "operations.expressions.evaluate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "48",
+                  "sv": "48"
+                },
+                {
+                  "en": "42",
+                  "sv": "42"
+                },
+                {
+                  "en": "36",
+                  "sv": "36"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Each new tile is six less. Subtract six from 36 to find the next tile.",
+            "sv": "Talet på varje bricka är sex mindre än talet på den förra. Subtrahera sex från 36 för att få nästa tal."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Each new tile is six less. Subtract six from 36 to find the next tile.",
+                "sv": "Talet på varje bricka är sex mindre än talet på den förra. Subtrahera sex från 36 för att få nästa tal."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "number",
+                "prompt": {
+                  "en": "What is the next number?",
+                  "sv": "Vilket är nästa tal?"
+                },
+                "answer": 30
+              },
+              "feedback": {
+                "en": "Each new tile is six less. Subtract six from 36 to find the next tile.",
+                "sv": "Talet på varje bricka är sex mindre än talet på den förra. Subtrahera sex från 36 för att få nästa tal."
+              }
+            }
+          ]
+        },
+        {
+          "id": "pattern-rules-next-term-check",
+          "type": "check",
+          "skill": "operations.expressions.evaluate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Continue 3, 6, 12, 24 by doubling.",
+              "sv": "Fortsätt talföljden 3, 6, 12, 24 genom att dubbla det sista talet."
+            },
+            "answer": 48
+          },
+          "why": "pattern-rules-next-term-worked",
+          "feedback": {
+            "en": "Check each difference. If the differences change, check whether you multiply by the same number each step.",
+            "sv": "Jämför skillnaden mellan talen i varje steg. Om skillnaden varierar, undersök om du multiplicerar med samma tal varje gång."
+          }
+        },
+        {
+          "id": "pattern-rules-next-term-reflect",
+          "type": "reflect",
+          "skill": "operations.expressions.evaluate",
+          "prompt": {
+            "en": "How can you tell a doubling rule from an addition rule?",
+            "sv": "Hur ser du skillnad på att dubbla och att lägga till samma tal?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.pattern-rules.position",
+      "subject": "maths",
+      "unit": "maths.operations.pattern-rules",
+      "skills": [
+        "operations.expressions.substitute"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 8,
+      "prerequisites": [
+        "maths.operations.pattern-rules.next-term"
+      ],
+      "title": {
+        "en": "Use a position rule",
+        "sv": "Talföljdens formel"
+      },
+      "summary": {
+        "en": "In 4n + 2, n is the step count. Multiply it by four, then add two once.",
+        "sv": "I 4n + 2 står n för antalet steg. Multiplicera antalet steg med fyra och lägg sedan till två en enda gång."
+      },
+      "beats": [
+        {
+          "id": "pattern-rules-position-model",
+          "type": "explainer",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Steps",
+                  "sv": "Steg"
+                },
+                {
+                  "en": "1",
+                  "sv": "1"
+                },
+                {
+                  "en": "2",
+                  "sv": "2"
+                },
+                {
+                  "en": "3",
+                  "sv": "3"
+                },
+                {
+                  "en": "Bolts",
+                  "sv": "Bultar"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "14",
+                  "sv": "14"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A rail needs four bolts per step and two extra at the top.",
+                "sv": "Ett räcke behöver fyra bultar per steg och två extra högst upp."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "In 4n + 2, n is the step count. Multiply it by four, then add two once.",
+                "sv": "I 4n + 2 står n för antalet steg. Multiplicera antalet steg med fyra och lägg sedan till två en enda gång."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which stands for four steps?",
+                "sv": "Vad skriver du när antalet steg är fyra?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which stands for four steps?",
+                    "sv": "Vad skriver du när antalet steg är fyra?"
+                  },
+                  "options": [
+                    {
+                      "en": "n = 4",
+                      "sv": "n = 4"
+                    },
+                    {
+                      "en": "n = 6",
+                      "sv": "n = 6"
+                    },
+                    {
+                      "en": "n = 18",
+                      "sv": "n = 18"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "In 4n + 2, n is the step count. Multiply it by four, then add two once.",
+                  "sv": "I 4n + 2 står n för antalet steg. Multiplicera antalet steg med fyra och lägg sedan till två en enda gång."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "pattern-rules-position-try",
+          "type": "match",
+          "skill": "operations.expressions.substitute",
+          "pairs": [
+            [
+              {
+                "en": "n = 1",
+                "sv": "n = 1"
+              },
+              {
+                "en": "6 bolts",
+                "sv": "6 bultar"
+              }
+            ],
+            [
+              {
+                "en": "n = 3",
+                "sv": "n = 3"
+              },
+              {
+                "en": "14 bolts",
+                "sv": "14 bultar"
+              }
+            ],
+            [
+              {
+                "en": "n = 5",
+                "sv": "n = 5"
+              },
+              {
+                "en": "22 bolts",
+                "sv": "22 bultar"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "pattern-rules-position-worked",
+          "type": "worked",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramps",
+                  "sv": "Ramper"
+                },
+                {
+                  "en": "1",
+                  "sv": "1"
+                },
+                {
+                  "en": "2",
+                  "sv": "2"
+                },
+                {
+                  "en": "3",
+                  "sv": "3"
+                },
+                {
+                  "en": "Planks",
+                  "sv": "Brädor"
+                },
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The count rises by three per ramp. The first ramp uses four, so use 3n + 1.",
+            "sv": "För varje extra ramp behövs tre brädor till. Den första rampen behöver fyra brädor, så använd 3n + 1."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The count rises by three per ramp. The first ramp uses four, so use 3n + 1.",
+                "sv": "För varje extra ramp behövs tre brädor till. Den första rampen behöver fyra brädor, så använd 3n + 1."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "number",
+                "prompt": {
+                  "en": "How many planks for eight ramps?",
+                  "sv": "Hur många brädor behövs till åtta ramper?"
+                },
+                "answer": 25
+              },
+              "feedback": {
+                "en": "The count rises by three per ramp. The first ramp uses four, so use 3n + 1.",
+                "sv": "För varje extra ramp behövs tre brädor till. Den första rampen behöver fyra brädor, så använd 3n + 1."
+              }
+            }
+          ]
+        },
+        {
+          "id": "pattern-rules-position-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is term 12 of 5n − 2?",
+              "sv": "Vilket är tal nummer 12 om regeln är 5n − 2?"
+            },
+            "answer": 58
+          },
+          "why": "pattern-rules-position-worked",
+          "feedback": {
+            "en": "In 4n + 2, n is the step count. Multiply it by four, then add two once.",
+            "sv": "I 4n + 2 står n för antalet steg. Multiplicera antalet steg med fyra och lägg sedan till två en enda gång."
+          }
+        },
+        {
+          "id": "pattern-rules-position-reflect",
+          "type": "reflect",
+          "skill": "operations.expressions.substitute",
+          "prompt": {
+            "en": "How can the first term help you find the extra part of a rule?",
+            "sv": "Hur kan det första talet hjälpa dig att hitta regelns fasta del?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.pattern-rules.test-rule",
+      "subject": "maths",
+      "unit": "maths.operations.pattern-rules",
+      "skills": [
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.operations.pattern-rules.position"
+      ],
+      "title": {
+        "en": "Test a pattern rule backwards",
+        "sv": "Pröva regeln baklänges"
+      },
+      "summary": {
+        "en": "Set the rule equal to the target, then solve. The position must be a positive whole number.",
+        "sv": "Sätt uttrycket för talföljden lika med talet du söker och lös ekvationen. Positionen måste vara ett positivt heltal."
+      },
+      "beats": [
+        {
+          "id": "pattern-rules-test-rule-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3",
+                  "sv": "3"
+                },
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "11",
+                  "sv": "11"
+                },
+                {
+                  "en": "15",
+                  "sv": "15"
+                },
+                {
+                  "en": "4n − 1",
+                  "sv": "4n − 1"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each number in the sequence is one less than a multiple of four.",
+                "sv": "Varje tal i följden är ett mindre än en multipel av fyra."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Set the rule equal to the target, then solve. The position must be a positive whole number.",
+                "sv": "Sätt uttrycket för talföljden lika med talet du söker och lös ekvationen. Positionen måste vara ett positivt heltal."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which belongs to this pattern?",
+                "sv": "Vilket tal hör till mönstret?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which belongs to this pattern?",
+                    "sv": "Vilket tal hör till mönstret?"
+                  },
+                  "options": [
+                    {
+                      "en": "20",
+                      "sv": "20"
+                    },
+                    {
+                      "en": "19",
+                      "sv": "19"
+                    },
+                    {
+                      "en": "18",
+                      "sv": "18"
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Set the rule equal to the target, then solve. The position must be a positive whole number.",
+                  "sv": "Sätt uttrycket för talföljden lika med talet du söker och lös ekvationen. Positionen måste vara ett positivt heltal."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "pattern-rules-test-rule-try",
+          "type": "match",
+          "skill": "operations.inverse.twoStep",
+          "pairs": [
+            [
+              {
+                "en": "4n − 1 at n = 4",
+                "sv": "4n − 1 när n = 4"
+              },
+              {
+                "en": "15",
+                "sv": "15"
+              }
+            ],
+            [
+              {
+                "en": "3n + 1 at n = 5",
+                "sv": "3n + 1 när n = 5"
+              },
+              {
+                "en": "16",
+                "sv": "16"
+              }
+            ],
+            [
+              {
+                "en": "2n + 1 at n = 3",
+                "sv": "2n + 1 när n = 3"
+              },
+              {
+                "en": "7",
+                "sv": "7"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "pattern-rules-test-rule-worked",
+          "type": "worked",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4n + 1 = 45",
+                  "sv": "4n + 1 = 45"
+                },
+                {
+                  "en": "4n = 44",
+                  "sv": "4n = 44"
+                },
+                {
+                  "en": "n = ?",
+                  "sv": "n = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "To find 45 in the pattern, subtract one. Then divide 44 by four.",
+            "sv": "För att se var 45 finns i talföljden subtraherar du först ett från båda leden. Dela sedan 44 med fyra."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "To find 45 in the pattern, subtract one. Then divide 44 by four.",
+                "sv": "För att se var 45 finns i talföljden subtraherar du först ett från båda leden. Dela sedan 44 med fyra."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "number",
+                "prompt": {
+                  "en": "At which position is 45?",
+                  "sv": "Vilken plats i talföljden har 45?"
+                },
+                "answer": 11
+              },
+              "feedback": {
+                "en": "To find 45 in the pattern, subtract one. Then divide 44 by four.",
+                "sv": "För att se var 45 finns i talföljden subtraherar du först ett från båda leden. Dela sedan 44 med fyra."
+              }
+            }
+          ]
+        },
+        {
+          "id": "pattern-rules-test-rule-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A rule gives 16 at position 5. The pattern shows 17. What does that tell you?",
+              "sv": "En regel ger 16 på plats 5, men där står 17 i talföljden. Vad säger det om regeln?"
+            },
+            "options": [
+              {
+                "en": "The rule fails this test",
+                "sv": "Regeln stämmer inte för det talet"
+              },
+              {
+                "en": "The rule works",
+                "sv": "Regeln fungerar"
+              },
+              {
+                "en": "Move the 17",
+                "sv": "Flytta talet 17"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "pattern-rules-test-rule-worked",
+          "feedback": {
+            "en": "Set the rule equal to the target, then solve. The position must be a positive whole number.",
+            "sv": "Sätt uttrycket för talföljden lika med talet du söker och lös ekvationen. Positionen måste vara ett positivt heltal."
+          }
+        },
+        {
+          "id": "pattern-rules-test-rule-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.twoStep",
+          "prompt": {
+            "en": "How could one position show that a rule needs changing?",
+            "sv": "Hur kan ett enda tal i talföljden visa att du behöver ändra regeln?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "7-7",
+      "lessons": [
+        "maths.operations.pattern-rules.next-term",
+        "maths.operations.pattern-rules.position",
+        "maths.operations.pattern-rules.test-rule"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "7-7",
+      "q": 0,
+      "beat": "pattern-rules-next-term-model",
+      "skill": "operations.expressions.evaluate"
+    },
+    {
+      "mission": "7-7",
+      "q": 1,
+      "beat": "pattern-rules-next-term-model",
+      "skill": "operations.expressions.evaluate"
+    },
+    {
+      "mission": "7-7",
+      "q": 2,
+      "beat": "pattern-rules-next-term-model",
+      "skill": "operations.expressions.evaluate"
+    },
+    {
+      "mission": "7-7",
+      "q": 3,
+      "beat": "pattern-rules-next-term-model",
+      "skill": "operations.expressions.evaluate"
+    },
+    {
+      "mission": "7-7",
+      "q": 4,
+      "beat": "pattern-rules-position-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "7-7",
+      "q": 5,
+      "beat": "pattern-rules-position-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "7-7",
+      "q": 6,
+      "beat": "pattern-rules-position-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "7-7",
+      "q": 7,
+      "beat": "pattern-rules-position-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "7-7",
+      "q": 8,
+      "beat": "pattern-rules-position-model",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "7-7",
+      "q": 9,
+      "beat": "pattern-rules-position-model",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "7-7",
+      "q": 10,
+      "beat": "pattern-rules-position-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "7-7",
+      "q": 12,
+      "beat": "pattern-rules-position-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "7-7",
+      "q": 11,
+      "beat": "pattern-rules-test-rule-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "7-7",
+      "q": 13,
+      "beat": "pattern-rules-test-rule-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "7-7",
+      "q": 14,
+      "beat": "pattern-rules-test-rule-worked",
+      "skill": "operations.inverse.twoStep"
+    }
+  ]
+}

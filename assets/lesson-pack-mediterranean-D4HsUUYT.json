@@ -1,0 +1,1803 @@
+{
+  "unit": "day5.mediterranean",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day5.geography.mediterranean",
+      "subject": "geography",
+      "unit": "day5.mediterranean",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "measurement.scale.apply",
+        "geometry.coordinates.plot"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "geography"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Mediterranean Map Race",
+        "sv": "Kartjakten runt Medelhavet"
+      },
+      "summary": {
+        "en": "Plot a Mediterranean route and compare voyage legs at your own pace.",
+        "sv": "Rita ut en rutt i Medelhavet och jämför etapperna i din egen takt."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day5.geography.mediterranean.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day5.geography.mediterranean.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day5.geography.mediterranean.reading-pair-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day5.geography.mediterranean.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day5.geography.mediterranean.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "coordinates": "both",
+              "points": [
+                {
+                  "x": 1,
+                  "y": 2,
+                  "label": {
+                    "en": "Spain",
+                    "sv": "Spanien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 3,
+                  "y": 3,
+                  "label": {
+                    "en": "Italy",
+                    "sv": "Italien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 4,
+                  "y": 2,
+                  "label": {
+                    "en": "Greece",
+                    "sv": "Grekland"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 5,
+                  "y": 1,
+                  "label": {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 2,
+                  "y": 0,
+                  "label": {
+                    "en": "Tunisia",
+                    "sv": "Tunisien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "label": {
+                    "en": "Gibraltar",
+                    "sv": "Gibraltar"
+                  },
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "The Mediterranean lies between southern Europe and northern Africa.",
+                "sv": "Medelhavet ligger mellan Sydeuropa och Nordafrika."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "This schematic shows rough directions. It does not show real distances.",
+                "sv": "Skissen visar ungefär åt vilket håll platserna ligger. Avstånden stämmer inte med verkligheten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "coordinates": "both",
+              "points": [
+                {
+                  "x": 1,
+                  "y": 2,
+                  "label": {
+                    "en": "Spain",
+                    "sv": "Spanien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 3,
+                  "y": 3,
+                  "label": {
+                    "en": "Italy",
+                    "sv": "Italien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 4,
+                  "y": 2,
+                  "label": {
+                    "en": "Greece",
+                    "sv": "Grekland"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 5,
+                  "y": 1,
+                  "label": {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 2,
+                  "y": 0,
+                  "label": {
+                    "en": "Tunisia",
+                    "sv": "Tunisien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "label": {
+                    "en": "Gibraltar",
+                    "sv": "Gibraltar"
+                  },
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "Cyprus is in the eastern Mediterranean. Gibraltar is at its western entrance.",
+                "sv": "Cypern ligger i östra Medelhavet. Gibraltar ligger vid den västra infarten."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "Look at the starting place first when naming a direction.",
+                "sv": "Titta först på startplatsen när du anger väderstreck."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A scale map",
+                  "sv": "En karta med skala"
+                },
+                {
+                  "en": "1 cm → 100 km",
+                  "sv": "1 cm → 100 km"
+                },
+                {
+                  "en": "3 cm → 300 km",
+                  "sv": "3 cm → 300 km"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A scale tells how map length converts to ground distance.",
+                "sv": "Skalan visar vilket avstånd i verkligheten en sträcka på kartan motsvarar."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiply the measured map length by the distance for one centimetre.",
+                "sv": "Mät sträckan i centimeter. Multiplicera med det avstånd som en centimeter på kartan motsvarar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "West",
+                  "sv": "Väster"
+                },
+                {
+                  "en": "Gibraltar → Cyprus",
+                  "sv": "Gibraltar → Cypern"
+                },
+                {
+                  "en": "East",
+                  "sv": "Öster"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Find Gibraltar at the western entrance on the schematic.",
+                "sv": "Hitta Gibraltar vid den västra infarten på skissen."
+              }
+            },
+            {
+              "show": {
+                "en": "Find Cyprus toward the eastern end.",
+                "sv": "Hitta Cypern i den östra delen."
+              }
+            },
+            {
+              "show": {
+                "en": "From Gibraltar to Cyprus, the overall direction is east.",
+                "sv": "Från Gibraltar till Cypern går färden huvudsakligen österut."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each card to inspect the clues.",
+            "sv": "Öppna varje kort och granska ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Western entrance",
+                  "sv": "Västra infarten"
+                },
+                {
+                  "en": "Island stop",
+                  "sv": "Stopp på en ö"
+                },
+                {
+                  "en": "North shore",
+                  "sv": "Norra kusten"
+                },
+                {
+                  "en": "South shore",
+                  "sv": "Södra kusten"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Western entrance",
+                "sv": "Västra infarten"
+              },
+              "reveal": {
+                "en": "The Strait of Gibraltar connects the Mediterranean and Atlantic.",
+                "sv": "Gibraltarsundet förbinder Medelhavet med Atlanten."
+              },
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 5,
+                  "coordinates": "both",
+                  "points": [
+                    {
+                      "x": 1,
+                      "y": 2,
+                      "label": {
+                        "en": "Spain",
+                        "sv": "Spanien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 3,
+                      "y": 3,
+                      "label": {
+                        "en": "Italy",
+                        "sv": "Italien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 4,
+                      "y": 2,
+                      "label": {
+                        "en": "Greece",
+                        "sv": "Grekland"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 5,
+                      "y": 1,
+                      "label": {
+                        "en": "Cyprus",
+                        "sv": "Cypern"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 2,
+                      "y": 0,
+                      "label": {
+                        "en": "Tunisia",
+                        "sv": "Tunisien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 0,
+                      "y": 1,
+                      "label": {
+                        "en": "Gibraltar",
+                        "sv": "Gibraltar"
+                      },
+                      "highlight": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Island stop",
+                "sv": "Stopp på en ö"
+              },
+              "reveal": {
+                "en": "Cyprus is an island in the eastern Mediterranean.",
+                "sv": "Cypern är en ö i östra Medelhavet."
+              },
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 5,
+                  "coordinates": "both",
+                  "points": [
+                    {
+                      "x": 1,
+                      "y": 2,
+                      "label": {
+                        "en": "Spain",
+                        "sv": "Spanien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 3,
+                      "y": 3,
+                      "label": {
+                        "en": "Italy",
+                        "sv": "Italien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 4,
+                      "y": 2,
+                      "label": {
+                        "en": "Greece",
+                        "sv": "Grekland"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 5,
+                      "y": 1,
+                      "label": {
+                        "en": "Cyprus",
+                        "sv": "Cypern"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 2,
+                      "y": 0,
+                      "label": {
+                        "en": "Tunisia",
+                        "sv": "Tunisien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 0,
+                      "y": 1,
+                      "label": {
+                        "en": "Gibraltar",
+                        "sv": "Gibraltar"
+                      },
+                      "highlight": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "North shore",
+                "sv": "Norra kusten"
+              },
+              "reveal": {
+                "en": "Italy extends south into the sea from Europe.",
+                "sv": "Italien sträcker sig från Europa söderut i havet."
+              },
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 5,
+                  "coordinates": "both",
+                  "points": [
+                    {
+                      "x": 1,
+                      "y": 2,
+                      "label": {
+                        "en": "Spain",
+                        "sv": "Spanien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 3,
+                      "y": 3,
+                      "label": {
+                        "en": "Italy",
+                        "sv": "Italien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 4,
+                      "y": 2,
+                      "label": {
+                        "en": "Greece",
+                        "sv": "Grekland"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 5,
+                      "y": 1,
+                      "label": {
+                        "en": "Cyprus",
+                        "sv": "Cypern"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 2,
+                      "y": 0,
+                      "label": {
+                        "en": "Tunisia",
+                        "sv": "Tunisien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 0,
+                      "y": 1,
+                      "label": {
+                        "en": "Gibraltar",
+                        "sv": "Gibraltar"
+                      },
+                      "highlight": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "South shore",
+                "sv": "Södra kusten"
+              },
+              "reveal": {
+                "en": "Tunisia sits on the North African shore.",
+                "sv": "Tunisien ligger vid den nordafrikanska kusten."
+              },
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 5,
+                  "coordinates": "both",
+                  "points": [
+                    {
+                      "x": 1,
+                      "y": 2,
+                      "label": {
+                        "en": "Spain",
+                        "sv": "Spanien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 3,
+                      "y": 3,
+                      "label": {
+                        "en": "Italy",
+                        "sv": "Italien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 4,
+                      "y": 2,
+                      "label": {
+                        "en": "Greece",
+                        "sv": "Grekland"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 5,
+                      "y": 1,
+                      "label": {
+                        "en": "Cyprus",
+                        "sv": "Cypern"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 2,
+                      "y": 0,
+                      "label": {
+                        "en": "Tunisia",
+                        "sv": "Tunisien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 0,
+                      "y": 1,
+                      "label": {
+                        "en": "Gibraltar",
+                        "sv": "Gibraltar"
+                      },
+                      "highlight": true
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Spain",
+                    "sv": "Spanien"
+                  },
+                  {
+                    "en": "Italy",
+                    "sv": "Italien"
+                  },
+                  {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "Which stop is furthest east on the schematic?",
+                  "sv": "Vilket stopp ligger längst österut på skissen?"
+                },
+                "feedback": {
+                  "en": "Cyprus is on the eastern side of the schematic.",
+                  "sv": "Cypern ligger på den östra sidan av skissen."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Africa",
+                    "sv": "Afrika"
+                  },
+                  {
+                    "en": "Europe",
+                    "sv": "Europa"
+                  },
+                  {
+                    "en": "Antarctica",
+                    "sv": "Antarktis"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "Which continent borders the sea from the south?",
+                  "sv": "Vilken världsdel gränsar till havet från söder?"
+                },
+                "feedback": {
+                  "en": "North Africa forms much of the southern shore.",
+                  "sv": "Nordafrika utgör en stor del av den södra kusten."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  },
+                  {
+                    "en": "Strait of Gibraltar",
+                    "sv": "Gibraltarsundet"
+                  },
+                  {
+                    "en": "Tunisia",
+                    "sv": "Tunisien"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "Which gateway leads to the Atlantic?",
+                  "sv": "Vilket sund leder ut till Atlanten?"
+                },
+                "feedback": {
+                  "en": "Gibraltar is the western connection to the Atlantic.",
+                  "sv": "Gibraltar är den västra förbindelsen med Atlanten."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  },
+                  {
+                    "en": "Italy",
+                    "sv": "Italien"
+                  },
+                  {
+                    "en": "Greece",
+                    "sv": "Grekland"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "An itinerary goes Cyprus → Greece → Italy. Which stop is in the middle?",
+                  "sv": "Rutten går Cypern → Grekland → Italien. Vilket stopp ligger i mitten?"
+                },
+                "feedback": {
+                  "en": "Greece sits between the other stops in the itinerary.",
+                  "sv": "Grekland står mellan de andra stoppen på rutten."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.reading-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The coat belonged to Eli",
+                "sv": "The coat belonged to Eli"
+              },
+              {
+                "en": "Someone might still be inside",
+                "sv": "Someone might still be inside"
+              },
+              {
+                "en": "The workshop had no lights",
+                "sv": "The workshop had no lights"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "A lamp still glowed in the workshop. Through the window, Eli saw a coat on a chair. What can you tell?",
+              "sv": "A lamp still glowed in the workshop. Through the window, Eli saw a coat on a chair. Vad kan du lista ut?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "The light and the coat suggest someone may still be there.",
+              "sv": "The light and the coat suggest someone may still be there."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.science-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Steel",
+                "sv": "Stål"
+              },
+              {
+                "en": "Wood",
+                "sv": "Trä"
+              },
+              {
+                "en": "A stone",
+                "sv": "En sten"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Which usually floats in water?",
+              "sv": "Vilket brukar flyta i vatten?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Picture the object in water.",
+              "sv": "Tänk dig föremålet i vatten."
+            },
+            {
+              "en": "Think about which material is less dense than water.",
+              "sv": "Fundera på vilket material som har lägre densitet än vatten."
+            },
+            {
+              "en": "Wood is less dense than water.",
+              "sv": "Trä har lägre densitet än vatten."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "gridTap",
+            "prompt": {
+              "en": "Tap Cyprus on the schematic.",
+              "sv": "Tryck på Cypern på skissen."
+            },
+            "scene": {
+              "kit": "coordGrid",
+              "props": {
+                "max": 5,
+                "coordinates": "both",
+                "points": [
+                  {
+                    "x": 1,
+                    "y": 2,
+                    "label": {
+                      "en": "Spain",
+                      "sv": "Spanien"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 3,
+                    "y": 3,
+                    "label": {
+                      "en": "Italy",
+                      "sv": "Italien"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 4,
+                    "y": 2,
+                    "label": {
+                      "en": "Greece",
+                      "sv": "Grekland"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 5,
+                    "y": 1,
+                    "label": {
+                      "en": "Cyprus",
+                      "sv": "Cypern"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 2,
+                    "y": 0,
+                    "label": {
+                      "en": "Tunisia",
+                      "sv": "Tunisien"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 0,
+                    "y": 1,
+                    "label": {
+                      "en": "Gibraltar",
+                      "sv": "Gibraltar"
+                    },
+                    "highlight": true
+                  }
+                ]
+              }
+            },
+            "answer": {
+              "x": 5,
+              "y": 1
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "Cyprus is the eastern island shown here.",
+              "sv": "Cypern är ön i öster på skissen."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day5.geography.mediterranean.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Greece",
+                "sv": "Grekland"
+              },
+              {
+                "en": "Spain",
+                "sv": "Spanien"
+              },
+              {
+                "en": "Tunisia",
+                "sv": "Tunisien"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which stop is in North Africa?",
+              "sv": "Vilket stopp ligger i Nordafrika?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "Tunisia is on the African shore.",
+              "sv": "Tunisien ligger vid den afrikanska kusten."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day5.geography.mediterranean.reading-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The fog cleared at once",
+                "sv": "The fog cleared at once"
+              },
+              {
+                "en": "Sound helped them locate Leo",
+                "sv": "Sound helped them locate Leo"
+              },
+              {
+                "en": "Leo waved a bright flag",
+                "sv": "Leo waved a bright flag"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Leo called from the fog. The crew turned toward his voice before they saw him. What can you tell?",
+              "sv": "Leo called from the fog. The crew turned toward his voice before they saw him. Vad kan du lista ut?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "They turned toward the voice while Leo was still hidden.",
+              "sv": "They turned toward the voice while Leo was still hidden."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.science-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Glass",
+                "sv": "Glas"
+              },
+              {
+                "en": "Cork",
+                "sv": "Kork"
+              },
+              {
+                "en": "A stone",
+                "sv": "En sten"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Which usually floats in water?",
+              "sv": "Vilket brukar flyta i vatten?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Picture the object in water.",
+              "sv": "Tänk dig föremålet i vatten."
+            },
+            {
+              "en": "Think about which material is less dense than water.",
+              "sv": "Fundera på vilket material som har lägre densitet än vatten."
+            },
+            {
+              "en": "Cork is less dense than water.",
+              "sv": "Kork har lägre densitet än vatten."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.english-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "forgetted",
+                "sv": "forgetted"
+              },
+              {
+                "en": "forgot",
+                "sv": "forgot"
+              },
+              {
+                "en": "forgotten",
+                "sv": "forgotten"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Choose the simple past of “forget”.",
+              "sv": "Välj dåtidsformen av ”forget”."
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Think of yesterday.",
+              "sv": "Tänk på i går."
+            },
+            {
+              "en": "Say “Yesterday I …” with each option.",
+              "sv": "Säg ”Yesterday I …” med varje alternativ."
+            },
+            {
+              "en": "Simple past: forget → forgot.",
+              "sv": "Dåtid: forget → forgot."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.geography-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Northeast",
+                "sv": "Nordost"
+              },
+              {
+                "en": "Northwest",
+                "sv": "Nordväst"
+              },
+              {
+                "en": "Southeast",
+                "sv": "Sydost"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "The bay is up and right from the town. Which direction on a north-up map?",
+              "sv": "På kartan ligger viken ovanför staden och till höger. Vilket väderstreck blir det om norr är uppåt?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the starting place first.",
+              "sv": "Hitta startplatsen först."
+            },
+            {
+              "en": "Use north at the top to orient yourself.",
+              "sv": "Utgå från att norr är högst upp."
+            },
+            {
+              "en": "North and east together give northeast.",
+              "sv": "Norr och öster tillsammans ger nordost."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.core-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "East",
+                "sv": "Öster"
+              },
+              {
+                "en": "South",
+                "sv": "Söder"
+              },
+              {
+                "en": "West",
+                "sv": "Väster"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "What is the overall direction from Cyprus to Gibraltar?",
+              "sv": "Åt vilket väderstreck går färden från Cypern till Gibraltar?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "Gibraltar lies at the western entrance.",
+              "sv": "Gibraltar ligger vid den västra infarten."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day5.geography.mediterranean.core-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 500.0,
+            "prompt": {
+              "en": "On a scale map, 1 cm represents 100 km. How many kilometres are 5 cm?",
+              "sv": "På en karta motsvarar 1 cm 100 km. Hur många kilometer motsvarar 5 cm?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "5 × 100 = 500 km.",
+              "sv": "5 × 100 = 500 km."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day5.geography.mediterranean.english-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "eated",
+                "sv": "eated"
+              },
+              {
+                "en": "ate",
+                "sv": "ate"
+              },
+              {
+                "en": "eaten",
+                "sv": "eaten"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Choose the simple past of “eat”.",
+              "sv": "Välj dåtidsformen av ”eat”."
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Think of yesterday.",
+              "sv": "Tänk på i går."
+            },
+            {
+              "en": "Say “Yesterday I …” with each option.",
+              "sv": "Säg ”Yesterday I …” med varje alternativ."
+            },
+            {
+              "en": "Simple past: eat → ate.",
+              "sv": "Dåtid: eat → ate."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.geography-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Southwest",
+                "sv": "Sydväst"
+              },
+              {
+                "en": "Southeast",
+                "sv": "Sydost"
+              },
+              {
+                "en": "Northwest",
+                "sv": "Nordväst"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "The dock is down and left from the tower. Which direction on a north-up map?",
+              "sv": "På kartan ligger kajen nedanför tornet och till vänster. Vilket väderstreck blir det om norr är uppåt?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the starting place first.",
+              "sv": "Hitta startplatsen först."
+            },
+            {
+              "en": "Use north at the top to orient yourself.",
+              "sv": "Utgå från att norr är högst upp."
+            },
+            {
+              "en": "South and west together give southwest.",
+              "sv": "Söder och väster tillsammans ger sydväst."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.maths-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 57.0,
+            "prompt": {
+              "en": "Find 75% of 76.",
+              "sv": "Räkna ut 75% av 76."
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Start with 25%.",
+              "sv": "Börja med 25%."
+            },
+            {
+              "en": "Find one quarter, then multiply by 3.",
+              "sv": "Räkna ut en fjärdedel och multiplicera med 3."
+            },
+            {
+              "en": "76 ÷ 4 = 19. 19 × 3 = 57.",
+              "sv": "76 ÷ 4 = 19. 19 × 3 = 57."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.swedish-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "därför",
+                "sv": "därför"
+              },
+              {
+                "en": "däremot",
+                "sv": "däremot"
+              },
+              {
+                "en": "alltså",
+                "sv": "alltså"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Nora valde stigen vid havet. Eli ville ___ gå genom parken.",
+              "sv": "Fyll i luckan. Nora valde stigen vid havet. Eli ville ___ gå genom parken."
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "De väljer olika vägar.",
+              "sv": "De väljer olika vägar."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.logic-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 319.0,
+            "prompt": {
+              "en": "Continue the rule: 19, 39, 79, 159, __",
+              "sv": "Fortsätt enligt regeln: 19, 39, 79, 159, __"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Double, then add 1.",
+              "sv": "Dubbla och lägg sedan till 1."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "An unscaled route sketch",
+                "sv": "En ruttskiss utan skala"
+              },
+              {
+                "en": "A list of harbours",
+                "sv": "En lista med hamnar"
+              },
+              {
+                "en": "A map with a distance scale",
+                "sv": "En karta med avståndsskala"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which map can help estimate real voyage length?",
+              "sv": "Vilken karta kan hjälpa dig att uppskatta längden på en verklig resa?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "A distance scale connects map length to real distance.",
+              "sv": "En avståndsskala kopplar kartlängd till verkligt avstånd."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day5.geography.mediterranean.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 7.0,
+            "prompt": {
+              "en": "On the same map, legs measure 3 cm and 4 cm. What is their combined map length?",
+              "sv": "På samma karta är etapperna 3 cm och 4 cm. Hur lång är rutten på kartan sammanlagt?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "3 + 4 = 7 cm.",
+              "sv": "3 + 4 = 7 cm."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day5.geography.mediterranean.maths-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 60.0,
+            "prompt": {
+              "en": "Find 75% of 80.",
+              "sv": "Räkna ut 75% av 80."
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Start with 25%.",
+              "sv": "Börja med 25%."
+            },
+            {
+              "en": "Find one quarter, then multiply by 3.",
+              "sv": "Räkna ut en fjärdedel och multiplicera med 3."
+            },
+            {
+              "en": "80 ÷ 4 = 20. 20 × 3 = 60.",
+              "sv": "80 ÷ 4 = 20. 20 × 3 = 60."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.swedish-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "alltså",
+                "sv": "alltså"
+              },
+              {
+                "en": "däremot",
+                "sv": "däremot"
+              },
+              {
+                "en": "därför",
+                "sv": "därför"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Båda seglen var blå. Det äldre var ___ blekare.",
+              "sv": "Fyll i luckan. Båda seglen var blå. Det äldre var ___ blekare."
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "Färgen är gemensam, men nyansen skiljer sig.",
+              "sv": "Färgen är gemensam, men nyansen skiljer sig."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.logic-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 335.0,
+            "prompt": {
+              "en": "Continue the rule: 20, 41, 83, 167, __",
+              "sv": "Fortsätt enligt regeln: 20, 41, 83, 167, __"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Double, then add 1.",
+              "sv": "Dubbla och lägg sedan till 1."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Iceland",
+                "sv": "Island"
+              },
+              {
+                "en": "Ireland",
+                "sv": "Irland"
+              },
+              {
+                "en": "Cyprus",
+                "sv": "Cypern"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which island lies in the eastern Mediterranean?",
+              "sv": "Vilken ö ligger i östra Medelhavet?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "Cyprus lies in the Mediterranean near its eastern end.",
+              "sv": "Cypern ligger nära Medelhavets östra ände."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "English Channel",
+                "sv": "Engelska kanalen"
+              },
+              {
+                "en": "Bering Strait",
+                "sv": "Berings sund"
+              },
+              {
+                "en": "Strait of Gibraltar",
+                "sv": "Gibraltarsundet"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which waterway links the Mediterranean to the Atlantic?",
+              "sv": "Vilket sund förbinder Medelhavet med Atlanten?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "The link is through Gibraltar in the west.",
+              "sv": "Förbindelsen går via Gibraltar i väster."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "South and west",
+                "sv": "Söderut och västerut"
+              },
+              {
+                "en": "Directly south",
+                "sv": "Rakt söderut"
+              },
+              {
+                "en": "North and east",
+                "sv": "Norrut och österut"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Where is Italy compared with Tunisia on the schematic?",
+              "sv": "Var ligger Italien i förhållande till Tunisien på skissen?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "The Italy marker sits above and right of Tunisia.",
+              "sv": "Markören för Italien ligger ovanför och till höger om Tunisien."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 600.0,
+            "prompt": {
+              "en": "On a scale map, 1 cm represents 200 km. How many kilometres are 3 cm?",
+              "sv": "På en karta motsvarar 1 cm 200 km. Hur många kilometer motsvarar 3 cm?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "3 × 200 = 600 km.",
+              "sv": "3 × 200 = 600 km."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The 3 cm leg",
+                "sv": "Etappen på 3 cm"
+              },
+              {
+                "en": "They are equal",
+                "sv": "De är lika långa"
+              },
+              {
+                "en": "The 5 cm leg",
+                "sv": "Etappen på 5 cm"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which leg is longer on the same scale map?",
+              "sv": "Vilken etapp är längst om du jämför dem på samma karta?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "With the same scale, the longer map line represents a longer leg.",
+              "sv": "Med samma skala visar den längre kartlinjen en längre etapp."
+            }
+          ],
+          "tier": "boss"
+        }
+      ]
+    }
+  ]
+}

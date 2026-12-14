@@ -1,0 +1,304 @@
+{
+  "unit": "english.english-lang.qualify-an-argument",
+  "lessons": [
+    {
+      "id": "english.english-lang.qualify-an-argument.lesson",
+      "subject": "english",
+      "unit": "english.english-lang.qualify-an-argument",
+      "skills": [
+        "english-lang.argument.qualify"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "phaseOrYear": "MYP5",
+        "strand": "English as an additional language"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "Qualify an argument for its audience",
+        "sv": "Nyansera ditt argument"
+      },
+      "summary": {
+        "en": "Use hedging to show the strength of the evidence. Address a limitation before recommending action.",
+        "sv": "Visa hur säker du är utifrån de belägg du har. Ta upp en begränsning i underlaget innan du föreslår vad man ska göra."
+      },
+      "beats": [
+        {
+          "id": "qualify-an-argument-explainer",
+          "type": "explainer",
+          "skill": "english-lang.argument.qualify",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The pilot suggests that demand may increase.",
+                  "sv": "The pilot suggests that demand may increase.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "However, one branch cannot establish demand across the city.",
+                  "sv": "However, one branch cannot establish demand across the city.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use hedging to show the strength of the evidence. Address a limitation before recommending action.",
+                "sv": "Visa hur säker du är utifrån de belägg du har. Ta upp en begränsning i underlaget innan du föreslår vad man ska göra."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Suggests” and “may” qualify the claim. The sentence about the branch explains the limit.",
+                "sv": "”Suggests” och ”may” visar att påståendet är försiktigt. Meningen om filialen förklarar varför du ännu inte kan säga mer."
+              }
+            }
+          ]
+        },
+        {
+          "id": "qualify-an-argument-model-check",
+          "type": "check",
+          "skill": "english-lang.argument.qualify",
+          "why": "qualify-an-argument-explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The pilot suggests that demand may increase.",
+                  "sv": "The pilot suggests that demand may increase.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "However, one branch cannot establish demand across the city.",
+                  "sv": "However, one branch cannot establish demand across the city.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The pilot suggests that demand may increase.\nWhich expression marks the result as tentative?",
+              "sv": "The pilot suggests that demand may increase.\nVilket engelskt uttryck visar att slutsatsen är osäker?"
+            },
+            "options": [
+              {
+                "en": "Suggests that demand may increase",
+                "sv": "Suggests that demand may increase",
+                "englishPractice": true
+              },
+              {
+                "en": "Guarantees that demand will increase",
+                "sv": "Guarantees that demand will increase",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "“Suggests” and “may” leave room for uncertainty.",
+            "sv": "”Suggests” och ”may” lämnar utrymme för osäkerhet."
+          }
+        },
+        {
+          "id": "qualify-an-argument-match",
+          "type": "match",
+          "skill": "english-lang.argument.qualify",
+          "pairs": [
+            [
+              {
+                "en": "Tentative claim",
+                "sv": "Försiktigt påstående"
+              },
+              {
+                "en": "The results suggest that demand may increase.",
+                "sv": "The results suggest that demand may increase.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Evidence limit",
+                "sv": "Begränsning i underlaget"
+              },
+              {
+                "en": "The pilot included only one branch.",
+                "sv": "The pilot included only one branch.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Proportionate recommendation",
+                "sv": "Rekommendation anpassad till underlaget"
+              },
+              {
+                "en": "Extend the pilot to another site.",
+                "sv": "Extend the pilot to another site.",
+                "englishPractice": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "qualify-an-argument-worked",
+          "type": "worked",
+          "skill": "english-lang.argument.qualify",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A trial suggests the new layout reduces queues, but it covered one branch.",
+                  "sv": "A trial suggests the new layout reduces queues, but it covered one branch.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Identify how much the evidence covers. Choose a conclusion that fits that scope.",
+            "sv": "Ta reda på vad som faktiskt undersöktes. Välj en slutsats som underlaget räcker till."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A trial suggests the new layout reduces queues, but it covered one branch.",
+                "sv": "A trial suggests the new layout reduces queues, but it covered one branch.",
+                "englishPractice": true
+              }
+            },
+            {
+              "show": {
+                "en": "Identify how much the evidence covers. Choose a conclusion that fits that scope.",
+                "sv": "Ta reda på vad som faktiskt undersöktes. Välj en slutsats som underlaget räcker till."
+              }
+            }
+          ]
+        },
+        {
+          "id": "qualify-an-argument-worked-check",
+          "type": "check",
+          "skill": "english-lang.argument.qualify",
+          "why": "qualify-an-argument-worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A trial suggests the new layout reduces queues, but it covered one branch.",
+                  "sv": "A trial suggests the new layout reduces queues, but it covered one branch.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which recommendation fits the evidence?",
+              "sv": "Vilken engelsk rekommendation har stöd i underlaget?"
+            },
+            "options": [
+              {
+                "en": "Replace the layout everywhere immediately.",
+                "sv": "Replace the layout everywhere immediately.",
+                "englishPractice": true
+              },
+              {
+                "en": "Test the layout at another branch before wider adoption.",
+                "sv": "Test the layout at another branch before wider adoption.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Another trial addresses the concern about generalising from one branch.",
+            "sv": "Ett andra försök ger bättre underlag för att dra slutsatser om fler filialer."
+          }
+        },
+        {
+          "id": "qualify-an-argument-check",
+          "type": "check",
+          "skill": "english-lang.argument.qualify",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A committee wants a formal conclusion after a small trial. Some users report easier access.",
+                  "sv": "A committee wants a formal conclusion after a small trial. Some users report easier access.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A committee wants a formal conclusion after a small trial. Some users report easier access.\nWhich conclusion suits the evidence and audience?",
+              "sv": "A committee wants a formal conclusion after a small trial. Some users report easier access.\nVilken engelsk slutsats passar underlaget och mottagaren?"
+            },
+            "options": [
+              {
+                "en": "The trial proves access is solved.",
+                "sv": "The trial proves access is solved.",
+                "englishPractice": true
+              },
+              {
+                "en": "The feedback suggests an improvement. A broader trial could test whether it applies elsewhere.",
+                "sv": "The feedback suggests an improvement. A broader trial could test whether it applies elsewhere.",
+                "englishPractice": true
+              },
+              {
+                "en": "Everyone loves it, so there is no need to evaluate it.",
+                "sv": "Everyone loves it, so there is no need to evaluate it.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The conclusion reports the signal, limits the claim and proposes a relevant follow-up.",
+            "sv": "Slutsatsen visar vad svaren tyder på och hur långt de räcker. Den föreslår också vad man kan undersöka härnäst."
+          }
+        },
+        {
+          "id": "qualify-an-argument-reflect",
+          "type": "reflect",
+          "skill": "english-lang.argument.qualify",
+          "prompt": {
+            "en": "How can you acknowledge a limitation while still making a clear recommendation?",
+            "sv": "Hur kan du nämna en begränsning i underlaget och ändå ge en tydlig rekommendation?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "102-8",
+      "lessons": [
+        "english.english-lang.qualify-an-argument.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

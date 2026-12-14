@@ -1,0 +1,915 @@
+{
+  "unit": "maths.data.landing-chances",
+  "lessons": [
+    {
+      "id": "maths.data.landing-chances.estimate",
+      "subject": "maths",
+      "unit": "maths.data.landing-chances",
+      "skills": [
+        "data.chance.frequency"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Use attempts to estimate chance",
+        "sv": "Uppskatta sannolikheten"
+      },
+      "summary": {
+        "en": "Divide landings by all attempts. Subtract from 1 for the other outcome. Multiply the estimate by future attempts to predict a count.",
+        "sv": "Dela landningarnas antal med antalet försök. Ta 1 minus andelen för missar. Multiplicera sannolikheten med antalet kommande försök för ett förväntat antal."
+      },
+      "beats": [
+        {
+          "id": "landing-chances-estimate-model",
+          "type": "explainer",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 7,
+              "total": 10
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine a mark for every trick attempt. Coloured marks show landings.",
+                "sv": "Tänk dig ett streck för varje trickförsök. Färgade streck visar landningar."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Divide landings by all attempts. Subtract from 1 for the other outcome. Multiply the estimate by future attempts to predict a count.",
+                "sv": "Dela landningarnas antal med antalet försök. Ta 1 minus andelen för missar. Multiplicera sannolikheten med antalet kommande försök för ett förväntat antal."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Simplify a result fraction by dividing both parts by the same number. Multiply its decimal form by 100 for percent.",
+                "sv": "Förkorta bråket genom att dela täljaren och nämnaren med samma tal. Multiplicera decimaltalet med 100 för att få procent."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "landing-chances-estimate-model-check",
+          "type": "check",
+          "skill": "data.chance.frequency",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What decimal represents the seven landings?",
+              "sv": "Vilket decimaltal motsvarar de sju landningarna?"
+            },
+            "options": [
+              {
+                "en": "0.7",
+                "sv": "0,7"
+              },
+              {
+                "en": "0.3",
+                "sv": "0,3"
+              },
+              {
+                "en": "7",
+                "sv": "7"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "landing-chances-estimate-model",
+          "feedback": {
+            "en": "Divide landings by all attempts. Subtract from 1 for the other outcome. Multiply the estimate by future attempts to predict a count.",
+            "sv": "Dela landningarnas antal med antalet försök. Ta 1 minus andelen för missar. Multiplicera sannolikheten med antalet kommande försök för ett förväntat antal."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 7,
+              "total": 10
+            }
+          }
+        },
+        {
+          "id": "landing-chances-estimate-try",
+          "type": "match",
+          "skill": "data.chance.frequency",
+          "pairs": [
+            [
+              {
+                "en": "6 out of 10",
+                "sv": "6 av 10"
+              },
+              {
+                "en": "0.6",
+                "sv": "0,6"
+              }
+            ],
+            [
+              {
+                "en": "3 out of 4",
+                "sv": "3 av 4"
+              },
+              {
+                "en": "0.75",
+                "sv": "0,75"
+              }
+            ],
+            [
+              {
+                "en": "8 out of 20",
+                "sv": "8 av 20"
+              },
+              {
+                "en": "0.4",
+                "sv": "0,4"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "landing-chances-estimate-worked",
+          "type": "worked",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 6,
+              "total": 10
+            }
+          },
+          "previewText": {
+            "en": "Six of ten attempts land. If that pattern continues, expect six for each group of ten.",
+            "sv": "Sex av tio försök lyckas. Om det fortsätter på samma sätt kan du vänta dig sex landningar för varje grupp om tio försök."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Six of ten attempts land. If that pattern continues, expect six for each group of ten.",
+                "sv": "Sex av tio försök lyckas. Om det fortsätter på samma sätt kan du vänta dig sex landningar för varje grupp om tio försök."
+              },
+              "highlight": "bar"
+            }
+          ]
+        },
+        {
+          "id": "landing-chances-estimate-worked-check",
+          "type": "check",
+          "skill": "data.chance.frequency",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many landings would you expect in 40 attempts?",
+              "sv": "Hur många landningar kan du vänta dig på 40 försök?"
+            },
+            "answer": 24
+          },
+          "why": "landing-chances-estimate-worked",
+          "feedback": {
+            "en": "Six of ten attempts land. If that pattern continues, expect six for each group of ten.",
+            "sv": "Sex av tio försök lyckas. Om det fortsätter på samma sätt kan du vänta dig sex landningar för varje grupp om tio försök."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 6,
+              "total": 10
+            }
+          }
+        },
+        {
+          "id": "landing-chances-estimate-check",
+          "type": "check",
+          "skill": "data.chance.frequency",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Nine of twelve tricks land. What fraction in simplest form shows the share that land?",
+              "sv": "Nio av tolv trick lyckas. Vilket bråk i enklaste form visar andelen lyckade trick?"
+            },
+            "options": [
+              {
+                "en": "9/13",
+                "sv": "9/13"
+              },
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              },
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "landing-chances-estimate-worked",
+          "feedback": {
+            "en": "Divide landings by all attempts. Subtract from 1 for the other outcome. Multiply the estimate by future attempts to predict a count.",
+            "sv": "Dela landningarnas antal med antalet försök. Ta 1 minus andelen för missar. Multiplicera sannolikheten med antalet kommande försök för ett förväntat antal."
+          }
+        },
+        {
+          "id": "landing-chances-estimate-reflect",
+          "type": "reflect",
+          "skill": "data.chance.frequency",
+          "prompt": {
+            "en": "Why is a prediction based on attempts an estimate?",
+            "sv": "Varför ger tidigare försök bara en ungefärlig bild av vad som kommer att hända?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.data.landing-chances.test-chances",
+      "subject": "maths",
+      "unit": "maths.data.landing-chances",
+      "skills": [
+        "data.charts.critique"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 10,
+      "prerequisites": [
+        "maths.data.landing-chances.estimate"
+      ],
+      "title": {
+        "en": "Compare evidence about chances",
+        "sv": "Jämför uppskattade sannolikheter"
+      },
+      "summary": {
+        "en": "Compare percentages from fair trials. Larger samples usually give steadier estimates. A large gap from theory can suggest bias.",
+        "sv": "Jämför procenttalen från försök på lika villkor. Fler försök ger oftast säkrare uppskattningar. En stor skillnad mot teorin kan tyda på att något utfall gynnas."
+      },
+      "beats": [
+        {
+          "id": "landing-chances-test-chances-model",
+          "type": "explainer",
+          "skill": "data.charts.critique",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Rider A",
+                  "sv": "Åkare A"
+                },
+                {
+                  "en": "8/10",
+                  "sv": "8/10"
+                },
+                {
+                  "en": "Rider B",
+                  "sv": "Åkare B"
+                },
+                {
+                  "en": "14/20",
+                  "sv": "14/20"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Two riders log their landings with different totals. Compare shares using a common scale.",
+                "sv": "Två åkare räknar sina landningar. De har gjort olika många försök, så jämför andelarna på samma skala."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare percentages from fair trials. Larger samples usually give steadier estimates. A large gap from theory can suggest bias.",
+                "sv": "Jämför procenttalen från försök på lika villkor. Fler försök ger oftast säkrare uppskattningar. En stor skillnad mot teorin kan tyda på att något utfall gynnas."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "landing-chances-test-chances-model-check",
+          "type": "check",
+          "skill": "data.charts.critique",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Who landed a greater share of their attempts?",
+              "sv": "Vem lyckades med en större andel av sina försök?"
+            },
+            "options": [
+              {
+                "en": "A",
+                "sv": "A"
+              },
+              {
+                "en": "B",
+                "sv": "B"
+              },
+              {
+                "en": "Same share",
+                "sv": "Samma andel"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "landing-chances-test-chances-model",
+          "feedback": {
+            "en": "Compare percentages from fair trials. Larger samples usually give steadier estimates. A large gap from theory can suggest bias.",
+            "sv": "Jämför procenttalen från försök på lika villkor. Fler försök ger oftast säkrare uppskattningar. En stor skillnad mot teorin kan tyda på att något utfall gynnas."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Rider A",
+                  "sv": "Åkare A"
+                },
+                {
+                  "en": "8/10",
+                  "sv": "8/10"
+                },
+                {
+                  "en": "Rider B",
+                  "sv": "Åkare B"
+                },
+                {
+                  "en": "14/20",
+                  "sv": "14/20"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "landing-chances-test-chances-try",
+          "type": "match",
+          "skill": "data.charts.critique",
+          "pairs": [
+            [
+              {
+                "en": "8 out of 10",
+                "sv": "8 av 10"
+              },
+              {
+                "en": "80%",
+                "sv": "80 %"
+              }
+            ],
+            [
+              {
+                "en": "14 out of 20",
+                "sv": "14 av 20"
+              },
+              {
+                "en": "70%",
+                "sv": "70 %"
+              }
+            ],
+            [
+              {
+                "en": "15 out of 20",
+                "sv": "15 av 20"
+              },
+              {
+                "en": "75%",
+                "sv": "75 %"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "landing-chances-test-chances-worked",
+          "type": "worked",
+          "skill": "data.charts.critique",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Red",
+                  "sv": "Rött"
+                },
+                {
+                  "en": "1/4 expected",
+                  "sv": "1/4 enligt teorin"
+                },
+                {
+                  "en": "34/40 observed",
+                  "sv": "34/40 uppmätt"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "One of four equal spaces is red. The spinner lands on red 34 out of 40 tries.",
+            "sv": "Ett av fyra lika stora fält är rött. Snurran stannar på rött i 34 av 40 försök."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "One of four equal spaces is red. The spinner lands on red 34 out of 40 tries.",
+                "sv": "Ett av fyra lika stora fält är rött. Snurran stannar på rött i 34 av 40 försök."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "landing-chances-test-chances-worked-check",
+          "type": "check",
+          "skill": "data.charts.critique",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What could explain the gap?",
+              "sv": "Vad skulle kunna förklara skillnaden?"
+            },
+            "options": [
+              {
+                "en": "The spinner could favour red",
+                "sv": "Snurran kan stanna på rött oftare än den borde"
+              },
+              {
+                "en": "Theory predicts 34",
+                "sv": "Teorin förutsäger 34"
+              },
+              {
+                "en": "Red must always come up",
+                "sv": "Snurran måste alltid stanna på rött"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "landing-chances-test-chances-worked",
+          "feedback": {
+            "en": "One of four equal spaces is red. The spinner lands on red 34 out of 40 tries.",
+            "sv": "Ett av fyra lika stora fält är rött. Snurran stannar på rött i 34 av 40 försök."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Red",
+                  "sv": "Rött"
+                },
+                {
+                  "en": "1/4 expected",
+                  "sv": "1/4 enligt teorin"
+                },
+                {
+                  "en": "34/40 observed",
+                  "sv": "34/40 uppmätt"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "landing-chances-test-chances-check",
+          "type": "check",
+          "skill": "data.charts.critique",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which set usually gives a steadier estimate under the same conditions?",
+              "sv": "Vilket antal försök ger oftast en säkrare uppskattning om villkoren är desamma?"
+            },
+            "options": [
+              {
+                "en": "5 attempts",
+                "sv": "5 försök"
+              },
+              {
+                "en": "80 attempts",
+                "sv": "80 försök"
+              },
+              {
+                "en": "They must agree",
+                "sv": "De måste ge samma resultat"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "landing-chances-test-chances-worked",
+          "feedback": {
+            "en": "Compare percentages from fair trials. Larger samples usually give steadier estimates. A large gap from theory can suggest bias.",
+            "sv": "Jämför procenttalen från försök på lika villkor. Fler försök ger oftast säkrare uppskattningar. En stor skillnad mot teorin kan tyda på att något utfall gynnas."
+          }
+        },
+        {
+          "id": "landing-chances-test-chances-reflect",
+          "type": "reflect",
+          "skill": "data.charts.critique",
+          "prompt": {
+            "en": "What else would you check before deciding that a spinner is biased?",
+            "sv": "Vad mer skulle du kolla innan du avgör om snurran gynnar något fält?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.data.landing-chances.two-objects",
+      "subject": "maths",
+      "unit": "maths.data.landing-chances",
+      "skills": [
+        "data.chance.combined"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.data.landing-chances.test-chances"
+      ],
+      "title": {
+        "en": "Count outcomes from two objects",
+        "sv": "Utfall i par"
+      },
+      "summary": {
+        "en": "For two independent fair tosses or rolls, count every ordered pair once. Several pairs can give the same total.",
+        "sv": "Vid två oberoende kast där utfallen är lika sannolika räknar du varje ordnat par en gång. Flera par kan ge samma summa."
+      },
+      "beats": [
+        {
+          "id": "landing-chances-two-objects-model",
+          "type": "explainer",
+          "skill": "data.chance.combined",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "HH",
+                  "sv": "KK"
+                },
+                {
+                  "en": "HT",
+                  "sv": "KL"
+                },
+                {
+                  "en": "TH",
+                  "sv": "LK"
+                },
+                {
+                  "en": "TT",
+                  "sv": "LL"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each tile shows a pair in a specific order. H means heads and T means tails.",
+                "sv": "Varje bricka visar ett par i en viss ordning. K betyder krona och L betyder klave."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "For two independent fair tosses or rolls, count every ordered pair once. Several pairs can give the same total.",
+                "sv": "Vid två oberoende kast där utfallen är lika sannolika räknar du varje ordnat par en gång. Flera par kan ge samma summa."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "landing-chances-two-objects-model-check",
+          "type": "check",
+          "skill": "data.chance.combined",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many pairs include at least one head?",
+              "sv": "Hur många par har minst en krona?"
+            },
+            "options": [
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "landing-chances-two-objects-model",
+          "feedback": {
+            "en": "For two independent fair tosses or rolls, count every ordered pair once. Several pairs can give the same total.",
+            "sv": "Vid två oberoende kast där utfallen är lika sannolika räknar du varje ordnat par en gång. Flera par kan ge samma summa."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "HH",
+                  "sv": "KK"
+                },
+                {
+                  "en": "HT",
+                  "sv": "KL"
+                },
+                {
+                  "en": "TH",
+                  "sv": "LK"
+                },
+                {
+                  "en": "TT",
+                  "sv": "LL"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "landing-chances-two-objects-try",
+          "type": "match",
+          "skill": "data.chance.combined",
+          "pairs": [
+            [
+              {
+                "en": "Die total 2",
+                "sv": "Summan 2"
+              },
+              {
+                "en": "1 ordered pair",
+                "sv": "1 ordnat par"
+              }
+            ],
+            [
+              {
+                "en": "Die total 3",
+                "sv": "Summan 3"
+              },
+              {
+                "en": "2 ordered pairs",
+                "sv": "2 ordnade par"
+              }
+            ],
+            [
+              {
+                "en": "Die total 4",
+                "sv": "Summan 4"
+              },
+              {
+                "en": "3 ordered pairs",
+                "sv": "3 ordnade par"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "landing-chances-two-objects-worked",
+          "type": "worked",
+          "skill": "data.chance.combined",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 + 4",
+                  "sv": "1 + 4"
+                },
+                {
+                  "en": "2 + 3",
+                  "sv": "2 + 3"
+                },
+                {
+                  "en": "3 + 2",
+                  "sv": "3 + 2"
+                },
+                {
+                  "en": "4 + 1",
+                  "sv": "4 + 1"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "These four pairs total five. Two dice have six choices each, giving 36 equally likely pairs.",
+            "sv": "De här fyra paren ger summan fem. Varje tärning kan visa sex olika tal. Det ger 36 lika sannolika par."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "These four pairs total five. Two dice have six choices each, giving 36 equally likely pairs.",
+                "sv": "De här fyra paren ger summan fem. Varje tärning kan visa sex olika tal. Det ger 36 lika sannolika par."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "landing-chances-two-objects-worked-check",
+          "type": "check",
+          "skill": "data.chance.combined",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the chance of a total of five?",
+              "sv": "Vad är sannolikheten för summan fem?"
+            },
+            "options": [
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              },
+              {
+                "en": "1/9",
+                "sv": "1/9"
+              },
+              {
+                "en": "5/36",
+                "sv": "5/36"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "landing-chances-two-objects-worked",
+          "feedback": {
+            "en": "These four pairs total five. Two dice have six choices each, giving 36 equally likely pairs.",
+            "sv": "De här fyra paren ger summan fem. Varje tärning kan visa sex olika tal. Det ger 36 lika sannolika par."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 + 4",
+                  "sv": "1 + 4"
+                },
+                {
+                  "en": "2 + 3",
+                  "sv": "2 + 3"
+                },
+                {
+                  "en": "3 + 2",
+                  "sv": "3 + 2"
+                },
+                {
+                  "en": "4 + 1",
+                  "sv": "4 + 1"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "landing-chances-two-objects-check",
+          "type": "check",
+          "skill": "data.chance.combined",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many ordered pairs make a total of six with two dice?",
+              "sv": "Hur många ordnade par ger summan sex med två tärningar?"
+            },
+            "answer": 5
+          },
+          "why": "landing-chances-two-objects-worked",
+          "feedback": {
+            "en": "For two independent fair tosses or rolls, count every ordered pair once. Several pairs can give the same total.",
+            "sv": "Vid två oberoende kast där utfallen är lika sannolika räknar du varje ordnat par en gång. Flera par kan ge samma summa."
+          }
+        },
+        {
+          "id": "landing-chances-two-objects-reflect",
+          "type": "reflect",
+          "skill": "data.chance.combined",
+          "prompt": {
+            "en": "Why do the middle dice totals have more ways to occur?",
+            "sv": "Varför kan du få summorna i mitten på fler sätt med två tärningar?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "9-2",
+      "lessons": [
+        "maths.data.landing-chances.estimate",
+        "maths.data.landing-chances.test-chances",
+        "maths.data.landing-chances.two-objects"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "9-2",
+      "q": 0,
+      "beat": "landing-chances-estimate-model",
+      "skill": "data.chance.frequency"
+    },
+    {
+      "mission": "9-2",
+      "q": 1,
+      "beat": "landing-chances-estimate-model",
+      "skill": "data.chance.frequency"
+    },
+    {
+      "mission": "9-2",
+      "q": 2,
+      "beat": "landing-chances-estimate-model",
+      "skill": "data.chance.frequency"
+    },
+    {
+      "mission": "9-2",
+      "q": 3,
+      "beat": "landing-chances-estimate-worked",
+      "skill": "data.chance.frequency"
+    },
+    {
+      "mission": "9-2",
+      "q": 6,
+      "beat": "landing-chances-estimate-model",
+      "skill": "data.chance.frequency"
+    },
+    {
+      "mission": "9-2",
+      "q": 4,
+      "beat": "landing-chances-test-chances-worked",
+      "skill": "data.charts.critique"
+    },
+    {
+      "mission": "9-2",
+      "q": 5,
+      "beat": "landing-chances-test-chances-model",
+      "skill": "data.charts.critique"
+    },
+    {
+      "mission": "9-2",
+      "q": 8,
+      "beat": "landing-chances-test-chances-worked",
+      "skill": "data.charts.critique"
+    },
+    {
+      "mission": "9-2",
+      "q": 7,
+      "beat": "landing-chances-two-objects-model",
+      "skill": "data.chance.combined"
+    },
+    {
+      "mission": "9-2",
+      "q": 9,
+      "beat": "landing-chances-two-objects-model",
+      "skill": "data.chance.combined"
+    },
+    {
+      "mission": "9-2",
+      "q": 10,
+      "beat": "landing-chances-two-objects-model",
+      "skill": "data.chance.combined"
+    },
+    {
+      "mission": "9-2",
+      "q": 11,
+      "beat": "landing-chances-two-objects-model",
+      "skill": "data.chance.combined"
+    }
+  ]
+}

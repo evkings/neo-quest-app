@@ -1,0 +1,847 @@
+{
+  "unit": "chemistry.world.states-and-mixtures",
+  "lessons": [
+    {
+      "id": "chemistry.world.states-and-mixtures.shapes",
+      "subject": "chemistry",
+      "unit": "chemistry.world.states-and-mixtures",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Matter"
+      },
+      "level": 1,
+      "prerequisites": [],
+      "title": {
+        "en": "Shape and space",
+        "sv": "Form och volym"
+      },
+      "summary": {
+        "en": "Classify matter by what it does in a container.",
+        "sv": "Se hur ämnen beter sig i ett kärl och sortera dem efter tillstånd."
+      },
+      "beats": [
+        {
+          "id": "states-and-mixtures-shapes-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Solid · fixed shape",
+                  "sv": "Fast ämne · egen form"
+                },
+                {
+                  "en": "Liquid · pours",
+                  "sv": "Vätska · rinner"
+                },
+                {
+                  "en": "Gas · spreads",
+                  "sv": "Gas · breder ut sig"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Classify matter by what it does in a container.",
+                "sv": "Se hur ämnen beter sig i ett kärl och sortera dem efter tillstånd."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A wooden block keeps its shape. Juice changes shape but keeps its volume.",
+                "sv": "En träkloss behåller formen. Saft ändrar form men behåller sin volym."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Air spreads through the whole space inside a tyre.",
+                "sv": "Luft breder ut sig i hela utrymmet inuti ett däck."
+              }
+            }
+          ]
+        },
+        {
+          "id": "states-and-mixtures-shapes-try",
+          "type": "dragSort",
+          "skill": "read-comp.detail.locate",
+          "text": {
+            "en": "Sort by state of matter.",
+            "sv": "Sortera i fast form, vätska och gas."
+          },
+          "buckets": [
+            {
+              "en": "Solid",
+              "sv": "Fast ämne"
+            },
+            {
+              "en": "Liquid",
+              "sv": "Vätska"
+            },
+            {
+              "en": "Gas",
+              "sv": "Gas"
+            }
+          ],
+          "assignments": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "items": [
+            {
+              "en": "Air in a ball",
+              "sv": "Luft i en boll"
+            },
+            {
+              "en": "A metal spoon",
+              "sv": "En metallsked"
+            },
+            {
+              "en": "Cooking oil",
+              "sv": "Matolja"
+            },
+            {
+              "en": "A stone",
+              "sv": "En sten"
+            }
+          ],
+          "feedback": {
+            "en": "Look for what keeps its shape, pours, or fills all available space.",
+            "sv": "Tänk på vad som behåller formen, går att hälla eller fyller hela utrymmet."
+          }
+        },
+        {
+          "id": "states-and-mixtures-shapes-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Jar → bowl",
+                  "sv": "Burk → skål"
+                },
+                {
+                  "en": "Same amount",
+                  "sv": "Samma mängd"
+                },
+                {
+                  "en": "New shape",
+                  "sv": "Ny form"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Pour some oil from a jar into a bowl. The amount stays the same.",
+            "sv": "Häll lite olja från en burk i en skål. Mängden är densamma."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Pour some oil from a jar into a bowl. The amount stays the same.",
+                "sv": "Häll lite olja från en burk i en skål. Mängden är densamma."
+              }
+            },
+            {
+              "show": {
+                "en": "The oil now spreads across the bottom of the bowl.",
+                "sv": "Nu breder oljan ut sig över botten på skålen."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What changed when the oil moved to the bowl?",
+                  "sv": "Vad ändrades när oljan hamnade i skålen?"
+                },
+                "options": [
+                  {
+                    "en": "Its shape",
+                    "sv": "Formen"
+                  },
+                  {
+                    "en": "Its state",
+                    "sv": "Aggregationstillståndet"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "A liquid changes shape to fit its container.",
+                "sv": "En vätska formar sig efter kärlet den är i."
+              }
+            }
+          ]
+        },
+        {
+          "id": "states-and-mixtures-shapes-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "states-and-mixtures-shapes-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A pebble moves from a cup to a tray. Which property shows it is solid?",
+              "sv": "Du flyttar en liten sten från en kopp till en bricka. Vad visar att stenen är i fast form?"
+            },
+            "options": [
+              {
+                "en": "It fills the tray.",
+                "sv": "Den fyller brickan."
+              },
+              {
+                "en": "It keeps its shape.",
+                "sv": "Den behåller formen."
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The stone keeps its shape in the cup and on the tray.",
+            "sv": "Stenen har samma form i koppen som på brickan."
+          }
+        },
+        {
+          "id": "states-and-mixtures-shapes-reflect",
+          "type": "reflect",
+          "skill": "read-comp.detail.locate",
+          "prompt": {
+            "en": "How could you tell a liquid from a gas in a clear container?",
+            "sv": "Hur skulle du skilja en vätska från en gas i ett genomskinligt kärl?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "chemistry.world.states-and-mixtures.changes",
+      "subject": "chemistry",
+      "unit": "chemistry.world.states-and-mixtures",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Matter"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Water changes state",
+        "sv": "Vattnets olika tillstånd"
+      },
+      "summary": {
+        "en": "Water can change state when it gains or loses heat.",
+        "sv": "Vatten kan byta tillstånd när det tar upp eller avger värme."
+      },
+      "beats": [
+        {
+          "id": "states-and-mixtures-changes-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ice ⇄ water ⇄ vapour",
+                  "sv": "Is ⇄ vatten ⇄ ånga"
+                },
+                {
+                  "en": "Melt ⇄ freeze",
+                  "sv": "Smälta ⇄ frysa"
+                },
+                {
+                  "en": "Vapour ⇄ drops",
+                  "sv": "Ånga ⇄ droppar"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Water can change state when it gains or loses heat.",
+                "sv": "Vatten kan byta tillstånd när det tar upp eller avger värme."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Ice melts into liquid. Liquid freezes into ice.",
+                "sv": "Is smälter till flytande vatten. Flytande vatten fryser till is."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Liquid can evaporate at the surface. Boiling makes vapour throughout the liquid.",
+                "sv": "Vatten kan avdunsta vid ytan. När vatten kokar bildas ånga också inne i vätskan."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Water vapour condenses into drops on a cool surface.",
+                "sv": "Vattenånga kondenserar till droppar på en sval yta."
+              }
+            }
+          ]
+        },
+        {
+          "id": "states-and-mixtures-changes-try",
+          "type": "dragSort",
+          "skill": "read-comp.causes.connect",
+          "text": {
+            "en": "Trace what happens as ice gains heat.",
+            "sv": "Lägg stegen i ordning. Vad händer när is tar upp värme?"
+          },
+          "items": [
+            {
+              "en": "Liquid water",
+              "sv": "Flytande vatten"
+            },
+            {
+              "en": "Ice",
+              "sv": "Is"
+            },
+            {
+              "en": "Water vapour",
+              "sv": "Vattenånga"
+            },
+            {
+              "en": "Melting",
+              "sv": "Smältning"
+            }
+          ],
+          "order": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": {
+            "en": "Melting produces liquid. Evaporation can then turn that liquid into gas.",
+            "sv": "När is smälter blir den till flytande vatten. Vattnet kan sedan avdunsta och bli vattenånga."
+          }
+        },
+        {
+          "id": "states-and-mixtures-changes-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Vapour in air",
+                  "sv": "Vattenånga i luften"
+                },
+                {
+                  "en": "Cool window",
+                  "sv": "Sval fönsterruta"
+                },
+                {
+                  "en": "Drops on glass",
+                  "sv": "Droppar på glas"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Air next to a cool window cools down.",
+            "sv": "Luften intill en sval fönsterruta kyls av."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Air next to a cool window cools down.",
+                "sv": "Luften intill en sval fönsterruta kyls av."
+              }
+            },
+            {
+              "show": {
+                "en": "Water vapour in that air can turn into drops on the glass.",
+                "sv": "Vattenånga i luften kan då bli droppar på glaset."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which change explains the drops?",
+                  "sv": "Vilken förändring förklarar dropparna?"
+                },
+                "options": [
+                  {
+                    "en": "Freezing",
+                    "sv": "Frysning"
+                  },
+                  {
+                    "en": "Condensation",
+                    "sv": "Kondensation"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Condensation changes water vapour into liquid drops.",
+                "sv": "Vid kondensation blir vattenånga till vattendroppar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "states-and-mixtures-changes-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "states-and-mixtures-changes-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A damp cloth dries on a rack. Where does its water go?",
+              "sv": "En fuktig trasa hänger på tork. Vart tar vattnet vägen?"
+            },
+            "options": [
+              {
+                "en": "Into the air",
+                "sv": "Ut i luften"
+              },
+              {
+                "en": "Into the cloth as ice",
+                "sv": "In i trasan som is"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The water leaves the cloth as water vapour through evaporation.",
+            "sv": "Vattnet avdunstar från tyget och blir vattenånga."
+          }
+        },
+        {
+          "id": "states-and-mixtures-changes-reflect",
+          "type": "reflect",
+          "skill": "read-comp.causes.connect",
+          "prompt": {
+            "en": "Which two changes take water from ice to vapour?",
+            "sv": "Vilka två förändringar gör is till vattenånga?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "chemistry.world.states-and-mixtures.separate",
+      "subject": "chemistry",
+      "unit": "chemistry.world.states-and-mixtures",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Matter"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Mix, dissolve, separate",
+        "sv": "Blandningar och lösningar"
+      },
+      "summary": {
+        "en": "A mixture contains more than one substance.",
+        "sv": "En blandning innehåller mer än ett ämne."
+      },
+      "beats": [
+        {
+          "id": "states-and-mixtures-separate-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Solvent",
+                  "sv": "Lösningsmedel"
+                },
+                {
+                  "en": "Solute",
+                  "sv": "Löst ämne"
+                },
+                {
+                  "en": "Solution",
+                  "sv": "Lösning"
+                },
+                {
+                  "en": "Filter",
+                  "sv": "Filter"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A mixture contains more than one substance.",
+                "sv": "En blandning innehåller mer än ett ämne."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A fruit salad has visible pieces. A solution is a mixture that looks uniform.",
+                "sv": "I en fruktsallad syns bitarna. En lösning är en blandning som ser jämn ut."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The solute dissolves. The solvent is what it dissolves in.",
+                "sv": "Det lösta ämnet löses upp. Lösningsmedlet är det som ämnet löses i."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Sand stays in grains. A filter can catch grains while water passes through.",
+                "sv": "Sandkornen löses inte upp. Ett filter kan fånga upp dem medan vattnet rinner igenom."
+              }
+            },
+            {
+              "at": 28,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Stir both equally. You may see fewer salt grains left in the warmer cup.",
+                "sv": "Rör om lika mycket i båda kopparna. I den varmare koppen kan det bli färre saltkorn kvar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "states-and-mixtures-separate-try",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "text": {
+            "en": "Match each clue to its term.",
+            "sv": "Para ihop varje ledtråd med rätt begrepp."
+          },
+          "pairs": [
+            [
+              {
+                "en": "The liquid something dissolves in",
+                "sv": "Vätskan som något löses upp i"
+              },
+              {
+                "en": "Solvent",
+                "sv": "Lösningsmedel"
+              }
+            ],
+            [
+              {
+                "en": "The substance that dissolves",
+                "sv": "Ämnet som löses upp"
+              },
+              {
+                "en": "Solute",
+                "sv": "Löst ämne"
+              }
+            ],
+            [
+              {
+                "en": "The uniform mixture they make",
+                "sv": "Den jämna blandningen som bildas"
+              },
+              {
+                "en": "Solution",
+                "sv": "Lösning"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "states-and-mixtures-separate-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Salt",
+                  "sv": "Salt"
+                },
+                {
+                  "en": "Water",
+                  "sv": "Vatten"
+                },
+                {
+                  "en": "Salt solution",
+                  "sv": "Saltlösning"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Stir a little salt into water until the grains are gone.",
+            "sv": "Rör ner lite salt i vatten tills kornen har lösts upp."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Stir a little salt into water until the grains are gone.",
+                "sv": "Rör ner lite salt i vatten tills kornen har lösts upp."
+              }
+            },
+            {
+              "show": {
+                "en": "The salt is still there, spread throughout the clear liquid.",
+                "sv": "Saltet finns kvar och är jämnt fördelat i den klara vätskan."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which substance is the solute here?",
+                  "sv": "Vad har lösts upp här?"
+                },
+                "options": [
+                  {
+                    "en": "Salt",
+                    "sv": "Salt"
+                  },
+                  {
+                    "en": "Water",
+                    "sv": "Vatten"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "The solute is the substance that dissolves in the liquid.",
+                "sv": "Det lösta ämnet är det som löses upp i vätskan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "states-and-mixtures-separate-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "states-and-mixtures-separate-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which mixture can a paper filter separate into a liquid and visible grains?",
+              "sv": "Vilken blandning kan ett pappersfilter dela upp i vätska och synliga korn?"
+            },
+            "options": [
+              {
+                "en": "Salt dissolved in water",
+                "sv": "Salt löst i vatten"
+              },
+              {
+                "en": "Sand stirred into water",
+                "sv": "Sand blandad med vatten"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "A filter can catch solid grains that are still present.",
+            "sv": "Filtret kan fånga upp fasta korn som inte har lösts upp."
+          }
+        },
+        {
+          "id": "states-and-mixtures-separate-apply",
+          "type": "realWorld",
+          "skill": "read-vocab.context.simple",
+          "place": {
+            "en": "In the kitchen",
+            "sv": "I köket"
+          },
+          "kit": [
+            {
+              "en": "Clear cup, water, table salt and a spoon",
+              "sv": "Genomskinligt glas, vatten, bordssalt och en sked"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Work with an adult. Pour water into the cup.",
+              "sv": "Gör försöket med en vuxen. Häll vatten i glaset."
+            },
+            {
+              "en": "Stir in a pinch of salt. Watch what happens to the grains.",
+              "sv": "Rör ner en nypa salt. Se vad som händer med kornen."
+            },
+            {
+              "en": "Write which part is the solvent and which is the solute.",
+              "sv": "Skriv vad som är lösningsmedlet och vad som är det lösta ämnet."
+            }
+          ],
+          "adult": true,
+          "evidence": "note"
+        },
+        {
+          "id": "states-and-mixtures-separate-reflect",
+          "type": "reflect",
+          "skill": "read-vocab.context.simple",
+          "prompt": {
+            "en": "If dissolved grains vanish from view, how is that different from filtering out sand?",
+            "sv": "Vad är skillnaden mellan att lösa upp saltkorn och att filtrera bort sandkorn?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "1-7",
+      "lessons": [
+        "chemistry.world.states-and-mixtures.shapes",
+        "chemistry.world.states-and-mixtures.changes",
+        "chemistry.world.states-and-mixtures.separate"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "1-7",
+      "q": 0,
+      "beat": "states-and-mixtures-shapes-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "1-7",
+      "q": 1,
+      "beat": "states-and-mixtures-shapes-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "1-7",
+      "q": 2,
+      "beat": "states-and-mixtures-changes-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "1-7",
+      "q": 3,
+      "beat": "states-and-mixtures-changes-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "1-7",
+      "q": 4,
+      "beat": "states-and-mixtures-changes-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "1-7",
+      "q": 5,
+      "beat": "states-and-mixtures-changes-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "1-7",
+      "q": 6,
+      "beat": "states-and-mixtures-separate-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "1-7",
+      "q": 7,
+      "beat": "states-and-mixtures-separate-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "1-7",
+      "q": 8,
+      "beat": "states-and-mixtures-separate-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "1-7",
+      "q": 9,
+      "beat": "states-and-mixtures-separate-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "1-7",
+      "q": 10,
+      "beat": "states-and-mixtures-changes-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "1-7",
+      "q": 11,
+      "beat": "states-and-mixtures-separate-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "1-7",
+      "q": 12,
+      "beat": "states-and-mixtures-separate-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "1-7",
+      "q": 13,
+      "beat": "states-and-mixtures-shapes-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "1-7",
+      "q": 14,
+      "beat": "states-and-mixtures-separate-model",
+      "skill": "read-vocab.context.simple"
+    }
+  ]
+}

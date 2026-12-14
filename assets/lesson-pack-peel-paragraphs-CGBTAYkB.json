@@ -1,0 +1,986 @@
+{
+  "unit": "english.english-lang.peel-paragraphs",
+  "lessons": [
+    {
+      "id": "english.english-lang.peel-paragraphs.make-a-point-and-link",
+      "subject": "english",
+      "unit": "english.english-lang.peel-paragraphs",
+      "skills": [
+        "english-lang.discourse.support",
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "English language"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Give a paragraph a clear shape",
+        "sv": "Bygg ett PEEL-stycke"
+      },
+      "summary": {
+        "en": "Use Point, Evidence, Explain and Link to shape a paragraph.",
+        "sv": "Bygg ett stycke i fyra delar: ”Point”, ”Evidence”, ”Explain” och ”Link”."
+      },
+      "beats": [
+        {
+          "id": "make-a-point-and-link-model",
+          "type": "explainer",
+          "skill": "english-lang.discourse.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Point",
+                  "sv": "Point",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Evidence",
+                  "sv": "Evidence",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Explain",
+                  "sv": "Explain",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Link",
+                  "sv": "Link",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "State one point. Name exactly what changes or what you think is true.",
+                "sv": "Börja med ett påstående. Säg precis vad som förändras eller vad du menar stämmer."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Evidence is what you can point to. Explain tells how that evidence supports your point.",
+                "sv": "I ”Evidence” ger du belägg som läsaren kan kontrollera. I ”Explain” visar du hur de stöder påståendet."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Link returns to the main question or connects to your next point.",
+                "sv": "Link knyter tillbaka till huvudfrågan eller leder vidare till nästa påstående."
+              }
+            },
+            {
+              "at": 21,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which PEEL part brings in measured results?",
+                "sv": "Vilken del av PEEL tar upp mätresultaten?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which PEEL part brings in measured results?",
+                    "sv": "Vilken del av PEEL tar upp mätresultaten?"
+                  },
+                  "options": [
+                    {
+                      "en": "Point",
+                      "sv": "Point",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Evidence",
+                      "sv": "Evidence",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Explain",
+                      "sv": "Explain",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Link",
+                      "sv": "Link",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Evidence is the result you use to support the point.",
+                  "sv": "Evidence är resultatet som du använder som stöd för påståendet."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "make-a-point-and-link-interact",
+          "skill": "english-lang.discourse.support",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "A wider base is therefore a good choice for this tower.",
+              "sv": "A wider base is therefore a good choice for this tower.",
+              "englishPractice": true
+            },
+            {
+              "en": "The wide tower stayed upright when we shook the table.",
+              "sv": "The wide tower stayed upright when we shook the table.",
+              "englishPractice": true
+            },
+            {
+              "en": "A wide base helps the model tower stand.",
+              "sv": "A wide base helps the model tower stand.",
+              "englishPractice": true
+            },
+            {
+              "en": "The extra width makes the tower harder to tip.",
+              "sv": "The extra width makes the tower harder to tip.",
+              "englishPractice": true
+            }
+          ],
+          "order": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "feedback": {
+            "en": "State the point, show the observation, explain it, then link back.",
+            "sv": "Börja med påståendet, berätta vad du såg och förklara hur det stöder påståendet. Knyt sedan tillbaka till frågan."
+          }
+        },
+        {
+          "id": "make-a-point-and-link-work",
+          "type": "worked",
+          "skill": "english-lang.discourse.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A cover changes stuff.",
+                  "sv": "A cover changes stuff.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Covers cut water loss.",
+                  "sv": "Covers cut water loss.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Replace a vague point with the exact change the paragraph will discuss.",
+            "sv": "Skriv ett tydligt påstående om precis den förändring som stycket ska handla om."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Replace a vague point with the exact change the paragraph will discuss.",
+                "sv": "Skriv ett tydligt påstående om precis den förändring som stycket ska handla om."
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Cover: less water lost",
+                      "sv": "Cover: less water lost",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Covered: more left",
+                      "sv": "Covered: more left",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              },
+              "highlight": "tiles",
+              "show": {
+                "en": "The point and evidence are in place. The explanation describes how the cover traps water vapour.",
+                "sv": "Här finns både påståendet och belägget. Förklaringen beskriver hur locket håller kvar vattenångan."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which link answers whether we should cover the dish?",
+                  "sv": "Vilken avslutning svarar på om vi ska täcka skålen?"
+                },
+                "options": [
+                  {
+                    "en": "The cover helps keep water in the dish.",
+                    "sv": "The cover helps keep water in the dish.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "The dish was white.",
+                    "sv": "The dish was white.",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "The link returns to the question about keeping water in the dish.",
+                "sv": "Avslutningen knyter tillbaka till frågan om hur vi behåller vattnet i skålen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "make-a-point-and-link-check",
+          "type": "check",
+          "skill": "english-lang.discourse.support",
+          "why": "make-a-point-and-link-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which point names the exact effect of a rubber mat?",
+              "sv": "Vilket påstående säger exakt vilken effekt en gummimatta har?"
+            },
+            "options": [
+              {
+                "en": "Rubber changes stuff.",
+                "sv": "Rubber changes stuff.",
+                "englishPractice": true
+              },
+              {
+                "en": "A rubber mat helps the box grip the deck.",
+                "sv": "A rubber mat helps the box grip the deck.",
+                "englishPractice": true
+              },
+              {
+                "en": "Rubber is interesting.",
+                "sv": "Rubber is interesting.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The sentence names what changes and which objects are involved.",
+            "sv": "Meningen nämner vad som förändras och vilka föremål det gäller."
+          }
+        },
+        {
+          "id": "make-a-point-and-link-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How does your link help the reader return to the main question?",
+            "sv": "Hur hjälper avslutningen läsaren att återvända till huvudfrågan?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.peel-paragraphs.choose-solid-evidence",
+      "subject": "english",
+      "unit": "english.english-lang.peel-paragraphs",
+      "skills": [
+        "english-lang.discourse.support"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "English language"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Choose evidence for your point",
+        "sv": "Belägg för påståendet"
+      },
+      "summary": {
+        "en": "Pick an observation, measurement or quote that supports your point.",
+        "sv": "Välj en observation, en mätning eller ett citat som stöder ditt påstående."
+      },
+      "beats": [
+        {
+          "id": "choose-solid-evidence-model",
+          "type": "explainer",
+          "skill": "english-lang.discourse.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Lining keeps the box cooler",
+                  "sv": "Lining keeps the box cooler",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Lined: 16 °C",
+                  "sv": "Lined: 16 °C",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Unlined: 22 °C",
+                  "sv": "Unlined: 22 °C",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Read the point, then ask what result would help you check it.",
+                "sv": "Läs påståendet och fråga vilket resultat som skulle hjälpa dig att kontrollera det."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The boxes started equally cool. After the same time, the lined box was cooler.",
+                "sv": "Lådorna var lika kalla från början. Efter lika lång tid var den isolerade lådan kallare."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "For example introduces evidence. A measured result gives readers something they can check.",
+                "sv": "Med ”for example” kan du inleda ett exempel som stöder ditt påstående. Ett mätresultat ger läsaren något att kontrollera."
+              }
+            },
+            {
+              "at": 21,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which detail is the strongest evidence here?",
+                "sv": "Vilken detalj ger starkast stöd här?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which detail is the strongest evidence here?",
+                    "sv": "Vilken detalj ger starkast stöd här?"
+                  },
+                  "options": [
+                    {
+                      "en": "The box was blue.",
+                      "sv": "The box was blue.",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "16 °C with lining and 22 °C without lining.",
+                      "sv": "16 °C with lining and 22 °C without lining.",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Everyone liked the box.",
+                      "sv": "Everyone liked the box.",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "The two temperatures let us compare the effect of the lining.",
+                  "sv": "Jämför temperaturerna med och utan isolering för att se vilken skillnad isoleringen gjorde."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "choose-solid-evidence-interact",
+          "skill": "english-lang.discourse.support",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "The graph shows a drop of 4 °C.",
+              "sv": "The graph shows a drop of 4 °C.",
+              "englishPractice": true
+            },
+            {
+              "en": "Everyone knows it works.",
+              "sv": "Everyone knows it works.",
+              "englishPractice": true
+            },
+            {
+              "en": "We measured 6 cm of movement.",
+              "sv": "We measured 6 cm of movement.",
+              "englishPractice": true
+            },
+            {
+              "en": "My friend thinks it is good.",
+              "sv": "My friend thinks it is good.",
+              "englishPractice": true
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Specific result",
+              "sv": "Konkret resultat"
+            },
+            {
+              "en": "Opinion or assumption",
+              "sv": "Åsikt eller antagande"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "feedback": {
+            "en": "Look for a result that somebody could check.",
+            "sv": "Leta efter ett resultat som någon kan kontrollera."
+          }
+        },
+        {
+          "id": "choose-solid-evidence-work",
+          "type": "worked",
+          "skill": "english-lang.discourse.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Larger sail",
+                  "sv": "Larger sail",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Small sail: 2 N",
+                  "sv": "Small sail: 2 N",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Large sail: 4 N",
+                  "sv": "Large sail: 4 N",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Compare both readings. The larger reading supports the point about pull.",
+            "sv": "Jämför båda värdena. Det högre värdet stöder påståendet om dragkraft."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Compare both readings. The larger reading supports the point about pull.",
+                "sv": "Jämför båda värdena. Det högre värdet stöder påståendet om dragkraft."
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Wide beam bends less",
+                      "sv": "Wide beam bends less",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Narrow beam: 8 mm",
+                      "sv": "Narrow beam: 8 mm",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Wide beam: 3 mm",
+                      "sv": "Wide beam: 3 mm",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              },
+              "highlight": "tiles",
+              "show": {
+                "en": "Choose a sentence that uses the two readings as evidence.",
+                "sv": "Välj en mening som använder båda värdena som belägg."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which sentence gives evidence for the point?",
+                  "sv": "Vilken mening ger belägg för påståendet?"
+                },
+                "options": [
+                  {
+                    "en": "For example, the beams were both brown.",
+                    "sv": "For example, the beams were both brown.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "For example, the wide beam bent 3 mm versus 8 mm for the other.",
+                    "sv": "For example, the wide beam bent 3 mm versus 8 mm for the other.",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "The two measurements directly compare how much each beam bent.",
+                "sv": "Mätvärdena visar precis hur mycket varje balk böjde sig."
+              }
+            }
+          ]
+        },
+        {
+          "id": "choose-solid-evidence-check",
+          "type": "check",
+          "skill": "english-lang.discourse.support",
+          "why": "choose-solid-evidence-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which evidence supports the point that a lid reduces splashing?",
+              "sv": "Vilket belägg stöder påståendet att ett lock minskar stänket?"
+            },
+            "options": [
+              {
+                "en": "The lid had a handle.",
+                "sv": "The lid had a handle.",
+                "englishPractice": true
+              },
+              {
+                "en": "People liked the lid.",
+                "sv": "People liked the lid.",
+                "englishPractice": true
+              },
+              {
+                "en": "The lidded cup spilled 2 mL. The open cup spilled 12 mL.",
+                "sv": "The lidded cup spilled 2 mL. The open cup spilled 12 mL.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "The two measured amounts show how much each cup spilled.",
+            "sv": "De två uppmätta mängderna visar hur mycket som skvätte ur varje mugg."
+          }
+        },
+        {
+          "id": "choose-solid-evidence-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would you measure to check a claim about a ramp?",
+            "sv": "Vad skulle du mäta för att kontrollera ett påstående om en ramp?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.peel-paragraphs.explain-and-consider",
+      "subject": "english",
+      "unit": "english.english-lang.peel-paragraphs",
+      "skills": [
+        "english-lang.discourse.support",
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "English language"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Explain the result and consider another view",
+        "sv": "Förklaringar och invändningar"
+      },
+      "summary": {
+        "en": "Say how your evidence supports your point, then consider a different view.",
+        "sv": "Förklara hur belägget stöder ditt påstående. Fundera sedan på hur andra kan se på saken."
+      },
+      "beats": [
+        {
+          "id": "explain-and-consider-model",
+          "type": "explainer",
+          "skill": "english-lang.discourse.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Rubber: slipped 2 cm",
+                  "sv": "Rubber: slipped 2 cm",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Wood: slipped 9 cm",
+                  "sv": "Wood: slipped 9 cm",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Evidence gives the readings. The explanation tells what they show or why the change happened.",
+                "sv": "Mätvärdena är belägget. Förklaringen säger vad de visar eller varför något förändrades."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "This shows that can start a sentence explaining what your result means.",
+                "sv": "This shows that kan inleda en mening om vad resultatet betyder."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use however to introduce a different view or a drawback worth considering.",
+                "sv": "However leder in en annan synpunkt. Det kan också presentera en nackdel."
+              }
+            },
+            {
+              "at": 21,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which line explains why the tray slipped less on rubber?",
+                "sv": "Vilken rad förklarar varför brickan gled mindre på gummi?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which line explains why the tray slipped less on rubber?",
+                    "sv": "Vilken rad förklarar varför brickan gled mindre på gummi?"
+                  },
+                  "options": [
+                    {
+                      "en": "We wrote down 2 cm.",
+                      "sv": "We wrote down 2 cm.",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Rubber grips the tray, so it travels less before it stops.",
+                      "sv": "Rubber grips the tray, so it travels less before it stops.",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "The grip explains why the tray moved a smaller distance.",
+                  "sv": "Greppet förklarar varför brickan gled en kortare sträcka."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "explain-and-consider-interact",
+          "skill": "english-lang.discourse.support",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "For example,",
+                "sv": "For example,",
+                "englishPractice": true
+              },
+              {
+                "en": "introduces evidence",
+                "sv": "inleder ett exempel som stöd"
+              }
+            ],
+            [
+              {
+                "en": "This shows that",
+                "sv": "This shows that",
+                "englishPractice": true
+              },
+              {
+                "en": "explains what evidence means",
+                "sv": "förklarar vad belägget betyder"
+              }
+            ],
+            [
+              {
+                "en": "However,",
+                "sv": "However,",
+                "englishPractice": true
+              },
+              {
+                "en": "introduces a different view",
+                "sv": "inleder en annan synpunkt"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "explain-and-consider-work",
+          "type": "worked",
+          "skill": "english-lang.discourse.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Braced: 12 books",
+                  "sv": "Braced: 12 books",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Unbraced: 5 books",
+                  "sv": "Unbraced: 5 books",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The brace supports the middle. That helps the shelf bend less under load.",
+            "sv": "Stödet under mitten gör att hyllan böjer sig mindre när den belastas."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "The brace supports the middle. That helps the shelf bend less under load.",
+                "sv": "Stödet under mitten gör att hyllan böjer sig mindre när den belastas."
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Brace holds more load",
+                      "sv": "Brace holds more load",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Brace takes up space",
+                      "sv": "Brace takes up space",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              },
+              "highlight": "tiles",
+              "show": {
+                "en": "The second idea points out a drawback of adding the brace.",
+                "sv": "Den andra tanken tar upp en nackdel med att lägga till stödet."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which word introduces the drawback?",
+                  "sv": "Vilket ord inleder nackdelen?"
+                },
+                "options": [
+                  {
+                    "en": "Therefore",
+                    "sv": "Therefore",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "However",
+                    "sv": "However",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "Firstly",
+                    "sv": "Firstly",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "However signals the shift from a benefit to a drawback.",
+                "sv": "However visar att texten går från en fördel till en nackdel."
+              }
+            }
+          ]
+        },
+        {
+          "id": "explain-and-consider-check",
+          "type": "check",
+          "skill": "english-lang.discourse.support",
+          "why": "explain-and-consider-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The braced shelf bent less. Which line explains why?",
+              "sv": "Vilken rad förklarar resultatet? ”The braced shelf bent less.”"
+            },
+            "options": [
+              {
+                "en": "The brace supported the middle, so the wood bent less under the load.",
+                "sv": "The brace supported the middle, so the wood bent less under the load.",
+                "englishPractice": true
+              },
+              {
+                "en": "The shelf was beside a window.",
+                "sv": "The shelf was beside a window.",
+                "englishPractice": true
+              },
+              {
+                "en": "The shelf bent by 2 mm.",
+                "sv": "The shelf bent by 2 mm.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The support under the middle gives a reason for the smaller change.",
+            "sv": "Stödet under mitten förklarar varför hyllan böjde sig mindre."
+          }
+        },
+        {
+          "id": "explain-and-consider-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What can you add to turn a measurement into an explanation?",
+            "sv": "Vad kan du lägga till för att förklara vad ett mätvärde visar?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "8-4",
+      "lessons": [
+        "english.english-lang.peel-paragraphs.make-a-point-and-link",
+        "english.english-lang.peel-paragraphs.choose-solid-evidence",
+        "english.english-lang.peel-paragraphs.explain-and-consider"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "8-4",
+      "q": 0,
+      "beat": "make-a-point-and-link-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 1,
+      "beat": "make-a-point-and-link-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 2,
+      "beat": "choose-solid-evidence-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 3,
+      "beat": "explain-and-consider-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 4,
+      "beat": "make-a-point-and-link-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 5,
+      "beat": "make-a-point-and-link-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 6,
+      "beat": "choose-solid-evidence-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 7,
+      "beat": "explain-and-consider-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 8,
+      "beat": "choose-solid-evidence-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 9,
+      "beat": "make-a-point-and-link-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "8-4",
+      "q": 10,
+      "beat": "make-a-point-and-link-work",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-4",
+      "q": 11,
+      "beat": "explain-and-consider-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "8-4",
+      "q": 12,
+      "beat": "make-a-point-and-link-work",
+      "skill": "english-lang.discourse.support"
+    }
+  ]
+}

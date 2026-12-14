@@ -1,0 +1,1370 @@
+{
+  "unit": "day3.maths",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day3.maths.skate-park",
+      "subject": "maths",
+      "unit": "day3.maths",
+      "level": 7,
+      "minutes": 40,
+      "skills": [
+        "measurement.perimeter.calculate",
+        "measurement.area.calculate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Skate Park Designer: area & perimeter",
+        "sv": "Rita en skatepark: area och omkrets"
+      },
+      "summary": {
+        "en": "Plan a skate park. Calculate the surface to cover and the distance around each deck.",
+        "sv": "Rita en skatepark. Räkna ut hur stor yta du behöver täcka och hur långt det är runt varje del."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day3.maths.skate-park.cover",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day3.maths.skate-park.supply-desk",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day3.maths.skate-park.reading-a",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day3.maths.skate-park.boss-mats",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day3.maths.skate-park.cover",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5 tiles per row",
+                  "sv": "5 plattor per rad"
+                },
+                {
+                  "en": "3 rows",
+                  "sv": "3 rader"
+                },
+                {
+                  "en": "15 square tiles",
+                  "sv": "15 kvadratiska plattor"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Area measures the surface. Cover a rectangular landing with equal square tiles.",
+                "sv": "Area mäter ytan. Täck en rektangulär landningsyta med lika stora kvadratiska plattor."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiply 5 tiles in each row by 3 rows. If each tile is one square metre, the total area is 15 square metres.",
+                "sv": "Multiplicera 5 plattor per rad med 3 rader. Om varje platta är en kvadratmeter blir arean 15 kvadratmeter."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.edge",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5 m",
+                  "sv": "5 m"
+                },
+                {
+                  "en": "3 m",
+                  "sv": "3 m"
+                },
+                {
+                  "en": "5 m",
+                  "sv": "5 m"
+                },
+                {
+                  "en": "3 m",
+                  "sv": "3 m"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Perimeter is the distance around a shape. Follow all four sides as if you were laying edging.",
+                "sv": "Omkretsen är sträckan runt en figur. Följ de fyra sidorna som om du lade en list runt kanten."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Add 5 + 3 + 5 + 3. The edging is 16 metres long. A different rectangle can have that same perimeter.",
+                "sv": "Räkna 5 + 3 + 5 + 3. Kantlisten blir 16 meter lång. En annan rektangel kan ha samma omkrets."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.join",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6 × 4",
+                  "sv": "6 × 4"
+                },
+                {
+                  "en": "2 × 3",
+                  "sv": "2 × 3"
+                },
+                {
+                  "en": "30 m²",
+                  "sv": "30 m²"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Split an L-shaped skate area into two rectangles with no overlap. One is 6 m by 4 m. The other is 2 m by 3 m.",
+                "sv": "Dela en L-formad skateyta i två rektanglar som inte överlappar. Den ena är 6 m gånger 4 m. Den andra är 2 m gånger 3 m."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Add their areas: 24 + 6 = 30 m². For edging, skip the shared join because it is inside the shape.",
+                "sv": "Lägg ihop areorna: 24 + 6 = 30 m². Hoppa över skarven när du lägger kantlisten. Skarven ligger inne i figuren."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "8 × 3",
+                  "sv": "8 × 3"
+                },
+                {
+                  "en": "24 m²",
+                  "sv": "24 m²"
+                },
+                {
+                  "en": "22 m",
+                  "sv": "22 m"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The landing rectangle is 8 m long and 3 m wide. Find the surface and the edging.",
+                "sv": "Landningsytan är 8 m lång och 3 m bred. Räkna ut arean och längden på kantlisten."
+              }
+            },
+            {
+              "show": {
+                "en": "Cover: 8 × 3 = 24 square metres.",
+                "sv": "Täck: 8 × 3 = 24 kvadratmeter."
+              }
+            },
+            {
+              "show": {
+                "en": "Edge: 8 + 3 + 8 + 3 = 22 metres.",
+                "sv": "Kant: 8 + 3 + 8 + 3 = 22 meter."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.supply-desk",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Rubber tiles",
+              "sv": "Gummiplattor"
+            },
+            {
+              "en": "Boundary tape",
+              "sv": "Kanttejp"
+            },
+            {
+              "en": "Tiles and a fence",
+              "sv": "Plattor och staket"
+            },
+            {
+              "en": "Paint the whole surface",
+              "sv": "Måla hela ytan"
+            },
+            {
+              "en": "Trim around a deck",
+              "sv": "List runt en yta"
+            },
+            {
+              "en": "Surface mats and edge pads",
+              "sv": "Ytmattor och kantskydd"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Cover",
+              "sv": "Täcka"
+            },
+            {
+              "en": "Edge",
+              "sv": "Kant"
+            },
+            {
+              "en": "Both",
+              "sv": "Båda"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "The supplies are sorted by where they go.",
+            "sv": "Materialet är sorterat efter var det ska användas."
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.design-board",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Check four designs before you open the park.",
+            "sv": "Kontrollera fyra ritningar innan parken öppnar."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "A 4 m by 4 m landing needs how many square metres of mat?",
+                  "sv": "Hur många kvadratmeter matta täcker en yta på 4 m gånger 4 m?"
+                },
+                "options": [
+                  {
+                    "en": "8",
+                    "sv": "8"
+                  },
+                  {
+                    "en": "16",
+                    "sv": "16"
+                  },
+                  {
+                    "en": "20",
+                    "sv": "20"
+                  }
+                ],
+                "answer": 1
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "How much edging surrounds a 6 m by 2 m deck?",
+                  "sv": "Hur mycket kantlist går runt en yta på 6 m gånger 2 m?"
+                },
+                "options": [
+                  {
+                    "en": "8 m",
+                    "sv": "8 m"
+                  },
+                  {
+                    "en": "12 m",
+                    "sv": "12 m"
+                  },
+                  {
+                    "en": "16 m",
+                    "sv": "16 m"
+                  }
+                ],
+                "answer": 2
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two non-overlapping decks have areas 15 and 10 square metres. Find the total.",
+                  "sv": "Två ytor som inte överlappar har areorna 15 och 10 kvadratmeter. Räkna ut den totala arean."
+                },
+                "options": [
+                  {
+                    "en": "25 m²",
+                    "sv": "25 m²"
+                  },
+                  {
+                    "en": "50 m²",
+                    "sv": "50 m²"
+                  },
+                  {
+                    "en": "5 m²",
+                    "sv": "5 m²"
+                  }
+                ],
+                "answer": 0
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Where does edging go on two joined decks?",
+                  "sv": "Var ska kantlisten sitta på två sammanfogade ytor?"
+                },
+                "options": [
+                  {
+                    "en": "Along the join",
+                    "sv": "Längs skarven"
+                  },
+                  {
+                    "en": "Around the outside",
+                    "sv": "Runt utsidan"
+                  },
+                  {
+                    "en": "Across both decks",
+                    "sv": "Tvärs över båda ytorna"
+                  }
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.reading-a",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Sam brought a dry mat. After one run he carried it inside and wiped the wheels. What can you infer?",
+              "sv": "Sam brought a dry mat. After one run he carried it inside and wiped the wheels. Vad kan du lista ut?"
+            },
+            "options": [
+              {
+                "en": "The mat got wet",
+                "sv": "The mat got wet"
+              },
+              {
+                "en": "He lost the mat",
+                "sv": "He lost the mat"
+              },
+              {
+                "en": "The wheels stayed clean",
+                "sv": "The wheels stayed clean"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Notice what Sam does after the run.",
+              "sv": "Läs vad Sam gör efter åket."
+            },
+            {
+              "en": "Why might the wheels need wiping?",
+              "sv": "Varför kan hjulen behöva torkas?"
+            },
+            {
+              "en": "Wiping the wheels suggests he rolled through moisture.",
+              "sv": "Sam torkar hjulen. Det tyder på att han åkte över något fuktigt."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Clue",
+                  "sv": "Ledtråd"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.science-a",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A puddle disappears on a warm deck. Which process can explain it?",
+              "sv": "En vattenpöl försvinner på en varm yta. Vilken process kan förklara det?"
+            },
+            "options": [
+              {
+                "en": "Freezing",
+                "sv": "Frysning"
+              },
+              {
+                "en": "Evaporation",
+                "sv": "Avdunstning"
+              },
+              {
+                "en": "Melting",
+                "sv": "Smältning"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "The puddle begins as liquid.",
+              "sv": "Pölen är flytande från början."
+            },
+            {
+              "en": "Think about water mixing with the air as a gas.",
+              "sv": "Tänk på att vatten kan blandas med luften som gas."
+            },
+            {
+              "en": "Liquid water becomes water vapour through evaporation.",
+              "sv": "Flytande vatten blir vattenånga genom avdunstning."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Liquid",
+                  "sv": "Vätska"
+                },
+                {
+                  "en": "Gas",
+                  "sv": "Gas"
+                },
+                {
+                  "en": "Solid",
+                  "sv": "Fast form"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.small-deck",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A practice deck is 4 m by 3 m. What is its area in square metres?",
+              "sv": "En övningsyta är 4 m lång och 3 m bred. Hur stor är arean i kvadratmeter?"
+            },
+            "answer": 12
+          },
+          "hints": [
+            {
+              "en": "Picture rows of square tiles.",
+              "sv": "Tänk dig rader med kvadratiska plattor."
+            },
+            {
+              "en": "Multiply 4 by 3.",
+              "sv": "Multiplicera 4 med 3."
+            },
+            {
+              "en": "4 × 3 = 12 square metres cover the deck.",
+              "sv": "4 × 3 = 12 kvadratmeter täcker ytan."
+            }
+          ],
+          "why": "day3.maths.skate-park.example"
+        },
+        {
+          "id": "day3.maths.skate-park.reading-b",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Mia put her helmet on the bench. She ran back from the gate before her first ride and grabbed it. What can you infer?",
+              "sv": "Mia put her helmet on the bench. She ran back from the gate before her first ride and grabbed it. Vad kan du lista ut?"
+            },
+            "options": [
+              {
+                "en": "She dropped the bench",
+                "sv": "She dropped the bench"
+              },
+              {
+                "en": "She had left her helmet behind",
+                "sv": "She had left her helmet behind"
+              },
+              {
+                "en": "Someone took her helmet",
+                "sv": "Someone took her helmet"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Look at what stayed on the bench.",
+              "sv": "Titta på vad som låg kvar på bänken."
+            },
+            {
+              "en": "What does Mia grab after going back?",
+              "sv": "Vad hämtar Mia när hon går tillbaka?"
+            },
+            {
+              "en": "She returned for the helmet she had left on the bench.",
+              "sv": "Hon gick tillbaka efter hjälmen hon lämnat på bänken."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Clue",
+                  "sv": "Ledtråd"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.science-b",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Drops form outside a cold water bottle. The bottle is sealed. Where did the drops come from?",
+              "sv": "Droppar bildas utanpå en kall vattenflaska. Flaskan är stängd. Varifrån kommer dropparna?"
+            },
+            "options": [
+              {
+                "en": "Water vapour in the air",
+                "sv": "Vattenånga i luften"
+              },
+              {
+                "en": "The dry label",
+                "sv": "Den torra etiketten"
+              },
+              {
+                "en": "Ice inside leaking through plastic",
+                "sv": "Is inuti som läcker genom plasten"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Look for water outside the bottle.",
+              "sv": "Leta efter vatten utanför flaskan."
+            },
+            {
+              "en": "Air contains water vapour even when you cannot see it.",
+              "sv": "Luften innehåller vattenånga även när du inte ser den."
+            },
+            {
+              "en": "Water vapour in the air cools and condenses into drops.",
+              "sv": "Vattenånga i luften kyls och kondenserar till droppar."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Liquid",
+                  "sv": "Vätska"
+                },
+                {
+                  "en": "Gas",
+                  "sv": "Gas"
+                },
+                {
+                  "en": "Solid",
+                  "sv": "Fast form"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.english-a",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Yesterday I ___ my scooter to the park.",
+              "sv": "Välj det engelska ord som passar. Yesterday I ___ my scooter to the park."
+            },
+            "options": [
+              {
+                "en": "ride",
+                "sv": "ride"
+              },
+              {
+                "en": "ridden",
+                "sv": "ridden"
+              },
+              {
+                "en": "rode",
+                "sv": "rode"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Look at the time word.",
+              "sv": "Titta på tidsordet."
+            },
+            {
+              "en": "Yesterday calls for the simple past of ride.",
+              "sv": "Yesterday visar att du behöver dåtidsformen av ride."
+            },
+            {
+              "en": "The simple past of ride is rode.",
+              "sv": "Preteritumformen av ride är rode."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Today",
+                  "sv": "Today"
+                },
+                {
+                  "en": "Yesterday",
+                  "sv": "Yesterday"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.geo-a",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "On a north-up map, the ramp is up and left from the kiosk. Which direction is that?",
+              "sv": "På en karta med norr uppåt ligger rampen uppåt och till vänster om kiosken. Vilket väderstreck är det?"
+            },
+            "options": [
+              {
+                "en": "Northwest",
+                "sv": "Nordväst"
+              },
+              {
+                "en": "Southwest",
+                "sv": "Sydväst"
+              },
+              {
+                "en": "Northeast",
+                "sv": "Nordost"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Up and left are two directions.",
+              "sv": "Uppåt och vänster är två riktningar."
+            },
+            {
+              "en": "Up is north and left is west.",
+              "sv": "Uppåt är norr och vänster är väster."
+            },
+            {
+              "en": "North plus west gives northwest.",
+              "sv": "Norr och väster ger nordväst."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Map",
+                  "sv": "Karta"
+                },
+                {
+                  "en": "Park",
+                  "sv": "Park"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.long-edge",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A deck is 9 m by 4 m. How many metres of edging go all the way around?",
+              "sv": "En yta är 9 m lång och 4 m bred. Hur många meter kantlist behövs runt hela ytan?"
+            },
+            "answer": 26
+          },
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ ytterkanten."
+            },
+            {
+              "en": "Count two 9 m sides and two 4 m sides.",
+              "sv": "Räkna två sidor på 9 m och två på 4 m."
+            },
+            {
+              "en": "9 + 4 + 9 + 4 = 26 metres.",
+              "sv": "9 + 4 + 9 + 4 = 26 meter."
+            }
+          ],
+          "why": "day3.maths.skate-park.example"
+        },
+        {
+          "id": "day3.maths.skate-park.english-b",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Yesterday Noor ___ her helmet at the gate.",
+              "sv": "Välj det engelska ord som passar. Yesterday Noor ___ her helmet at the gate."
+            },
+            "options": [
+              {
+                "en": "finds",
+                "sv": "finds"
+              },
+              {
+                "en": "found",
+                "sv": "found"
+              },
+              {
+                "en": "find",
+                "sv": "find"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "The sentence starts with yesterday.",
+              "sv": "Meningen börjar med yesterday."
+            },
+            {
+              "en": "Use the simple past of find.",
+              "sv": "Använd preteritumformen av find."
+            },
+            {
+              "en": "The simple past of find is found.",
+              "sv": "Preteritumformen av find är found."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Today",
+                  "sv": "Today"
+                },
+                {
+                  "en": "Yesterday",
+                  "sv": "Yesterday"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.geo-b",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "On a planning map, 1 cm represents 4 m. Two gates are 3 cm apart on the map. How far apart are they?",
+              "sv": "På en ritning motsvarar 1 cm fyra meter. Två grindar ligger 3 cm från varandra på ritningen. Hur långt är avståndet?"
+            },
+            "options": [
+              {
+                "en": "7 m",
+                "sv": "7 m"
+              },
+              {
+                "en": "4 m",
+                "sv": "4 m"
+              },
+              {
+                "en": "12 m",
+                "sv": "12 m"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Each centimetre stands for the same distance.",
+              "sv": "Varje centimeter motsvarar samma sträcka."
+            },
+            {
+              "en": "Count three groups of four metres.",
+              "sv": "Räkna tre grupper med fyra meter i varje."
+            },
+            {
+              "en": "3 × 4 m = 12 m between the gates.",
+              "sv": "3 × 4 m = 12 m mellan grindarna."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Map",
+                  "sv": "Karta"
+                },
+                {
+                  "en": "Park",
+                  "sv": "Park"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.area-check",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A practice deck is 14 m by 9 m. What is its area in square metres?",
+              "sv": "En övningsyta är 14 m lång och 9 m bred. Hur stor är arean i kvadratmeter?"
+            },
+            "answer": 126
+          },
+          "hints": [
+            {
+              "en": "Picture rows of square tiles.",
+              "sv": "Tänk dig rader med kvadratiska plattor."
+            },
+            {
+              "en": "Multiply 14 by 9.",
+              "sv": "Multiplicera 14 med 9."
+            },
+            {
+              "en": "14 × 9 = 126 square metres cover the deck.",
+              "sv": "14 × 9 = 126 kvadratmeter täcker ytan."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "why": "day3.maths.skate-park.example"
+        },
+        {
+          "id": "day3.maths.skate-park.swedish-a",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read: Rampen var hal, trots att solen sken. Which phrase contrasts the two details?",
+              "sv": "Läs: Rampen var hal, trots att solen sken. Vilket uttryck visar kontrasten mellan detaljerna?"
+            },
+            "options": [
+              {
+                "en": "var hal",
+                "sv": "var hal"
+              },
+              {
+                "en": "trots att",
+                "sv": "trots att"
+              },
+              {
+                "en": "solen sken",
+                "sv": "solen sken"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Find the link between the two parts.",
+              "sv": "Hitta länken mellan delarna."
+            },
+            {
+              "en": "The link tells you the two facts were unexpected together.",
+              "sv": "Bindeordet visar att det ena är oväntat med tanke på det andra."
+            },
+            {
+              "en": "Trots att signals that the sun was shining but the ramp was still slippery.",
+              "sv": "Trots att visar att solen sken samtidigt som rampen ändå var hal."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Läs meningen",
+                  "sv": "Läs meningen"
+                },
+                {
+                  "en": "Hitta ledtråden",
+                  "sv": "Hitta ledtråden"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.logic-a",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Complete the pattern: 4, 9, 19, 39, ___.",
+              "sv": "Fortsätt mönstret: 4, 9, 19, 39, ___."
+            },
+            "answer": 79
+          },
+          "hints": [
+            {
+              "en": "Test a rule on more than one pair.",
+              "sv": "Pröva en regel på fler än ett talpar."
+            },
+            {
+              "en": "Double, then add one.",
+              "sv": "Dubbla och lägg till ett."
+            },
+            {
+              "en": "39 × 2 + 1 = 79.",
+              "sv": "39 × 2 + 1 = 79."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Input",
+                  "sv": "In"
+                },
+                {
+                  "en": "Rule",
+                  "sv": "Regel"
+                },
+                {
+                  "en": "Output",
+                  "sv": "Ut"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.joined-decks",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A 9 m by 6 m deck joins a 3 m by 4 m deck without overlap. What is the combined area in square metres?",
+              "sv": "Två ytor på 9 × 6 m och 3 × 4 m överlappar inte. Vad är deras totala area i kvadratmeter?"
+            },
+            "answer": 66
+          },
+          "hints": [
+            {
+              "en": "Find each area separately.",
+              "sv": "Räkna ut varje area för sig."
+            },
+            {
+              "en": "Multiply 9 × 6 and 3 × 4; then add the results.",
+              "sv": "Multiplicera 9 × 6 och 3 × 4. Addera sedan resultaten."
+            },
+            {
+              "en": "54 + 12 = 66 square metres.",
+              "sv": "54 + 12 = 66 kvadratmeter."
+            }
+          ],
+          "why": "day3.maths.skate-park.join"
+        },
+        {
+          "id": "day3.maths.skate-park.edge-check",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A deck is 17 m by 8 m. How many metres of edging go all the way around?",
+              "sv": "En yta är 17 m lång och 8 m bred. Hur många meter kantlist behövs runt hela ytan?"
+            },
+            "answer": 50
+          },
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ ytterkanten."
+            },
+            {
+              "en": "Count two 17 m sides and two 8 m sides.",
+              "sv": "Räkna två sidor på 17 m och två på 8 m."
+            },
+            {
+              "en": "17 + 8 + 17 + 8 = 50 metres.",
+              "sv": "17 + 8 + 17 + 8 = 50 meter."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "why": "day3.maths.skate-park.example"
+        },
+        {
+          "id": "day3.maths.skate-park.swedish-b",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read: Alla gick in utom Lina, som väntade vid grinden. Who stayed outside?",
+              "sv": "Läs: Alla gick in utom Lina, som väntade vid grinden. Vem stannade ute?"
+            },
+            "options": [
+              {
+                "en": "Alla",
+                "sv": "Alla"
+              },
+              {
+                "en": "Ingen",
+                "sv": "Ingen"
+              },
+              {
+                "en": "Lina",
+                "sv": "Lina"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Look for the word introducing an exception.",
+              "sv": "Leta efter ordet som visar ett undantag."
+            },
+            {
+              "en": "Utom introduces the person who did something different.",
+              "sv": "Utom står före den som gjorde något annat."
+            },
+            {
+              "en": "Lina is the exception; she waited at the gate.",
+              "sv": "Lina är undantaget. Hon väntade vid grinden."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Läs meningen",
+                  "sv": "Läs meningen"
+                },
+                {
+                  "en": "Hitta ledtråden",
+                  "sv": "Hitta ledtråden"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.logic-b",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Complete the pattern: 3, 8, 18, 38, ___.",
+              "sv": "Fortsätt mönstret: 3, 8, 18, 38, ___."
+            },
+            "answer": 78
+          },
+          "hints": [
+            {
+              "en": "Test a rule on more than one pair.",
+              "sv": "Pröva en regel på fler än ett talpar."
+            },
+            {
+              "en": "Double, then add two.",
+              "sv": "Dubbla och lägg till två."
+            },
+            {
+              "en": "38 × 2 + 2 = 78.",
+              "sv": "38 × 2 + 2 = 78."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Input",
+                  "sv": "In"
+                },
+                {
+                  "en": "Rule",
+                  "sv": "Regel"
+                },
+                {
+                  "en": "Output",
+                  "sv": "Ut"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.maths.skate-park.boss-mats",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A practice deck is 7 m by 6 m. What is its area in square metres?",
+              "sv": "En övningsyta är 7 m lång och 6 m bred. Hur stor är arean i kvadratmeter?"
+            },
+            "answer": 42
+          },
+          "hints": [
+            {
+              "en": "Picture rows of square tiles.",
+              "sv": "Tänk dig rader med kvadratiska plattor."
+            },
+            {
+              "en": "Multiply 7 by 6.",
+              "sv": "Multiplicera 7 med 6."
+            },
+            {
+              "en": "7 × 6 = 42 square metres cover the deck.",
+              "sv": "7 × 6 = 42 kvadratmeter täcker ytan."
+            }
+          ],
+          "why": "day3.maths.skate-park.example"
+        },
+        {
+          "id": "day3.maths.skate-park.boss-edging",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A deck is 10 m by 7 m. How many metres of edging go all the way around?",
+              "sv": "En yta är 10 m lång och 7 m bred. Hur många meter kantlist behövs runt hela ytan?"
+            },
+            "answer": 34
+          },
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ ytterkanten."
+            },
+            {
+              "en": "Count two 10 m sides and two 7 m sides.",
+              "sv": "Räkna två sidor på 10 m och två på 7 m."
+            },
+            {
+              "en": "10 + 7 + 10 + 7 = 34 metres.",
+              "sv": "10 + 7 + 10 + 7 = 34 meter."
+            }
+          ],
+          "why": "day3.maths.skate-park.example"
+        },
+        {
+          "id": "day3.maths.skate-park.boss-compare",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A 2 m by 8 m deck and a 4 m by 4 m deck cover the same area. Which uses less edging?",
+              "sv": "En yta på 2 m gånger 8 m och en yta på 4 m gånger 4 m har samma area. Vilken behöver mindre kantlist?"
+            },
+            "options": [
+              {
+                "en": "The 2 × 8 deck",
+                "sv": "Ytan 2 × 8"
+              },
+              {
+                "en": "They use the same",
+                "sv": "De behöver lika mycket"
+              },
+              {
+                "en": "The 4 × 4 deck",
+                "sv": "Ytan 4 × 4"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Compare the distances around the decks.",
+              "sv": "Jämför sträckorna runt ytorna."
+            },
+            {
+              "en": "Add all four sides for each deck.",
+              "sv": "Addera alla fyra sidor för varje yta."
+            },
+            {
+              "en": "The square takes 16 m of edging. The long deck takes 20 m.",
+              "sv": "Kvadraten behöver 16 m kantlist. Den långa ytan behöver 20 m."
+            }
+          ],
+          "why": "day3.maths.skate-park.example"
+        },
+        {
+          "id": "day3.maths.skate-park.boss-cutout",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A 12 m by 8 m deck has a 3 m by 2 m opening. How many square metres of mat cover the remaining deck?",
+              "sv": "En yta på 12 m gånger 8 m har en öppning som är 3 m gånger 2 m. Hur många kvadratmeter matta täcker resten?"
+            },
+            "answer": 90
+          },
+          "hints": [
+            {
+              "en": "The opening takes away part of the rectangle.",
+              "sv": "Öppningen tar bort en del av rektangeln."
+            },
+            {
+              "en": "Subtract the area of a 3 m by 2 m rectangle from 12 × 8.",
+              "sv": "Dra bort arean av 3 m gånger 2 m från 12 × 8."
+            },
+            {
+              "en": "96 − 6 = 90 square metres to cover.",
+              "sv": "96 − 6 = 90 kvadratmeter att täcka."
+            }
+          ],
+          "why": "day3.maths.skate-park.join"
+        }
+      ]
+    }
+  ]
+}

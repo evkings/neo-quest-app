@@ -1,0 +1,1442 @@
+{
+  "unit": "day5.choose-your-path",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day5.english.reading.choose-your-path",
+      "subject": "reading",
+      "unit": "day5.choose-your-path",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-comp.events.sequence",
+        "read-comp.causes.connect",
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "reading"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Choose-Your-Path Story",
+        "sv": "Välj berättelsens väg"
+      },
+      "summary": {
+        "en": "Follow Pip’s story and use evidence to choose a route through the harbour.",
+        "sv": "Följ Pips berättelse och använd textens ledtrådar för att välja väg genom hamnen."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day5.english.reading.choose-your-path.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day5.english.reading.choose-your-path.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day5.english.reading.choose-your-path.reading-pair-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day5.english.reading.choose-your-path.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day5.english.reading.choose-your-path.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Pip has a spare key.",
+                  "sv": "Pip has a spare key."
+                },
+                {
+                  "en": "The crew is on Lighthouse Pier.",
+                  "sv": "The crew is on Lighthouse Pier."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Find the character’s goal before choosing a route.",
+                "sv": "Hitta huvudpersonens mål innan du väljer väg."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Pip wants to bring the key to the crew.",
+                "sv": "Pip vill lämna nyckeln till besättningen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The bridge is shut.",
+                  "sv": "The bridge is shut."
+                },
+                {
+                  "en": "The quay path is open.",
+                  "sv": "The quay path is open."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A story clue can cut off one route and open another.",
+                "sv": "En ledtråd i texten kan stänga en väg och öppna en annan."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Match the choice to the clue that supports it.",
+                "sv": "Koppla valet till ledtråden som stöder det."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Wind lifts the map.",
+                  "sv": "Wind lifts the map."
+                },
+                {
+                  "en": "A wall shelters the steps.",
+                  "sv": "A wall shelters the steps."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Think about what could happen next on each route.",
+                "sv": "Tänk på vad som kan hända härnäst längs varje väg."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Predict a result using the details already in the story.",
+                "sv": "Vad kan hända efter ditt val? Använd detaljerna i texten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Bridge: closed",
+                  "sv": "Bridge: closed"
+                },
+                {
+                  "en": "Quay: open",
+                  "sv": "Quay: open"
+                },
+                {
+                  "en": "Goal: deliver the key",
+                  "sv": "Goal: deliver the key"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Start with Pip’s goal. The crew needs the key.",
+                "sv": "Utgå från Pips mål. Besättningen behöver nyckeln."
+              }
+            },
+            {
+              "show": {
+                "en": "The closed bridge blocks one route.",
+                "sv": "Den stängda bron blockerar en väg."
+              }
+            },
+            {
+              "show": {
+                "en": "Choose the quay. It is open and leads to the pier.",
+                "sv": "Välj vägen längs kajen. Den är öppen och leder till piren."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each card to inspect the clues.",
+            "sv": "Öppna varje kort och granska ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read the quay route",
+                  "sv": "Läs om vägen längs kajen"
+                },
+                {
+                  "en": "Choose the wall path",
+                  "sv": "Välj vägen längs muren"
+                },
+                {
+                  "en": "Choose the pier path",
+                  "sv": "Välj vägen längs piren"
+                },
+                {
+                  "en": "Join the crew",
+                  "sv": "Hitta besättningen"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Read the quay route",
+                "sv": "Läs om vägen längs kajen"
+              },
+              "reveal": {
+                "en": "Pip follows the quay to a fork. Both branches reach the pier.",
+                "sv": "Pip följer kajen till ett vägskäl. Båda vägarna leder till piren."
+              }
+            },
+            {
+              "label": {
+                "en": "Choose the wall path",
+                "sv": "Välj vägen längs muren"
+              },
+              "reveal": {
+                "en": "The wall blocks the wind. Pip can unfold the map.",
+                "sv": "Muren skyddar mot vinden. Pip kan veckla ut kartan."
+              }
+            },
+            {
+              "label": {
+                "en": "Choose the pier path",
+                "sv": "Välj vägen längs piren"
+              },
+              "reveal": {
+                "en": "The wind lifts a corner of the map. Pip clips it to the bag.",
+                "sv": "Vinden lyfter kartans hörn. Pip fäster den vid väskan."
+              }
+            },
+            {
+              "label": {
+                "en": "Join the crew",
+                "sv": "Hitta besättningen"
+              },
+              "reveal": {
+                "en": "A crew member waves from a boat with a yellow sail. Pip hands over the key.",
+                "sv": "En person vinkar från båten med det gula seglet. Pip lämnar över nyckeln."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Pier path",
+                    "sv": "Pier path"
+                  },
+                  {
+                    "en": "Closed bridge",
+                    "sv": "Closed bridge"
+                  },
+                  {
+                    "en": "Wall path",
+                    "sv": "Wall path"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "Pip wants to read the map in shelter. Which route fits?",
+                  "sv": "Pip vill läsa kartan i lä. Vilken väg passar?"
+                },
+                "feedback": {
+                  "en": "The wall blocks the wind.",
+                  "sv": "Muren skyddar mot vinden."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "A clip",
+                    "sv": "A clip"
+                  },
+                  {
+                    "en": "A key",
+                    "sv": "A key"
+                  },
+                  {
+                    "en": "A sail",
+                    "sv": "A sail"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "Pip chooses the pier path. Which object helps hold the map?",
+                  "sv": "Pip väljer vägen längs piren. Vad håller kartan på plats?"
+                },
+                "feedback": {
+                  "en": "Pip clips the map to the bag.",
+                  "sv": "Pip fäster kartan vid väskan."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Stone wall",
+                    "sv": "Stone wall"
+                  },
+                  {
+                    "en": "Yellow sail",
+                    "sv": "Yellow sail"
+                  },
+                  {
+                    "en": "Closed gate",
+                    "sv": "Closed gate"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "Which landmark marks the crew’s boat?",
+                  "sv": "Vilket kännetecken visar vilken båt besättningen är på?"
+                },
+                "feedback": {
+                  "en": "A crew member waves beside the yellow sail.",
+                  "sv": "En person i besättningen vinkar vid det gula seglet."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "The bridge closes",
+                    "sv": "The bridge closes"
+                  },
+                  {
+                    "en": "Pip finds a map",
+                    "sv": "Pip finds a map"
+                  },
+                  {
+                    "en": "Pip gives them the key",
+                    "sv": "Pip gives them the key"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "What happens after Pip reaches the crew?",
+                  "sv": "Vad händer när Pip kommer fram till besättningen?"
+                },
+                "feedback": {
+                  "en": "Giving the key completes the goal.",
+                  "sv": "Pip har klarat sitt mål när besättningen får nyckeln."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.reading-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "She disliked the colour of the bag",
+                "sv": "She disliked the colour of the bag"
+              },
+              {
+                "en": "She wanted to keep paint off the bag",
+                "sv": "She wanted to keep paint off the bag"
+              },
+              {
+                "en": "She was leaving the harbour",
+                "sv": "She was leaving the harbour"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Pia looked at the wet paint sign. She moved her bag away from the railing. What can you tell?",
+              "sv": "Pia looked at the wet paint sign. She moved her bag away from the railing. Vad kan du lista ut?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "The sign warns Pia that the paint can rub off.",
+              "sv": "The sign warns Pia that the paint can rub off."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.science-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Steel",
+                "sv": "Stål"
+              },
+              {
+                "en": "Wood",
+                "sv": "Trä"
+              },
+              {
+                "en": "A stone",
+                "sv": "En sten"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Which usually floats in water?",
+              "sv": "Vilket brukar flyta i vatten?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Picture the object in water.",
+              "sv": "Tänk dig föremålet i vatten."
+            },
+            {
+              "en": "Think about which material is less dense than water.",
+              "sv": "Fundera på vilket material som har lägre densitet än vatten."
+            },
+            {
+              "en": "Wood is less dense than water.",
+              "sv": "Trä har lägre densitet än vatten."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The pocket flap",
+                "sv": "The pocket flap"
+              },
+              {
+                "en": "The pier",
+                "sv": "The pier"
+              },
+              {
+                "en": "The key",
+                "sv": "The key"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Pip kept the small key dry in a pocket. What stayed dry?",
+              "sv": "Pip kept the small key dry in a pocket. Vad höll sig torrt?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "The sentence says Pip kept the key dry.",
+              "sv": "Meningen säger att Pip höll nyckeln torr."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The bridge is shut",
+                "sv": "The bridge is shut"
+              },
+              {
+                "en": "The sail is yellow",
+                "sv": "The sail is yellow"
+              },
+              {
+                "en": "The quay path is open",
+                "sv": "The quay path is open"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which clue means Pip can use the quay?",
+              "sv": "Vilken ledtråd visar att Pip kan gå längs kajen?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "An open path is available.",
+              "sv": "En öppen väg går att använda."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.reading-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Sara planned to feed the gull",
+                "sv": "Sara planned to feed the gull"
+              },
+              {
+                "en": "Sara wanted to protect her lunch",
+                "sv": "Sara wanted to protect her lunch"
+              },
+              {
+                "en": "Sara had found the crew",
+                "sv": "Sara had found the crew"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "A gull cried above the empty deck. Sara tucked the sandwich into her pocket. What can you tell?",
+              "sv": "A gull cried above the empty deck. Sara tucked the sandwich into her pocket. Vad kan du lista ut?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "The gull makes her put the food away.",
+              "sv": "The gull makes her put the food away."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.science-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Glass",
+                "sv": "Glas"
+              },
+              {
+                "en": "Cork",
+                "sv": "Kork"
+              },
+              {
+                "en": "A stone",
+                "sv": "En sten"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Which usually floats in water?",
+              "sv": "Vilket brukar flyta i vatten?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Picture the object in water.",
+              "sv": "Tänk dig föremålet i vatten."
+            },
+            {
+              "en": "Think about which material is less dense than water.",
+              "sv": "Fundera på vilket material som har lägre densitet än vatten."
+            },
+            {
+              "en": "Cork is less dense than water.",
+              "sv": "Kork har lägre densitet än vatten."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.english-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "comed",
+                "sv": "comed"
+              },
+              {
+                "en": "came",
+                "sv": "came"
+              },
+              {
+                "en": "come",
+                "sv": "come"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Choose the simple past of “come”.",
+              "sv": "Välj dåtidsformen av ”come”."
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Think of yesterday.",
+              "sv": "Tänk på i går."
+            },
+            {
+              "en": "Say “Yesterday I …” with each option.",
+              "sv": "Säg ”Yesterday I …” med varje alternativ."
+            },
+            {
+              "en": "Simple past: come → came.",
+              "sv": "Dåtid: come → came."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.geography-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Northeast",
+                "sv": "Nordost"
+              },
+              {
+                "en": "Northwest",
+                "sv": "Nordväst"
+              },
+              {
+                "en": "Southeast",
+                "sv": "Sydost"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "The bay is up and right from the town. Which direction on a north-up map?",
+              "sv": "På kartan ligger viken ovanför staden och till höger. Vilket väderstreck blir det om norr är uppåt?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the starting place first.",
+              "sv": "Hitta startplatsen först."
+            },
+            {
+              "en": "Use north at the top to orient yourself.",
+              "sv": "Utgå från att norr är högst upp."
+            },
+            {
+              "en": "North and east together give northeast.",
+              "sv": "Norr och öster tillsammans ger nordost."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.core-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Changing direction",
+                "sv": "Changing direction"
+              },
+              {
+                "en": "Reaching the pier",
+                "sv": "Reaching the pier"
+              },
+              {
+                "en": "Reading a sign",
+                "sv": "Reading a sign"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Pip read a sign, changed direction and reached the pier. What happened first?",
+              "sv": "Pip read a sign, changed direction and reached the pier. Vad hände först?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "The sign comes first in the sequence.",
+              "sv": "Pip läste skylten först."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.core-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Run across",
+                "sv": "Run across"
+              },
+              {
+                "en": "Close both eyes",
+                "sv": "Close both eyes"
+              },
+              {
+                "en": "Step carefully",
+                "sv": "Step carefully"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "“The wet boards gleamed.” What might Pip do to avoid slipping?",
+              "sv": "”The wet boards gleamed.” Vad kan Pip göra för att undvika att halka?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "Wet boards can be slippery, so careful steps fit the clue.",
+              "sv": "Våta brädor kan vara hala. Försiktiga steg passar ledtråden."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.english-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "gived",
+                "sv": "gived"
+              },
+              {
+                "en": "gave",
+                "sv": "gave"
+              },
+              {
+                "en": "given",
+                "sv": "given"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Choose the simple past of “give”.",
+              "sv": "Välj dåtidsformen av ”give”."
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Think of yesterday.",
+              "sv": "Tänk på i går."
+            },
+            {
+              "en": "Say “Yesterday I …” with each option.",
+              "sv": "Säg ”Yesterday I …” med varje alternativ."
+            },
+            {
+              "en": "Simple past: give → gave.",
+              "sv": "Dåtid: give → gave."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.geography-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Southwest",
+                "sv": "Sydväst"
+              },
+              {
+                "en": "Southeast",
+                "sv": "Sydost"
+              },
+              {
+                "en": "Northwest",
+                "sv": "Nordväst"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "The dock is down and left from the tower. Which direction on a north-up map?",
+              "sv": "På kartan ligger kajen nedanför tornet och till vänster. Vilket väderstreck blir det om norr är uppåt?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the starting place first.",
+              "sv": "Hitta startplatsen först."
+            },
+            {
+              "en": "Use north at the top to orient yourself.",
+              "sv": "Utgå från att norr är högst upp."
+            },
+            {
+              "en": "South and west together give southwest.",
+              "sv": "Söder och väster tillsammans ger sydväst."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.maths-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 39.0,
+            "prompt": {
+              "en": "Find 75% of 52.",
+              "sv": "Räkna ut 75% av 52."
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Start with 25%.",
+              "sv": "Börja med 25%."
+            },
+            {
+              "en": "Find one quarter, then multiply by 3.",
+              "sv": "Räkna ut en fjärdedel och multiplicera med 3."
+            },
+            {
+              "en": "52 ÷ 4 = 13. 13 × 3 = 39.",
+              "sv": "52 ÷ 4 = 13. 13 × 3 = 39."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.swedish-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "fastän",
+                "sv": "fastän"
+              },
+              {
+                "en": "så att",
+                "sv": "så att"
+              },
+              {
+                "en": "medan",
+                "sv": "medan"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Vi sparar en karta åt Sam ___ hon kan hitta hit.",
+              "sv": "Fyll i luckan. Vi sparar en karta åt Sam ___ hon kan hitta hit."
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "Det är syftet med att spara en karta.",
+              "sv": "Det är syftet med att spara en karta."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.logic-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 223.0,
+            "prompt": {
+              "en": "Continue the rule: 13, 27, 55, 111, __",
+              "sv": "Fortsätt enligt regeln: 13, 27, 55, 111, __"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Double, then add 1.",
+              "sv": "Dubbla och lägg sedan till 1."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The boat has never moved",
+                "sv": "The boat has never moved"
+              },
+              {
+                "en": "The crew took the bridge",
+                "sv": "The crew took the bridge"
+              },
+              {
+                "en": "Someone may have tied up recently",
+                "sv": "Someone may have tied up recently"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Pip saw no one, but a fresh rope led to a boat. Which inference fits?",
+              "sv": "Pip saw no one, but a fresh rope led to a boat. Vilken slutsats passar?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "The rope suggests someone recently secured the boat.",
+              "sv": "Repet tyder på att någon nyligen förtöjde båten."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The staff steps",
+                "sv": "The staff steps"
+              },
+              {
+                "en": "A locked gate",
+                "sv": "A locked gate"
+              },
+              {
+                "en": "An open public path",
+                "sv": "An open public path"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "A sign reads “Staff only” on the steps. Which route should Pip choose instead?",
+              "sv": "Trappans skylt säger ”Staff only”. Vilken väg bör Pip välja i stället?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "The sign reserves the steps for staff.",
+              "sv": "Skylten säger att bara personal får gå i trappan."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.maths-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 42.0,
+            "prompt": {
+              "en": "Find 75% of 56.",
+              "sv": "Räkna ut 75% av 56."
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Start with 25%.",
+              "sv": "Börja med 25%."
+            },
+            {
+              "en": "Find one quarter, then multiply by 3.",
+              "sv": "Räkna ut en fjärdedel och multiplicera med 3."
+            },
+            {
+              "en": "56 ÷ 4 = 14. 14 × 3 = 42.",
+              "sv": "56 ÷ 4 = 14. 14 × 3 = 42."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.swedish-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "innan",
+                "sv": "innan"
+              },
+              {
+                "en": "så att",
+                "sv": "så att"
+              },
+              {
+                "en": "trots att",
+                "sv": "trots att"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Pia höll dörren öppen ___ gruppen kunde gå in.",
+              "sv": "Fyll i luckan. Pia höll dörren öppen ___ gruppen kunde gå in."
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "Dörren hålls öppen för att släppa in gruppen.",
+              "sv": "Dörren hålls öppen för att släppa in gruppen."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.logic-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 239.0,
+            "prompt": {
+              "en": "Continue the rule: 14, 29, 59, 119, __",
+              "sv": "Fortsätt enligt regeln: 14, 29, 59, 119, __"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Double, then add 1.",
+              "sv": "Dubbla och lägg sedan till 1."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The yellow sail",
+                "sv": "The yellow sail"
+              },
+              {
+                "en": "The crew’s key",
+                "sv": "The crew’s key"
+              },
+              {
+                "en": "The flood on the lower path",
+                "sv": "The flood on the lower path"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Pip takes the dry steps because the lower path is flooded. What caused the choice?",
+              "sv": "Pip takes the dry steps because the lower path is flooded. Vad styrde valet?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "The flood blocks the lower route.",
+              "sv": "Vattnet blockerar den lägre vägen."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The lamp was too heavy",
+                "sv": "The lamp was too heavy"
+              },
+              {
+                "en": "The pier moved",
+                "sv": "The pier moved"
+              },
+              {
+                "en": "Pip could already see",
+                "sv": "Pip could already see"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "“The lantern was dark. Pip could see the pier in daylight.” Why leave it off?",
+              "sv": "”The lantern was dark. Pip could see the pier in daylight.” Varför låta den vara släckt?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "Daylight gave Pip enough light.",
+              "sv": "Dagsljuset räckte för Pip."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The map is new",
+                "sv": "The map is new"
+              },
+              {
+                "en": "Pip is already home",
+                "sv": "Pip is already home"
+              },
+              {
+                "en": "The map is torn",
+                "sv": "The map is torn"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "“What a mess,” said Pip, collecting a torn map. Which detail explains the comment?",
+              "sv": "Vilken detalj förklarar kommentaren i ”What a mess,” said Pip, collecting a torn map?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "A torn map explains why Pip calls it a mess.",
+              "sv": "Den trasiga kartan förklarar varför Pip tycker att det är rörigt."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "On the boat",
+                "sv": "On the boat"
+              },
+              {
+                "en": "Under the bridge",
+                "sv": "Under the bridge"
+              },
+              {
+                "en": "By the wall",
+                "sv": "By the wall"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Ava left the bag by the wall, then walked to the boat. Where is the bag?",
+              "sv": "Ava left the bag by the wall, then walked to the boat. Var är väskan?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "Only Ava moved to the boat.",
+              "sv": "Ava gick till båten. Väskan blev kvar."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.english.reading.choose-your-path.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Pip finds a longer path",
+                "sv": "Pip finds a longer path"
+              },
+              {
+                "en": "The wind lifts the map",
+                "sv": "The wind lifts the map"
+              },
+              {
+                "en": "The crew receives the key",
+                "sv": "The crew receives the key"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which ending resolves the missing-key problem?",
+              "sv": "Vilket slut löser problemet med nyckeln?"
+            }
+          },
+          "why": "day5.english.reading.choose-your-path.example",
+          "hints": [
+            {
+              "en": "Find the detail that matters to the character’s goal.",
+              "sv": "Hitta detaljen som spelar roll för personens mål."
+            },
+            {
+              "en": "Compare each option with what the text says happened.",
+              "sv": "Jämför varje alternativ med det som händer i texten."
+            },
+            {
+              "en": "The crew has what the journey set out to deliver.",
+              "sv": "Besättningen får nyckeln som Pip ville lämna över."
+            }
+          ],
+          "tier": "boss"
+        }
+      ]
+    }
+  ]
+}
