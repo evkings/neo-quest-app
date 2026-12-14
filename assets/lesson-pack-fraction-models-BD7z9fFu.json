@@ -1,0 +1,1849 @@
+{
+  "unit": "maths.fractions.fraction-models",
+  "lessons": [
+    {
+      "id": "maths.fractions.fraction-models.rename-parts",
+      "subject": "maths",
+      "unit": "maths.fractions.fraction-models",
+      "skills": [
+        "fractions.equivalence.rename"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Number"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Same share, different fractions",
+        "sv": "Samma andel med olika bråk"
+      },
+      "summary": {
+        "en": "Rename a fraction by splitting its parts.",
+        "sv": "Skriv samma bråk på ett nytt sätt genom att dela delarna."
+      },
+      "beats": [
+        {
+          "id": "rename-parts-model",
+          "type": "explainer",
+          "skill": "fractions.equivalence.rename",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The strip has four equal pieces. The first two are shaded. Imagine joining them to make one half.",
+                "sv": "Remsan har fyra lika stora delar. De två första är färgade. Tänk dig att du sätter ihop dem till en halv."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Each half of the strip covers exactly two of these pieces.",
+                "sv": "Varje halva av remsan täcker exakt två av delarna."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Two of the four pieces cover one half.",
+                "sv": "Två av de fyra bitarna täcker en halv."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "rename-parts-model-check",
+          "type": "check",
+          "skill": "fractions.equivalence.rename",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What fraction names the shaded area?",
+              "sv": "Vilket bråk beskriver den skuggade delen?"
+            },
+            "options": [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "2/4",
+                "sv": "2/4"
+              },
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "rename-parts-model",
+          "feedback": {
+            "en": "Split every part the same way. The shaded amount stays the same.",
+            "sv": "Dela varje del på samma sätt. Lika mycket är fortfarande skuggat."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 4
+            }
+          }
+        },
+        {
+          "id": "rename-parts-interact",
+          "skill": "fractions.equivalence.rename",
+          "type": "guidedTry",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 0,
+              "total": 8
+            }
+          },
+          "task": {
+            "en": "Shade half the strip. The strip has eight equal parts.",
+            "sv": "Skugga halva remsan. Den har åtta lika stora delar."
+          },
+          "controls": [
+            {
+              "prop": "filled",
+              "label": {
+                "en": "Shaded parts",
+                "sv": "Skuggade delar"
+              },
+              "min": 0,
+              "max": 8
+            }
+          ],
+          "checks": [
+            {
+              "prop": "filled",
+              "value": 4,
+              "feedback": {
+                "en": "Split every part the same way. The shaded amount stays the same.",
+                "sv": "Dela varje del på samma sätt. Lika mycket är fortfarande skuggat."
+              }
+            }
+          ]
+        },
+        {
+          "id": "rename-parts-work",
+          "type": "worked",
+          "skill": "fractions.equivalence.rename",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 4
+            }
+          },
+          "previewText": {
+            "en": "One third becomes two sixths when each third splits in two.",
+            "sv": "En tredjedel blir två sjättedelar när varje tredjedel delas i två."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "One third becomes two sixths when each third splits in two.",
+                "sv": "En tredjedel blir två sjättedelar när varje tredjedel delas i två."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 2,
+                  "total": 6
+                }
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Split each third in two again. This time start with two thirds.",
+                "sv": "Dela varje tredjedel i två igen. Börja den här gången med två tredjedelar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 2,
+                  "total": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "rename-parts-work-check",
+          "type": "check",
+          "skill": "fractions.equivalence.rename",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many sixths cover two thirds?",
+              "sv": "Hur många sjättedelar täcker två tredjedelar?"
+            },
+            "answer": 4
+          },
+          "why": "rename-parts-work",
+          "feedback": {
+            "en": "Split every part the same way. The shaded amount stays the same.",
+            "sv": "Dela varje del på samma sätt. Lika mycket är fortfarande skuggat."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 3
+            }
+          }
+        },
+        {
+          "id": "rename-parts-check",
+          "type": "check",
+          "skill": "fractions.equivalence.rename",
+          "why": "rename-parts-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which fraction equals three fifths?",
+              "sv": "Vilket bråk är lika med tre femtedelar?"
+            },
+            "options": [
+              {
+                "en": "6/10",
+                "sv": "6/10"
+              },
+              {
+                "en": "3/10",
+                "sv": "3/10"
+              },
+              {
+                "en": "5/6",
+                "sv": "5/6"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Split every part the same way. The shaded amount stays the same.",
+            "sv": "Dela varje del på samma sätt. Lika mycket är fortfarande skuggat."
+          }
+        },
+        {
+          "id": "rename-parts-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What helped you decide?",
+            "sv": "Vad hjälpte dig att välja?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.fraction-models.compare-shares",
+      "subject": "maths",
+      "unit": "maths.fractions.fraction-models",
+      "skills": [
+        "fractions.compare.order"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Number"
+      },
+      "level": 5,
+      "prerequisites": [
+        "maths.fractions.fraction-models.rename-parts"
+      ],
+      "title": {
+        "en": "Comparing shares",
+        "sv": "Jämföra andelar"
+      },
+      "summary": {
+        "en": "Use equal-sized pieces to compare two shares.",
+        "sv": "Använd lika stora delar för att jämföra två andelar."
+      },
+      "beats": [
+        {
+          "id": "compare-shares-model",
+          "type": "explainer",
+          "skill": "fractions.compare.order",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 8
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The bar shows one strip of tape. Compare it with a strip on an equally large board.",
+                "sv": "Remsan visar en bit tejp. Jämför med en tejpbit på en lika stor bräda."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "One strip covers three eighths. The other covers one quarter.",
+                "sv": "En remsa täcker tre åttondelar. Den andra täcker en fjärdedel."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The shaded strip covers three eighths. A quarter would cover just two of those pieces.",
+                "sv": "Den färgade remsan täcker tre åttondelar. En fjärdedel skulle täcka två av de delarna."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare-shares-model-check",
+          "type": "check",
+          "skill": "fractions.compare.order",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which strip covers more?",
+              "sv": "Vilken remsa täcker mest?"
+            },
+            "options": [
+              {
+                "en": "3/8",
+                "sv": "3/8"
+              },
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "compare-shares-model",
+          "feedback": {
+            "en": "Compare shares of equal wholes. Rename them with equal-sized pieces when needed.",
+            "sv": "Jämför andelar av lika stora helheter. Skriv om bråken vid behov så delarna blir lika stora."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 8
+            }
+          }
+        },
+        {
+          "id": "compare-shares-interact",
+          "skill": "fractions.compare.order",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "3/4",
+              "sv": "3/4"
+            },
+            {
+              "en": "1/8",
+              "sv": "1/8"
+            },
+            {
+              "en": "1/2",
+              "sv": "1/2"
+            }
+          ],
+          "itemScenes": [
+            {
+              "kit": "fractionBar",
+              "props": {
+                "filled": 6,
+                "total": 8
+              }
+            },
+            {
+              "kit": "fractionBar",
+              "props": {
+                "filled": 1,
+                "total": 8
+              }
+            },
+            {
+              "kit": "fractionBar",
+              "props": {
+                "filled": 4,
+                "total": 8
+              }
+            }
+          ],
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "feedback": {
+            "en": "Compare shares of equal wholes. Rename them with equal-sized pieces when needed.",
+            "sv": "Jämför andelar av lika stora helheter. Skriv om bråken vid behov så delarna blir lika stora."
+          },
+          "text": {
+            "en": "Put the fractions in order from smallest to largest. Use the up and down buttons to move them, then check your order.",
+            "sv": "Ordna bråken från minst till störst. Använd upp- och nedknapparna för att flytta dem och kontrollera sedan ordningen."
+          }
+        },
+        {
+          "id": "compare-shares-work",
+          "type": "worked",
+          "skill": "fractions.compare.order",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 8
+            }
+          },
+          "previewText": {
+            "en": "Two thirds is four sixths. Four sixths is larger than three sixths.",
+            "sv": "Två tredjedelar är fyra sjättedelar. Fyra sjättedelar är mer än tre sjättedelar."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Two thirds is four sixths. Four sixths is larger than three sixths.",
+                "sv": "Två tredjedelar är fyra sjättedelar. Fyra sjättedelar är mer än tre sjättedelar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 4,
+                  "total": 6
+                }
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Compare one half and five sixths using sixths.",
+                "sv": "Jämför en halv och fem sjättedelar med hjälp av sjättedelar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 3,
+                  "total": 6
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare-shares-work-check",
+          "type": "check",
+          "skill": "fractions.compare.order",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is larger?",
+              "sv": "Vilket bråk är störst?"
+            },
+            "options": [
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "5/6",
+                "sv": "5/6"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "compare-shares-work",
+          "feedback": {
+            "en": "Compare shares of equal wholes. Rename them with equal-sized pieces when needed.",
+            "sv": "Jämför andelar av lika stora helheter. Skriv om bråken vid behov så delarna blir lika stora."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 6
+            }
+          }
+        },
+        {
+          "id": "compare-shares-check",
+          "type": "check",
+          "skill": "fractions.compare.order",
+          "why": "compare-shares-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is smallest?",
+              "sv": "Vilket bråk är minst?"
+            },
+            "options": [
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "3/8",
+                "sv": "3/8"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "Compare shares of equal wholes. Rename them with equal-sized pieces when needed.",
+            "sv": "Jämför andelar av lika stora helheter. Skriv om bråken vid behov så delarna blir lika stora."
+          }
+        },
+        {
+          "id": "compare-shares-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What helped you decide?",
+            "sv": "Vad hjälpte dig att välja?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.fraction-models.fraction-of-set",
+      "subject": "maths",
+      "unit": "maths.fractions.fraction-models",
+      "skills": [
+        "fractions.amount.find"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Number"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Taking a fraction of a set",
+        "sv": "Ta en andel av en mängd"
+      },
+      "summary": {
+        "en": "Find one equal share, then count the shares you need.",
+        "sv": "Hitta en lika stor del och ta sedan så många delar du behöver."
+      },
+      "beats": [
+        {
+          "id": "fraction-of-set-model",
+          "type": "explainer",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "bolts",
+              "parts": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "filled": 3
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "A box holds twenty-four bolts. Take three quarters of them.",
+                "sv": "En låda har tjugofyra bultar. Ta tre fjärdedelar av dem."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Split all the bolts into four equal groups. Each group has six.",
+                "sv": "Dela upp bultarna i fyra lika stora grupper. Varje grupp har sex."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The three shaded groups are the ones you take.",
+                "sv": "De tre skuggade grupperna är de du tar."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "fraction-of-set-model-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many bolts are in three groups?",
+              "sv": "Hur många bultar finns det i tre grupper?"
+            },
+            "options": [
+              {
+                "en": "6",
+                "sv": "6"
+              },
+              {
+                "en": "12",
+                "sv": "12"
+              },
+              {
+                "en": "18",
+                "sv": "18"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "fraction-of-set-model",
+          "feedback": {
+            "en": "Divide the whole by the bottom number. Take as many groups as the top number says.",
+            "sv": "Dela helheten med nämnaren. Ta så många grupper som täljaren visar."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "bolts",
+              "parts": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "filled": 3
+            }
+          }
+        },
+        {
+          "id": "fraction-of-set-interact",
+          "skill": "fractions.amount.find",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "1/3 of 12",
+                "sv": "1/3 av 12"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            [
+              {
+                "en": "2/3 of 12",
+                "sv": "2/3 av 12"
+              },
+              {
+                "en": "8",
+                "sv": "8"
+              }
+            ],
+            [
+              {
+                "en": "3/3 of 12",
+                "sv": "3/3 av 12"
+              },
+              {
+                "en": "12",
+                "sv": "12"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "fraction-of-set-work",
+          "type": "worked",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "bolts",
+              "parts": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "filled": 3
+            }
+          },
+          "previewText": {
+            "en": "To find two thirds of 18, divide 18 into three groups of six.",
+            "sv": "Dela 18 i tre grupper. Varje grupp innehåller sex."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "To find two thirds of 18, divide 18 into three groups of six.",
+                "sv": "Dela 18 i tre grupper. Varje grupp innehåller sex."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    6,
+                    6,
+                    6
+                  ],
+                  "filled": 3
+                }
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Take two of those groups.",
+                "sv": "Ta två av de grupperna."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    6,
+                    6,
+                    6
+                  ],
+                  "filled": 2
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fraction-of-set-work-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many altogether?",
+              "sv": "Hur många sammanlagt?"
+            },
+            "answer": 12
+          },
+          "why": "fraction-of-set-work",
+          "feedback": {
+            "en": "Divide the whole by the bottom number. Take as many groups as the top number says.",
+            "sv": "Dela helheten med nämnaren. Ta så många grupper som täljaren visar."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                6,
+                6,
+                6
+              ],
+              "filled": 2
+            }
+          }
+        },
+        {
+          "id": "fraction-of-set-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "why": "fraction-of-set-work",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is three fifths of 20?",
+              "sv": "Vad är tre femtedelar av 20?"
+            },
+            "answer": 12
+          },
+          "feedback": {
+            "en": "Divide the whole by the bottom number. Take as many groups as the top number says.",
+            "sv": "Dela helheten med nämnaren. Ta så många grupper som täljaren visar."
+          }
+        },
+        {
+          "id": "fraction-of-set-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What helped you decide?",
+            "sv": "Vad hjälpte dig att välja?"
+          },
+          "mode": "text"
+        },
+        {
+          "id": "fraction-of-set-home",
+          "type": "realWorld",
+          "adult": false,
+          "evidence": "none",
+          "place": {
+            "en": "At home",
+            "sv": "Hemma"
+          },
+          "kit": [
+            {
+              "en": "12 small objects",
+              "sv": "12 små föremål"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Split the objects into four equal groups.",
+              "sv": "Dela upp föremålen i fyra lika stora grupper."
+            },
+            {
+              "en": "Show someone what three quarters looks like.",
+              "sv": "Visa någon hur tre fjärdedelar ser ut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.fraction-models.combine-shares",
+      "subject": "maths",
+      "unit": "maths.fractions.fraction-models",
+      "skills": [
+        "fractions.operations.add"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Number"
+      },
+      "level": 7,
+      "prerequisites": [
+        "maths.fractions.fraction-models.rename-parts"
+      ],
+      "title": {
+        "en": "Adding and subtracting fractions",
+        "sv": "Addera och subtrahera bråk"
+      },
+      "summary": {
+        "en": "Use matching parts to add or remove a share.",
+        "sv": "Använd lika stora delar när du lägger ihop eller tar bort en andel."
+      },
+      "beats": [
+        {
+          "id": "combine-shares-model",
+          "type": "explainer",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Half the strip is shaded. We will add a quarter.",
+                "sv": "Halva remsan är skuggad. Vi ska lägga till en fjärdedel."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The half covers the same area as two quarters.",
+                "sv": "Halvan täcker lika mycket som två fjärdedelar."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Adding one quarter to the shaded half would cover three quarters of the strip.",
+                "sv": "En fjärdedel till den skuggade halvan skulle ge tre fjärdedelar."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "combine-shares-model-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What fraction would be shaded after adding one quarter?",
+              "sv": "Vilket bråk skulle vara skuggat efter att du lagt till en fjärdedel?"
+            },
+            "options": [
+              {
+                "en": "2/4",
+                "sv": "2/4"
+              },
+              {
+                "en": "3/8",
+                "sv": "3/8"
+              },
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "combine-shares-model",
+          "feedback": {
+            "en": "Make the pieces the same size. Then count the pieces added or left.",
+            "sv": "Gör delarna lika stora. Räkna sedan hur många som läggs till eller blir kvar."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 4
+            }
+          }
+        },
+        {
+          "id": "combine-shares-interact",
+          "skill": "fractions.operations.add",
+          "type": "guidedTry",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 0,
+              "total": 8
+            }
+          },
+          "task": {
+            "en": "Show what remains after taking two eighths from seven eighths.",
+            "sv": "Visa vad som blir kvar när två åttondelar tas bort från sju åttondelar."
+          },
+          "controls": [
+            {
+              "prop": "filled",
+              "label": {
+                "en": "Shaded parts",
+                "sv": "Skuggade delar"
+              },
+              "min": 0,
+              "max": 8
+            }
+          ],
+          "checks": [
+            {
+              "prop": "filled",
+              "value": 5,
+              "feedback": {
+                "en": "Make the pieces the same size. Then count the pieces added or left.",
+                "sv": "Gör delarna lika stora. Räkna sedan hur många som läggs till eller blir kvar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "combine-shares-work",
+          "type": "worked",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 4
+            }
+          },
+          "previewText": {
+            "en": "To add one half and one sixth, replace the half with three sixths.",
+            "sv": "För att lägga ihop en halv och en sjättedel, skriv halvan som tre sjättedelar."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "To add one half and one sixth, replace the half with three sixths.",
+                "sv": "För att lägga ihop en halv och en sjättedel, skriv halvan som tre sjättedelar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 3,
+                  "total": 6
+                }
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Add one sixth. The whole still has six equal parts.",
+                "sv": "Lägg till en sjättedel. Helheten har fortfarande sex lika stora delar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 4,
+                  "total": 6
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "combine-shares-work-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the sum?",
+              "sv": "Vad är summan?"
+            },
+            "options": [
+              {
+                "en": "4/6",
+                "sv": "4/6"
+              },
+              {
+                "en": "4/12",
+                "sv": "4/12"
+              },
+              {
+                "en": "3/6",
+                "sv": "3/6"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "combine-shares-work",
+          "feedback": {
+            "en": "Make the pieces the same size. Then count the pieces added or left.",
+            "sv": "Gör delarna lika stora. Räkna sedan hur många som läggs till eller blir kvar."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 4,
+              "total": 6
+            }
+          }
+        },
+        {
+          "id": "combine-shares-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "why": "combine-shares-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Five sixths are shaded. Take away two sixths. What remains?",
+              "sv": "Fem sjättedelar är skuggade. Ta bort två sjättedelar. Vad blir kvar?"
+            },
+            "options": [
+              {
+                "en": "3/12",
+                "sv": "3/12"
+              },
+              {
+                "en": "3/6",
+                "sv": "3/6"
+              },
+              {
+                "en": "2/6",
+                "sv": "2/6"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Make the pieces the same size. Then count the pieces added or left.",
+            "sv": "Gör delarna lika stora. Räkna sedan hur många som läggs till eller blir kvar."
+          }
+        },
+        {
+          "id": "combine-shares-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What helped you decide?",
+            "sv": "Vad hjälpte dig att välja?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.fraction-models.whole-and-parts",
+      "subject": "maths",
+      "unit": "maths.fractions.fraction-models",
+      "skills": [
+        "fractions.convert.forms"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Number"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Wholes and leftover parts",
+        "sv": "Hela och delar som blir över"
+      },
+      "summary": {
+        "en": "Group fraction pieces into whole strips and leftovers.",
+        "sv": "Sätt ihop bråkdelar till hela remsor och se vad som blir över."
+      },
+      "beats": [
+        {
+          "id": "whole-and-parts-model",
+          "type": "explainer",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                4,
+                3
+              ],
+              "filled": 2
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "A whole strip takes four quarter pieces.",
+                "sv": "Det går fyra fjärdedelar på en hel remsa."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Start with seven quarter pieces. Set four aside to build a whole.",
+                "sv": "Börja med sju fjärdedelar. Lägg fyra åt sidan för att bilda en hel."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The other three pieces are still quarters.",
+                "sv": "De tre bitarna som är kvar är fortfarande fjärdedelar."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "whole-and-parts-model-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How do you write the whole and the remaining parts?",
+              "sv": "Hur skriver du det hela och de delar som är kvar?"
+            },
+            "options": [
+              {
+                "en": "1 3/7",
+                "sv": "1 3/7"
+              },
+              {
+                "en": "1 3/4",
+                "sv": "1 3/4"
+              },
+              {
+                "en": "2 1/4",
+                "sv": "2 1/4"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "whole-and-parts-model",
+          "feedback": {
+            "en": "Group the pieces into wholes. Name the leftover parts with the same denominator.",
+            "sv": "Samla delarna till hela. Använd samma nämnare för delarna som blir över."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                4,
+                3
+              ],
+              "filled": 2
+            }
+          }
+        },
+        {
+          "id": "whole-and-parts-interact",
+          "skill": "fractions.convert.forms",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "5/4",
+                "sv": "5/4"
+              },
+              {
+                "en": "1 1/4",
+                "sv": "1 1/4"
+              }
+            ],
+            [
+              {
+                "en": "9/4",
+                "sv": "9/4"
+              },
+              {
+                "en": "2 1/4",
+                "sv": "2 1/4"
+              }
+            ],
+            [
+              {
+                "en": "4/4",
+                "sv": "4/4"
+              },
+              {
+                "en": "1",
+                "sv": "1"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "whole-and-parts-work",
+          "type": "worked",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                4,
+                3
+              ],
+              "filled": 2
+            }
+          },
+          "previewText": {
+            "en": "Eight thirds make two whole groups of three, with two thirds left.",
+            "sv": "Åtta tredjedelar ger två hela och två tredjedelar över."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Eight thirds make two whole groups of three, with two thirds left.",
+                "sv": "Åtta tredjedelar ger två hela och två tredjedelar över."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    3,
+                    3,
+                    2
+                  ],
+                  "filled": 3
+                }
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Turn eleven thirds into groups of three.",
+                "sv": "Dela upp elva tredjedelar i grupper om tre."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    3,
+                    3,
+                    3,
+                    2
+                  ],
+                  "filled": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "whole-and-parts-work-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is eleven thirds as a mixed number?",
+              "sv": "Vad är elva tredjedelar i blandad form?"
+            },
+            "options": [
+              {
+                "en": "2 2/3",
+                "sv": "2 2/3"
+              },
+              {
+                "en": "3 2/11",
+                "sv": "3 2/11"
+              },
+              {
+                "en": "3 2/3",
+                "sv": "3 2/3"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "whole-and-parts-work",
+          "feedback": {
+            "en": "Group the pieces into wholes. Name the leftover parts with the same denominator.",
+            "sv": "Samla delarna till hela. Använd samma nämnare för delarna som blir över."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                3,
+                3,
+                3,
+                2
+              ],
+              "filled": 4
+            }
+          }
+        },
+        {
+          "id": "whole-and-parts-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "why": "whole-and-parts-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which fraction is at least one whole?",
+              "sv": "Vilket bråk är minst en hel?"
+            },
+            "options": [
+              {
+                "en": "8/5",
+                "sv": "8/5"
+              },
+              {
+                "en": "4/5",
+                "sv": "4/5"
+              },
+              {
+                "en": "1/5",
+                "sv": "1/5"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Group the pieces into wholes. Name the leftover parts with the same denominator.",
+            "sv": "Samla delarna till hela. Använd samma nämnare för delarna som blir över."
+          }
+        },
+        {
+          "id": "whole-and-parts-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What helped you decide?",
+            "sv": "Vad hjälpte dig att välja?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.fraction-models.fraction-and-decimal",
+      "subject": "maths",
+      "unit": "maths.fractions.fraction-models",
+      "skills": [
+        "fractions.convert.forms"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Number"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Fractions and decimal places",
+        "sv": "Bråk och decimaler"
+      },
+      "summary": {
+        "en": "Read tenths and hundredths as fractions and decimals.",
+        "sv": "Läs tiondelar och hundradelar som bråk och decimaltal."
+      },
+      "beats": [
+        {
+          "id": "fraction-and-decimal-model",
+          "type": "explainer",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 10
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "A strip split into ten equal pieces has ten tenths.",
+                "sv": "En remsa som delas i tio lika delar har tio tiondelar."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Three shaded pieces are three tenths.",
+                "sv": "Tre skuggade delar är tre tiondelar."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The first place after the decimal point counts tenths.",
+                "sv": "Första siffran efter decimaltecknet visar antalet tiondelar."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "fraction-and-decimal-model-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How do you write three tenths as a decimal?",
+              "sv": "Hur skriver du tre tiondelar som decimaltal?"
+            },
+            "options": [
+              {
+                "en": "0.03",
+                "sv": "0,03"
+              },
+              {
+                "en": "0.3",
+                "sv": "0,3"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "fraction-and-decimal-model",
+          "feedback": {
+            "en": "One tenth is one of ten equal parts. One hundredth is one of a hundred.",
+            "sv": "En tiondel är en av tio lika delar. En hundradel är en av hundra."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 10
+            }
+          }
+        },
+        {
+          "id": "fraction-and-decimal-interact",
+          "skill": "fractions.convert.forms",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "1/10",
+                "sv": "1/10"
+              },
+              {
+                "en": "0.1",
+                "sv": "0,1"
+              }
+            ],
+            [
+              {
+                "en": "1/100",
+                "sv": "1/100"
+              },
+              {
+                "en": "0.01",
+                "sv": "0,01"
+              }
+            ],
+            [
+              {
+                "en": "25/100",
+                "sv": "25/100"
+              },
+              {
+                "en": "0.25",
+                "sv": "0,25"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "fraction-and-decimal-work",
+          "type": "worked",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 4
+            }
+          },
+          "previewText": {
+            "en": "Twenty-five hundredths is 25/100. Divide both numbers by 25 to get 1/4.",
+            "sv": "Tjugofem hundradelar är 25/100. Dela båda talen med 25 så får du 1/4."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Twenty-five hundredths is 25/100. Divide both numbers by 25 to get 1/4.",
+                "sv": "Tjugofem hundradelar är 25/100. Dela båda talen med 25 så får du 1/4."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 1,
+                  "total": 4
+                }
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Fifty hundredths is 50/100. The bar shows the same share with fewer pieces.",
+                "sv": "Femtio hundradelar är 50/100. Stapeln visar samma andel med färre delar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 1,
+                  "total": 2
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fraction-and-decimal-work-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What share is that?",
+              "sv": "Hur stor andel är det?"
+            },
+            "options": [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "1/5",
+                "sv": "1/5"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "fraction-and-decimal-work",
+          "feedback": {
+            "en": "One tenth is one of ten equal parts. One hundredth is one of a hundred.",
+            "sv": "En tiondel är en av tio lika delar. En hundradel är en av hundra."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 2
+            }
+          }
+        },
+        {
+          "id": "fraction-and-decimal-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "why": "fraction-and-decimal-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which decimal equals seven tenths?",
+              "sv": "Vilket decimaltal är lika med sju tiondelar?"
+            },
+            "options": [
+              {
+                "en": "0.07",
+                "sv": "0,07"
+              },
+              {
+                "en": "0.7",
+                "sv": "0,7"
+              },
+              {
+                "en": "7.0",
+                "sv": "7,0"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "One tenth is one of ten equal parts. One hundredth is one of a hundred.",
+            "sv": "En tiondel är en av tio lika delar. En hundradel är en av hundra."
+          }
+        },
+        {
+          "id": "fraction-and-decimal-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What helped you decide?",
+            "sv": "Vad hjälpte dig att välja?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "1-5",
+      "lessons": [
+        "maths.fractions.fraction-models.rename-parts",
+        "maths.fractions.fraction-models.compare-shares",
+        "maths.fractions.fraction-models.fraction-of-set",
+        "maths.fractions.fraction-models.combine-shares",
+        "maths.fractions.fraction-models.whole-and-parts",
+        "maths.fractions.fraction-models.fraction-and-decimal"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "1-5",
+      "q": 0,
+      "beat": "rename-parts-work",
+      "skill": "fractions.equivalence.rename"
+    },
+    {
+      "mission": "1-5",
+      "q": 1,
+      "beat": "rename-parts-work",
+      "skill": "fractions.equivalence.rename"
+    },
+    {
+      "mission": "1-5",
+      "q": 2,
+      "beat": "rename-parts-work",
+      "skill": "fractions.equivalence.rename"
+    },
+    {
+      "mission": "1-5",
+      "q": 3,
+      "beat": "combine-shares-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "1-5",
+      "q": 4,
+      "beat": "combine-shares-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "1-5",
+      "q": 5,
+      "beat": "combine-shares-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "1-5",
+      "q": 6,
+      "beat": "compare-shares-work",
+      "skill": "fractions.compare.order"
+    },
+    {
+      "mission": "1-5",
+      "q": 7,
+      "beat": "compare-shares-work",
+      "skill": "fractions.compare.order"
+    },
+    {
+      "mission": "1-5",
+      "q": 8,
+      "beat": "fraction-of-set-work",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "1-5",
+      "q": 9,
+      "beat": "fraction-of-set-work",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "1-5",
+      "q": 10,
+      "beat": "fraction-and-decimal-work",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "1-5",
+      "q": 11,
+      "beat": "fraction-and-decimal-work",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "1-5",
+      "q": 12,
+      "beat": "compare-shares-work",
+      "skill": "fractions.compare.order"
+    },
+    {
+      "mission": "1-5",
+      "q": 13,
+      "beat": "combine-shares-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "1-5",
+      "q": 14,
+      "beat": "whole-and-parts-work",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "1-5",
+      "q": 15,
+      "beat": "whole-and-parts-work",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "1-5",
+      "q": 16,
+      "beat": "combine-shares-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "1-5",
+      "q": 17,
+      "beat": "rename-parts-work",
+      "skill": "fractions.equivalence.rename"
+    }
+  ]
+}

@@ -1,0 +1,980 @@
+{
+  "unit": "maths.data.ramp-graphs",
+  "lessons": [
+    {
+      "id": "maths.data.ramp-graphs.plot-height",
+      "subject": "maths",
+      "unit": "maths.data.ramp-graphs",
+      "skills": [
+        "data.charts.line"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Read ramp graphs",
+        "sv": "Läs diagram om ramper"
+      },
+      "summary": {
+        "en": "Put height on the x-axis and roll distance on the y-axis. Use equal scale steps and plot each pair.",
+        "sv": "Sätt höjd på x-axeln och rullsträcka på y-axeln. Använd jämna skalsteg och markera varje par."
+      },
+      "beats": [
+        {
+          "id": "ramp-graphs-plot-height-model",
+          "type": "explainer",
+          "skill": "data.charts.line",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "points": [
+                {
+                  "x": 10,
+                  "y": 80
+                },
+                {
+                  "x": 20,
+                  "y": 150
+                },
+                {
+                  "x": 30,
+                  "y": 240
+                }
+              ],
+              "axes": {
+                "x": {
+                  "step": 10,
+                  "label": {
+                    "en": "Ramp height (cm)",
+                    "sv": "Ramphöjd (cm)"
+                  }
+                },
+                "y": {
+                  "start": 0,
+                  "step": 50,
+                  "label": {
+                    "en": "Roll distance (cm)",
+                    "sv": "Rullsträcka (cm)"
+                  }
+                }
+              }
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "hide",
+              "target": "points",
+              "caption": {
+                "en": "Ramp height goes along x. Roll distance goes up y.",
+                "sv": "Ramphöjden visas längs x-axeln. Rullsträckan visas längs y-axeln."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "Each point shows one measurement. For 10 cm of ramp height, the marble rolled 80 cm.",
+                "sv": "Varje punkt visar en mätning. När rampen var 10 cm hög rullade kulan 80 cm."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "Find the ramp height on x. Follow its line up to the point. Read the roll distance on y.",
+                "sv": "Hitta ramphöjden på x-axeln. Följ linjen upp till punkten och läs av rullsträckan på y-axeln."
+              },
+              "duration": 7
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "question",
+              "caption": {
+                "en": "Which y-value goes above 20 cm on the x-axis?",
+                "sv": "Vilket y-värde hamnar ovanför 20 cm på x-axeln?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which y-value goes above 20 cm on the x-axis?",
+                    "sv": "Vilket y-värde hamnar ovanför 20 cm på x-axeln?"
+                  },
+                  "options": [
+                    {
+                      "en": "80 cm",
+                      "sv": "80 cm"
+                    },
+                    {
+                      "en": "150 cm",
+                      "sv": "150 cm"
+                    },
+                    {
+                      "en": "240 cm",
+                      "sv": "240 cm"
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Put height on the x-axis and roll distance on the y-axis. Use equal scale steps and plot each pair.",
+                  "sv": "Sätt höjd på x-axeln och rullsträcka på y-axeln. Använd jämna skalsteg och markera varje par."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-graphs-plot-height-try",
+          "type": "match",
+          "skill": "data.charts.line",
+          "pairs": [
+            [
+              {
+                "en": "Horizontal axis",
+                "sv": "Vågrät axel"
+              },
+              {
+                "en": "Ramp height",
+                "sv": "Ramphöjd"
+              }
+            ],
+            [
+              {
+                "en": "Vertical axis",
+                "sv": "Lodrät axel"
+              },
+              {
+                "en": "Roll distance",
+                "sv": "Rullsträcka"
+              }
+            ],
+            [
+              {
+                "en": "0, 50, 100",
+                "sv": "0, 50, 100"
+              },
+              {
+                "en": "Scale step of 50",
+                "sv": "Skalsteg på 50"
+              }
+            ]
+          ],
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "points": [
+                {
+                  "x": 10,
+                  "y": 80
+                },
+                {
+                  "x": 20,
+                  "y": 150
+                },
+                {
+                  "x": 30,
+                  "y": 240
+                }
+              ],
+              "axes": {
+                "x": {
+                  "step": 10,
+                  "label": {
+                    "en": "Ramp height (cm)",
+                    "sv": "Ramphöjd (cm)"
+                  }
+                },
+                "y": {
+                  "start": 0,
+                  "step": 50,
+                  "label": {
+                    "en": "Roll distance (cm)",
+                    "sv": "Rullsträcka (cm)"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ramp-graphs-plot-height-worked",
+          "type": "worked",
+          "skill": "data.charts.line",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 4,
+              "points": [
+                {
+                  "x": 10,
+                  "y": 80
+                },
+                {
+                  "x": 20,
+                  "y": 160
+                }
+              ],
+              "axes": {
+                "x": {
+                  "step": 5,
+                  "label": {
+                    "en": "Ramp height (cm)",
+                    "sv": "Ramphöjd (cm)"
+                  }
+                },
+                "y": {
+                  "start": 0,
+                  "step": 40,
+                  "label": {
+                    "en": "Roll distance (cm)",
+                    "sv": "Rullsträcka (cm)"
+                  }
+                }
+              },
+              "trail": [
+                {
+                  "x": 10,
+                  "y": 80
+                },
+                {
+                  "x": 20,
+                  "y": 160
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The line connects the measured values at 10 cm and 20 cm. Use it to estimate the distance at 15 cm.",
+            "sv": "Linjen binder ihop mätvärdena vid 10 cm och 20 cm. Uppskatta sträckan vid 15 cm med hjälp av linjen."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The line connects the measured values at 10 cm and 20 cm. Use it to estimate the distance at 15 cm.",
+                "sv": "Linjen binder ihop mätvärdena vid 10 cm och 20 cm. Uppskatta sträckan vid 15 cm med hjälp av linjen."
+              },
+              "highlight": "points"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "number",
+                "prompt": {
+                  "en": "At 15 cm, about how far will the marble roll? Answer in centimetres.",
+                  "sv": "Ungefär hur långt rullar kulan vid 15 cm? Svara i centimeter."
+                },
+                "answer": 120
+              },
+              "feedback": {
+                "en": "On a line graph, 15 cm is halfway between these heights. Estimate halfway between 80 and 160.",
+                "sv": "I ett linjediagram ligger 15 cm mitt emellan höjderna. Uppskatta rullsträckan mitt emellan 80 och 160."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-graphs-plot-height-check",
+          "type": "check",
+          "skill": "data.charts.line",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A y-axis reads 0, 30, 60, 90. What is one scale step?",
+              "sv": "En y-axel visar 0, 30, 60, 90. Hur stort är ett skalsteg?"
+            },
+            "answer": 30
+          },
+          "why": "ramp-graphs-plot-height-worked",
+          "feedback": {
+            "en": "From 0 to 30 is one scale step. Each next step is the same size.",
+            "sv": "Från 0 till 30 är det ett skalsteg. Varje steg är lika stort."
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "points": [
+                {
+                  "x": 10,
+                  "y": 30
+                },
+                {
+                  "x": 20,
+                  "y": 60
+                },
+                {
+                  "x": 30,
+                  "y": 90
+                }
+              ],
+              "axes": {
+                "x": {
+                  "step": 10,
+                  "label": {
+                    "en": "Ramp height (cm)",
+                    "sv": "Ramphöjd (cm)"
+                  }
+                },
+                "y": {
+                  "start": 0,
+                  "step": 30,
+                  "label": {
+                    "en": "Roll distance (cm)",
+                    "sv": "Rullsträcka (cm)"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "ramp-graphs-plot-height-reflect",
+          "type": "reflect",
+          "skill": "data.charts.line",
+          "prompt": {
+            "en": "Why is a point between measurements an estimate?",
+            "sv": "Varför är en punkt mellan mätvärdena en uppskattning?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.data.ramp-graphs.summarise-runs",
+      "subject": "maths",
+      "unit": "maths.data.ramp-graphs",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 6,
+      "prerequisites": [
+        "maths.data.ramp-graphs.plot-height"
+      ],
+      "title": {
+        "en": "Summarise repeated rolls",
+        "sv": "Sammanfatta flera rullsträckor"
+      },
+      "summary": {
+        "en": "Sort to find the median. Average the two middle values if needed. Mode is most frequent. Range is largest minus smallest.",
+        "sv": "Sortera för att hitta medianen. Ta medelvärdet av två mittvärden. Typvärdet är vanligast. Variationsbredden är största minus minsta."
+      },
+      "beats": [
+        {
+          "id": "ramp-graphs-summarise-runs-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "80",
+                  "sv": "80"
+                },
+                {
+                  "en": "84",
+                  "sv": "84"
+                },
+                {
+                  "en": "84",
+                  "sv": "84"
+                },
+                {
+                  "en": "92",
+                  "sv": "92"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Put the measured distances on cards in order. Notice the repeated card value.",
+                "sv": "Lägg korten med de uppmätta sträckorna i ordning. Lägg märke till talet som upprepas."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Sort to find the median. Average the two middle values if needed. Mode is most frequent. Range is largest minus smallest.",
+                "sv": "Sortera för att hitta medianen. Ta medelvärdet av två mittvärden. Typvärdet är vanligast. Variationsbredden är största minus minsta."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "What is the mode?",
+                "sv": "Vilket är typvärdet?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "What is the mode?",
+                    "sv": "Vilket är typvärdet?"
+                  },
+                  "options": [
+                    {
+                      "en": "80",
+                      "sv": "80"
+                    },
+                    {
+                      "en": "84",
+                      "sv": "84"
+                    },
+                    {
+                      "en": "92",
+                      "sv": "92"
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Sort to find the median. Average the two middle values if needed. Mode is most frequent. Range is largest minus smallest.",
+                  "sv": "Sortera för att hitta medianen. Ta medelvärdet av två mittvärden. Typvärdet är vanligast. Variationsbredden är största minus minsta."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-graphs-summarise-runs-try",
+          "type": "match",
+          "skill": "data.summary.centre",
+          "pairs": [
+            [
+              {
+                "en": "Median",
+                "sv": "Median"
+              },
+              {
+                "en": "Middle value or mean of the middle two",
+                "sv": "Mittenvärdet eller medelvärdet av de två mittersta"
+              }
+            ],
+            [
+              {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              {
+                "en": "Sum divided by count",
+                "sv": "Summan delad med antalet"
+              }
+            ],
+            [
+              {
+                "en": "Range",
+                "sv": "Variationsbredd"
+              },
+              {
+                "en": "Biggest minus smallest",
+                "sv": "Största minus minsta"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ramp-graphs-summarise-runs-worked",
+          "type": "worked",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "70",
+                  "sv": "70"
+                },
+                {
+                  "en": "80",
+                  "sv": "80"
+                },
+                {
+                  "en": "80",
+                  "sv": "80"
+                },
+                {
+                  "en": "90",
+                  "sv": "90"
+                },
+                {
+                  "en": "90",
+                  "sv": "90"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The five rolls add to 410 cm. Share the total equally across the five rolls.",
+            "sv": "De fem sträckorna blir 410 cm tillsammans. Dela summan lika mellan de fem sträckorna."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The five rolls add to 410 cm. Share the total equally across the five rolls.",
+                "sv": "De fem sträckorna blir 410 cm tillsammans. Dela summan lika mellan de fem sträckorna."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "number",
+                "prompt": {
+                  "en": "What is the mean in centimetres?",
+                  "sv": "Vad är medelvärdet i centimeter?"
+                },
+                "answer": 82
+              },
+              "feedback": {
+                "en": "The five rolls add to 410 cm. Share the total equally across the five rolls.",
+                "sv": "De fem sträckorna blir 410 cm tillsammans. Dela summan lika mellan de fem sträckorna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-graphs-summarise-runs-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the range of 75, 90, 85, 90 in centimetres?",
+              "sv": "Vad är variationsbredden för 75, 90, 85 och 90 i centimeter?"
+            },
+            "answer": 15
+          },
+          "why": "ramp-graphs-summarise-runs-worked",
+          "feedback": {
+            "en": "Sort to find the median. Average the two middle values if needed. Mode is most frequent. Range is largest minus smallest.",
+            "sv": "Sortera för att hitta medianen. Ta medelvärdet av två mittvärden. Typvärdet är vanligast. Variationsbredden är största minus minsta."
+          }
+        },
+        {
+          "id": "ramp-graphs-summarise-runs-reflect",
+          "type": "reflect",
+          "skill": "data.summary.centre",
+          "prompt": {
+            "en": "Which summary tells you that the rolls are spread out?",
+            "sv": "Vilket mått visar hur utspridda rullsträckorna är?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.data.ramp-graphs.read-critically",
+      "subject": "maths",
+      "unit": "maths.data.ramp-graphs",
+      "skills": [
+        "data.charts.critique"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 10,
+      "prerequisites": [
+        "maths.data.ramp-graphs.summarise-runs"
+      ],
+      "title": {
+        "en": "Look closely at the graph",
+        "sv": "Granska diagrammet"
+      },
+      "summary": {
+        "en": "Read the scale and title. Investigate isolated points. A rising line that flattens shows smaller gains.",
+        "sv": "Läs skalan och rubriken. Undersök ensamma punkter. En stigande linje som planar ut visar mindre ökningar."
+      },
+      "beats": [
+        {
+          "id": "ramp-graphs-read-critically-model",
+          "type": "explainer",
+          "skill": "data.charts.critique",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "points": [
+                {
+                  "x": 10,
+                  "y": 92
+                },
+                {
+                  "x": 20,
+                  "y": 97
+                },
+                {
+                  "x": 30,
+                  "y": 98
+                }
+              ],
+              "axes": {
+                "x": {
+                  "step": 10,
+                  "label": {
+                    "en": "Ramp height (cm)",
+                    "sv": "Ramphöjd (cm)"
+                  }
+                },
+                "y": {
+                  "start": 90,
+                  "step": 2,
+                  "label": {
+                    "en": "Roll distance (cm)",
+                    "sv": "Rullsträcka (cm)"
+                  }
+                }
+              },
+              "trail": [
+                {
+                  "x": 10,
+                  "y": 92
+                },
+                {
+                  "x": 20,
+                  "y": 97
+                },
+                {
+                  "x": 30,
+                  "y": 98
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "Look at the y-axis. It starts at 90 cm. A narrow scale can make small changes look big.",
+                "sv": "Titta på y-axeln. Den börjar vid 90 cm. En skala med små steg kan få små förändringar att se stora ut."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "The line gets flatter as ramp height increases. Compare how far each pair of points rises.",
+                "sv": "Linjen planar ut när rampen blir högre. Jämför hur mycket rullsträckan ökar mellan punkterna."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "question",
+              "caption": {
+                "en": "Where is the gain smaller?",
+                "sv": "Var är ökningen mindre?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Where is the gain smaller?",
+                    "sv": "Var är ökningen mindre?"
+                  },
+                  "options": [
+                    {
+                      "en": "From 10 to 20",
+                      "sv": "Från 10 till 20"
+                    },
+                    {
+                      "en": "From 20 to 30",
+                      "sv": "Från 20 till 30"
+                    },
+                    {
+                      "en": "The gains match",
+                      "sv": "Ökningarna är lika"
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Read the scale and title. Investigate isolated points. A rising line that flattens shows smaller gains.",
+                  "sv": "Läs skalan och rubriken. Undersök ensamma punkter. En stigande linje som planar ut visar mindre ökningar."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-graphs-read-critically-try",
+          "type": "match",
+          "skill": "data.charts.critique",
+          "pairs": [
+            [
+              {
+                "en": "An isolated point",
+                "sv": "En ensam punkt"
+              },
+              {
+                "en": "Check the measurement",
+                "sv": "Kontrollera mätningen"
+              }
+            ],
+            [
+              {
+                "en": "A narrow scale",
+                "sv": "Ett smalt intervall"
+              },
+              {
+                "en": "Check the starting value",
+                "sv": "Kontrollera startvärdet"
+              }
+            ],
+            [
+              {
+                "en": "A vague title",
+                "sv": "En otydlig rubrik"
+              },
+              {
+                "en": "Name both quantities",
+                "sv": "Namnge båda storheterna"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ramp-graphs-read-critically-worked",
+          "type": "worked",
+          "skill": "data.charts.critique",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Rider A",
+                  "sv": "Åkare A"
+                },
+                {
+                  "en": "4.7 m",
+                  "sv": "4,7 m"
+                },
+                {
+                  "en": "Rider B",
+                  "sv": "Åkare B"
+                },
+                {
+                  "en": "4.1 m",
+                  "sv": "4,1 m"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The cards give two mean distances. Subtract the smaller mean from the larger mean.",
+            "sv": "Korten visar två medelsträckor. Dra av det mindre medelvärdet från det större."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The cards give two mean distances. Subtract the smaller mean from the larger mean.",
+                "sv": "Korten visar två medelsträckor. Dra av det mindre medelvärdet från det större."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "number",
+                "prompt": {
+                  "en": "How many metres farther does A roll on average?",
+                  "sv": "Hur många meter längre rullar A i genomsnitt?"
+                },
+                "answer": 0.6
+              },
+              "feedback": {
+                "en": "The cards give two mean distances. Subtract the smaller mean from the larger mean.",
+                "sv": "Korten visar två medelsträckor. Dra av det mindre medelvärdet från det större."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-graphs-read-critically-check",
+          "type": "check",
+          "skill": "data.charts.critique",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A point is far from the others. What helps first?",
+              "sv": "En punkt ligger långt från de andra. Vad kan du göra först?"
+            },
+            "options": [
+              {
+                "en": "Erase it",
+                "sv": "Sudda bort den"
+              },
+              {
+                "en": "Check how it was measured",
+                "sv": "Kontrollera hur den mättes"
+              },
+              {
+                "en": "Change the axis title",
+                "sv": "Ändra axelns rubrik"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "ramp-graphs-read-critically-worked",
+          "feedback": {
+            "en": "Read the scale and title. Investigate isolated points. A rising line that flattens shows smaller gains.",
+            "sv": "Läs skalan och rubriken. Undersök ensamma punkter. En stigande linje som planar ut visar mindre ökningar."
+          }
+        },
+        {
+          "id": "ramp-graphs-read-critically-reflect",
+          "type": "reflect",
+          "skill": "data.charts.critique",
+          "prompt": {
+            "en": "What graph title would name both ramp height and roll distance?",
+            "sv": "Vilken rubrik skulle nämna både ramphöjd och rullsträcka?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "7-2",
+      "lessons": [
+        "maths.data.ramp-graphs.plot-height",
+        "maths.data.ramp-graphs.summarise-runs",
+        "maths.data.ramp-graphs.read-critically"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "7-2",
+      "q": 0,
+      "beat": "ramp-graphs-plot-height-model",
+      "skill": "data.charts.line"
+    },
+    {
+      "mission": "7-2",
+      "q": 1,
+      "beat": "ramp-graphs-plot-height-model",
+      "skill": "data.charts.line"
+    },
+    {
+      "mission": "7-2",
+      "q": 2,
+      "beat": "ramp-graphs-plot-height-model",
+      "skill": "data.charts.line"
+    },
+    {
+      "mission": "7-2",
+      "q": 3,
+      "beat": "ramp-graphs-plot-height-model",
+      "skill": "data.charts.line"
+    },
+    {
+      "mission": "7-2",
+      "q": 4,
+      "beat": "ramp-graphs-plot-height-model",
+      "skill": "data.charts.line"
+    },
+    {
+      "mission": "7-2",
+      "q": 5,
+      "beat": "ramp-graphs-plot-height-worked",
+      "skill": "data.charts.line"
+    },
+    {
+      "mission": "7-2",
+      "q": 6,
+      "beat": "ramp-graphs-summarise-runs-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "7-2",
+      "q": 7,
+      "beat": "ramp-graphs-summarise-runs-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "7-2",
+      "q": 8,
+      "beat": "ramp-graphs-summarise-runs-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "7-2",
+      "q": 9,
+      "beat": "ramp-graphs-summarise-runs-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "7-2",
+      "q": 10,
+      "beat": "ramp-graphs-read-critically-model",
+      "skill": "data.charts.critique"
+    },
+    {
+      "mission": "7-2",
+      "q": 11,
+      "beat": "ramp-graphs-read-critically-model",
+      "skill": "data.charts.critique"
+    },
+    {
+      "mission": "7-2",
+      "q": 12,
+      "beat": "ramp-graphs-read-critically-model",
+      "skill": "data.charts.critique"
+    },
+    {
+      "mission": "7-2",
+      "q": 13,
+      "beat": "ramp-graphs-read-critically-worked",
+      "skill": "data.charts.critique"
+    },
+    {
+      "mission": "7-2",
+      "q": 14,
+      "beat": "ramp-graphs-read-critically-model",
+      "skill": "data.charts.critique"
+    }
+  ]
+}

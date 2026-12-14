@@ -1,0 +1,1328 @@
+{
+  "unit": "maths.operations.algebra-fractions-review",
+  "lessons": [
+    {
+      "id": "maths.operations.algebra-fractions-review.building-expressions",
+      "subject": "maths",
+      "unit": "maths.operations.algebra-fractions-review",
+      "skills": [
+        "operations.expressions.substitute"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Read and simplify expressions",
+        "sv": "Läs och förenkla uttryck"
+      },
+      "summary": {
+        "en": "An expression gives a value. An equation sets two values equal. Combine like terms, then substitute when given a value.",
+        "sv": "Ett uttryck har ett värde. En ekvation säger att två uttryck är lika. Slå ihop likadana termer och sätt in värdet om du får ett."
+      },
+      "beats": [
+        {
+          "id": "algebra-fractions-review-building-expressions-model",
+          "type": "explainer",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "y",
+                  "sv": "y"
+                },
+                {
+                  "en": "y",
+                  "sv": "y"
+                },
+                {
+                  "en": "y",
+                  "sv": "y"
+                },
+                {
+                  "en": "2 more",
+                  "sv": "2 till"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Picture three equal stacks and two loose blocks. The letter stands for the size of one stack.",
+                "sv": "Tänk dig tre lika stora högar och två lösa klossar. Bokstaven står för storleken på en hög."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "An expression gives a value. An equation sets two values equal. Combine like terms, then substitute when given a value.",
+                "sv": "Ett uttryck har ett värde. En ekvation säger att två uttryck är lika. Slå ihop likadana termer och sätt in värdet om du får ett."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which expression matches the stacks?",
+                "sv": "Vilket uttryck passar till högarna?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which expression matches the stacks?",
+                    "sv": "Vilket uttryck passar till högarna?"
+                  },
+                  "options": [
+                    {
+                      "en": "3y + 2",
+                      "sv": "3y + 2"
+                    },
+                    {
+                      "en": "3y = 2",
+                      "sv": "3y = 2"
+                    },
+                    {
+                      "en": "2y + 3",
+                      "sv": "2y + 3"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "An expression gives a value. An equation sets two values equal. Combine like terms, then substitute when given a value.",
+                  "sv": "Ett uttryck har ett värde. En ekvation säger att två uttryck är lika. Slå ihop likadana termer och sätt in värdet om du får ett."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-building-expressions-try",
+          "type": "match",
+          "skill": "operations.expressions.substitute",
+          "pairs": [
+            [
+              {
+                "en": "2a + 3a",
+                "sv": "2a + 3a"
+              },
+              {
+                "en": "5a",
+                "sv": "5a"
+              }
+            ],
+            [
+              {
+                "en": "4n − n",
+                "sv": "4n − n"
+              },
+              {
+                "en": "3n",
+                "sv": "3n"
+              }
+            ],
+            [
+              {
+                "en": "3y + 2y − y",
+                "sv": "3y + 2y − y"
+              },
+              {
+                "en": "4y",
+                "sv": "4y"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-building-expressions-worked",
+          "type": "worked",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2a + 5",
+                  "sv": "2a + 5"
+                },
+                {
+                  "en": "a = 6",
+                  "sv": "a = 6"
+                },
+                {
+                  "en": "12 + 5",
+                  "sv": "12 + 5"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Replace a with six in both copies of a. Then add five.",
+            "sv": "Sätt in sex i stället för a. Multiplicera med två och lägg till fem."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Replace a with six in both copies of a. Then add five.",
+                "sv": "Sätt in sex i stället för a. Multiplicera med två och lägg till fem."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "number",
+                "prompt": {
+                  "en": "What is the expression's value?",
+                  "sv": "Vilket värde har uttrycket?"
+                },
+                "answer": 17
+              },
+              "feedback": {
+                "en": "Replace a with six in both copies of a. Then add five.",
+                "sv": "Sätt in sex i stället för a. Multiplicera med två och lägg till fem."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-building-expressions-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "If n = 7, what is 4n?",
+              "sv": "Om n = 7, vad är 4n?"
+            },
+            "answer": 28
+          },
+          "why": "algebra-fractions-review-building-expressions-worked",
+          "feedback": {
+            "en": "An expression gives a value. An equation sets two values equal. Combine like terms, then substitute when given a value.",
+            "sv": "Ett uttryck har ett värde. En ekvation säger att två uttryck är lika. Slå ihop likadana termer och sätt in värdet om du får ett."
+          }
+        },
+        {
+          "id": "algebra-fractions-review-building-expressions-reflect",
+          "type": "reflect",
+          "skill": "operations.expressions.substitute",
+          "prompt": {
+            "en": "What tells you that a line of maths is an equation?",
+            "sv": "Hur ser du att en rad med matematik är en ekvation?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.algebra-fractions-review.undo-groups",
+      "subject": "maths",
+      "unit": "maths.operations.algebra-fractions-review",
+      "skills": [
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.operations.algebra-fractions-review.building-expressions"
+      ],
+      "title": {
+        "en": "Unpack equal groups",
+        "sv": "Lös upp lika stora grupper"
+      },
+      "summary": {
+        "en": "Undo an addition or subtraction first. Next undo multiplication by dividing, or undo division by multiplying.",
+        "sv": "Gör omvänt mot addition eller subtraktion först. Gör sedan omvänt mot multiplikation genom att dividera, eller mot division genom att multiplicera."
+      },
+      "beats": [
+        {
+          "id": "algebra-fractions-review-undo-groups-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3x",
+                  "sv": "3x"
+                },
+                {
+                  "en": "+ 4",
+                  "sv": "+ 4"
+                },
+                {
+                  "en": "= 22",
+                  "sv": "= 22"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Imagine matching stacks with loose pieces beside them. The right side gives their total.",
+                "sv": "Tänk dig likadana högar med lösa delar bredvid. Högerledet visar deras summa."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Undo an addition or subtraction first. Next undo multiplication by dividing, or undo division by multiplying.",
+                "sv": "Gör omvänt mot addition eller subtraktion först. Gör sedan omvänt mot multiplikation genom att dividera, eller mot division genom att multiplicera."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "What is the first step here?",
+                "sv": "Vilket är det första steget här?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "What is the first step here?",
+                    "sv": "Vilket är det första steget här?"
+                  },
+                  "options": [
+                    {
+                      "en": "Subtract 4 on both sides",
+                      "sv": "Dra av 4 i båda leden"
+                    },
+                    {
+                      "en": "Divide 22 by 3",
+                      "sv": "Dela 22 med 3"
+                    },
+                    {
+                      "en": "Add 4 on both sides",
+                      "sv": "Addera 4 i båda leden"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Undo an addition or subtraction first. Next undo multiplication by dividing, or undo division by multiplying.",
+                  "sv": "Gör omvänt mot addition eller subtraktion först. Gör sedan omvänt mot multiplikation genom att dividera, eller mot division genom att multiplicera."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-undo-groups-try",
+          "type": "match",
+          "skill": "operations.inverse.twoStep",
+          "pairs": [
+            [
+              {
+                "en": "x + 7 = 20",
+                "sv": "x + 7 = 20"
+              },
+              {
+                "en": "x = 13",
+                "sv": "x = 13"
+              }
+            ],
+            [
+              {
+                "en": "5x = 40",
+                "sv": "5x = 40"
+              },
+              {
+                "en": "x = 8",
+                "sv": "x = 8"
+              }
+            ],
+            [
+              {
+                "en": "2x + 1 = 11",
+                "sv": "2x + 1 = 11"
+              },
+              {
+                "en": "x = 5",
+                "sv": "x = 5"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-undo-groups-worked",
+          "type": "worked",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x/4 − 1 = 5",
+                  "sv": "x/4 − 1 = 5"
+                },
+                {
+                  "en": "x/4 = 6",
+                  "sv": "x/4 = 6"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Add one to both sides to find one quarter. Multiply by four to recover the whole.",
+            "sv": "Addera ett i båda leden för att hitta en fjärdedel. Multiplicera med fyra för att få hela värdet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Add one to both sides to find one quarter. Multiply by four to recover the whole.",
+                "sv": "Addera ett i båda leden för att hitta en fjärdedel. Multiplicera med fyra för att få hela värdet."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "number",
+                "prompt": {
+                  "en": "What is x?",
+                  "sv": "Vad är x?"
+                },
+                "answer": 24
+              },
+              "feedback": {
+                "en": "Add one to both sides to find one quarter. Multiply by four to recover the whole.",
+                "sv": "Addera ett i båda leden för att hitta en fjärdedel. Multiplicera med fyra för att få hela värdet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-undo-groups-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Solve 3x + 5 = 26.",
+              "sv": "Lös 3x + 5 = 26."
+            },
+            "answer": 7
+          },
+          "why": "algebra-fractions-review-undo-groups-worked",
+          "feedback": {
+            "en": "Undo an addition or subtraction first. Next undo multiplication by dividing, or undo division by multiplying.",
+            "sv": "Gör omvänt mot addition eller subtraktion först. Gör sedan omvänt mot multiplikation genom att dividera, eller mot division genom att multiplicera."
+          }
+        },
+        {
+          "id": "algebra-fractions-review-undo-groups-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.twoStep",
+          "prompt": {
+            "en": "Which calculation would you use to check your answer?",
+            "sv": "Vilken beräkning skulle du använda för att kontrollera ditt svar?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.algebra-fractions-review.rename-pieces",
+      "subject": "maths",
+      "unit": "maths.operations.algebra-fractions-review",
+      "skills": [
+        "fractions.operations.add"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 7,
+      "prerequisites": [
+        "maths.operations.algebra-fractions-review.undo-groups"
+      ],
+      "title": {
+        "en": "Rename fractions before comparing or adding",
+        "sv": "Skriv om bråk före jämförelse eller addition"
+      },
+      "summary": {
+        "en": "Rewrite fractions with equal-sized pieces. Then compare, add or subtract the numerators.",
+        "sv": "Skriv om bråken så att delarna blir lika stora. Jämför, addera eller subtrahera sedan täljarna."
+      },
+      "beats": [
+        {
+          "id": "algebra-fractions-review-rename-pieces-model",
+          "type": "explainer",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 4,
+              "total": 6
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Split each third in two. Two thirds become four sixths.",
+                "sv": "Två tredjedelar av en bräda blir fyra sjättedelar när varje tredjedel delas i två."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Rewrite fractions with equal-sized pieces. Then compare, add or subtract the numerators.",
+                "sv": "Skriv om bråken så att delarna blir lika stora. Jämför, addera eller subtrahera sedan täljarna."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "bar",
+              "caption": {
+                "en": "What fraction matches four sixths?",
+                "sv": "Vilket bråk är lika med fyra sjättedelar?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "What fraction matches four sixths?",
+                    "sv": "Vilket bråk är lika med fyra sjättedelar?"
+                  },
+                  "options": [
+                    {
+                      "en": "2/3",
+                      "sv": "2/3"
+                    },
+                    {
+                      "en": "2/6",
+                      "sv": "2/6"
+                    },
+                    {
+                      "en": "4/3",
+                      "sv": "4/3"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Rewrite fractions with equal-sized pieces. Then compare, add or subtract the numerators.",
+                  "sv": "Skriv om bråken så att delarna blir lika stora. Jämför, addera eller subtrahera sedan täljarna."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-rename-pieces-try",
+          "type": "match",
+          "skill": "fractions.operations.add",
+          "pairs": [
+            [
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "3/6",
+                "sv": "3/6"
+              }
+            ],
+            [
+              {
+                "en": "1/3",
+                "sv": "1/3"
+              },
+              {
+                "en": "2/6",
+                "sv": "2/6"
+              }
+            ],
+            [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "2/8",
+                "sv": "2/8"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-rename-pieces-worked",
+          "type": "worked",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3/4 = 6/8",
+                  "sv": "3/4 = 6/8"
+                },
+                {
+                  "en": "6/8 − 3/8",
+                  "sv": "6/8 − 3/8"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Draw eighths for both fractions. Start with six eighths and remove three eighths.",
+            "sv": "Rita åttondelar för båda bråken. Börja med sex åttondelar och ta bort tre åttondelar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Draw eighths for both fractions. Start with six eighths and remove three eighths.",
+                "sv": "Rita åttondelar för båda bråken. Börja med sex åttondelar och ta bort tre åttondelar."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What fraction is left?",
+                  "sv": "Vilket bråk är kvar?"
+                },
+                "options": [
+                  {
+                    "en": "3/8",
+                    "sv": "3/8"
+                  },
+                  {
+                    "en": "3/4",
+                    "sv": "3/4"
+                  },
+                  {
+                    "en": "3/16",
+                    "sv": "3/16"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Draw eighths for both fractions. Start with six eighths and remove three eighths.",
+                "sv": "Rita åttondelar för båda bråken. Börja med sex åttondelar och ta bort tre åttondelar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-rename-pieces-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is the greatest fraction?",
+              "sv": "Vilket är det största bråket?"
+            },
+            "options": [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "3/8",
+                "sv": "3/8"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "algebra-fractions-review-rename-pieces-worked",
+          "feedback": {
+            "en": "Rewrite fractions with equal-sized pieces. Then compare, add or subtract the numerators.",
+            "sv": "Skriv om bråken så att delarna blir lika stora. Jämför, addera eller subtrahera sedan täljarna."
+          }
+        },
+        {
+          "id": "algebra-fractions-review-rename-pieces-reflect",
+          "type": "reflect",
+          "skill": "fractions.operations.add",
+          "prompt": {
+            "en": "Why does doubling the numerator and denominator keep the same share?",
+            "sv": "Varför är andelen densamma när du dubblar både täljaren och nämnaren?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.algebra-fractions-review.fraction-product",
+      "subject": "maths",
+      "unit": "maths.operations.algebra-fractions-review",
+      "skills": [
+        "fractions.operations.multiply"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.operations.algebra-fractions-review.rename-pieces"
+      ],
+      "title": {
+        "en": "Take part of a fraction",
+        "sv": "Ta en del av ett bråk"
+      },
+      "summary": {
+        "en": "Multiply the numerators to count shaded pieces. Multiply denominators to count all equal pieces. Then simplify.",
+        "sv": "Multiplicera täljarna för att räkna färgade delar. Multiplicera nämnarna för att räkna alla lika stora delar. Förkorta sedan."
+      },
+      "beats": [
+        {
+          "id": "algebra-fractions-review-fraction-product-model",
+          "type": "explainer",
+          "skill": "fractions.operations.multiply",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 6
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine half the deck painted. The bar shows two thirds of that painted share.",
+                "sv": "Tänk dig att halva rampen är målad. Stapeln visar två tredjedelar av den målade delen."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "The bar shows the painted half. Two thirds of the painted half is two pieces out of six.",
+                "sv": "Remsan visar den målade halvan. Två tredjedelar av den målade halvan blir två av sex delar."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "bar",
+              "caption": {
+                "en": "What is 2/3 of 1/2 before simplifying?",
+                "sv": "Vad är 2/3 av 1/2 före förkortning?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "What is 2/3 of 1/2 before simplifying?",
+                    "sv": "Vad är 2/3 av 1/2 före förkortning?"
+                  },
+                  "options": [
+                    {
+                      "en": "2/6",
+                      "sv": "2/6"
+                    },
+                    {
+                      "en": "3/5",
+                      "sv": "3/5"
+                    },
+                    {
+                      "en": "2/3",
+                      "sv": "2/3"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Multiply the numerators to count shaded pieces. Multiply denominators to count all equal pieces. Then simplify.",
+                  "sv": "Multiplicera täljarna för att räkna färgade delar. Multiplicera nämnarna för att räkna alla lika stora delar. Förkorta sedan."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-fraction-product-try",
+          "type": "match",
+          "skill": "fractions.operations.multiply",
+          "pairs": [
+            [
+              {
+                "en": "1/2 × 1/3",
+                "sv": "1/2 × 1/3"
+              },
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              }
+            ],
+            [
+              {
+                "en": "1/2 × 1/5",
+                "sv": "1/2 × 1/5"
+              },
+              {
+                "en": "1/10",
+                "sv": "1/10"
+              }
+            ],
+            [
+              {
+                "en": "1/2 × 1/4",
+                "sv": "1/2 × 1/4"
+              },
+              {
+                "en": "1/8",
+                "sv": "1/8"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-fraction-product-worked",
+          "type": "worked",
+          "skill": "fractions.operations.multiply",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2/3 × 3/4",
+                  "sv": "2/3 × 3/4"
+                },
+                {
+                  "en": "6/12",
+                  "sv": "6/12"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Multiply 2 by 3 and 3 by 4. The product is six twelfths before simplifying.",
+            "sv": "Multiplicera 2 med 3 och 3 med 4. Produkten är sex tolftedelar före förkortning."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Multiply 2 by 3 and 3 by 4. The product is six twelfths before simplifying.",
+                "sv": "Multiplicera 2 med 3 och 3 med 4. Produkten är sex tolftedelar före förkortning."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the simplest form?",
+                  "sv": "Vilket är bråket i enklaste form?"
+                },
+                "options": [
+                  {
+                    "en": "1/2",
+                    "sv": "1/2"
+                  },
+                  {
+                    "en": "1/3",
+                    "sv": "1/3"
+                  },
+                  {
+                    "en": "2/3",
+                    "sv": "2/3"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Multiply 2 by 3 and 3 by 4. The product is six twelfths before simplifying.",
+                "sv": "Multiplicera 2 med 3 och 3 med 4. Produkten är sex tolftedelar före förkortning."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-fraction-product-check",
+          "type": "check",
+          "skill": "fractions.operations.multiply",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is 2/5 × 3/4 in simplest form?",
+              "sv": "Vad är 2/5 × 3/4 i enklaste form?"
+            },
+            "options": [
+              {
+                "en": "6/9",
+                "sv": "6/9"
+              },
+              {
+                "en": "3/10",
+                "sv": "3/10"
+              },
+              {
+                "en": "5/20",
+                "sv": "5/20"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "algebra-fractions-review-fraction-product-worked",
+          "feedback": {
+            "en": "Multiply the numerators to count shaded pieces. Multiply denominators to count all equal pieces. Then simplify.",
+            "sv": "Multiplicera täljarna för att räkna färgade delar. Multiplicera nämnarna för att räkna alla lika stora delar. Förkorta sedan."
+          }
+        },
+        {
+          "id": "algebra-fractions-review-fraction-product-reflect",
+          "type": "reflect",
+          "skill": "fractions.operations.multiply",
+          "prompt": {
+            "en": "What does the denominator in a fraction product count?",
+            "sv": "Vad räknar nämnaren i produkten av två bråk?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.algebra-fractions-review.count-chance",
+      "subject": "maths",
+      "unit": "maths.operations.algebra-fractions-review",
+      "skills": [
+        "data.chance.simple"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 7,
+      "prerequisites": [
+        "maths.operations.algebra-fractions-review.fraction-product"
+      ],
+      "title": {
+        "en": "Count what could happen",
+        "sv": "Räkna möjliga utfall"
+      },
+      "summary": {
+        "en": "When outcomes are equally likely, place the count you want over the total count.",
+        "sv": "När utfallen är lika sannolika delar du antalet gynnsamma utfall med det totala antalet."
+      },
+      "beats": [
+        {
+          "id": "algebra-fractions-review-count-chance-model",
+          "type": "explainer",
+          "skill": "data.chance.simple",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 10
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine a bag with ten same-sized marbles. Three marbles are green.",
+                "sv": "Tänk dig en påse med tio lika stora kulor. Tre kulor är gröna."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "When outcomes are equally likely, place the count you want over the total count.",
+                "sv": "När utfallen är lika sannolika delar du antalet gynnsamma utfall med det totala antalet."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "ask",
+              "target": "bar",
+              "caption": {
+                "en": "Which fraction shows the green draw?",
+                "sv": "Vilket bråk visar chansen att dra grönt?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which fraction shows the green draw?",
+                    "sv": "Vilket bråk visar chansen att dra grönt?"
+                  },
+                  "options": [
+                    {
+                      "en": "3/10",
+                      "sv": "3/10"
+                    },
+                    {
+                      "en": "3/7",
+                      "sv": "3/7"
+                    },
+                    {
+                      "en": "7/10",
+                      "sv": "7/10"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "When outcomes are equally likely, place the count you want over the total count.",
+                  "sv": "När utfallen är lika sannolika delar du antalet gynnsamma utfall med det totala antalet."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-count-chance-try",
+          "type": "match",
+          "skill": "data.chance.simple",
+          "pairs": [
+            [
+              {
+                "en": "2 green out of 8",
+                "sv": "2 gröna av 8"
+              },
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              }
+            ],
+            [
+              {
+                "en": "3 green out of 6",
+                "sv": "3 gröna av 6"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              }
+            ],
+            [
+              {
+                "en": "4 green out of 6",
+                "sv": "4 gröna av 6"
+              },
+              {
+                "en": "2/3",
+                "sv": "2/3"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-count-chance-worked",
+          "type": "worked",
+          "skill": "data.chance.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1",
+                  "sv": "1"
+                },
+                {
+                  "en": "2",
+                  "sv": "2"
+                },
+                {
+                  "en": "3",
+                  "sv": "3"
+                },
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "5",
+                  "sv": "5"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A regular die has three results above three: four, five and six.",
+            "sv": "En vanlig tärning visar tre tal över tre: fyra, fem och sex."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A regular die has three results above three: four, five and six.",
+                "sv": "En vanlig tärning visar tre tal över tre: fyra, fem och sex."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Complete the missing step.",
+                "sv": "Fyll i steget som saknas."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is P(above three) in simplest form?",
+                  "sv": "Vad är sannolikheten för ett tal större än tre i enklaste form?"
+                },
+                "options": [
+                  {
+                    "en": "1/3",
+                    "sv": "1/3"
+                  },
+                  {
+                    "en": "1/2",
+                    "sv": "1/2"
+                  },
+                  {
+                    "en": "2/3",
+                    "sv": "2/3"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "A regular die has three results above three: four, five and six.",
+                "sv": "En vanlig tärning visar tre tal över tre: fyra, fem och sex."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra-fractions-review-count-chance-check",
+          "type": "check",
+          "skill": "data.chance.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the chance of rolling below three?",
+              "sv": "Vad är chansen att slå mindre än tre?"
+            },
+            "options": [
+              {
+                "en": "1/3",
+                "sv": "1/3"
+              },
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "algebra-fractions-review-count-chance-worked",
+          "feedback": {
+            "en": "When outcomes are equally likely, place the count you want over the total count.",
+            "sv": "När utfallen är lika sannolika delar du antalet gynnsamma utfall med det totala antalet."
+          }
+        },
+        {
+          "id": "algebra-fractions-review-count-chance-reflect",
+          "type": "reflect",
+          "skill": "data.chance.simple",
+          "prompt": {
+            "en": "How would the chance change if you added more green marbles?",
+            "sv": "Hur skulle chansen ändras om du lade till fler gröna kulor?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "5-1",
+      "lessons": [
+        "maths.operations.algebra-fractions-review.building-expressions",
+        "maths.operations.algebra-fractions-review.undo-groups",
+        "maths.operations.algebra-fractions-review.rename-pieces",
+        "maths.operations.algebra-fractions-review.fraction-product",
+        "maths.operations.algebra-fractions-review.count-chance"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "5-1",
+      "q": 0,
+      "beat": "algebra-fractions-review-building-expressions-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-1",
+      "q": 1,
+      "beat": "algebra-fractions-review-building-expressions-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-1",
+      "q": 9,
+      "beat": "algebra-fractions-review-building-expressions-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-1",
+      "q": 10,
+      "beat": "algebra-fractions-review-building-expressions-model",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-1",
+      "q": 15,
+      "beat": "algebra-fractions-review-building-expressions-model",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-1",
+      "q": 4,
+      "beat": "algebra-fractions-review-undo-groups-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "5-1",
+      "q": 5,
+      "beat": "algebra-fractions-review-undo-groups-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "5-1",
+      "q": 11,
+      "beat": "algebra-fractions-review-undo-groups-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "5-1",
+      "q": 13,
+      "beat": "algebra-fractions-review-undo-groups-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "5-1",
+      "q": 2,
+      "beat": "algebra-fractions-review-rename-pieces-model",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "5-1",
+      "q": 3,
+      "beat": "algebra-fractions-review-rename-pieces-model",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "5-1",
+      "q": 6,
+      "beat": "algebra-fractions-review-rename-pieces-worked",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "5-1",
+      "q": 7,
+      "beat": "algebra-fractions-review-rename-pieces-worked",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "5-1",
+      "q": 16,
+      "beat": "algebra-fractions-review-rename-pieces-model",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "5-1",
+      "q": 12,
+      "beat": "algebra-fractions-review-fraction-product-worked",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "5-1",
+      "q": 8,
+      "beat": "algebra-fractions-review-count-chance-model",
+      "skill": "data.chance.simple"
+    },
+    {
+      "mission": "5-1",
+      "q": 14,
+      "beat": "algebra-fractions-review-count-chance-model",
+      "skill": "data.chance.simple"
+    }
+  ]
+}

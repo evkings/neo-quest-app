@@ -1,0 +1,378 @@
+{
+  "unit": "maths.measurement.half-past",
+  "lessons": [
+    {
+      "id": "maths.measurement.half-past.lesson",
+      "subject": "maths",
+      "unit": "maths.measurement.half-past",
+      "skills": [
+        "measurement.time.elapsed"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "measurement"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Whole and half hours",
+        "sv": "Hela och halva timmar"
+      },
+      "summary": {
+        "en": "Read whole and half hours and track the gap between them.",
+        "sv": "Läs av hela och halva timmar och se hur långt det är mellan dem."
+      },
+      "beats": [
+        {
+          "id": "half-past-model",
+          "type": "explainer",
+          "skill": "measurement.time.elapsed",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2:00",
+                  "sv": "2:00"
+                },
+                {
+                  "en": "2:30",
+                  "sv": "2:30"
+                },
+                {
+                  "en": "3:00",
+                  "sv": "3:00"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "From two o’clock to three o’clock is one whole hour.",
+                "sv": "Från två till tre är det en hel timme."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "half-past-model-check",
+          "type": "check",
+          "skill": "measurement.time.elapsed",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which display is halfway from two to three?",
+              "sv": "Vilken visning ligger halvvägs mellan två och tre?"
+            },
+            "options": [
+              {
+                "en": "2:00",
+                "sv": "2:00"
+              },
+              {
+                "en": "3:00",
+                "sv": "3:00"
+              },
+              {
+                "en": "2:30",
+                "sv": "2:30"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "half-past-model",
+          "feedback": {
+            "en": "At 2:30, half of the hour after two has passed.",
+            "sv": "Vid 2:30 har hälften av timmen efter två gått."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2:00",
+                  "sv": "2:00"
+                },
+                {
+                  "en": "2:30",
+                  "sv": "2:30"
+                },
+                {
+                  "en": "3:00",
+                  "sv": "3:00"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "half-past-try",
+          "type": "match",
+          "skill": "measurement.time.elapsed",
+          "pairs": [
+            [
+              {
+                "en": "4:00",
+                "sv": "4:00"
+              },
+              {
+                "en": "Four o’clock",
+                "sv": "Fyra"
+              }
+            ],
+            [
+              {
+                "en": "4:30",
+                "sv": "4:30"
+              },
+              {
+                "en": "Half past four",
+                "sv": "Halv fem"
+              }
+            ],
+            [
+              {
+                "en": "5:00",
+                "sv": "5:00"
+              },
+              {
+                "en": "Five o’clock",
+                "sv": "Fem"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "half-past-worked",
+          "type": "worked",
+          "skill": "measurement.time.elapsed",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6:00",
+                  "sv": "6:00"
+                },
+                {
+                  "en": "6:30",
+                  "sv": "6:30"
+                },
+                {
+                  "en": "7:00",
+                  "sv": "7:00"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The workshop opens at six. The display reads 6:00.",
+                "sv": "Verkstaden öppnar vid sex. Displayen visar 6:00."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "6:00",
+                      "sv": "6:00"
+                    },
+                    {
+                      "en": "7:00",
+                      "sv": "7:00"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Find the display between six and seven.",
+                "sv": "Hitta visningen mellan sex och sju."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "6:00",
+                      "sv": "6:00"
+                    },
+                    {
+                      "en": "?",
+                      "sv": "?"
+                    },
+                    {
+                      "en": "7:00",
+                      "sv": "7:00"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "half-past-worked-check",
+          "type": "check",
+          "skill": "measurement.time.elapsed",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is half an hour after six?",
+              "sv": "Vilken visning är en halvtimme efter sex?"
+            },
+            "options": [
+              {
+                "en": "7:00",
+                "sv": "7:00"
+              },
+              {
+                "en": "6:30",
+                "sv": "6:30"
+              },
+              {
+                "en": "5:30",
+                "sv": "5:30"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "half-past-worked",
+          "feedback": {
+            "en": "Half past six is halfway between six and seven.",
+            "sv": "Halv sju ligger mitt mellan sex och sju."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6:00",
+                  "sv": "6:00"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                },
+                {
+                  "en": "7:00",
+                  "sv": "7:00"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "half-past-worked-2",
+          "type": "worked",
+          "skill": "measurement.time.elapsed",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6:00",
+                  "sv": "6:00"
+                },
+                {
+                  "en": "6:30",
+                  "sv": "6:30"
+                },
+                {
+                  "en": "7:00",
+                  "sv": "7:00"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Half past six is 6:30. Half an hour remains until seven.",
+                "sv": "Halv sju skrivs 6:30. En halvtimme återstår till sju."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "6:00",
+                      "sv": "6:00"
+                    },
+                    {
+                      "en": "6:30",
+                      "sv": "6:30"
+                    },
+                    {
+                      "en": "7:00",
+                      "sv": "7:00"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "half-past-check",
+          "type": "check",
+          "skill": "measurement.time.elapsed",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A drawing club meets from 3:30 to 4:30. How long is the gap?",
+              "sv": "En teckningsklubb träffas från 3:30 till 4:30. Hur långt är det däremellan?"
+            },
+            "options": [
+              {
+                "en": "One hour",
+                "sv": "En timme"
+              },
+              {
+                "en": "Half an hour",
+                "sv": "En halvtimme"
+              },
+              {
+                "en": "Two hours",
+                "sv": "Två timmar"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "half-past-worked-2",
+          "feedback": {
+            "en": "From 3:30 to 4:00 is a half hour. Then add another half.",
+            "sv": "Från 3:30 till 4:00 är det en halvtimme. Lägg sedan till en halvtimme."
+          }
+        },
+        {
+          "id": "half-past-reflect",
+          "type": "reflect",
+          "skill": "measurement.time.elapsed",
+          "prompt": {
+            "en": "How could you use the whole hour to help read 7:30?",
+            "sv": "Hur kan du använda den hela timmen för att läsa av 7:30?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-6",
+      "lessons": [
+        "maths.measurement.half-past.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

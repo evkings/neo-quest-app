@@ -1,0 +1,274 @@
+{
+  "unit": "writing.writing.repeatable-method",
+  "lessons": [
+    {
+      "id": "writing.writing.repeatable-method.steps",
+      "subject": "writing",
+      "unit": "writing.writing.repeatable-method",
+      "skills": [
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Write a repeatable method"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Write a repeatable method",
+        "sv": "Skriv en metod som går att upprepa"
+      },
+      "summary": {
+        "en": "List what you used, with amounts. Then number the steps in the order you did them.",
+        "sv": "Lista vad du använde och ange mängderna. Numrera sedan stegen i den ordning du gjorde dem."
+      },
+      "beats": [
+        {
+          "id": "repeatable-method-steps-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Equipment",
+                  "sv": "Utrustning"
+                },
+                {
+                  "en": "Steps",
+                  "sv": "Steg"
+                },
+                {
+                  "en": "Safety",
+                  "sv": "Säkerhet"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "List what you used, with amounts. Then number the steps in the order you did them.",
+                "sv": "Lista vad du använde och ange mängderna. Numrera sedan stegen i den ordning du gjorde dem."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Start each step with a command verb such as “Pour”. End with one safety rule.",
+                "sv": "Börja varje steg med en uppmaning, till exempel ”Häll”. Avsluta med en säkerhetsregel."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which verb starts a command?",
+                "sv": "Vilket verb inleder en uppmaning?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which verb starts a command?",
+                    "sv": "Vilket verb inleder en uppmaning?"
+                  },
+                  "options": [
+                    {
+                      "en": "Pour",
+                      "sv": "Häll"
+                    },
+                    {
+                      "en": "Poured",
+                      "sv": "Hällde"
+                    },
+                    {
+                      "en": "Pouring",
+                      "sv": "Hällande"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Use a command verb, a specific amount and a clear order. A safety rule addresses a real risk.",
+                  "sv": "Börja varje steg med en uppmaning, ange mängden och skriv stegen i ordning. Förklara hur läsaren undviker till exempel en halkrisk."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeatable-method-steps-match",
+          "type": "match",
+          "skill": "read-comp.events.sequence",
+          "pairs": [
+            [
+              {
+                "en": "Equipment and amounts",
+                "sv": "Utrustning och mängder"
+              },
+              {
+                "en": "Two cups, 50 mL of water, one spoon",
+                "sv": "Två muggar, 50 ml vatten, en sked"
+              }
+            ],
+            [
+              {
+                "en": "Numbered action",
+                "sv": "Numrerad instruktion"
+              },
+              {
+                "en": "1. Pour 50 mL of water into cup A.",
+                "sv": "1. Häll 50 ml vatten i mugg A."
+              }
+            ],
+            [
+              {
+                "en": "Safety rule",
+                "sv": "Säkerhetsregel"
+              },
+              {
+                "en": "Wipe up spills to keep the floor dry.",
+                "sv": "Torka upp spill så att golvet är torrt."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "repeatable-method-steps-worked",
+          "type": "worked",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cup A",
+                  "sv": "Mugg A"
+                },
+                {
+                  "en": "50 mL",
+                  "sv": "50 ml"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "For a paper test, list two strips and 50 mL of water.",
+            "sv": "Skriv upp två pappersremsor och 50 ml vatten i materiallistan."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For a paper test, list two strips and 50 mL of water.",
+                "sv": "Skriv upp två pappersremsor och 50 ml vatten i materiallistan."
+              }
+            },
+            {
+              "show": {
+                "en": "Step 1. Pour 50 mL of water into cup A.",
+                "sv": "Steg 1. Häll 50 ml vatten i mugg A."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which version of step 2 gives enough detail to repeat it?",
+                  "sv": "Vilken instruktion är tydlig nog för att någon annan ska kunna upprepa steg 2?"
+                },
+                "options": [
+                  {
+                    "en": "Do something with the strip.",
+                    "sv": "Gör något med remsan."
+                  },
+                  {
+                    "en": "Dip one end of the strip 2 cm into the water.",
+                    "sv": "Doppa ena änden av remsan 2 cm ner i vattnet."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Use a command verb, a specific amount and a clear order. A safety rule addresses a real risk.",
+                "sv": "Börja varje steg med en uppmaning, ange mängden och skriv stegen i ordning. Förklara hur läsaren undviker till exempel en halkrisk."
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeatable-method-steps-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "repeatable-method-steps-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The steps explain what to do. Which safety note could you add?",
+              "sv": "Stegen berättar vad du ska göra. Vilken säkerhetsregel kan du lägga till?"
+            },
+            "options": [
+              {
+                "en": "A rule for handling a spill",
+                "sv": "En regel för vad man gör vid spill"
+              },
+              {
+                "en": "The first action again",
+                "sv": "Den första instruktionen igen"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Use a command verb, a specific amount and a clear order. A safety rule addresses a real risk.",
+            "sv": "Börja varje steg med en uppmaning, ange mängden och skriv stegen i ordning. Förklara hur läsaren undviker till exempel en halkrisk."
+          }
+        },
+        {
+          "id": "repeatable-method-steps-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which step in your notes needs a more precise amount or action?",
+            "sv": "Vilket steg i dina anteckningar behöver en tydligare mängd eller instruktion?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-9",
+      "lessons": [
+        "writing.writing.repeatable-method.steps"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-9",
+      "q": 0,
+      "beat": "repeatable-method-steps-worked",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "6-9",
+      "q": 1,
+      "beat": "repeatable-method-steps-worked",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "6-9",
+      "q": 2,
+      "beat": "repeatable-method-steps-worked",
+      "skill": "read-comp.events.sequence"
+    }
+  ]
+}

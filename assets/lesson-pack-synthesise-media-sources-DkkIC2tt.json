@@ -1,0 +1,286 @@
+{
+  "unit": "reading.read-comp.synthesise-media-sources",
+  "lessons": [
+    {
+      "id": "reading.read-comp.synthesise-media-sources.lesson",
+      "subject": "reading",
+      "unit": "reading.read-comp.synthesise-media-sources",
+      "skills": [
+        "read-comp.sources.synthesiseMedia"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "phaseOrYear": "MYP5",
+        "strand": "Reading comprehension"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "Synthesise sources and qualify conclusions",
+        "sv": "Väg samman källor och nyansera slutsatser"
+      },
+      "summary": {
+        "en": "Combine what each source establishes. Keep the limits of each claim visible in your conclusion.",
+        "sv": "För samman det som varje källa visar. Låt också slutsatsen visa vad underlaget inte täcker."
+      },
+      "beats": [
+        {
+          "id": "synthesise-media-sources-explainer",
+          "type": "explainer",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Operator: trips rose on the pilot route.",
+                  "sv": "Operatören: resandet ökade på försökslinjen."
+                },
+                {
+                  "en": "Audit: nearby routes were excluded.",
+                  "sv": "Granskningen: närliggande linjer ingick inte."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Combine what each source establishes. Keep the limits of each claim visible in your conclusion.",
+                "sv": "För samman det som varje källa visar. Låt också slutsatsen visa vad underlaget inte täcker."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The operator reports one route. The audit explains why that figure cannot describe the network.",
+                "sv": "Operatören redovisar en linje. Granskningen visar varför siffran inte räcker för hela nätet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthesise-media-sources-model-check",
+          "type": "check",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "why": "synthesise-media-sources-explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Operator: trips rose on the pilot route.",
+                  "sv": "Operatören: resandet ökade på försökslinjen."
+                },
+                {
+                  "en": "Audit: nearby routes were excluded.",
+                  "sv": "Granskningen: närliggande linjer ingick inte."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Trips rose on the pilot route. The audit says nearby routes were excluded.\nWhat remains unknown?",
+              "sv": "Resandet ökade på försökslinjen. Enligt granskningen ingick inte närliggande linjer.\nVad är fortfarande okänt?"
+            },
+            "options": [
+              {
+                "en": "Whether the pilot route was measured",
+                "sv": "Om försökslinjen mättes"
+              },
+              {
+                "en": "Whether the network gained trips overall",
+                "sv": "Om resandet ökade i hela nätet"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The sources support the route result. A network conclusion needs wider evidence.",
+            "sv": "Källorna stöder resultatet för linjen. En slutsats om hela nätet kräver bredare underlag."
+          }
+        },
+        {
+          "id": "synthesise-media-sources-match",
+          "type": "match",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "pairs": [
+            [
+              {
+                "en": "Promotional tone",
+                "sv": "Reklamton"
+              },
+              {
+                "en": "Our pilot transformed local travel.",
+                "sv": "Vårt försök förändrade resandet i hela området."
+              }
+            ],
+            [
+              {
+                "en": "Scoped finding",
+                "sv": "Avgränsat resultat"
+              },
+              {
+                "en": "Trips rose on the pilot route.",
+                "sv": "Resandet ökade på försökslinjen."
+              }
+            ],
+            [
+              {
+                "en": "Limitation",
+                "sv": "Begränsning"
+              },
+              {
+                "en": "Nearby routes were excluded.",
+                "sv": "Närliggande linjer ingick inte."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "synthesise-media-sources-worked",
+          "type": "worked",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "An article praises a tree scheme. Its survey covers the centre, while council records show outer areas received fewer trees.",
+                  "sv": "En artikel hyllar ett trädprojekt. Enkäten täcker centrum, medan kommunens uppgifter visar att ytterområden fick färre träd."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Identify what each source measured. Form a conclusion that fits both sets of observations.",
+            "sv": "Identifiera vad varje källa mätte. Formulera en slutsats som stämmer med bådas iakttagelser."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "An article praises a tree scheme. Its survey covers the centre, while council records show outer areas received fewer trees.",
+                "sv": "En artikel hyllar ett trädprojekt. Enkäten täcker centrum, medan kommunens uppgifter visar att ytterområden fick färre träd."
+              }
+            },
+            {
+              "show": {
+                "en": "Identify what each source measured. Form a conclusion that fits both sets of observations.",
+                "sv": "Identifiera vad varje källa mätte. Formulera en slutsats som stämmer med bådas iakttagelser."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthesise-media-sources-worked-check",
+          "type": "check",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "why": "synthesise-media-sources-worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "An article praises a tree scheme. Its survey covers the centre, while council records show outer areas received fewer trees.",
+                  "sv": "En artikel hyllar ett trädprojekt. Enkäten täcker centrum, medan kommunens uppgifter visar att ytterområden fick färre träd."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the safest combined conclusion?",
+              "sv": "Vilken gemensam slutsats har bäst stöd?"
+            },
+            "options": [
+              {
+                "en": "The scheme was praised, but its coverage varied",
+                "sv": "Projektet fick beröm, men omfattningen varierade"
+              },
+              {
+                "en": "Every area got the same benefit",
+                "sv": "Alla områden fick samma nytta"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The survey has a limited reach. The council’s records add information about distribution.",
+            "sv": "Enkäten har begränsad räckvidd. Kommunens uppgifter kompletterar bilden av hur träden fördelades."
+          }
+        },
+        {
+          "id": "synthesise-media-sources-check",
+          "type": "check",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A review calls a park “revived” after new benches. An access audit finds the entrance still lacks a ramp.",
+                  "sv": "En recension hyllar parkens nya bänkar. En granskning visar att entrén saknar ramp."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A review calls a park “revived” after new benches. An access audit finds the entrance still lacks a ramp.\nWhich sentence combines the claims fairly?",
+              "sv": "En recension hyllar parkens nya bänkar. En granskning visar att entrén saknar ramp.\nVilken mening förenar uppgifterna på ett rättvisande sätt?"
+            },
+            "options": [
+              {
+                "en": "The refurbishment removed every access barrier.",
+                "sv": "Upprustningen tog bort alla hinder för tillträde."
+              },
+              {
+                "en": "The benches improved seating, while an access barrier remains.",
+                "sv": "Bänkarna gav bättre sittmöjligheter, men ett tillgänglighetshinder finns kvar."
+              },
+              {
+                "en": "The audit found the park had no benches.",
+                "sv": "Granskningen visade att parken saknade bänkar."
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The review welcomes the seating. The audit addresses a separate aspect of the refurbishment.",
+            "sv": "Recensionen välkomnar bänkarna. Granskningen tar upp en annan aspekt av upprustningen."
+          }
+        },
+        {
+          "id": "synthesise-media-sources-reflect",
+          "type": "reflect",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "prompt": {
+            "en": "How would you revise a confident headline after discovering a limit in its evidence?",
+            "sv": "Hur skulle du ändra en tvärsäker rubrik när du hittar en begränsning i underlaget?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "102-6",
+      "lessons": [
+        "reading.read-comp.synthesise-media-sources.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

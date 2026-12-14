@@ -1,0 +1,263 @@
+{
+  "unit": "writing.writing.agent-report",
+  "lessons": [
+    {
+      "id": "writing.writing.agent-report.plan",
+      "subject": "writing",
+      "unit": "writing.writing.agent-report",
+      "skills": [
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Writing"
+      },
+      "level": 3,
+      "prerequisites": [],
+      "title": {
+        "en": "Plan a report about an experience",
+        "sv": "Planera en rapport om en upplevelse"
+      },
+      "summary": {
+        "en": "Name the activity and place. Tell what happened in order, then explain why you enjoyed it.",
+        "sv": "Berätta vad du gjorde och var. Beskriv vad som hände i ordning och förklara varför du tyckte om aktiviteten."
+      },
+      "beats": [
+        {
+          "id": "agent-report-plan-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What and where",
+                  "sv": "Vad och var"
+                },
+                {
+                  "en": "What happened",
+                  "sv": "Vad hände"
+                },
+                {
+                  "en": "Why I enjoyed it",
+                  "sv": "Därför tyckte jag om det"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Name the activity and place. Tell what happened in order, then explain why you enjoyed it.",
+                "sv": "Berätta vad du gjorde och var. Beskriv vad som hände i ordning och förklara varför du tyckte om aktiviteten."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "I built a tiny harbour in the sandbox. First I dug a channel. Then I added smooth stones.",
+                "sv": "Jag byggde en liten hamn i sandlådan. Först grävde jag en ränna. Sedan lade jag dit släta stenar."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which opening tells what happened and where?",
+                "sv": "Vilken inledning säger både vad som hände och var?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which opening tells what happened and where?",
+                    "sv": "Vilken inledning säger både vad som hände och var?"
+                  },
+                  "options": [
+                    {
+                      "en": "I built a tiny harbour in the sandbox.",
+                      "sv": "Jag byggde en liten hamn i sandlådan."
+                    },
+                    {
+                      "en": "It was really fun.",
+                      "sv": "Det var jätteroligt."
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Name the activity and place. Tell what happened in order, then explain why you enjoyed it.",
+                  "sv": "Berätta vad du gjorde och var. Beskriv vad som hände i ordning och förklara varför du tyckte om aktiviteten."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "agent-report-plan-match",
+          "type": "match",
+          "skill": "read-comp.events.sequence",
+          "pairs": [
+            [
+              {
+                "en": "Opening",
+                "sv": "Inledning"
+              },
+              {
+                "en": "I built a tiny harbour in the sandbox.",
+                "sv": "Jag byggde en liten hamn i sandlådan."
+              }
+            ],
+            [
+              {
+                "en": "Event",
+                "sv": "Händelse"
+              },
+              {
+                "en": "Then I lined the channel with smooth stones.",
+                "sv": "Sedan lade jag släta stenar längs rännan."
+              }
+            ],
+            [
+              {
+                "en": "Reason",
+                "sv": "Förklaring"
+              },
+              {
+                "en": "I liked it because the harbour looked real.",
+                "sv": "Jag tyckte om det eftersom hamnen såg ut som en riktig hamn."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "agent-report-plan-work",
+          "type": "worked",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What and where",
+                  "sv": "Vad och var"
+                },
+                {
+                  "en": "What happened",
+                  "sv": "Vad hände"
+                },
+                {
+                  "en": "Why I enjoyed it",
+                  "sv": "Därför tyckte jag om det"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "I built a tiny harbour in the sandbox. First I dug a channel. Then I added smooth stones.",
+            "sv": "Jag byggde en liten hamn i sandlådan. Först grävde jag en ränna. Sedan lade jag dit släta stenar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "I built a tiny harbour in the sandbox. First I dug a channel. Then I added smooth stones.",
+                "sv": "Jag byggde en liten hamn i sandlådan. Först grävde jag en ränna. Sedan lade jag dit släta stenar."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Add an ending that explains why the activity was fun.",
+                "sv": "Lägg till ett slut som förklarar varför aktiviteten var rolig."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which ending gives a reason?",
+                  "sv": "Vilket slut ger en anledning?"
+                },
+                "options": [
+                  {
+                    "en": "The channel was beside the dock.",
+                    "sv": "Rännan låg bredvid bryggan."
+                  },
+                  {
+                    "en": "I enjoyed it because I could float a boat through the channel.",
+                    "sv": "Jag tyckte om det eftersom jag kunde låta en båt flyta genom rännan."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Name the activity and place. Tell what happened in order, then explain why you enjoyed it.",
+                "sv": "Berätta vad du gjorde och var. Beskriv vad som hände i ordning och förklara varför du tyckte om aktiviteten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "agent-report-plan-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "agent-report-plan-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You tied a sail to a model boat and watched it fill. Which sentence explains what you enjoyed?",
+              "sv": "Du fäste seglet på en modellbåt och såg hur vinden fyllde det. Vilken mening förklarar varför du tyckte om det?"
+            },
+            "options": [
+              {
+                "en": "I loved seeing the boat move because the sail I made worked.",
+                "sv": "Jag älskade att se båten röra sig eftersom mitt segel fungerade."
+              },
+              {
+                "en": "I tied the sail to the mast.",
+                "sv": "Jag fäste seglet vid masten."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Name the activity and place. Tell what happened in order, then explain why you enjoyed it.",
+            "sv": "Berätta vad du gjorde och var. Beskriv vad som hände i ordning och förklara varför du tyckte om aktiviteten."
+          }
+        },
+        {
+          "id": "agent-report-plan-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What activity could you tell about? Jot down the place, two events and one reason.",
+            "sv": "Vilken aktivitet kan du berätta om? Skriv ner platsen, två händelser och en anledning."
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "0-9",
+      "lessons": [
+        "writing.writing.agent-report.plan"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "0-9",
+      "q": 0,
+      "beat": "agent-report-plan-work",
+      "skill": "read-comp.events.sequence"
+    }
+  ]
+}

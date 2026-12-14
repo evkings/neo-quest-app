@@ -1,0 +1,950 @@
+{
+  "unit": "english.english-lang.speech-on-page",
+  "lessons": [
+    {
+      "id": "english.english-lang.speech-on-page.marks",
+      "subject": "english",
+      "unit": "english.english-lang.speech-on-page",
+      "skills": [
+        "english-lang.clauses.punctuate",
+        "english-lang.clauses.connect"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Dialogue"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Where speech marks close",
+        "sv": "Var citattecknen ska stå"
+      },
+      "summary": {
+        "en": "Put the spoken words and their punctuation inside speech marks.",
+        "sv": "Sätt de talade orden och deras skiljetecken innanför citattecknen."
+      },
+      "beats": [
+        {
+          "id": "speech-on-page-marks-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“Hold the rope!”",
+                  "sv": "“Hold the rope!”",
+                  "englishPractice": true
+                },
+                {
+                  "en": "“Is the rope tied?”",
+                  "sv": "“Is the rope tied?”",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Put the spoken words and their punctuation inside speech marks.",
+                "sv": "Sätt de talade orden och deras skiljetecken innanför citattecknen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A question mark goes inside the speech marks. The following speech tag still ends with a full stop.",
+                "sv": "Frågetecknet står innanför citattecknen. Den efterföljande anföringssatsen slutar ändå med punkt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "speech-on-page-marks-model-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which version puts the spoken question mark inside?",
+              "sv": "Vilken version sätter frågetecknet innanför citattecknen?"
+            },
+            "options": [
+              {
+                "en": "“Is it tied?” asked Aya.",
+                "sv": "“Is it tied?” asked Aya.",
+                "englishPractice": true
+              },
+              {
+                "en": "“Is it tied”? asked Aya.",
+                "sv": "“Is it tied”? asked Aya.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "why": "speech-on-page-marks-model",
+          "feedback": {
+            "en": "The question mark belongs to Aya’s words.",
+            "sv": "Frågetecknet hör till det som Aya säger."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“Hold the rope!”",
+                  "sv": "“Hold the rope!”",
+                  "englishPractice": true
+                },
+                {
+                  "en": "“Is the rope tied?”",
+                  "sv": "“Is the rope tied?”",
+                  "englishPractice": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "speech-on-page-marks-match",
+          "type": "match",
+          "skill": "english-lang.clauses.punctuate",
+          "pairs": [
+            [
+              {
+                "en": "“Stop!”",
+                "sv": "“Stop!”",
+                "englishPractice": true
+              },
+              {
+                "en": "strong feeling",
+                "sv": "stark känsla"
+              }
+            ],
+            [
+              {
+                "en": "“Ready?”",
+                "sv": "“Ready?”",
+                "englishPractice": true
+              },
+              {
+                "en": "a question",
+                "sv": "en fråga"
+              }
+            ],
+            [
+              {
+                "en": "“I’m here,” said Aya.",
+                "sv": "“I’m here,” said Aya.",
+                "englishPractice": true
+              },
+              {
+                "en": "a statement with a speech tag",
+                "sv": "ett påstående med en anföringssats"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "speech-on-page-marks-work",
+          "type": "worked",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“Hold this,” said Kai.",
+                  "sv": "“Hold this,” said Kai.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "He passed over a plank.",
+                  "sv": "He passed over a plank.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The comma joins the spoken statement to “said Kai”. The next action starts a new sentence.",
+            "sv": "Kommat knyter repliken till ”said Kai”. Nästa handling börjar i en ny mening."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The comma joins the spoken statement to “said Kai”. The next action starts a new sentence.",
+                "sv": "Kommat knyter repliken till ”said Kai”. Nästa handling börjar i en ny mening."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Keep the action apart from the speech tag.",
+                "sv": "Håll handlingen åtskild från anföringssatsen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "speech-on-page-marks-work-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How should the speech tag and action be separated?",
+              "sv": "Hur ska anföringssatsen och handlingen skiljas åt?"
+            },
+            "options": [
+              {
+                "en": "said Kai, he lifted the plank.",
+                "sv": "said Kai, he lifted the plank.",
+                "englishPractice": true
+              },
+              {
+                "en": "said Kai. He lifted the plank.",
+                "sv": "said Kai. He lifted the plank.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "speech-on-page-marks-work",
+          "feedback": {
+            "en": "“He lifted the plank” can stand alone. Give it a capital letter.",
+            "sv": "”He lifted the plank” kan stå för sig själv. Börja med stor bokstav."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“Hold this,” said Kai.",
+                  "sv": "“Hold this,” said Kai.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "He passed over a plank.",
+                  "sv": "He passed over a plank.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "speech-on-page-marks-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "why": "speech-on-page-marks-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which version puts a comma after an opening speech tag?",
+              "sv": "Vilken version sätter kommat efter den inledande anföringssatsen?"
+            },
+            "options": [
+              {
+                "en": "Kai said, “Here’s a plank.”",
+                "sv": "Kai said, “Here’s a plank.”",
+                "englishPractice": true
+              },
+              {
+                "en": "Kai, said “Here’s a plank.”",
+                "sv": "Kai, said “Here’s a plank.”",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Keep “Kai said” together. Put the comma before the speech marks.",
+            "sv": "Håll ihop ”Kai said”. Sätt kommat före citattecknet."
+          }
+        },
+        {
+          "id": "speech-on-page-marks-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How do speech marks help you read a line aloud?",
+            "sv": "Hur hjälper citattecknen dig när du läser en replik högt?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.speech-on-page.turns",
+      "subject": "english",
+      "unit": "english.english-lang.speech-on-page",
+      "skills": [
+        "english-lang.clauses.punctuate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Dialogue"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "New speakers and split lines",
+        "sv": "Nya talare och delade repliker"
+      },
+      "summary": {
+        "en": "Give each new speaker a paragraph. Keep a split sentence together around its speech tag.",
+        "sv": "Ge varje ny talare ett eget stycke. Håll ihop en delad mening runt anföringssatsen."
+      },
+      "beats": [
+        {
+          "id": "speech-on-page-turns-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“Let’s go,” said Liv.",
+                  "sv": "“Let’s go,” said Liv.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "“I’ll get it,” said Bo.",
+                  "sv": "“I’ll get it,” said Bo.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Give each new speaker a paragraph. Keep a split sentence together around its speech tag.",
+                "sv": "Ge varje ny talare ett eget stycke. Håll ihop en delad mening runt anföringssatsen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The speaker changes from Liv to Bo. Bo’s words start a new paragraph.",
+                "sv": "Talaren växlar från Liv till Bo. Bos ord börjar i ett nytt stycke."
+              }
+            }
+          ]
+        },
+        {
+          "id": "speech-on-page-turns-model-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What tells you where to start a new paragraph?",
+              "sv": "Vad visar var du ska börja ett nytt stycke?"
+            },
+            "options": [
+              {
+                "en": "A different person speaks.",
+                "sv": "En annan person talar."
+              },
+              {
+                "en": "A speaker uses an apostrophe.",
+                "sv": "En talare använder en apostrof."
+              }
+            ],
+            "answer": 0
+          },
+          "why": "speech-on-page-turns-model",
+          "feedback": {
+            "en": "Follow who speaks. Each change of speaker gets a new paragraph.",
+            "sv": "Följ vem som talar. Varje gång talaren byts börjar ett nytt stycke."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“Let’s go,” said Liv.",
+                  "sv": "“Let’s go,” said Liv.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "“I’ll get it,” said Bo.",
+                  "sv": "“I’ll get it,” said Bo.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "speech-on-page-turns-match",
+          "type": "match",
+          "skill": "english-lang.clauses.punctuate",
+          "pairs": [
+            [
+              {
+                "en": "let’s",
+                "sv": "let’s",
+                "englishPractice": true
+              },
+              {
+                "en": "let us",
+                "sv": "let us",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "don’t",
+                "sv": "don’t",
+                "englishPractice": true
+              },
+              {
+                "en": "do not",
+                "sv": "do not",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "I’ll",
+                "sv": "I’ll",
+                "englishPractice": true
+              },
+              {
+                "en": "I will",
+                "sv": "I will",
+                "englishPractice": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "speech-on-page-turns-work",
+          "type": "worked",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“If you’re ready,” said Bo, “we can go.”",
+                  "sv": "“If you’re ready,” said Bo, “we can go.”",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Read the speech without “said Bo”. Both parts make one sentence.",
+            "sv": "Läs repliken utan ”said Bo”. Båda delarna bildar en mening."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Read the speech without “said Bo”. Both parts make one sentence.",
+                "sv": "Läs repliken utan ”said Bo”. Båda delarna bildar en mening."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Keep the lower-case letter when the same spoken sentence continues.",
+                "sv": "Behåll liten bokstav när samma replik fortsätter."
+              }
+            }
+          ]
+        },
+        {
+          "id": "speech-on-page-turns-work-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which line carries on the same sentence?",
+              "sv": "Vilken replik fortsätter samma mening?"
+            },
+            "options": [
+              {
+                "en": "“If it rains,” said Liv “We can stay.”",
+                "sv": "“If it rains,” said Liv “We can stay.”",
+                "englishPractice": true
+              },
+              {
+                "en": "“If it rains,” said Liv, “we can stay.”",
+                "sv": "“If it rains,” said Liv, “we can stay.”",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "speech-on-page-turns-work",
+          "feedback": {
+            "en": "The speech tag sits between commas. The spoken sentence continues with “we”.",
+            "sv": "Anföringssatsen står mellan kommatecken. Repliken fortsätter med ”we”."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“If you’re ready,” said Bo, “we can go.”",
+                  "sv": "“If you’re ready,” said Bo, “we can go.”",
+                  "englishPractice": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "speech-on-page-turns-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "why": "speech-on-page-turns-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which apostrophe marks the missing letter in “do not”?",
+              "sv": "Vilken apostrof markerar den saknade bokstaven i ”do not”?"
+            },
+            "options": [
+              {
+                "en": "“Don’t drop it,” said Liv.",
+                "sv": "“Don’t drop it,” said Liv.",
+                "englishPractice": true
+              },
+              {
+                "en": "“Dont’ drop it,” said Liv.",
+                "sv": "“Dont’ drop it,” said Liv.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "“Don’t” drops the o in “not”. The apostrophe takes its place.",
+            "sv": "I ”don’t” försvinner o i ”not”. Apostrofen står i dess ställe."
+          }
+        },
+        {
+          "id": "speech-on-page-turns-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What changes on the page when another person answers?",
+            "sv": "Vad ändras på sidan när en annan person svarar?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.speech-on-page.voices",
+      "subject": "english",
+      "unit": "english.english-lang.speech-on-page",
+      "skills": [
+        "english-lang.clauses.reported",
+        "english-lang.sentences.past"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Dialogue"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "How people speak and what they said",
+        "sv": "Hur någon talar och vad de sa"
+      },
+      "summary": {
+        "en": "Speech verbs show how words sound. Reported speech tells what someone said.",
+        "sv": "Anföringsverb visar hur någon talar. Indirekt tal återger vad någon sa."
+      },
+      "beats": [
+        {
+          "id": "speech-on-page-voices-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.reported",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "whispered",
+                  "sv": "whispered",
+                  "englishPractice": true
+                },
+                {
+                  "en": "stammered",
+                  "sv": "stammered",
+                  "englishPractice": true
+                },
+                {
+                  "en": "retorted",
+                  "sv": "retorted",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Speech verbs show how words sound. Reported speech tells what someone said.",
+                "sv": "Anföringsverb visar hur någon talar. Indirekt tal återger vad någon sa."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Stammered” suggests speech broken by repeated sounds or pauses.",
+                "sv": "”Stammered” betyder att någon stakade sig eller stammade."
+              }
+            }
+          ]
+        },
+        {
+          "id": "speech-on-page-voices-model-check",
+          "type": "check",
+          "skill": "english-lang.clauses.reported",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which verb suggests a sharp reply?",
+              "sv": "Vilket verb passar för ett vasst svar?"
+            },
+            "options": [
+              {
+                "en": "whispered",
+                "sv": "whispered",
+                "englishPractice": true
+              },
+              {
+                "en": "retorted",
+                "sv": "retorted",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "speech-on-page-voices-model",
+          "feedback": {
+            "en": "“Retorted” means someone replied sharply.",
+            "sv": "”Retorted” betyder att någon svarade vasst."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "whispered",
+                  "sv": "whispered",
+                  "englishPractice": true
+                },
+                {
+                  "en": "stammered",
+                  "sv": "stammered",
+                  "englishPractice": true
+                },
+                {
+                  "en": "retorted",
+                  "sv": "retorted",
+                  "englishPractice": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "speech-on-page-voices-match",
+          "type": "match",
+          "skill": "english-lang.clauses.reported",
+          "pairs": [
+            [
+              {
+                "en": "whispered",
+                "sv": "whispered",
+                "englishPractice": true
+              },
+              {
+                "en": "spoke very quietly",
+                "sv": "talade väldigt tyst"
+              }
+            ],
+            [
+              {
+                "en": "muttered",
+                "sv": "muttered",
+                "englishPractice": true
+              },
+              {
+                "en": "spoke under their breath",
+                "sv": "mumlade"
+              }
+            ],
+            [
+              {
+                "en": "exclaimed",
+                "sv": "exclaimed",
+                "englishPractice": true
+              },
+              {
+                "en": "spoke with strong feeling",
+                "sv": "utbrast"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "speech-on-page-voices-work",
+          "type": "worked",
+          "skill": "english-lang.clauses.reported",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“I am ready.”",
+                  "sv": "“I am ready.”",
+                  "englishPractice": true
+                },
+                {
+                  "en": "She was ready.",
+                  "sv": "She was ready.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“I” becomes “she” because we are talking about Uma.",
+            "sv": "”I” blir ”she” eftersom vi talar om Uma."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“I” becomes “she” because we are talking about Uma.",
+                "sv": "”I” blir ”she” eftersom vi talar om Uma."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "With “said”, we often shift present verbs into the past.",
+                "sv": "Med ”said” flyttar vi ofta verb från nutid till dåtid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "speech-on-page-voices-work-check",
+          "type": "check",
+          "skill": "english-lang.clauses.reported",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which form reports “I am cold”?",
+              "sv": "Vilken form återger ”I am cold”?"
+            },
+            "options": [
+              {
+                "en": "Uma said she was cold.",
+                "sv": "Uma said she was cold.",
+                "englishPractice": true
+              },
+              {
+                "en": "Uma said she be cold.",
+                "sv": "Uma said she be cold.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "why": "speech-on-page-voices-work",
+          "feedback": {
+            "en": "“Was” is the past form used here in place of “am”.",
+            "sv": "Här är ”was” den dåtidsform som ersätter ”am”."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“I am ready.”",
+                  "sv": "“I am ready.”",
+                  "englishPractice": true
+                },
+                {
+                  "en": "She was ready.",
+                  "sv": "She was ready.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "speech-on-page-voices-check",
+          "type": "check",
+          "skill": "english-lang.clauses.reported",
+          "why": "speech-on-page-voices-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence is reported speech?",
+              "sv": "Vilken mening är indirekt tal?"
+            },
+            "options": [
+              {
+                "en": "“My hands are cold,” said Kai.",
+                "sv": "“My hands are cold,” said Kai.",
+                "englishPractice": true
+              },
+              {
+                "en": "Kai said his hands were cold.",
+                "sv": "Kai said his hands were cold.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "“His hands were cold” reports the meaning in the narrator’s words.",
+            "sv": "”His hands were cold” återger betydelsen med berättarens ord."
+          }
+        },
+        {
+          "id": "speech-on-page-voices-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which verb would you use for a quiet, unhappy reply?",
+            "sv": "Vilket verb skulle du välja för ett tyst, missnöjt svar?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "0-10",
+      "lessons": [
+        "english.english-lang.speech-on-page.marks",
+        "english.english-lang.speech-on-page.turns",
+        "english.english-lang.speech-on-page.voices"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "0-10",
+      "q": 0,
+      "beat": "speech-on-page-marks-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "0-10",
+      "q": 1,
+      "beat": "speech-on-page-marks-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "0-10",
+      "q": 2,
+      "beat": "speech-on-page-marks-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "0-10",
+      "q": 3,
+      "beat": "speech-on-page-marks-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "0-10",
+      "q": 4,
+      "beat": "speech-on-page-marks-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "0-10",
+      "q": 5,
+      "beat": "speech-on-page-marks-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "0-10",
+      "q": 6,
+      "beat": "speech-on-page-turns-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "0-10",
+      "q": 7,
+      "beat": "speech-on-page-turns-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "0-10",
+      "q": 8,
+      "beat": "speech-on-page-turns-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "0-10",
+      "q": 9,
+      "beat": "speech-on-page-voices-model",
+      "skill": "english-lang.sentences.past"
+    },
+    {
+      "mission": "0-10",
+      "q": 10,
+      "beat": "speech-on-page-voices-model",
+      "skill": "english-lang.sentences.past"
+    },
+    {
+      "mission": "0-10",
+      "q": 11,
+      "beat": "speech-on-page-voices-work",
+      "skill": "english-lang.clauses.reported"
+    },
+    {
+      "mission": "0-10",
+      "q": 12,
+      "beat": "speech-on-page-voices-work",
+      "skill": "english-lang.clauses.reported"
+    },
+    {
+      "mission": "0-10",
+      "q": 13,
+      "beat": "speech-on-page-turns-work",
+      "skill": "english-lang.clauses.punctuate"
+    }
+  ]
+}

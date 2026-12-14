@@ -1,0 +1,272 @@
+{
+  "unit": "writing.writing.design-brief",
+  "lessons": [
+    {
+      "id": "writing.writing.design-brief.criteria",
+      "subject": "writing",
+      "unit": "writing.writing.design-brief",
+      "skills": [
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Plan a brief and testable criteria"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Plan a brief and testable criteria",
+        "sv": "Beskriv vad du ska bygga och sätt mätbara krav"
+      },
+      "summary": {
+        "en": "Name what you will make, who needs it and what it should do.",
+        "sv": "Skriv vad du ska bygga, för vem och varför."
+      },
+      "beats": [
+        {
+          "id": "design-brief-criteria-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What?",
+                  "sv": "Vad?"
+                },
+                {
+                  "en": "For whom?",
+                  "sv": "För vem?"
+                },
+                {
+                  "en": "Why?",
+                  "sv": "Varför?"
+                },
+                {
+                  "en": "Measure",
+                  "sv": "Mät"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Name what you will make, who needs it and what it should do.",
+                "sv": "Skriv vad du ska bygga, för vem och varför."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "List five success criteria. Give each a measurement or count and a clear limit.",
+                "sv": "Lista fem krav som bygget behöver uppfylla. Sätt en gräns för varje krav med ett mått eller ett antal."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which criterion gives a measurable limit?",
+                "sv": "Vilket krav har en mätbar gräns?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which criterion gives a measurable limit?",
+                    "sv": "Vilket krav har en mätbar gräns?"
+                  },
+                  "options": [
+                    {
+                      "en": "The bridge must look good.",
+                      "sv": "Bron ska se bra ut."
+                    },
+                    {
+                      "en": "The bridge must span at least 20 cm.",
+                      "sv": "Bron ska kunna täcka ett mellanrum på minst 20 cm."
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Write “must” and a limit you can check. Use a ruler, a count or repeated trials.",
+                  "sv": "Skriv ”ska” och ange en gräns du kan kontrollera. Mät, räkna eller prova flera gånger."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-brief-criteria-match",
+          "type": "match",
+          "skill": "read-comp.evidence.support",
+          "pairs": [
+            [
+              {
+                "en": "What will you make?",
+                "sv": "Vad ska du bygga?"
+              },
+              {
+                "en": "A tabletop bridge",
+                "sv": "En leksaksbro som får plats på ett bord"
+              }
+            ],
+            [
+              {
+                "en": "Who is it for?",
+                "sv": "Vem är den till för?"
+              },
+              {
+                "en": "Players using toy cars",
+                "sv": "Spelare som använder leksaksbilar"
+              }
+            ],
+            [
+              {
+                "en": "What should it do?",
+                "sv": "Vad ska den göra?"
+              },
+              {
+                "en": "Let a car cross a gap",
+                "sv": "Låta en bil ta sig över en öppning"
+              }
+            ],
+            [
+              {
+                "en": "How can you test it?",
+                "sv": "Hur kan du testa den?"
+              },
+              {
+                "en": "It must span at least 20 cm.",
+                "sv": "Den ska kunna täcka ett mellanrum på minst 20 cm."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "design-brief-criteria-worked",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Pencil stand",
+                  "sv": "Pennställ"
+                },
+                {
+                  "en": "Six pencils",
+                  "sv": "Sex pennor"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "I will build a pencil stand for our art table. It will keep the pencils upright.",
+            "sv": "Jag ska bygga ett pennställ för vårt målarbord. Det ska hålla pennorna upprätt."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "I will build a pencil stand for our art table. It will keep the pencils upright.",
+                "sv": "Jag ska bygga ett pennställ för vårt målarbord. Det ska hålla pennorna upprätt."
+              }
+            },
+            {
+              "show": {
+                "en": "Test one feature at a time. Start with how many pencils it holds.",
+                "sv": "Testa en egenskap i taget. Börja med hur många pennor stället håller."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which criterion tests that feature?",
+                  "sv": "Vilket krav säger hur många pennor stället ska hålla?"
+                },
+                "options": [
+                  {
+                    "en": "The stand must feel useful.",
+                    "sv": "Stället ska kännas användbart."
+                  },
+                  {
+                    "en": "The stand must hold six pencils upright.",
+                    "sv": "Stället ska hålla sex pennor upprätt."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Write “must” and a limit you can check. Use a ruler, a count or repeated trials.",
+                "sv": "Skriv ”ska” och ange en gräns du kan kontrollera. Mät, räkna eller prova flera gånger."
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-brief-criteria-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "design-brief-criteria-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A shelf is 35 cm wide. Which criterion checks whether the ramp fits across it?",
+              "sv": "En hylla är 35 cm bred. Vilket krav visar om rampen ryms på bredden?"
+            },
+            "options": [
+              {
+                "en": "The ramp must look compact.",
+                "sv": "Rampen ska se liten ut."
+              },
+              {
+                "en": "The ramp must be at most 35 cm wide.",
+                "sv": "Rampen får vara högst 35 cm bred."
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Write “must” and a limit you can check. Use a ruler, a count or repeated trials.",
+            "sv": "Skriv ”ska” och ange en gräns du kan kontrollera. Mät, räkna eller prova flera gånger."
+          }
+        },
+        {
+          "id": "design-brief-criteria-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Draft one ramp criterion with a number. How would you measure it?",
+            "sv": "Skriv ett krav på rampen med ett tal. Hur skulle du mäta det?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "7-9",
+      "lessons": [
+        "writing.writing.design-brief.criteria"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "7-9",
+      "q": 0,
+      "beat": "design-brief-criteria-worked",
+      "skill": "read-comp.evidence.support"
+    }
+  ]
+}

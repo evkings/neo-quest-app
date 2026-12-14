@@ -1,0 +1,952 @@
+{
+  "unit": "maths.data.roll-averages",
+  "lessons": [
+    {
+      "id": "maths.data.roll-averages.mean",
+      "subject": "maths",
+      "unit": "maths.data.roll-averages",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Split a total to find the mean",
+        "sv": "Dela summan för att få medelvärdet"
+      },
+      "summary": {
+        "en": "Add the values, then divide by the count. To recover the total, multiply the mean by the count.",
+        "sv": "Addera värdena och dela med antalet. För att få tillbaka summan multiplicerar du medelvärdet med antalet."
+      },
+      "beats": [
+        {
+          "id": "roll-averages-mean-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                6,
+                8,
+                10,
+                12
+              ],
+              "filled": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine four trick scores as pieces you can join into one strip.",
+                "sv": "Tänk dig fyra trickpoäng som bitar du kan sätta ihop till en remsa."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Add the values, then divide by the count. To recover the total, multiply the mean by the count.",
+                "sv": "Addera värdena och dela med antalet. För att få tillbaka summan multiplicerar du medelvärdet med antalet."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "roll-averages-mean-model-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which calculation finds the mean of 6, 8, 10 and 12?",
+              "sv": "Vilken beräkning ger medelvärdet av 6, 8, 10 och 12?"
+            },
+            "options": [
+              {
+                "en": "36 ÷ 3",
+                "sv": "36 ÷ 3"
+              },
+              {
+                "en": "36 ÷ 4",
+                "sv": "36 ÷ 4"
+              },
+              {
+                "en": "12 − 6",
+                "sv": "12 − 6"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "roll-averages-mean-model",
+          "feedback": {
+            "en": "Add the values, then divide by the count. To recover the total, multiply the mean by the count.",
+            "sv": "Addera värdena och dela med antalet. För att få tillbaka summan multiplicerar du medelvärdet med antalet."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                6,
+                8,
+                10,
+                12
+              ],
+              "filled": 4
+            }
+          }
+        },
+        {
+          "id": "roll-averages-mean-try",
+          "type": "match",
+          "skill": "data.summary.centre",
+          "pairs": [
+            [
+              {
+                "en": "Mean 7, count 3",
+                "sv": "Medelvärde 7, antal 3"
+              },
+              {
+                "en": "Total 21",
+                "sv": "Summa 21"
+              }
+            ],
+            [
+              {
+                "en": "Mean 8, count 4",
+                "sv": "Medelvärde 8, antal 4"
+              },
+              {
+                "en": "Total 32",
+                "sv": "Summa 32"
+              }
+            ],
+            [
+              {
+                "en": "Mean 5, count 6",
+                "sv": "Medelvärde 5, antal 6"
+              },
+              {
+                "en": "Total 30",
+                "sv": "Summa 30"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "roll-averages-mean-worked",
+          "type": "worked",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Total 36",
+                  "sv": "Summa 36"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "11",
+                  "sv": "11"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Three runs have a mean of 12. Their sum is 36. Two runs add to 21.",
+            "sv": "Tre åk har medelvärdet 12. Summan är 36. Två av åken blir tillsammans 21."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Three runs have a mean of 12. Their sum is 36. Two runs add to 21.",
+                "sv": "Tre åk har medelvärdet 12. Summan är 36. Två av åken blir tillsammans 21."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "roll-averages-mean-worked-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the missing value?",
+              "sv": "Vilket värde saknas?"
+            },
+            "answer": 15
+          },
+          "why": "roll-averages-mean-worked",
+          "feedback": {
+            "en": "Three runs have a mean of 12. Their sum is 36. Two runs add to 21.",
+            "sv": "Tre åk har medelvärdet 12. Summan är 36. Två av åken blir tillsammans 21."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Total 36",
+                  "sv": "Summa 36"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "11",
+                  "sv": "11"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "roll-averages-mean-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Find the mean of 2.1 m, 2.6 m and 2.8 m. Answer in metres.",
+              "sv": "Hitta medelvärdet av 2,1 m, 2,6 m och 2,8 m. Svara i meter."
+            },
+            "answer": 2.5
+          },
+          "why": "roll-averages-mean-worked",
+          "feedback": {
+            "en": "Add the values, then divide by the count. To recover the total, multiply the mean by the count.",
+            "sv": "Addera värdena och dela med antalet. För att få tillbaka summan multiplicerar du medelvärdet med antalet."
+          }
+        },
+        {
+          "id": "roll-averages-mean-reflect",
+          "type": "reflect",
+          "skill": "data.summary.centre",
+          "prompt": {
+            "en": "How can a mean help you recover a missing result?",
+            "sv": "Hur kan medelvärdet hjälpa dig att hitta ett resultat som saknas?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.data.roll-averages.centre-spread",
+      "subject": "maths",
+      "unit": "maths.data.roll-averages",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 6,
+      "prerequisites": [
+        "maths.data.roll-averages.mean"
+      ],
+      "title": {
+        "en": "Find the middle, mode and range",
+        "sv": "Hitta median, typvärde och variationsbredd"
+      },
+      "summary": {
+        "en": "Median is the middle after sorting. With two middle values, average them. Mode is most frequent. Range is largest minus smallest.",
+        "sv": "Medianen ligger i mitten efter sortering. Ta medelvärdet av två mittvärden. Typvärdet är vanligast. Variationsbredden är största minus minsta."
+      },
+      "beats": [
+        {
+          "id": "roll-averages-centre-spread-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Picture sorted score cards. Two matching cards sit in the middle.",
+                "sv": "Tänk dig poängkort i storleksordning. Två likadana kort ligger i mitten."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Median is the middle after sorting. With two middle values, average them. Mode is most frequent. Range is largest minus smallest.",
+                "sv": "Medianen ligger i mitten efter sortering. Ta medelvärdet av två mittvärden. Typvärdet är vanligast. Variationsbredden är största minus minsta."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "roll-averages-centre-spread-model-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the range of these cards?",
+              "sv": "Vad är kortens variationsbredd?"
+            },
+            "options": [
+              {
+                "en": "4",
+                "sv": "4"
+              },
+              {
+                "en": "6",
+                "sv": "6"
+              },
+              {
+                "en": "10",
+                "sv": "10"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "roll-averages-centre-spread-model",
+          "feedback": {
+            "en": "Median is the middle after sorting. With two middle values, average them. Mode is most frequent. Range is largest minus smallest.",
+            "sv": "Medianen ligger i mitten efter sortering. Ta medelvärdet av två mittvärden. Typvärdet är vanligast. Variationsbredden är största minus minsta."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "roll-averages-centre-spread-try",
+          "type": "dragSort",
+          "skill": "data.summary.centre",
+          "items": [
+            {
+              "en": "3",
+              "sv": "3"
+            },
+            {
+              "en": "5",
+              "sv": "5"
+            },
+            {
+              "en": "7",
+              "sv": "7"
+            },
+            {
+              "en": "9",
+              "sv": "9"
+            },
+            {
+              "en": "16",
+              "sv": "16"
+            }
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "feedback": {
+            "en": "Median is the middle after sorting. With two middle values, average them. Mode is most frequent. Range is largest minus smallest.",
+            "sv": "Medianen ligger i mitten efter sortering. Ta medelvärdet av två mittvärden. Typvärdet är vanligast. Variationsbredden är största minus minsta."
+          },
+          "text": {
+            "en": "Put the values in order from smallest to largest. Use the up and down buttons.",
+            "sv": "Ordna värdena från minst till störst. Använd upp- och nedknapparna."
+          }
+        },
+        {
+          "id": "roll-averages-centre-spread-worked",
+          "type": "worked",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "9",
+                  "sv": "9"
+                },
+                {
+                  "en": "13",
+                  "sv": "13"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The sorted cards leave 7 and 9 in the middle. Add them and divide by two.",
+            "sv": "När korten ligger i ordning hamnar 7 och 9 i mitten. Lägg ihop dem och dela med två."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The sorted cards leave 7 and 9 in the middle. Add them and divide by two.",
+                "sv": "När korten ligger i ordning hamnar 7 och 9 i mitten. Lägg ihop dem och dela med två."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "roll-averages-centre-spread-worked-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the median?",
+              "sv": "Vad är medianen?"
+            },
+            "answer": 8
+          },
+          "why": "roll-averages-centre-spread-worked",
+          "feedback": {
+            "en": "The sorted cards leave 7 and 9 in the middle. Add them and divide by two.",
+            "sv": "När korten ligger i ordning hamnar 7 och 9 i mitten. Lägg ihop dem och dela med två."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "9",
+                  "sv": "9"
+                },
+                {
+                  "en": "13",
+                  "sv": "13"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "roll-averages-centre-spread-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Which number is the mode of 6, 2, 6, 9, 2, 6?",
+              "sv": "Vilket är typvärdet för 6, 2, 6, 9, 2, 6?"
+            },
+            "answer": 6
+          },
+          "why": "roll-averages-centre-spread-worked",
+          "feedback": {
+            "en": "Median is the middle after sorting. With two middle values, average them. Mode is most frequent. Range is largest minus smallest.",
+            "sv": "Medianen ligger i mitten efter sortering. Ta medelvärdet av två mittvärden. Typvärdet är vanligast. Variationsbredden är största minus minsta."
+          }
+        },
+        {
+          "id": "roll-averages-centre-spread-reflect",
+          "type": "reflect",
+          "skill": "data.summary.centre",
+          "prompt": {
+            "en": "Why do you sort the values before looking for the median?",
+            "sv": "Varför lägger du värdena i ordning innan du letar efter medianen?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.data.roll-averages.choose-summary",
+      "subject": "maths",
+      "unit": "maths.data.roll-averages",
+      "skills": [
+        "data.samples.compare"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 8,
+      "prerequisites": [
+        "maths.data.roll-averages.centre-spread"
+      ],
+      "title": {
+        "en": "Choose a helpful summary",
+        "sv": "Välj ett mått som passar"
+      },
+      "summary": {
+        "en": "An outlier can pull the mean. Use the median for a typical value or the mode for the most common category.",
+        "sv": "Ett avvikande värde kan dra medelvärdet. Använd medianen för ett typiskt värde eller typvärdet för den vanligaste kategorin."
+      },
+      "beats": [
+        {
+          "id": "roll-averages-choose-summary-model",
+          "type": "explainer",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "9",
+                  "sv": "9"
+                },
+                {
+                  "en": "48",
+                  "sv": "48"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Four scores are between 7 and 9. The score of 48 is much larger.",
+                "sv": "Fyra poäng ligger mellan 7 och 9. Poängen 48 är mycket större."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "An outlier can pull the mean. Use the median for a typical value or the mode for the most common category.",
+                "sv": "Ett avvikande värde kan dra medelvärdet. Använd medianen för ett typiskt värde eller typvärdet för den vanligaste kategorin."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "roll-averages-choose-summary-model-check",
+          "type": "check",
+          "skill": "data.samples.compare",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What best describes a typical score here?",
+              "sv": "Vad beskriver en typisk poäng bäst här?"
+            },
+            "options": [
+              {
+                "en": "The mean",
+                "sv": "Medelvärdet"
+              },
+              {
+                "en": "The median",
+                "sv": "Medianen"
+              },
+              {
+                "en": "The maximum",
+                "sv": "Det största värdet"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "roll-averages-choose-summary-model",
+          "feedback": {
+            "en": "An outlier can pull the mean. Use the median for a typical value or the mode for the most common category.",
+            "sv": "Ett avvikande värde kan dra medelvärdet. Använd medianen för ett typiskt värde eller typvärdet för den vanligaste kategorin."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "9",
+                  "sv": "9"
+                },
+                {
+                  "en": "48",
+                  "sv": "48"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "roll-averages-choose-summary-try",
+          "type": "match",
+          "skill": "data.samples.compare",
+          "pairs": [
+            [
+              {
+                "en": "Most popular brand",
+                "sv": "Populäraste märket"
+              },
+              {
+                "en": "Mode",
+                "sv": "Typvärde"
+              }
+            ],
+            [
+              {
+                "en": "Typical score with an outlier",
+                "sv": "Typisk poäng med ett avvikande värde"
+              },
+              {
+                "en": "Median",
+                "sv": "Median"
+              }
+            ],
+            [
+              {
+                "en": "Compare spread",
+                "sv": "Jämföra spridning"
+              },
+              {
+                "en": "Range",
+                "sv": "Variationsbredd"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "roll-averages-choose-summary-worked",
+          "type": "worked",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramp A",
+                  "sv": "Ramp A"
+                },
+                {
+                  "en": "0.2 m",
+                  "sv": "0,2 m"
+                },
+                {
+                  "en": "Ramp B",
+                  "sv": "Ramp B"
+                },
+                {
+                  "en": "0.8 m",
+                  "sv": "0,8 m"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Both ramps have the same mean. The cards show their ranges. The narrower spread means more consistent rolls.",
+            "sv": "Ramperna har samma medelvärde. Korten visar deras variationsbredd. Mindre spridning betyder jämnare rullsträckor."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Both ramps have the same mean. The cards show their ranges. The narrower spread means more consistent rolls.",
+                "sv": "Ramperna har samma medelvärde. Korten visar deras variationsbredd. Mindre spridning betyder jämnare rullsträckor."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "roll-averages-choose-summary-worked-check",
+          "type": "check",
+          "skill": "data.samples.compare",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which ramp has more consistent rolls?",
+              "sv": "Vilken ramp har jämnare rullsträckor?"
+            },
+            "options": [
+              {
+                "en": "Ramp A",
+                "sv": "Ramp A"
+              },
+              {
+                "en": "Ramp B",
+                "sv": "Ramp B"
+              },
+              {
+                "en": "Both have equal spread",
+                "sv": "Båda har samma spridning"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "roll-averages-choose-summary-worked",
+          "feedback": {
+            "en": "Both ramps have the same mean. The cards show their ranges. The narrower spread means more consistent rolls.",
+            "sv": "Ramperna har samma medelvärde. Korten visar deras variationsbredd. Mindre spridning betyder jämnare rullsträckor."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramp A",
+                  "sv": "Ramp A"
+                },
+                {
+                  "en": "0.2 m",
+                  "sv": "0,2 m"
+                },
+                {
+                  "en": "Ramp B",
+                  "sv": "Ramp B"
+                },
+                {
+                  "en": "0.8 m",
+                  "sv": "0,8 m"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "roll-averages-choose-summary-check",
+          "type": "check",
+          "skill": "data.samples.compare",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A marble hit a wall. How should you handle that measurement when reporting the mean?",
+              "sv": "En kula träffade en vägg. Hur hanterar du mätningen när du redovisar medelvärdet?"
+            },
+            "options": [
+              {
+                "en": "Hide the mistake",
+                "sv": "Dölj misstaget"
+              },
+              {
+                "en": "Report the mistake and explain excluding the run",
+                "sv": "Redovisa misstaget och förklara varför mätningen utesluts"
+              },
+              {
+                "en": "Change the recorded distance",
+                "sv": "Ändra den uppmätta sträckan"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "roll-averages-choose-summary-worked",
+          "feedback": {
+            "en": "An outlier can pull the mean. Use the median for a typical value or the mode for the most common category.",
+            "sv": "Ett avvikande värde kan dra medelvärdet. Använd medianen för ett typiskt värde eller typvärdet för den vanligaste kategorin."
+          }
+        },
+        {
+          "id": "roll-averages-choose-summary-reflect",
+          "type": "reflect",
+          "skill": "data.samples.compare",
+          "prompt": {
+            "en": "What would you say about a measurement that looks unusual but might be real?",
+            "sv": "Vad säger du om en ovanlig mätning som ändå kan stämma?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "8-7",
+      "lessons": [
+        "maths.data.roll-averages.mean",
+        "maths.data.roll-averages.centre-spread",
+        "maths.data.roll-averages.choose-summary"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "8-7",
+      "q": 0,
+      "beat": "roll-averages-mean-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 5,
+      "beat": "roll-averages-mean-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 9,
+      "beat": "roll-averages-mean-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 10,
+      "beat": "roll-averages-mean-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 12,
+      "beat": "roll-averages-mean-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 1,
+      "beat": "roll-averages-centre-spread-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 2,
+      "beat": "roll-averages-centre-spread-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 3,
+      "beat": "roll-averages-centre-spread-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 4,
+      "beat": "roll-averages-centre-spread-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 6,
+      "beat": "roll-averages-centre-spread-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-7",
+      "q": 7,
+      "beat": "roll-averages-choose-summary-model",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "8-7",
+      "q": 8,
+      "beat": "roll-averages-choose-summary-model",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "8-7",
+      "q": 11,
+      "beat": "roll-averages-choose-summary-model",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "8-7",
+      "q": 13,
+      "beat": "roll-averages-choose-summary-worked",
+      "skill": "data.samples.compare"
+    }
+  ]
+}

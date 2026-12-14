@@ -1,0 +1,875 @@
+{
+  "unit": "history.world.history-source-detective",
+  "lessons": [
+    {
+      "id": "history.world.history-source-detective.types",
+      "subject": "history",
+      "unit": "history.world.history-source-detective",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Historical evidence"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Firsthand and later accounts",
+        "sv": "Förstahandskällor och senare berättelser"
+      },
+      "summary": {
+        "en": "A primary source gives direct evidence about the event or period you are studying.",
+        "sv": "En primärkälla ger direkta spår av en händelse eller epok du undersöker."
+      },
+      "beats": [
+        {
+          "id": "history-source-detective-types-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1963: advert",
+                  "sv": "1963: annons"
+                },
+                {
+                  "en": "1964: diary",
+                  "sv": "1964: dagbok"
+                },
+                {
+                  "en": "2015: book",
+                  "sv": "2015: bok"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A primary source gives direct evidence about the event or period you are studying.",
+                "sv": "En primärkälla ger direkta spår av en händelse eller epok du undersöker."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "An advert shows what sellers claimed. A skater’s diary describes a rider’s own experience.",
+                "sv": "En annons visar vad säljare påstod. En åkares dagbok beskriver vad åkaren själv upplevde."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A secondary source interprets evidence later. A historian can compare many accounts in one book.",
+                "sv": "En sekundärkälla tolkar äldre källor. En historiker kan jämföra många berättelser i en bok."
+              }
+            }
+          ]
+        },
+        {
+          "id": "history-source-detective-types-match",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "pairs": [
+            [
+              {
+                "en": "Photo taken at a skate session",
+                "sv": "Foto från ett åktillfälle"
+              },
+              {
+                "en": "Primary evidence of that session",
+                "sv": "Primärkälla om åkningen"
+              }
+            ],
+            [
+              {
+                "en": "Decades-later documentary",
+                "sv": "Dokumentär från flera decennier senare"
+              },
+              {
+                "en": "Later interpretation of past events",
+                "sv": "Senare tolkning av äldre händelser"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "history-source-detective-types-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1963: advert",
+                  "sv": "1963: annons"
+                },
+                {
+                  "en": "1964: diary",
+                  "sv": "1964: dagbok"
+                },
+                {
+                  "en": "2015: book",
+                  "sv": "2015: bok"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A diary entry records what one skater felt. It is direct evidence of that experience.",
+            "sv": "En dagbok beskriver vad en åkare upplevde. Den är en primärkälla till just den upplevelsen."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A diary entry records what one skater felt. It is direct evidence of that experience.",
+                "sv": "En dagbok beskriver vad en åkare upplevde. Den är en primärkälla till just den upplevelsen."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "A diary entry records what one skater felt. It is direct evidence of that experience.",
+                "sv": "En dagbok beskriver vad en åkare upplevde. Den är en primärkälla till just den upplevelsen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1963: advert",
+                      "sv": "1963: annons"
+                    },
+                    {
+                      "en": "1964: diary",
+                      "sv": "1964: dagbok"
+                    },
+                    {
+                      "en": "2015: book",
+                      "sv": "2015: bok"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What kind of account combines several diaries into a later explanation?",
+                  "sv": "Vilken sorts källa tolkar flera dagböcker långt efteråt?"
+                },
+                "options": [
+                  {
+                    "en": "Primary source",
+                    "sv": "Primärkälla"
+                  },
+                  {
+                    "en": "Secondary source",
+                    "sv": "Sekundärkälla"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Ask whether the author witnessed events or used other accounts to explain them.",
+                "sv": "Fråga om författaren var med själv eller förklarar händelsen med hjälp av andra källor."
+              }
+            }
+          ]
+        },
+        {
+          "id": "history-source-detective-types-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "history-source-detective-types-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is direct evidence of an early board design?",
+              "sv": "Vad ger direkta belägg för hur en äldre bräda såg ut?"
+            },
+            "options": [
+              {
+                "en": "A surviving board from that period",
+                "sv": "En bevarad bräda från samma epok"
+              },
+              {
+                "en": "A new drawing based on several old photos",
+                "sv": "En ny ritning byggd på flera gamla foton"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The surviving board comes from the period you are studying.",
+            "sv": "Den bevarade brädan kommer från den epok du undersöker."
+          }
+        },
+        {
+          "id": "history-source-detective-types-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What can several diaries tell you that one diary leaves open?",
+            "sv": "Vad kan flera dagböcker hjälpa dig förstå som en dagbok lämnar öppet?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "history.world.history-source-detective.purpose",
+      "subject": "history",
+      "unit": "history.world.history-source-detective",
+      "skills": [
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Historical evidence"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Ask why it was made",
+        "sv": "Fråga varför källan skapades"
+      },
+      "summary": {
+        "en": "Use origin, purpose, value and limitation to examine a source.",
+        "sv": "Använd ursprung, syfte, värde och begränsning för att granska en källa."
+      },
+      "beats": [
+        {
+          "id": "history-source-detective-purpose-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Origin",
+                  "sv": "Ursprung"
+                },
+                {
+                  "en": "Purpose",
+                  "sv": "Syfte"
+                },
+                {
+                  "en": "Value",
+                  "sv": "Värde"
+                },
+                {
+                  "en": "Limitation",
+                  "sv": "Begränsning"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use origin, purpose, value and limitation to examine a source.",
+                "sv": "Använd ursprung, syfte, värde och begränsning för att granska en källa."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Origin asks who made it and when. Purpose asks what the maker wanted to achieve.",
+                "sv": "Ursprung handlar om vem som skapade källan och när. Syfte handlar om vad skaparen ville uppnå."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A skate advert aims to sell. It reveals a sales pitch, which may exaggerate.",
+                "sv": "En skateboardannons ska sälja. Den visar säljarens löften, som kan vara överdrivna."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A diary reveals one rider’s experience with clay wheels. Other riders may have different experiences.",
+                "sv": "En dagbok visar vad en åkare upplevde med lerhjul. Andra åkare kan ha upplevt något annat."
+              }
+            }
+          ]
+        },
+        {
+          "id": "history-source-detective-purpose-match",
+          "type": "match",
+          "skill": "read-comp.clues.infer",
+          "pairs": [
+            [
+              {
+                "en": "Who made the source?",
+                "sv": "Vem skapade källan?"
+              },
+              {
+                "en": "Origin",
+                "sv": "Ursprung"
+              }
+            ],
+            [
+              {
+                "en": "Why did they make it?",
+                "sv": "Varför skapade de den?"
+              },
+              {
+                "en": "Purpose",
+                "sv": "Syfte"
+              }
+            ],
+            [
+              {
+                "en": "What can it help us learn?",
+                "sv": "Vad kan den hjälpa oss förstå?"
+              },
+              {
+                "en": "Value",
+                "sv": "Värde"
+              }
+            ],
+            [
+              {
+                "en": "What does it leave open?",
+                "sv": "Vilka frågor lämnar den öppna?"
+              },
+              {
+                "en": "Limitation",
+                "sv": "Begränsning"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "history-source-detective-purpose-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Origin",
+                  "sv": "Ursprung"
+                },
+                {
+                  "en": "Purpose",
+                  "sv": "Syfte"
+                },
+                {
+                  "en": "Value",
+                  "sv": "Värde"
+                },
+                {
+                  "en": "Limitation",
+                  "sv": "Begränsning"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "An advert promises a safe ride. Its claim reveals what sellers wanted shoppers to believe.",
+            "sv": "En annons lovar säker åkning. Löftet visar vad säljaren ville att kunderna skulle tro."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "An advert promises a safe ride. Its claim reveals what sellers wanted shoppers to believe.",
+                "sv": "En annons lovar säker åkning. Löftet visar vad säljaren ville att kunderna skulle tro."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "An advert promises a safe ride. Its claim reveals what sellers wanted shoppers to believe.",
+                "sv": "En annons lovar säker åkning. Löftet visar vad säljaren ville att kunderna skulle tro."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Origin",
+                      "sv": "Ursprung"
+                    },
+                    {
+                      "en": "Purpose",
+                      "sv": "Syfte"
+                    },
+                    {
+                      "en": "Value",
+                      "sv": "Värde"
+                    },
+                    {
+                      "en": "Limitation",
+                      "sv": "Begränsning"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What could show how one rider actually found the wheels?",
+                  "sv": "Vad kan visa hur en åkare faktiskt upplevde hjulen?"
+                },
+                "options": [
+                  {
+                    "en": "A rider’s diary entry",
+                    "sv": "En åkares dagboksanteckning"
+                  },
+                  {
+                    "en": "Another line from the same advert",
+                    "sv": "En till rad ur samma annons"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "The diary records a rider’s view. Sales copy has a different purpose.",
+                "sv": "Dagboken visar åkarens upplevelse. Reklamen har ett annat syfte."
+              }
+            }
+          ]
+        },
+        {
+          "id": "history-source-detective-purpose-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "history-source-detective-purpose-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Can one rider’s diary show how all riders felt?",
+              "sv": "Kan en åkares dagbok visa vad alla åkare tyckte?"
+            },
+            "options": [
+              {
+                "en": "It represents every rider",
+                "sv": "Den företräder alla åkare"
+              },
+              {
+                "en": "It describes one person’s experience",
+                "sv": "Den beskriver en persons upplevelse"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Look for other riders’ accounts before generalising.",
+            "sv": "Leta efter fler åkares berättelser innan du drar en allmän slutsats."
+          }
+        },
+        {
+          "id": "history-source-detective-purpose-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would you ask the maker of a skate advert?",
+            "sv": "Vad skulle du fråga den som gjort en skateboardannons?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "history.world.history-source-detective.compare",
+      "subject": "history",
+      "unit": "history.world.history-source-detective",
+      "skills": [
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Historical evidence"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Compare claims and dates",
+        "sv": "Jämför påståenden och årtal"
+      },
+      "summary": {
+        "en": "When stories disagree, compare their evidence and ask why the accounts differ.",
+        "sv": "När berättelser krockar, jämför deras belägg och fråga varför de skiljer sig."
+      },
+      "beats": [
+        {
+          "id": "history-source-detective-compare-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1950s → 1970s",
+                  "sv": "1950-tal → 1970-tal"
+                },
+                {
+                  "en": "2000 → 2021",
+                  "sv": "2000 → 2021"
+                },
+                {
+                  "en": "Claim → evidence",
+                  "sv": "Påstående → belägg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "When stories disagree, compare their evidence and ask why the accounts differ.",
+                "sv": "När berättelser krockar, jämför deras belägg och fråga varför de skiljer sig."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Recorded dates help you separate an invention from the spread of one design.",
+                "sv": "Dokumenterade årtal hjälper dig att skilja en uppfinning från spridningen av en viss modell."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "California board experiments came in the 1950s. Grippy polyurethane wheels arrived in the 1970s.",
+                "sv": "I Kalifornien testades brädor med hjul på 1950-talet. Polyuretanhjul med bra grepp kom på 1970-talet."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Folding scooters spread around 2000. Skateboarding made its Olympic debut in 2021.",
+                "sv": "Hopfällbara sparkcyklar spreds runt år 2000. Skateboard blev OS-gren 2021."
+              }
+            }
+          ]
+        },
+        {
+          "id": "history-source-detective-compare-order",
+          "type": "dragSort",
+          "skill": "read-comp.clues.infer",
+          "text": {
+            "en": "Put the oldest event first.",
+            "sv": "Lägg den äldsta händelsen först."
+          },
+          "items": [
+            {
+              "en": "Olympic skateboarding debut",
+              "sv": "Skateboard debuterar i OS"
+            },
+            {
+              "en": "Folding scooters spread",
+              "sv": "Hopfällbara sparkcyklar sprids"
+            },
+            {
+              "en": "Polyurethane wheels arrive",
+              "sv": "Polyuretanhjul börjar användas"
+            },
+            {
+              "en": "California surfers try wheeled boards",
+              "sv": "Kaliforniska surfare testar brädor med hjul"
+            }
+          ],
+          "order": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "feedback": {
+            "en": "Start with the oldest event. Use the dates or the sequence you just saw.",
+            "sv": "Börja med den äldsta händelsen. Använd årtalen eller följden du nyss såg."
+          }
+        },
+        {
+          "id": "history-source-detective-compare-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1950s → 1970s",
+                  "sv": "1950-tal → 1970-tal"
+                },
+                {
+                  "en": "2000 → 2021",
+                  "sv": "2000 → 2021"
+                },
+                {
+                  "en": "Claim → evidence",
+                  "sv": "Påstående → belägg"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "One source describes a folding scooter in 2000. It challenges a claim of a recent invention.",
+            "sv": "En källa beskriver en hopfällbar sparkcykel år 2000. Den ifrågasätter påståendet att uppfinningen är ny."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "One source describes a folding scooter in 2000. It challenges a claim of a recent invention.",
+                "sv": "En källa beskriver en hopfällbar sparkcykel år 2000. Den ifrågasätter påståendet att uppfinningen är ny."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "One source describes a folding scooter in 2000. It challenges a claim of a recent invention.",
+                "sv": "En källa beskriver en hopfällbar sparkcykel år 2000. Den ifrågasätter påståendet att uppfinningen är ny."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1950s → 1970s",
+                      "sv": "1950-tal → 1970-tal"
+                    },
+                    {
+                      "en": "2000 → 2021",
+                      "sv": "2000 → 2021"
+                    },
+                    {
+                      "en": "Claim → evidence",
+                      "sv": "Påstående → belägg"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What would strengthen the comparison?",
+                  "sv": "Vad skulle stärka jämförelsen?"
+                },
+                "options": [
+                  {
+                    "en": "A copy of the same claim",
+                    "sv": "En kopia av samma påstående"
+                  },
+                  {
+                    "en": "An independent catalogue with a clear date",
+                    "sv": "En oberoende katalog med tydligt datum"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Independent records help you check a claim from another direction.",
+                "sv": "Oberoende källor hjälper dig att pröva ett påstående från flera håll."
+              }
+            }
+          ]
+        },
+        {
+          "id": "history-source-detective-compare-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "history-source-detective-compare-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two riders disagree about wheel grip. What should you compare?",
+              "sv": "Två åkare är oense om hjulens grepp. Vad bör du jämföra?"
+            },
+            "options": [
+              {
+                "en": "Their wheel materials and surfaces",
+                "sv": "Deras hjulmaterial och underlag"
+              },
+              {
+                "en": "The length of their diary entries",
+                "sv": "Längden på deras dagboksanteckningar"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Different wheels or surfaces can explain different experiences.",
+            "sv": "Olika hjul eller underlag kan förklara olika upplevelser."
+          }
+        },
+        {
+          "id": "history-source-detective-compare-apply",
+          "type": "realWorld",
+          "place": {
+            "en": "At the kitchen table",
+            "sv": "Vid köksbordet"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "An advert, product instructions and paper",
+              "sv": "En annons, en produktbeskrivning och papper"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Work with an adult.",
+              "sv": "Gör uppgiften tillsammans med en vuxen."
+            },
+            {
+              "en": "Choose an advert and instructions for a similar product with an adult.",
+              "sv": "Välj tillsammans med en vuxen en annons och en beskrivning för en liknande produkt."
+            },
+            {
+              "en": "Mark one claim in the advert and look for supporting evidence in the instructions.",
+              "sv": "Märk ut ett påstående i annonsen och leta efter stöd i beskrivningen."
+            },
+            {
+              "en": "Write what you would still need to check independently.",
+              "sv": "Skriv vad du skulle behöva kontrollera i en oberoende källa."
+            }
+          ],
+          "evidence": "note"
+        },
+        {
+          "id": "history-source-detective-compare-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What independent evidence would you look for to check an invention date?",
+            "sv": "Vilka oberoende belägg skulle du leta efter för att kontrollera ett årtal?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "5-8",
+      "lessons": [
+        "history.world.history-source-detective.types",
+        "history.world.history-source-detective.purpose",
+        "history.world.history-source-detective.compare"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "5-8",
+      "q": 0,
+      "beat": "history-source-detective-types-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "5-8",
+      "q": 1,
+      "beat": "history-source-detective-types-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "5-8",
+      "q": 2,
+      "beat": "history-source-detective-purpose-model",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "5-8",
+      "q": 3,
+      "beat": "history-source-detective-purpose-model",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "5-8",
+      "q": 4,
+      "beat": "history-source-detective-purpose-model",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "5-8",
+      "q": 5,
+      "beat": "history-source-detective-purpose-model",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "5-8",
+      "q": 6,
+      "beat": "history-source-detective-types-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "5-8",
+      "q": 7,
+      "beat": "history-source-detective-types-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "5-8",
+      "q": 8,
+      "beat": "history-source-detective-compare-model",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "5-8",
+      "q": 9,
+      "beat": "history-source-detective-purpose-model",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "5-8",
+      "q": 10,
+      "beat": "history-source-detective-compare-model",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "5-8",
+      "q": 11,
+      "beat": "history-source-detective-purpose-model",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "5-8",
+      "q": 12,
+      "beat": "history-source-detective-compare-model",
+      "skill": "read-comp.clues.infer"
+    }
+  ]
+}

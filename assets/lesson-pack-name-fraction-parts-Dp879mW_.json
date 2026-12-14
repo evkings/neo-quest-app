@@ -1,0 +1,284 @@
+{
+  "unit": "maths.fractions.name-fraction-parts",
+  "lessons": [
+    {
+      "id": "maths.fractions.name-fraction-parts.lesson",
+      "subject": "maths",
+      "unit": "maths.fractions.name-fraction-parts",
+      "skills": [
+        "fractions.parts.name"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "fractions"
+      },
+      "level": 2,
+      "prerequisites": [],
+      "title": {
+        "en": "Halves and quarters",
+        "sv": "Halvor och fjärdedelar"
+      },
+      "summary": {
+        "en": "Name a fraction by counting equal parts and selected parts.",
+        "sv": "Namnge ett bråk genom att räkna lika stora delar och valda delar."
+      },
+      "beats": [
+        {
+          "id": "name-fraction-parts-model",
+          "type": "explainer",
+          "skill": "fractions.parts.name",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 4,
+              "filled": 1
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The strip has four equal parts. One part is shaded.",
+                "sv": "Remsan har fyra lika stora delar. En del är färgad."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "name-fraction-parts-model-check",
+          "type": "check",
+          "skill": "fractions.parts.name",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What fraction is shaded?",
+              "sv": "Hur stor del är färgad?"
+            },
+            "options": [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "name-fraction-parts-model",
+          "feedback": {
+            "en": "Shade one out of four equal parts to show one quarter.",
+            "sv": "En färgad del av fyra lika stora delar visar en fjärdedel."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 4,
+              "filled": 1
+            }
+          }
+        },
+        {
+          "id": "name-fraction-parts-try",
+          "type": "guidedTry",
+          "skill": "fractions.parts.name",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 4,
+              "filled": 0
+            }
+          },
+          "task": {
+            "en": "Shade three quarters of the strip.",
+            "sv": "Färglägg tre fjärdedelar av remsan."
+          },
+          "controls": [
+            {
+              "prop": "filled",
+              "label": {
+                "en": "Shaded parts",
+                "sv": "Färgade delar"
+              },
+              "min": 0,
+              "max": 4
+            }
+          ],
+          "checks": [
+            {
+              "prop": "filled",
+              "value": 3,
+              "feedback": {
+                "en": "Shade three of the four equal parts.",
+                "sv": "Färglägg tre av de fyra lika stora delarna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "name-fraction-parts-worked",
+          "type": "worked",
+          "skill": "fractions.parts.name",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1/2",
+                  "sv": "1/2"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Fold a strip into two equal parts. Shade one part.",
+                "sv": "Vik en remsa i två lika stora delar. Färglägg en del."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 2,
+                  "filled": 1
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "The bottom number counts all the equal parts.",
+                "sv": "Talet under bråkstrecket anger hur många lika stora delar det finns."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 2,
+                  "filled": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "name-fraction-parts-worked-check",
+          "type": "check",
+          "skill": "fractions.parts.name",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the bottom number?",
+              "sv": "Vilket tal står under bråkstrecket?"
+            },
+            "answer": 2
+          },
+          "why": "name-fraction-parts-worked",
+          "feedback": {
+            "en": "Count both parts, including the unshaded one.",
+            "sv": "Räkna båda delarna, även den ofärgade."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 2,
+              "filled": 1
+            }
+          }
+        },
+        {
+          "id": "name-fraction-parts-worked-2",
+          "type": "worked",
+          "skill": "fractions.parts.name",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1/2",
+                  "sv": "1/2"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "One out of two is one half.",
+                "sv": "En del av två är en halv."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1/2",
+                      "sv": "1/2"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "name-fraction-parts-check",
+          "type": "check",
+          "skill": "fractions.parts.name",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A board has four equal sections. Two are painted. Name the painted part in quarters.",
+              "sv": "En bräda har fyra lika stora fält. Två är målade. Ange den målade delen i fjärdedelar."
+            },
+            "options": [
+              {
+                "en": "4/2",
+                "sv": "4/2"
+              },
+              {
+                "en": "2/4",
+                "sv": "2/4"
+              },
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "name-fraction-parts-worked-2",
+          "feedback": {
+            "en": "Two painted sections go above the line. Four equal sections go below.",
+            "sv": "Skriv två målade delar ovanför strecket och fyra lika stora delar under strecket."
+          }
+        },
+        {
+          "id": "name-fraction-parts-reflect",
+          "type": "reflect",
+          "skill": "fractions.parts.name",
+          "prompt": {
+            "en": "Why must the four sections be equal to call them quarters?",
+            "sv": "Varför måste de fyra delarna vara lika stora för att vara fjärdedelar?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-4",
+      "lessons": [
+        "maths.fractions.name-fraction-parts.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

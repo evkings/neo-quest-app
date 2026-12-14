@@ -1,0 +1,263 @@
+{
+  "unit": "writing.writing.council-letter",
+  "lessons": [
+    {
+      "id": "writing.writing.council-letter.argue",
+      "subject": "writing",
+      "unit": "writing.writing.council-letter",
+      "skills": [
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Writing"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Build a polite case for a change",
+        "sv": "Argumentera artigt för en förändring"
+      },
+      "summary": {
+        "en": "State your request. Give distinct reasons and one checkable fact, then ask for a specific action.",
+        "sv": "Säg vad du vill ändra. Ge olika skäl och en kontrollerbar uppgift. Be sedan om en tydlig åtgärd."
+      },
+      "beats": [
+        {
+          "id": "council-letter-argue-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Greeting and request",
+                  "sv": "Hälsning och önskemål"
+                },
+                {
+                  "en": "Reasons and one fact",
+                  "sv": "Skäl och en faktauppgift"
+                },
+                {
+                  "en": "Action and sign-off",
+                  "sv": "Åtgärd och avslutning"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "State your request. Give distinct reasons and one checkable fact, then ask for a specific action.",
+                "sv": "Säg vad du vill ändra. Ge olika skäl och en kontrollerbar uppgift. Be sedan om en tydlig åtgärd."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Covered seats would give shade, keep benches dry and make room for spectators. Each reason adds something different.",
+                "sv": "Sittplatser under tak skulle ge skugga, hålla bänkarna torra och ge åskådarna plats. Varje skäl bidrar med något eget."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which line makes a respectful request?",
+                "sv": "Vilken rad uttrycker ett önskemål på ett artigt sätt?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which line makes a respectful request?",
+                    "sv": "Vilken rad uttrycker ett önskemål på ett artigt sätt?"
+                  },
+                  "options": [
+                    {
+                      "en": "Dear Councillors, please add covered seating by the courts.",
+                      "sv": "Hej! Kan ni ordna sittplatser under tak vid planerna?"
+                    },
+                    {
+                      "en": "Build something amazing for us!",
+                      "sv": "Bygg något fantastiskt åt oss!"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "State your request. Give distinct reasons and one checkable fact, then ask for a specific action.",
+                  "sv": "Säg vad du vill ändra. Ge olika skäl och en kontrollerbar uppgift. Be sedan om en tydlig åtgärd."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "council-letter-argue-match",
+          "type": "match",
+          "skill": "read-comp.evidence.support",
+          "pairs": [
+            [
+              {
+                "en": "Reason",
+                "sv": "Skäl"
+              },
+              {
+                "en": "Shade would help spectators stay comfortable.",
+                "sv": "Skugga skulle göra det behagligare för åskådarna."
+              }
+            ],
+            [
+              {
+                "en": "Checkable fact from the example",
+                "sv": "Kontrollerbar uppgift i exemplet"
+              },
+              {
+                "en": "There are two benches and neither has shelter.",
+                "sv": "Det finns två bänkar och ingen av dem har tak."
+              }
+            ],
+            [
+              {
+                "en": "Closing action",
+                "sv": "Åtgärd i avslutningen"
+              },
+              {
+                "en": "Please include a shelter in the park plan.",
+                "sv": "Ta gärna med sittplatser under tak i planen för parken."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "council-letter-argue-work",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Greeting and request",
+                  "sv": "Hälsning och önskemål"
+                },
+                {
+                  "en": "Reasons and one fact",
+                  "sv": "Skäl och en faktauppgift"
+                },
+                {
+                  "en": "Action and sign-off",
+                  "sv": "Åtgärd och avslutning"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Covered seats would give shade, keep benches dry and make room for spectators. Each reason adds something different.",
+            "sv": "Sittplatser under tak skulle ge skugga, hålla bänkarna torra och ge åskådarna plats. Varje skäl bidrar med något eget."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Covered seats would give shade, keep benches dry and make room for spectators. Each reason adds something different.",
+                "sv": "Sittplatser under tak skulle ge skugga, hålla bänkarna torra och ge åskådarna plats. Varje skäl bidrar med något eget."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Add a detail the council could verify at the site.",
+                "sv": "Lägg till en uppgift som kommunen kan kontrollera på plats."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which sentence adds checkable evidence?",
+                  "sv": "Vilken mening ger ett kontrollerbart belägg?"
+                },
+                "options": [
+                  {
+                    "en": "Everyone will definitely love the idea.",
+                    "sv": "Alla kommer säkert att älska idén."
+                  },
+                  {
+                    "en": "The courts have two benches. Both are uncovered.",
+                    "sv": "Vid planerna finns det två bänkar. Båda saknar tak."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "State your request. Give distinct reasons and one checkable fact, then ask for a specific action.",
+                "sv": "Säg vad du vill ändra. Ge olika skäl och en kontrollerbar uppgift. Be sedan om en tydlig åtgärd."
+              }
+            }
+          ]
+        },
+        {
+          "id": "council-letter-argue-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "council-letter-argue-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You have explained why the park needs a drinking fountain. Which closing tells the council what to do?",
+              "sv": "Du har förklarat varför parken behöver en dricksvattenfontän. Vilken avslutning säger vad kommunen kan göra?"
+            },
+            "options": [
+              {
+                "en": "Please add a fountain near the main entrance. Yours sincerely, Alex.",
+                "sv": "Placera gärna en dricksvattenfontän vid huvudentrén. Vänliga hälsningar, Alex."
+              },
+              {
+                "en": "Imagine how wonderful the park could be!",
+                "sv": "Tänk så fin parken skulle kunna bli!"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "State your request. Give distinct reasons and one checkable fact, then ask for a specific action.",
+            "sv": "Säg vad du vill ändra. Ge olika skäl och en kontrollerbar uppgift. Be sedan om en tydlig åtgärd."
+          }
+        },
+        {
+          "id": "council-letter-argue-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Jot down three different reasons. Add a checkable fact and one action to request.",
+            "sv": "Skriv ner tre olika skäl. Lägg till en kontrollerbar uppgift och en åtgärd du vill be om."
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "3-9",
+      "lessons": [
+        "writing.writing.council-letter.argue"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "3-9",
+      "q": 0,
+      "beat": "council-letter-argue-work",
+      "skill": "read-comp.evidence.support"
+    }
+  ]
+}

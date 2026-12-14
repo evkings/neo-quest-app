@@ -1,0 +1,361 @@
+{
+  "unit": "maths.geometry.ramp-trig-ratios",
+  "lessons": [
+    {
+      "id": "maths.geometry.ramp-trig-ratios.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry.ramp-trig-ratios",
+      "skills": [
+        "geometry.rightTriangle.trig"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and trigonometry"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "Trigonometry on a ramp",
+        "sv": "Trigonometri på en ramp"
+      },
+      "summary": {
+        "en": "Choose sine, cosine or tangent from the sides you know in a right triangle.",
+        "sv": "Välj sinus, cosinus eller tangens utifrån sidlängderna du känner till i en rätvinklig triangel."
+      },
+      "beats": [
+        {
+          "id": "ramp-trig-ratios-model",
+          "type": "explainer",
+          "skill": "geometry.rightTriangle.trig",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "ramp": true,
+              "angle": 45
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "rays",
+              "caption": {
+                "en": "Use the marked angle. The rise is opposite. The horizontal run is adjacent.",
+                "sv": "Utgå från den markerade vinkeln. Höjden är motstående och den vågräta sträckan är närliggande."
+              },
+              "duration": 7
+            },
+            {
+              "at": 7,
+              "action": "highlight",
+              "target": "rays",
+              "caption": {
+                "en": "The sloping side is the hypotenuse. Tangent is rise divided by run.",
+                "sv": "Den sluttande sidan är hypotenusan. Tangens är höjden delad med den vågräta sträckan."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "ramp-trig-ratios-model-check",
+          "type": "check",
+          "skill": "geometry.rightTriangle.trig",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which ratio uses the rise and the slope length?",
+              "sv": "Vilket förhållande använder höjden och den sluttande sidans längd?"
+            },
+            "options": [
+              {
+                "en": "Sine",
+                "sv": "Sinus"
+              },
+              {
+                "en": "Cosine",
+                "sv": "Cosinus"
+              },
+              {
+                "en": "Tangent",
+                "sv": "Tangens"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "ramp-trig-ratios-model",
+          "feedback": {
+            "en": "Sine divides the opposite side by the hypotenuse.",
+            "sv": "Sinus är motstående katet delad med hypotenusan."
+          },
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "ramp": true,
+              "angle": 45
+            }
+          }
+        },
+        {
+          "id": "ramp-trig-ratios-try",
+          "skill": "geometry.rightTriangle.trig",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Sine",
+                "sv": "Sinus"
+              },
+              {
+                "en": "Opposite ÷ hypotenuse",
+                "sv": "Motstående ÷ hypotenusa"
+              }
+            ],
+            [
+              {
+                "en": "Cosine",
+                "sv": "Cosinus"
+              },
+              {
+                "en": "Adjacent ÷ hypotenuse",
+                "sv": "Närliggande ÷ hypotenusa"
+              }
+            ],
+            [
+              {
+                "en": "Tangent",
+                "sv": "Tangens"
+              },
+              {
+                "en": "Opposite ÷ adjacent",
+                "sv": "Motstående ÷ närliggande"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ramp-trig-ratios-worked",
+          "type": "worked",
+          "skill": "geometry.rightTriangle.trig",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "θ = arctan(3/4)",
+                  "sv": "θ = arctan(3/4)"
+                },
+                {
+                  "en": "θ ≈ 37°",
+                  "sv": "θ ≈ 37°"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The angle is about 37°. Inverse tangent turns a ratio into an angle.",
+            "sv": "Vinkeln är ungefär 37°. Invers tangens ger vinkeln utifrån ett förhållande."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Rise: 3 m",
+                      "sv": "Höjd: 3 m"
+                    },
+                    {
+                      "en": "Run: 4 m",
+                      "sv": "Bas: 4 m"
+                    },
+                    {
+                      "en": "tan θ = 3/4",
+                      "sv": "tan θ = 3/4"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "For the angle at the ramp’s foot, divide rise by run.",
+                "sv": "För vinkeln vid rampens fot delar du höjden med den vågräta sträckan."
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "tan θ = 3/4",
+                      "sv": "tan θ = 3/4"
+                    },
+                    {
+                      "en": "θ = ?",
+                      "sv": "θ = ?"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Use the inverse tangent in degree mode to find the angle.",
+                "sv": "Använd invers tangens med räknaren inställd på grader för att hitta vinkeln."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-trig-ratios-worked-check",
+          "type": "check",
+          "skill": "geometry.rightTriangle.trig",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which angle is closest?",
+              "sv": "Vilken vinkel ligger närmast?"
+            },
+            "options": [
+              {
+                "en": "30°",
+                "sv": "30°"
+              },
+              {
+                "en": "37°",
+                "sv": "37°"
+              },
+              {
+                "en": "53°",
+                "sv": "53°"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "ramp-trig-ratios-worked",
+          "feedback": {
+            "en": "Use arctan(3/4).",
+            "sv": "Använd arctan(3/4)."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "tan θ = 3/4",
+                  "sv": "tan θ = 3/4"
+                },
+                {
+                  "en": "θ = ?",
+                  "sv": "θ = ?"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "ramp-trig-ratios-worked-2",
+          "type": "worked",
+          "skill": "geometry.rightTriangle.trig",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "θ = arctan(3/4)",
+                  "sv": "θ = arctan(3/4)"
+                },
+                {
+                  "en": "θ ≈ 37°",
+                  "sv": "θ ≈ 37°"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The angle is about 37°. Inverse tangent turns a ratio into an angle.",
+            "sv": "Vinkeln är ungefär 37°. Invers tangens ger vinkeln utifrån ett förhållande."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The angle is about 37°. Inverse tangent turns a ratio into an angle.",
+                "sv": "Vinkeln är ungefär 37°. Invers tangens ger vinkeln utifrån ett förhållande."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-trig-ratios-check",
+          "type": "check",
+          "skill": "geometry.rightTriangle.trig",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Run: 12 m",
+                  "sv": "Bas: 12 m"
+                },
+                {
+                  "en": "Slope: 13 m",
+                  "sv": "Ramp: 13 m"
+                },
+                {
+                  "en": "cos θ = ?",
+                  "sv": "cos θ = ?"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the cosine of the angle between the ramp and the ground?",
+              "sv": "Vad är cosinus för vinkeln mellan rampen och marken?"
+            },
+            "options": [
+              {
+                "en": "5/13",
+                "sv": "5/13"
+              },
+              {
+                "en": "13/12",
+                "sv": "13/12"
+              },
+              {
+                "en": "12/13",
+                "sv": "12/13"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "Divide the adjacent side by the hypotenuse.",
+            "sv": "Dela närliggande katet med hypotenusan."
+          }
+        },
+        {
+          "id": "ramp-trig-ratios-reflect",
+          "type": "reflect",
+          "skill": "geometry.rightTriangle.trig",
+          "prompt": {
+            "en": "How do the side names help you choose a trigonometric ratio?",
+            "sv": "Hur hjälper sidornas namn dig att välja ett trigonometriskt förhållande?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-17",
+      "lessons": [
+        "maths.geometry.ramp-trig-ratios.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

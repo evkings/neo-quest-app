@@ -1,0 +1,290 @@
+{
+  "unit": "reading.read-decode.trace-embedded-references",
+  "lessons": [
+    {
+      "id": "reading.read-decode.trace-embedded-references.lesson",
+      "subject": "reading",
+      "unit": "reading.read-decode.trace-embedded-references",
+      "skills": [
+        "read-decode.syntax.reference"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "phaseOrYear": "MYP5",
+        "strand": "Decoding and fluency"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "Trace references in dense sentences",
+        "sv": "Följ syftningar i täta meningar"
+      },
+      "summary": {
+        "en": "List the possible nouns a pronoun could refer to. Check which fit grammatically and logically.",
+        "sv": "Leta upp de substantiv som pronomenet kan syfta på. Pröva vilka som passar grammatiskt och betydelsemässigt."
+      },
+      "beats": [
+        {
+          "id": "trace-embedded-references-explainer",
+          "type": "explainer",
+          "skill": "read-decode.syntax.reference",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The report on the designs",
+                  "sv": "Rapporten om skisserna"
+                },
+                {
+                  "en": "it recommends a change",
+                  "sv": "den föreslår en ändring"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "List the possible nouns a pronoun could refer to. Check which fit grammatically and logically.",
+                "sv": "Leta upp de substantiv som pronomenet kan syfta på. Pröva vilka som passar grammatiskt och betydelsemässigt."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“It” points to the singular report, although the plural designs sit closer.",
+                "sv": "”Den” syftar på rapporten i singular, även om ”skisserna” står närmare."
+              }
+            }
+          ]
+        },
+        {
+          "id": "trace-embedded-references-model-check",
+          "type": "check",
+          "skill": "read-decode.syntax.reference",
+          "why": "trace-embedded-references-explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The report on the designs",
+                  "sv": "Rapporten om skisserna"
+                },
+                {
+                  "en": "it recommends a change",
+                  "sv": "den föreslår en ändring"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The report on the designs is public. It recommends a change.\nWhat does the pronoun refer to?",
+              "sv": "Rapporten om skisserna är offentlig. Den föreslår en ändring.\nVad syftar pronomenet på?"
+            },
+            "options": [
+              {
+                "en": "The designs",
+                "sv": "Skisserna"
+              },
+              {
+                "en": "The report",
+                "sv": "Rapporten"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The report is singular and can make a recommendation.",
+            "sv": "Rapporten står i singular och kan innehålla en rekommendation."
+          }
+        },
+        {
+          "id": "trace-embedded-references-match",
+          "type": "match",
+          "skill": "read-decode.syntax.reference",
+          "pairs": [
+            [
+              {
+                "en": "The report",
+                "sv": "Rapporten"
+              },
+              {
+                "en": "it recommends a change",
+                "sv": "den föreslår en ändring"
+              }
+            ],
+            [
+              {
+                "en": "The designs",
+                "sv": "Skisserna"
+              },
+              {
+                "en": "they show the layout",
+                "sv": "de visar planlösningen"
+              }
+            ],
+            [
+              {
+                "en": "The proposal was postponed.",
+                "sv": "Förslaget bordlades."
+              },
+              {
+                "en": "This frustrated the committee.",
+                "sv": "Det frustrerade kommittén."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "trace-embedded-references-worked",
+          "type": "worked",
+          "skill": "read-decode.syntax.reference",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The memo lists several invoices. They are marked unpaid.",
+                  "sv": "Promemorian listar flera fakturor. De är markerade som obetalda."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Identify the nearby nouns. Use the plural pronoun to narrow the possibilities.",
+            "sv": "Hitta substantiven i närheten. Använd pronomenets pluralform för att ringa in vad det syftar på."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The memo lists several invoices. They are marked unpaid.",
+                "sv": "Promemorian listar flera fakturor. De är markerade som obetalda."
+              }
+            },
+            {
+              "show": {
+                "en": "Identify the nearby nouns. Use the plural pronoun to narrow the possibilities.",
+                "sv": "Hitta substantiven i närheten. Använd pronomenets pluralform för att ringa in vad det syftar på."
+              }
+            }
+          ]
+        },
+        {
+          "id": "trace-embedded-references-worked-check",
+          "type": "check",
+          "skill": "read-decode.syntax.reference",
+          "why": "trace-embedded-references-worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The memo lists several invoices. They are marked unpaid.",
+                  "sv": "Promemorian listar flera fakturor. De är markerade som obetalda."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is marked unpaid?",
+              "sv": "Vad är markerat som obetalt?"
+            },
+            "options": [
+              {
+                "en": "The memo",
+                "sv": "Promemorian"
+              },
+              {
+                "en": "The invoices",
+                "sv": "Fakturorna"
+              },
+              {
+                "en": "The list itself",
+                "sv": "Själva listan"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The plural pronoun fits the invoices. Being unpaid also makes sense for invoices.",
+            "sv": "Pluralformen passar ”fakturorna”. Det är också fakturor som kan vara obetalda."
+          }
+        },
+        {
+          "id": "trace-embedded-references-check",
+          "type": "check",
+          "skill": "read-decode.syntax.reference",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The shelves arrived without brackets. These were delivered in a separate package.",
+                  "sv": "Hyllorna kom utan konsoler. De levererades i ett separat paket."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The shelves arrived without brackets. These were delivered in a separate package.\nWhat arrived in the separate package?",
+              "sv": "Hyllorna kom utan konsoler. De levererades i ett separat paket.\nVad kom i det separata paketet?"
+            },
+            "options": [
+              {
+                "en": "The shelves",
+                "sv": "Hyllorna"
+              },
+              {
+                "en": "The labels",
+                "sv": "Etiketterna"
+              },
+              {
+                "en": "The brackets",
+                "sv": "Konsolerna"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "Both nouns are plural. The first sentence already accounts for the shelves.",
+            "sv": "Båda substantiven står i plural. Den första meningen säger att hyllorna redan kommit."
+          }
+        },
+        {
+          "id": "trace-embedded-references-reflect",
+          "type": "reflect",
+          "skill": "read-decode.syntax.reference",
+          "prompt": {
+            "en": "When might you need meaning as well as grammar to resolve a reference?",
+            "sv": "När behöver du förstå innehållet för att avgöra vad ett pronomen syftar på?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "102-2",
+      "lessons": [
+        "reading.read-decode.trace-embedded-references.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

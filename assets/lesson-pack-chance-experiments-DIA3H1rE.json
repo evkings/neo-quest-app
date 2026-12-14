@@ -1,0 +1,837 @@
+{
+  "unit": "maths.data.chance-experiments",
+  "lessons": [
+    {
+      "id": "maths.data.chance-experiments.theory",
+      "subject": "maths",
+      "unit": "maths.data.chance-experiments",
+      "skills": [
+        "data.chance.simple"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Predict from equally likely outcomes",
+        "sv": "Förutsäg från lika sannolika utfall"
+      },
+      "summary": {
+        "en": "Theoretical probability uses possible outcomes. Multiply the probability by the number of trials to find the expected count.",
+        "sv": "Teoretisk sannolikhet bygger på möjliga utfall. Multiplicera sannolikheten med antalet försök för att få det förväntade antalet."
+      },
+      "beats": [
+        {
+          "id": "chance-experiments-theory-model",
+          "type": "explainer",
+          "skill": "data.chance.simple",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 6
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Picture the six faces of a fair die. One face shows a six.",
+                "sv": "Tänk dig de sex sidorna på en rättvis tärning. En av sidorna visar en sexa."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Theoretical probability uses possible outcomes. Multiply the probability by the number of trials to find the expected count.",
+                "sv": "Teoretisk sannolikhet bygger på möjliga utfall. Multiplicera sannolikheten med antalet försök för att få det förväntade antalet."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "chance-experiments-theory-model-check",
+          "type": "check",
+          "skill": "data.chance.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is the theoretical chance of a six?",
+              "sv": "Vilken är den teoretiska sannolikheten för en sexa?"
+            },
+            "options": [
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              },
+              {
+                "en": "1/5",
+                "sv": "1/5"
+              },
+              {
+                "en": "6/6",
+                "sv": "6/6"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "chance-experiments-theory-model",
+          "feedback": {
+            "en": "Theoretical probability uses possible outcomes. Multiply the probability by the number of trials to find the expected count.",
+            "sv": "Teoretisk sannolikhet bygger på möjliga utfall. Multiplicera sannolikheten med antalet försök för att få det förväntade antalet."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 6
+            }
+          }
+        },
+        {
+          "id": "chance-experiments-theory-try",
+          "type": "match",
+          "skill": "data.chance.simple",
+          "pairs": [
+            [
+              {
+                "en": "Fair coin, heads",
+                "sv": "Rättvist mynt, krona"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              }
+            ],
+            [
+              {
+                "en": "Fair die, six",
+                "sv": "Rättvis tärning, sexa"
+              },
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              }
+            ],
+            [
+              {
+                "en": "Fair die, even",
+                "sv": "Rättvis tärning, jämnt tal"
+              },
+              {
+                "en": "3/6",
+                "sv": "3/6"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "chance-experiments-theory-worked",
+          "type": "worked",
+          "skill": "data.chance.simple",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 6
+            }
+          },
+          "previewText": {
+            "en": "The bar shows the chance of a six in one roll. In 24 rolls, use four groups of six.",
+            "sv": "Stapeln visar chansen för en sexa i ett kast. Dela 24 kast i fyra grupper om sex."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The bar shows the chance of a six in one roll. In 24 rolls, use four groups of six.",
+                "sv": "Stapeln visar chansen för en sexa i ett kast. Dela 24 kast i fyra grupper om sex."
+              },
+              "highlight": "bar"
+            }
+          ]
+        },
+        {
+          "id": "chance-experiments-theory-worked-check",
+          "type": "check",
+          "skill": "data.chance.simple",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many sixes are expected?",
+              "sv": "Hur många sexor förväntas?"
+            },
+            "answer": 4
+          },
+          "why": "chance-experiments-theory-worked",
+          "feedback": {
+            "en": "For 24 rolls, picture four groups of six. Expect one six per group on average.",
+            "sv": "Tänk dig 24 kast som fyra grupper om sex. Förvänta dig en sexa per grupp i genomsnitt."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 6
+            }
+          }
+        },
+        {
+          "id": "chance-experiments-theory-check",
+          "type": "check",
+          "skill": "data.chance.simple",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many times do you expect heads in 16 fair coin flips?",
+              "sv": "Hur många gånger väntar du dig krona vid 16 kast med ett rättvist mynt?"
+            },
+            "answer": 8
+          },
+          "why": "chance-experiments-theory-worked",
+          "feedback": {
+            "en": "Theoretical probability uses possible outcomes. Multiply the probability by the number of trials to find the expected count.",
+            "sv": "Teoretisk sannolikhet bygger på möjliga utfall. Multiplicera sannolikheten med antalet försök för att få det förväntade antalet."
+          }
+        },
+        {
+          "id": "chance-experiments-theory-reflect",
+          "type": "reflect",
+          "skill": "data.chance.simple",
+          "prompt": {
+            "en": "Why is the expected count a prediction?",
+            "sv": "Varför är det förväntade antalet en förutsägelse?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.data.chance-experiments.tally",
+      "subject": "maths",
+      "unit": "maths.data.chance-experiments",
+      "skills": [
+        "data.chance.frequency"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 8,
+      "prerequisites": [
+        "maths.data.chance-experiments.theory"
+      ],
+      "title": {
+        "en": "Record what you observe",
+        "sv": "Anteckna det du observerar"
+      },
+      "summary": {
+        "en": "Record the wanted results and all attempts. Divide the wanted count by the total for experimental probability.",
+        "sv": "Anteckna antalet önskade utfall och antalet försök. Dela antalet önskade utfall med det totala antalet försök för att få experimentell sannolikhet."
+      },
+      "beats": [
+        {
+          "id": "chance-experiments-tally-model",
+          "type": "explainer",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 7,
+              "total": 12
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Picture a row of marks for coin flips. Shaded marks are heads.",
+                "sv": "Tänk dig en rad med streck för myntkast. Färgade streck betyder krona."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Record the wanted results and all attempts. Divide the wanted count by the total for experimental probability.",
+                "sv": "Anteckna antalet önskade utfall och antalet försök. Dela antalet önskade utfall med det totala antalet försök för att få experimentell sannolikhet."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "chance-experiments-tally-model-check",
+          "type": "check",
+          "skill": "data.chance.frequency",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What share of the marks shows heads?",
+              "sv": "Hur stor andel av strecken visar krona?"
+            },
+            "options": [
+              {
+                "en": "7/12",
+                "sv": "7/12"
+              },
+              {
+                "en": "7/5",
+                "sv": "7/5"
+              },
+              {
+                "en": "5/12",
+                "sv": "5/12"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "chance-experiments-tally-model",
+          "feedback": {
+            "en": "Record the wanted results and all attempts. Divide the wanted count by the total for experimental probability.",
+            "sv": "Anteckna antalet önskade utfall och antalet försök. Dela antalet önskade utfall med det totala antalet försök för att få experimentell sannolikhet."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 7,
+              "total": 12
+            }
+          }
+        },
+        {
+          "id": "chance-experiments-tally-try",
+          "type": "match",
+          "skill": "data.chance.frequency",
+          "pairs": [
+            [
+              {
+                "en": "7 heads in 12 flips",
+                "sv": "7 kronor på 12 kast"
+              },
+              {
+                "en": "7/12",
+                "sv": "7/12"
+              }
+            ],
+            [
+              {
+                "en": "4 sixes in 18 rolls",
+                "sv": "4 sexor på 18 kast"
+              },
+              {
+                "en": "4/18",
+                "sv": "4/18"
+              }
+            ],
+            [
+              {
+                "en": "9 heads in 20 flips",
+                "sv": "9 kronor på 20 kast"
+              },
+              {
+                "en": "9/20",
+                "sv": "9/20"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "chance-experiments-tally-worked",
+          "type": "worked",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Heads",
+                  "sv": "Krona"
+                },
+                {
+                  "en": "11",
+                  "sv": "11"
+                },
+                {
+                  "en": "Tails",
+                  "sv": "Klave"
+                },
+                {
+                  "en": "9",
+                  "sv": "9"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The tally has eleven heads and nine tails. Together they make twenty flips.",
+            "sv": "Det blev elva kronor och nio klave. Tillsammans blir det tjugo kast."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The tally has eleven heads and nine tails. Together they make twenty flips.",
+                "sv": "Det blev elva kronor och nio klave. Tillsammans blir det tjugo kast."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "chance-experiments-tally-worked-check",
+          "type": "check",
+          "skill": "data.chance.frequency",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What fraction of flips was tails?",
+              "sv": "Hur stor andel av kasten blev klave?"
+            },
+            "options": [
+              {
+                "en": "9/20",
+                "sv": "9/20"
+              },
+              {
+                "en": "9/11",
+                "sv": "9/11"
+              },
+              {
+                "en": "11/20",
+                "sv": "11/20"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "chance-experiments-tally-worked",
+          "feedback": {
+            "en": "The tally has eleven heads and nine tails. Together they make twenty flips.",
+            "sv": "Det blev elva kronor och nio klave. Tillsammans blir det tjugo kast."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Heads",
+                  "sv": "Krona"
+                },
+                {
+                  "en": "11",
+                  "sv": "11"
+                },
+                {
+                  "en": "Tails",
+                  "sv": "Klave"
+                },
+                {
+                  "en": "9",
+                  "sv": "9"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "chance-experiments-tally-check",
+          "type": "check",
+          "skill": "data.chance.frequency",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A fair die gives five sixes in 24 rolls. How many more sixes is that than expected?",
+              "sv": "En rättvis tärning ger fem sexor på 24 kast. Hur många fler är det än förväntat?"
+            },
+            "answer": 1
+          },
+          "why": "chance-experiments-tally-worked",
+          "feedback": {
+            "en": "Record the wanted results and all attempts. Divide the wanted count by the total for experimental probability.",
+            "sv": "Anteckna antalet önskade utfall och antalet försök. Dela antalet önskade utfall med det totala antalet försök för att få experimentell sannolikhet."
+          }
+        },
+        {
+          "id": "chance-experiments-tally-reflect",
+          "type": "reflect",
+          "skill": "data.chance.frequency",
+          "prompt": {
+            "en": "How would you label your tally so someone could compare it with a prediction?",
+            "sv": "Hur märker du strecken så att någon kan jämföra med en förutsägelse?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.data.chance-experiments.check-bias",
+      "subject": "maths",
+      "unit": "maths.data.chance-experiments",
+      "skills": [
+        "data.charts.critique"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 10,
+      "prerequisites": [
+        "maths.data.chance-experiments.tally"
+      ],
+      "title": {
+        "en": "Review the gap between theory and results",
+        "sv": "Granska skillnaden mellan teori och resultat"
+      },
+      "summary": {
+        "en": "Shares usually settle closer to theory with more fair trials. A large persistent gap can suggest a biased die or procedure.",
+        "sv": "Andelen brukar närma sig teorin med fler rättvisa försök. En stor skillnad som kvarstår kan tyda på ojämna chanser eller fel i metoden."
+      },
+      "beats": [
+        {
+          "id": "chance-experiments-check-bias-model",
+          "type": "explainer",
+          "skill": "data.charts.critique",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Expected",
+                  "sv": "Förväntat"
+                },
+                {
+                  "en": "1/6",
+                  "sv": "1/6"
+                },
+                {
+                  "en": "Observed",
+                  "sv": "Uppmätt"
+                },
+                {
+                  "en": "30/48",
+                  "sv": "30/48"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Many more rolls show a six than the fair-die prediction suggests.",
+                "sv": "Många fler kast visar en sexa än vad teorin för en rättvis tärning förutsäger."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Shares usually settle closer to theory with more fair trials. A large persistent gap can suggest a biased die or procedure.",
+                "sv": "Andelen brukar närma sig teorin med fler rättvisa försök. En stor skillnad som kvarstår kan tyda på ojämna chanser eller fel i metoden."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "chance-experiments-check-bias-model-check",
+          "type": "check",
+          "skill": "data.charts.critique",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is a sensible response to this gap?",
+              "sv": "Vad kan du göra när skillnaden är så stor?"
+            },
+            "options": [
+              {
+                "en": "Check the die and setup",
+                "sv": "Kontrollera tärningen och hur kasten gjordes"
+              },
+              {
+                "en": "Call the theory exact",
+                "sv": "Påstå att teorin stämmer exakt"
+              },
+              {
+                "en": "Erase the sixes",
+                "sv": "Stryk sexorna"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "chance-experiments-check-bias-model",
+          "feedback": {
+            "en": "Shares usually settle closer to theory with more fair trials. A large persistent gap can suggest a biased die or procedure.",
+            "sv": "Andelen brukar närma sig teorin med fler rättvisa försök. En stor skillnad som kvarstår kan tyda på ojämna chanser eller fel i metoden."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Expected",
+                  "sv": "Förväntat"
+                },
+                {
+                  "en": "1/6",
+                  "sv": "1/6"
+                },
+                {
+                  "en": "Observed",
+                  "sv": "Uppmätt"
+                },
+                {
+                  "en": "30/48",
+                  "sv": "30/48"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "chance-experiments-check-bias-try",
+          "type": "match",
+          "skill": "data.charts.critique",
+          "pairs": [
+            [
+              {
+                "en": "Fair coin model",
+                "sv": "Modell för rättvist mynt"
+              },
+              {
+                "en": "Half expected",
+                "sv": "Hälften förväntas"
+              }
+            ],
+            [
+              {
+                "en": "One small sample",
+                "sv": "Ett litet urval"
+              },
+              {
+                "en": "Can vary a lot",
+                "sv": "Kan variera mycket"
+              }
+            ],
+            [
+              {
+                "en": "A large lasting gap",
+                "sv": "En stor skillnad som kvarstår"
+              },
+              {
+                "en": "Investigate",
+                "sv": "Undersök"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "chance-experiments-check-bias-worked",
+          "type": "worked",
+          "skill": "data.charts.critique",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "12 flips",
+                  "sv": "12 kast"
+                },
+                {
+                  "en": "9 heads",
+                  "sv": "9 kronor"
+                },
+                {
+                  "en": "200 flips",
+                  "sv": "200 kast"
+                },
+                {
+                  "en": "106 heads",
+                  "sv": "106 kronor"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Nine out of twelve is 75%. A hundred and six out of two hundred is 53%.",
+            "sv": "Nio av tolv är 75 %. Hundrasex av tvåhundra är 53 %."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Nine out of twelve is 75%. A hundred and six out of two hundred is 53%.",
+                "sv": "Nio av tolv är 75 %. Hundrasex av tvåhundra är 53 %."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "chance-experiments-check-bias-worked-check",
+          "type": "check",
+          "skill": "data.charts.critique",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which result is closer to one half?",
+              "sv": "Vilket resultat ligger närmare en halv?"
+            },
+            "options": [
+              {
+                "en": "9/12",
+                "sv": "9/12"
+              },
+              {
+                "en": "106/200",
+                "sv": "106/200"
+              },
+              {
+                "en": "Both equally close",
+                "sv": "Båda lika nära"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "chance-experiments-check-bias-worked",
+          "feedback": {
+            "en": "Nine out of twelve is 75%. A hundred and six out of two hundred is 53%.",
+            "sv": "Nio av tolv är 75 %. Hundrasex av tvåhundra är 53 %."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "12 flips",
+                  "sv": "12 kast"
+                },
+                {
+                  "en": "9 heads",
+                  "sv": "9 kronor"
+                },
+                {
+                  "en": "200 flips",
+                  "sv": "200 kast"
+                },
+                {
+                  "en": "106 heads",
+                  "sv": "106 kronor"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "chance-experiments-check-bias-check",
+          "type": "check",
+          "skill": "data.charts.critique",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A fair coin lands heads 6 of 10 flips. What usually happens with many more flips?",
+              "sv": "Ett rättvist mynt ger krona i 6 av 10 kast. Vad händer oftast med många fler kast?"
+            },
+            "options": [
+              {
+                "en": "Exactly half is guaranteed",
+                "sv": "Exakt hälften är garanterat"
+              },
+              {
+                "en": "The share tends towards half",
+                "sv": "Andelen brukar närma sig hälften"
+              },
+              {
+                "en": "All flips become heads",
+                "sv": "Alla kast blir krona"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "chance-experiments-check-bias-worked",
+          "feedback": {
+            "en": "Shares usually settle closer to theory with more fair trials. A large persistent gap can suggest a biased die or procedure.",
+            "sv": "Andelen brukar närma sig teorin med fler rättvisa försök. En stor skillnad som kvarstår kan tyda på ojämna chanser eller fel i metoden."
+          }
+        },
+        {
+          "id": "chance-experiments-check-bias-reflect",
+          "type": "reflect",
+          "skill": "data.charts.critique",
+          "prompt": {
+            "en": "What would you repeat or check if the observed share stayed far from theory?",
+            "sv": "Vad skulle du upprepa eller kontrollera om andelen fortsatte skilja sig mycket från teorin?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "7-10",
+      "lessons": [
+        "maths.data.chance-experiments.theory",
+        "maths.data.chance-experiments.tally",
+        "maths.data.chance-experiments.check-bias"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "7-10",
+      "q": 1,
+      "beat": "chance-experiments-theory-worked",
+      "skill": "data.chance.simple"
+    },
+    {
+      "mission": "7-10",
+      "q": 2,
+      "beat": "chance-experiments-theory-worked",
+      "skill": "data.chance.simple"
+    },
+    {
+      "mission": "7-10",
+      "q": 6,
+      "beat": "chance-experiments-theory-model",
+      "skill": "data.chance.simple"
+    },
+    {
+      "mission": "7-10",
+      "q": 0,
+      "beat": "chance-experiments-tally-model",
+      "skill": "data.chance.frequency"
+    },
+    {
+      "mission": "7-10",
+      "q": 3,
+      "beat": "chance-experiments-tally-model",
+      "skill": "data.chance.frequency"
+    },
+    {
+      "mission": "7-10",
+      "q": 4,
+      "beat": "chance-experiments-check-bias-model",
+      "skill": "data.charts.critique"
+    },
+    {
+      "mission": "7-10",
+      "q": 5,
+      "beat": "chance-experiments-check-bias-model",
+      "skill": "data.charts.critique"
+    }
+  ]
+}

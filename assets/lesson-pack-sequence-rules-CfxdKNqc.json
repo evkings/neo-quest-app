@@ -1,0 +1,394 @@
+{
+  "unit": "maths.number.sequence-rules",
+  "lessons": [
+    {
+      "id": "maths.number.sequence-rules.lesson",
+      "subject": "maths",
+      "unit": "maths.number.sequence-rules",
+      "skills": [
+        "number.sequences.nthTerm"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Number"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Build an nth-term rule",
+        "sv": "Bygg en regel för den n:te termen"
+      },
+      "summary": {
+        "en": "Spot a constant difference or ratio. Use it to predict a term.",
+        "sv": "Hitta en konstant differens eller kvot. Använd den för att förutsäga en term."
+      },
+      "beats": [
+        {
+          "id": "sequence-rules-model",
+          "type": "explainer",
+          "skill": "number.sequences.nthTerm",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "13",
+                  "sv": "13"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each row of the skate park plan takes three more tiles than before.",
+                "sv": "Varje rad i en skateparksritning kräver tre fler plattor än raden före."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "sequence-rules-model-check",
+          "type": "check",
+          "skill": "number.sequences.nthTerm",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What changes from one row to the next?",
+              "sv": "Vad förändras från en rad till nästa?"
+            },
+            "options": [
+              {
+                "en": "Add 3",
+                "sv": "Addera 3"
+              },
+              {
+                "en": "Multiply by 3",
+                "sv": "Multiplicera med 3"
+              },
+              {
+                "en": "Add 4",
+                "sv": "Addera 4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "sequence-rules-model",
+          "feedback": {
+            "en": "Each difference between neighbours is 3.",
+            "sv": "Differensen mellan två intilliggande tal är alltid 3."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "13",
+                  "sv": "13"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sequence-rules-try",
+          "type": "dragSort",
+          "skill": "number.sequences.nthTerm",
+          "items": [
+            {
+              "en": "6, 9, 12, 15",
+              "sv": "6, 9, 12, 15"
+            },
+            {
+              "en": "2, 6, 18, 54",
+              "sv": "2, 6, 18, 54"
+            },
+            {
+              "en": "15, 11, 7, 3",
+              "sv": "15, 11, 7, 3"
+            },
+            {
+              "en": "64, 32, 16, 8",
+              "sv": "64, 32, 16, 8"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Constant difference",
+              "sv": "Konstant differens"
+            },
+            {
+              "en": "Constant ratio",
+              "sv": "Konstant kvot"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "feedback": {
+            "en": "Try subtracting neighbours for a difference. Divide neighbours for a ratio.",
+            "sv": "Subtrahera intilliggande tal för att hitta differensen. Dividera dem för att hitta kvoten."
+          }
+        },
+        {
+          "id": "sequence-rules-worked",
+          "type": "worked",
+          "skill": "number.sequences.nthTerm",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5",
+                  "sv": "5"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                },
+                {
+                  "en": "40",
+                  "sv": "40"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The tile rows start at 4. Row n adds 3 a total of n − 1 times.",
+                "sv": "Första raden har 4 plattor. Rad n lägger till 3 sammanlagt n − 1 gånger."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "aₙ = 4 + 3(n − 1)",
+                      "sv": "aₙ = 4 + 3(n − 1)"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "A game pattern starts at 5 and doubles at each stage.",
+                "sv": "Ett spelmönster börjar på 5 och fördubblas vid varje nivå."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "5",
+                      "sv": "5"
+                    },
+                    {
+                      "en": "10",
+                      "sv": "10"
+                    },
+                    {
+                      "en": "20",
+                      "sv": "20"
+                    },
+                    {
+                      "en": "?",
+                      "sv": "?"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "sequence-rules-worked-check",
+          "type": "check",
+          "skill": "number.sequences.nthTerm",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule fits the doubling pattern from n = 1?",
+              "sv": "Vilken regel passar det fördubblade mönstret från n = 1?"
+            },
+            "options": [
+              {
+                "en": "5 + 2(n − 1)",
+                "sv": "5 + 2(n − 1)"
+              },
+              {
+                "en": "5 × 2ⁿ",
+                "sv": "5 × 2ⁿ"
+              },
+              {
+                "en": "5 × 2ⁿ⁻¹",
+                "sv": "5 × 2ⁿ⁻¹"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "sequence-rules-worked",
+          "feedback": {
+            "en": "At n = 1 the exponent is zero, so the first term is 5.",
+            "sv": "När n = 1 är exponenten noll, så den första termen är 5."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5",
+                  "sv": "5"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sequence-rules-worked-2",
+          "type": "worked",
+          "skill": "number.sequences.nthTerm",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5",
+                  "sv": "5"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                },
+                {
+                  "en": "40",
+                  "sv": "40"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Stage four gives 5 × 2³ = 40.",
+                "sv": "Nivå fyra ger 5 × 2³ = 40."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "5",
+                      "sv": "5"
+                    },
+                    {
+                      "en": "10",
+                      "sv": "10"
+                    },
+                    {
+                      "en": "20",
+                      "sv": "20"
+                    },
+                    {
+                      "en": "40",
+                      "sv": "40"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "sequence-rules-check",
+          "type": "check",
+          "skill": "number.sequences.nthTerm",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "The arithmetic sequence starts 11, 15, 19. What is term 8?",
+              "sv": "Den aritmetiska talföljden börjar 11, 15, 19. Vilken är term 8?"
+            },
+            "answer": 39
+          },
+          "why": "sequence-rules-worked-2",
+          "feedback": {
+            "en": "There are seven jumps from term 1 to term 8. Add seven fours to 11.",
+            "sv": "Det finns sju steg från term 1 till term 8. Addera sju fyror till 11."
+          }
+        },
+        {
+          "id": "sequence-rules-reflect",
+          "type": "reflect",
+          "skill": "number.sequences.nthTerm",
+          "prompt": {
+            "en": "Why does an nth-term rule count n − 1 jumps from the first term?",
+            "sv": "Varför är det n − 1 steg från första termen till term n?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-10",
+      "lessons": [
+        "maths.number.sequence-rules.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

@@ -1,0 +1,997 @@
+{
+  "unit": "english.english-lang.voice-and-register",
+  "lessons": [
+    {
+      "id": "english.english-lang.voice-and-register.choose-the-voice",
+      "subject": "english",
+      "unit": "english.english-lang.voice-and-register",
+      "skills": [
+        "english-lang.voice.passive"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "English language"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Active and passive voice",
+        "sv": "Aktiv och passiv form"
+      },
+      "summary": {
+        "en": "Choose whether to put the doer or the action first.",
+        "sv": "Välj om den som gör något eller själva handlingen ska stå i fokus."
+      },
+      "beats": [
+        {
+          "id": "choose-the-voice-model",
+          "type": "explainer",
+          "skill": "english-lang.voice.passive",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Maya labelled the jars.",
+                  "sv": "Maya labelled the jars.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "The jars were labelled.",
+                  "sv": "The jars were labelled.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Active voice starts with the doer here. Maya labelled the jars.",
+                "sv": "I den aktiva meningen står den som gjorde något först. Här är det Maya som satte etiketter på burkarna."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Passive voice starts with the jars. Use were for several jars and was for one jar.",
+                "sv": "Den passiva meningen börjar med burkarna. Använd were för flera burkar och was för en burk."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A report can leave the doer unnamed. Add by plus a name when the doer matters.",
+                "sv": "En rapport kan utelämna vem som gjorde något. Lägg till by och ett namn när det spelar roll."
+              }
+            },
+            {
+              "at": 21,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "“The jars were labelled.” Who did it, according to the sentence?",
+                "sv": "”The jars were labelled.” Vem gjorde det enligt meningen?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "“The jars were labelled.” Who did it, according to the sentence?",
+                    "sv": "”The jars were labelled.” Vem gjorde det enligt meningen?"
+                  },
+                  "options": [
+                    {
+                      "en": "The jars",
+                      "sv": "The jars",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "The label",
+                      "sv": "The label",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "The sentence leaves this open.",
+                      "sv": "The sentence leaves this open.",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 2
+                },
+                "feedback": {
+                  "en": "Were labelled gives the action. Look for a by phrase to find a named doer.",
+                  "sv": "Were labelled visar handlingen. Om någon nämns står det efter by."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "choose-the-voice-interact",
+          "skill": "english-lang.voice.passive",
+          "type": "build",
+          "parts": [
+            {
+              "en": "checked",
+              "sv": "checked",
+              "englishPractice": true
+            },
+            {
+              "en": "The bolts",
+              "sv": "The bolts",
+              "englishPractice": true
+            },
+            {
+              "en": "by Maya.",
+              "sv": "by Maya.",
+              "englishPractice": true
+            },
+            {
+              "en": "were",
+              "sv": "were",
+              "englishPractice": true
+            }
+          ],
+          "target": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": {
+            "en": "Start with the bolts. Add were checked, then name the doer with by.",
+            "sv": "Börja med bultarna. Lägg till were checked och använd sedan by för att namnge personen."
+          }
+        },
+        {
+          "id": "choose-the-voice-work",
+          "type": "worked",
+          "skill": "english-lang.voice.passive",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "We rinsed the tray.",
+                  "sv": "We rinsed the tray.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "The tray was rinsed.",
+                  "sv": "The tray was rinsed.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Move the tray to the front. One tray takes was plus rinsed.",
+            "sv": "Flytta fram brickan. En enda bricka får was följt av rinsed."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Move the tray to the front. One tray takes was plus rinsed.",
+                "sv": "Flytta fram brickan. En enda bricka får was följt av rinsed."
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "We rinsed the trays.",
+                      "sv": "We rinsed the trays.",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "The trays",
+                      "sv": "The trays",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              },
+              "highlight": "tiles",
+              "show": {
+                "en": "Keep the action in the past. This time there are several trays.",
+                "sv": "Behåll dåtidsformen. Nu finns det flera brickor."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "How does the passive sentence end?",
+                  "sv": "Hur slutar meningen i passiv form?"
+                },
+                "options": [
+                  {
+                    "en": "was rinsed.",
+                    "sv": "was rinsed.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "were rinsed.",
+                    "sv": "were rinsed.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "are rinsing.",
+                    "sv": "are rinsing.",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Several trays take were. Rinsed completes the passive form.",
+                "sv": "Använd ”were” när det handlar om flera brickor. Tillsammans bildar ”were” och ”rinsed” den passiva verbfrasen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "choose-the-voice-check",
+          "type": "check",
+          "skill": "english-lang.voice.passive",
+          "why": "choose-the-voice-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which passive sentence names the person who did the work?",
+              "sv": "Vilken passiv mening namnger personen som utförde arbetet?"
+            },
+            "options": [
+              {
+                "en": "Inez tightened the rope.",
+                "sv": "Inez tightened the rope.",
+                "englishPractice": true
+              },
+              {
+                "en": "The rope was tightened on deck.",
+                "sv": "The rope was tightened on deck.",
+                "englishPractice": true
+              },
+              {
+                "en": "The rope was tightened by Inez.",
+                "sv": "The rope was tightened by Inez.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "By Inez tells you who did the tightening.",
+            "sv": "By Inez talar om vem som spände repet."
+          }
+        },
+        {
+          "id": "choose-the-voice-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "When would you include the doer in a report?",
+            "sv": "När skulle du skriva vem som utförde arbetet i en rapport?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.voice-and-register.write-for-your-reader",
+      "subject": "english",
+      "unit": "english.english-lang.voice-and-register",
+      "skills": [
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "English language"
+      },
+      "level": 10,
+      "prerequisites": [],
+      "title": {
+        "en": "Write for your reader",
+        "sv": "Skriv för din läsare"
+      },
+      "summary": {
+        "en": "Choose wording that suits a friend or a report.",
+        "sv": "Välj ord som passar i ett meddelande till en vän eller i en rapport."
+      },
+      "beats": [
+        {
+          "id": "write-for-your-reader-model",
+          "type": "explainer",
+          "skill": "english-lang.language.register",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "kinda useful",
+                  "sv": "kinda useful",
+                  "englishPractice": true
+                },
+                {
+                  "en": "partly useful",
+                  "sv": "partly useful",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A message to a friend can sound like conversation. Kinda fits that style.",
+                "sv": "Ett meddelande till en vän kan låta som ett samtal. Kinda passar i den stilen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A report uses standard forms. Write did not in full if the report calls for formal language.",
+                "sv": "En rapport använder standardspråk. Skriv ut did not om rapporten kräver en formell stil."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Choose words that say exactly what you did. Examine means to look at something closely.",
+                "sv": "Välj ord som säger precis vad du gjorde. Examine betyder att undersöka något noggrant."
+              }
+            },
+            {
+              "at": 21,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which form suits a formal report?",
+                "sv": "Vilken form passar i en formell rapport?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which form suits a formal report?",
+                    "sv": "Vilken form passar i en formell rapport?"
+                  },
+                  "options": [
+                    {
+                      "en": "did not",
+                      "sv": "did not",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "didn’t",
+                      "sv": "didn’t",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "kinda",
+                      "sv": "kinda",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Did not gives the full form of the contraction.",
+                  "sv": "Did not är den utskrivna formen av didn’t."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "write-for-your-reader-interact",
+          "skill": "english-lang.language.register",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "start",
+                "sv": "start",
+                "englishPractice": true
+              },
+              {
+                "en": "commence",
+                "sv": "commence",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "get",
+                "sv": "get",
+                "englishPractice": true
+              },
+              {
+                "en": "obtain",
+                "sv": "obtain",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "check",
+                "sv": "check",
+                "englishPractice": true
+              },
+              {
+                "en": "examine",
+                "sv": "examine",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "find out",
+                "sv": "find out",
+                "englishPractice": true
+              },
+              {
+                "en": "discover",
+                "sv": "discover",
+                "englishPractice": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "write-for-your-reader-work",
+          "type": "worked",
+          "skill": "english-lang.language.register",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "We got a sample.",
+                  "sv": "We got a sample.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "We obtained a sample.",
+                  "sv": "We obtained a sample.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Obtained is a formal way to say we got something. Both sentences describe the same action.",
+            "sv": "”Obtained” är ett formellt sätt att säga att vi fick något. Båda meningarna handlar om samma sak."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Obtained is a formal way to say we got something. Both sentences describe the same action.",
+                "sv": "”Obtained” är ett formellt sätt att säga att vi fick något. Båda meningarna handlar om samma sak."
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "We started the trial.",
+                      "sv": "We started the trial.",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "We ___ the trial.",
+                      "sv": "We ___ the trial.",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              },
+              "highlight": "tiles",
+              "show": {
+                "en": "Keep the past tense when you replace the verb.",
+                "sv": "Behåll dåtiden när du byter ut verbet."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which formal verb can replace “started” in “We started the trial”?",
+                  "sv": "Vilket formellt verb kan ersätta ”started” i ”We started the trial”?"
+                },
+                "options": [
+                  {
+                    "en": "commenced",
+                    "sv": "commenced",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "commence",
+                    "sv": "commence",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "obtained",
+                    "sv": "obtained",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Commenced means started. The ending keeps it in the past.",
+                "sv": "Commenced betyder började. Ändelsen visar att det hände i dåtid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "write-for-your-reader-check",
+          "type": "check",
+          "skill": "english-lang.language.register",
+          "why": "write-for-your-reader-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence suits a report on a model bridge?",
+              "sv": "Vilken mening passar i en rapport om en modellbro?"
+            },
+            "options": [
+              {
+                "en": "The bridge kinda bent.",
+                "sv": "The bridge kinda bent.",
+                "englishPractice": true
+              },
+              {
+                "en": "The bridge bent under the load.",
+                "sv": "The bridge bent under the load.",
+                "englishPractice": true
+              },
+              {
+                "en": "Whoa, the bridge bent!",
+                "sv": "Whoa, the bridge bent!",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Under the load gives a clear condition in standard language.",
+            "sv": "Under the load säger vad bron utsattes för. Formuleringen passar i en rapport."
+          }
+        },
+        {
+          "id": "write-for-your-reader-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would you change when moving a chat message into a report?",
+            "sv": "Vad skulle du ändra om ett chattmeddelande skulle bli en del av en rapport?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.voice-and-register.join-report-clauses",
+      "subject": "english",
+      "unit": "english.english-lang.voice-and-register",
+      "skills": [
+        "english-lang.clauses.punctuate",
+        "english-lang.clauses.connect"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "English language"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Join ideas in a report",
+        "sv": "Bind ihop tankar i en rapport"
+      },
+      "summary": {
+        "en": "Tell a main clause from a subordinate clause.",
+        "sv": "Skilj en huvudsats från en bisats."
+      },
+      "beats": [
+        {
+          "id": "join-report-clauses-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The hull rocked",
+                  "sv": "The hull rocked",
+                  "englishPractice": true
+                },
+                {
+                  "en": "the wind rose",
+                  "sv": "the wind rose",
+                  "englishPractice": true
+                },
+                {
+                  "en": "when the wind rose",
+                  "sv": "when the wind rose",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A main clause can stand alone. The first two tiles each make a complete sentence.",
+                "sv": "En huvudsats kan stå ensam. De två första rutorna är varsin hel mening."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A semicolon can join two complete sentences about the same event.",
+                "sv": "Ett semikolon kan binda ihop två hela meningar om samma händelse."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "When makes the last tile a subordinate clause. It tells when something happened.",
+                "sv": "When gör den sista rutan till en bisats. Den säger när något hände."
+              }
+            },
+            {
+              "at": 21,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which tile needs a main clause to finish the thought?",
+                "sv": "Vilken ruta behöver en huvudsats för att tanken ska bli fullständig?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which tile needs a main clause to finish the thought?",
+                    "sv": "Vilken ruta behöver en huvudsats för att tanken ska bli fullständig?"
+                  },
+                  "options": [
+                    {
+                      "en": "The hull rocked",
+                      "sv": "The hull rocked",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "the wind rose",
+                      "sv": "the wind rose",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "when the wind rose",
+                      "sv": "when the wind rose",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 2
+                },
+                "feedback": {
+                  "en": "When sets up an event. The main clause tells what happened then.",
+                  "sv": "When inleder en händelse. Huvudsatsen berättar vad som hände då."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "join-report-clauses-interact",
+          "skill": "english-lang.clauses.punctuate",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "The board shook.",
+              "sv": "The board shook.",
+              "englishPractice": true
+            },
+            {
+              "en": "When the board shook",
+              "sv": "When the board shook",
+              "englishPractice": true
+            },
+            {
+              "en": "The screws loosened.",
+              "sv": "The screws loosened.",
+              "englishPractice": true
+            },
+            {
+              "en": "Because the screws loosened",
+              "sv": "Because the screws loosened",
+              "englishPractice": true
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Main clause",
+              "sv": "Huvudsats"
+            },
+            {
+              "en": "Subordinate clause",
+              "sv": "Bisats"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "feedback": {
+            "en": "Read each tile on its own. Does it finish the thought?",
+            "sv": "Läs varje ruta för sig. Är tanken fullständig?"
+          }
+        },
+        {
+          "id": "join-report-clauses-work",
+          "type": "worked",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The sail filled;",
+                  "sv": "The sail filled;",
+                  "englishPractice": true
+                },
+                {
+                  "en": "the boat leaned.",
+                  "sv": "the boat leaned.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Both sides can stand alone. The semicolon connects two related changes.",
+            "sv": "Båda delarna kan stå för sig själva. Semikolonet knyter ihop två förändringar som hör ihop."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Both sides can stand alone. The semicolon connects two related changes.",
+                "sv": "Båda delarna kan stå för sig själva. Semikolonet knyter ihop två förändringar som hör ihop."
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "When the sail filled,",
+                      "sv": "When the sail filled,",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "the boat leaned.",
+                      "sv": "the boat leaned.",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              },
+              "highlight": "tiles",
+              "show": {
+                "en": "Find the part that tells when the boat leaned.",
+                "sv": "Hitta delen som berättar när båten lutade."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which part is subordinate?",
+                  "sv": "Vilken del är en bisats?"
+                },
+                "options": [
+                  {
+                    "en": "When the sail filled",
+                    "sv": "When the sail filled",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "the boat leaned",
+                    "sv": "the boat leaned",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "When introduces the clause that tells when the boat leaned.",
+                "sv": "When inleder satsen som säger när båten lutade."
+              }
+            }
+          ]
+        },
+        {
+          "id": "join-report-clauses-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "why": "join-report-clauses-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence uses a semicolon correctly?",
+              "sv": "Vilken mening använder semikolon på rätt sätt?"
+            },
+            "options": [
+              {
+                "en": "The pulley; turned smoothly.",
+                "sv": "The pulley; turned smoothly.",
+                "englishPractice": true
+              },
+              {
+                "en": "The pulley turned; the load rose.",
+                "sv": "The pulley turned; the load rose.",
+                "englishPractice": true
+              },
+              {
+                "en": "The pulley turned; when we pulled.",
+                "sv": "The pulley turned; when we pulled.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Both sides of the semicolon can stand as complete sentences.",
+            "sv": "Läs det som står före och efter semikolonet. Varje del kan stå som en egen mening."
+          }
+        },
+        {
+          "id": "join-report-clauses-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can you check both sides of a semicolon?",
+            "sv": "Hur kan du kontrollera båda sidorna av ett semikolon?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-4",
+      "lessons": [
+        "english.english-lang.voice-and-register.choose-the-voice",
+        "english.english-lang.voice-and-register.write-for-your-reader",
+        "english.english-lang.voice-and-register.join-report-clauses"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-4",
+      "q": 0,
+      "beat": "choose-the-voice-work",
+      "skill": "english-lang.voice.passive"
+    },
+    {
+      "mission": "6-4",
+      "q": 1,
+      "beat": "choose-the-voice-work",
+      "skill": "english-lang.voice.passive"
+    },
+    {
+      "mission": "6-4",
+      "q": 2,
+      "beat": "choose-the-voice-work",
+      "skill": "english-lang.voice.passive"
+    },
+    {
+      "mission": "6-4",
+      "q": 3,
+      "beat": "write-for-your-reader-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "6-4",
+      "q": 4,
+      "beat": "write-for-your-reader-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "6-4",
+      "q": 5,
+      "beat": "write-for-your-reader-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "6-4",
+      "q": 6,
+      "beat": "write-for-your-reader-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "6-4",
+      "q": 7,
+      "beat": "write-for-your-reader-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "6-4",
+      "q": 8,
+      "beat": "choose-the-voice-work",
+      "skill": "english-lang.voice.passive"
+    },
+    {
+      "mission": "6-4",
+      "q": 9,
+      "beat": "join-report-clauses-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "6-4",
+      "q": 10,
+      "beat": "write-for-your-reader-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "6-4",
+      "q": 11,
+      "beat": "choose-the-voice-work",
+      "skill": "english-lang.voice.passive"
+    },
+    {
+      "mission": "6-4",
+      "q": 12,
+      "beat": "join-report-clauses-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "6-4",
+      "q": 13,
+      "beat": "write-for-your-reader-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "6-4",
+      "q": 14,
+      "beat": "choose-the-voice-work",
+      "skill": "english-lang.voice.passive"
+    }
+  ]
+}
