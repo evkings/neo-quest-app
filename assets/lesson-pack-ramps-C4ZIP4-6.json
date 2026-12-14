@@ -1,0 +1,1563 @@
+{
+  "unit": "day2.maths",
+  "lessons": [
+    {
+      "id": "day2.maths.geometry.ramps",
+      "subject": "maths",
+      "unit": "day2.maths",
+      "level": 7,
+      "minutes": 40,
+      "skills": [
+        "geometry.angles.types",
+        "geometry.angles.measure",
+        "geometry.angles.triangle180",
+        "measurement.perimeter.calculate",
+        "measurement.area.calculate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Ramp Geometry",
+        "sv": "Rampgeometri"
+      },
+      "summary": {
+        "en": "Read angles and measure space for a skate park.",
+        "sv": "Läs av vinklar och mät ytor till en skatepark."
+      },
+      "beats": [
+        {
+          "id": "day2.maths.geometry.ramps.angle-types",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 35,
+              "mode": "rays",
+              "ramp": true,
+              "typeColors": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "arc",
+              "caption": {
+                "en": "An angle measures a turn between two arms. This ramp makes a 35° angle with the ground.",
+                "sv": "En vinkel mäter vridningen mellan två vinkelben. Rampen bildar 35° mot marken."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "arc",
+              "caption": {
+                "en": "An acute angle is below 90°. A right angle is 90°. An obtuse angle is between 90° and 180°.",
+                "sv": "En spetsig vinkel är under 90°. En rät vinkel är 90°. En trubbig vinkel är mellan 90° och 180°."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.maths.geometry.ramps.measure-angle",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 30,
+              "mode": "protractor",
+              "ramp": true,
+              "typeColors": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "protractor",
+              "caption": {
+                "en": "Put the centre of the protractor on the corner. Line up one arm with zero.",
+                "sv": "Sätt gradskivans mitt på hörnet. Lägg ett vinkelben längs nollstrecket."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "protractor",
+              "caption": {
+                "en": "Follow the scale that starts at that zero. Read where the other arm crosses it.",
+                "sv": "Följ skalan som börjar vid den nollan. Läs av där det andra vinkelbenet korsar skalan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.maths.geometry.ramps.triangles",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 35,
+              "mode": "triangle",
+              "ramp": true,
+              "typeColors": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "triangle",
+              "caption": {
+                "en": "The three inside angles of any triangle add to 180°. Subtract the known angles to find a missing one.",
+                "sv": "Triangelns tre vinklar har summan 180°. Dra bort de kända vinklarna för att hitta den saknade."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.maths.geometry.ramps.floor-plan",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "outline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "shape",
+              "caption": {
+                "en": "Perimeter is the distance around a shape. Add every outside side, including the sloped side of a triangle.",
+                "sv": "Omkretsen är sträckan runt figuren. Lägg ihop alla sidor, även triangelns lutande sida."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "shape",
+              "caption": {
+                "en": "Area measures the surface inside. Multiply a rectangle’s length by its width.",
+                "sv": "Arean är ytan inuti. Multiplicera rektangelns längd med bredden."
+              }
+            },
+            {
+              "at": 3600,
+              "action": "highlight",
+              "target": "shape",
+              "caption": {
+                "en": "A diagonal splits this rectangle in half. Triangle area is base times perpendicular height, divided by two.",
+                "sv": "En diagonal delar rektangeln i halvor. Triangelns area är basen gånger den vinkelräta höjden, delat med två."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.maths.geometry.ramps.example",
+          "type": "worked",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "outline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Each square measures 1 m by 1 m. The deck is 4 m long and 3 m wide.",
+                "sv": "Varje ruta är 1 m gånger 1 m. Ytan är 4 m lång och 3 m bred."
+              }
+            },
+            {
+              "show": {
+                "en": "Walk around all four sides: 4 + 3 + 4 + 3 = 14 m.",
+                "sv": "Följ de fyra sidorna: 4 + 3 + 4 + 3 = 14 m."
+              }
+            },
+            {
+              "show": {
+                "en": "Multiply 4 × 3 to get 12 m². Half the deck is a triangle of 6 m².",
+                "sv": "Multiplicera 4 × 3 och få 12 m². En triangel på halva ytan har arean 6 m²."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.maths.geometry.ramps.measure-room",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "55°",
+              "sv": "55°"
+            },
+            {
+              "en": "90°",
+              "sv": "90°"
+            },
+            {
+              "en": "120°",
+              "sv": "120°"
+            },
+            {
+              "en": "15°",
+              "sv": "15°"
+            },
+            {
+              "en": "145°",
+              "sv": "145°"
+            },
+            {
+              "en": "90°",
+              "sv": "90°"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Acute",
+              "sv": "Spetsig"
+            },
+            {
+              "en": "Right",
+              "sv": "Rät"
+            },
+            {
+              "en": "Obtuse",
+              "sv": "Trubbig"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            2,
+            0,
+            2,
+            1
+          ],
+          "feedback": {
+            "en": "The ramp angles are sorted.",
+            "sv": "Rampvinklarna är sorterade."
+          },
+          "itemScenes": [
+            {
+              "kit": "angles",
+              "props": {
+                "angle": 55,
+                "ramp": true
+              }
+            },
+            {
+              "kit": "angles",
+              "props": {
+                "angle": 90,
+                "ramp": true
+              }
+            },
+            {
+              "kit": "angles",
+              "props": {
+                "angle": 120,
+                "ramp": true
+              }
+            },
+            {
+              "kit": "angles",
+              "props": {
+                "angle": 15,
+                "ramp": true
+              }
+            },
+            {
+              "kit": "angles",
+              "props": {
+                "angle": 145,
+                "ramp": true
+              }
+            },
+            {
+              "kit": "angles",
+              "props": {
+                "angle": 90,
+                "ramp": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.maths.geometry.ramps.brace-shop",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Choose a missing angle to finish each triangular brace.",
+            "sv": "Välj den saknade vinkeln för att göra klart varje trekantigt stöd."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 45° and 55°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 45° och 55°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "80°",
+                    "sv": "80°"
+                  },
+                  {
+                    "en": "100°",
+                    "sv": "100°"
+                  },
+                  {
+                    "en": "10°",
+                    "sv": "10°"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Add the known angles and subtract their sum from the triangle total.",
+                  "sv": "Addera de kända vinklarna och dra bort summan från triangelns vinkelsumma."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 90° and 35°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 90° och 35°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "125°",
+                    "sv": "125°"
+                  },
+                  {
+                    "en": "55°",
+                    "sv": "55°"
+                  },
+                  {
+                    "en": "65°",
+                    "sv": "65°"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "Add the known angles and subtract their sum from the triangle total.",
+                  "sv": "Addera de kända vinklarna och dra bort summan från triangelns vinkelsumma."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 65° and 65°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 65° och 65°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "130°",
+                    "sv": "130°"
+                  },
+                  {
+                    "en": "0°",
+                    "sv": "0°"
+                  },
+                  {
+                    "en": "50°",
+                    "sv": "50°"
+                  }
+                ],
+                "answer": 2,
+                "feedback": {
+                  "en": "Add the known angles and subtract their sum from the triangle total.",
+                  "sv": "Addera de kända vinklarna och dra bort summan från triangelns vinkelsumma."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 28° and 72°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 28° och 72°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "80°",
+                    "sv": "80°"
+                  },
+                  {
+                    "en": "100°",
+                    "sv": "100°"
+                  },
+                  {
+                    "en": "44°",
+                    "sv": "44°"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Add the known angles and subtract their sum from the triangle total.",
+                  "sv": "Addera de kända vinklarna och dra bort summan från triangelns vinkelsumma."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 25° and 40°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 25° och 40°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "65°",
+                    "sv": "65°"
+                  },
+                  {
+                    "en": "115°",
+                    "sv": "115°"
+                  },
+                  {
+                    "en": "15°",
+                    "sv": "15°"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "Add the known angles and subtract their sum from the triangle total.",
+                  "sv": "Addera de kända vinklarna och dra bort summan från triangelns vinkelsumma."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.english-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the past simple form of “take”.",
+              "sv": "Välj dåtidsformen av “take”."
+            },
+            "options": [
+              {
+                "en": "took",
+                "sv": "took"
+              },
+              {
+                "en": "taked",
+                "sv": "taked"
+              },
+              {
+                "en": "taken",
+                "sv": "taken"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Think of an action that happened yesterday.",
+              "sv": "Tänk på något som hände i går."
+            },
+            {
+              "en": "This verb changes form in the past.",
+              "sv": "Det här verbet ändrar form i dåtid."
+            },
+            {
+              "en": "Past simple: take → took.",
+              "sv": "Dåtid: take → took."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.geography-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The lighthouse is above the port on a north-up map. From the port, which way is that?",
+              "sv": "Fyren ligger ovanför hamnen på en karta med norr uppåt. Åt vilket håll är det från hamnen?"
+            },
+            "options": [
+              {
+                "en": "South",
+                "sv": "Söder"
+              },
+              {
+                "en": "West",
+                "sv": "Väster"
+              },
+              {
+                "en": "North",
+                "sv": "Norr"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Find the start and the destination.",
+              "sv": "Hitta starten och målet."
+            },
+            {
+              "en": "Use north at the top to name each part of the move.",
+              "sv": "Utgå från norr högst upp och ge varje del av förflyttningen ett väderstreck."
+            },
+            {
+              "en": "Up points north.",
+              "sv": "Uppåt är norr."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Start"
+                },
+                {
+                  "en": "Destination",
+                  "sv": "Mål"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.acute",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which type of angle is 35°?",
+              "sv": "Vilken typ av vinkel är 35°?"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "Obtuse",
+                "sv": "Trubbig"
+              },
+              {
+                "en": "Acute",
+                "sv": "Spetsig"
+              },
+              {
+                "en": "Right",
+                "sv": "Rät"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Compare the opening with a square corner.",
+              "sv": "Jämför öppningen med ett rätvinkligt hörn."
+            },
+            {
+              "en": "A square corner is 90°. This opening is smaller.",
+              "sv": "Ett rätvinkligt hörn är 90°. Öppningen här är mindre."
+            },
+            {
+              "en": "35° is below 90°, so it is acute.",
+              "sv": "35° är mindre än 90°, så vinkeln är spetsig."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.example",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 35,
+              "mode": "rays",
+              "ramp": true,
+              "typeColors": true
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.english-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the past simple form of “bring”.",
+              "sv": "Välj dåtidsformen av “bring”."
+            },
+            "options": [
+              {
+                "en": "bringed",
+                "sv": "bringed"
+              },
+              {
+                "en": "brought",
+                "sv": "brought"
+              },
+              {
+                "en": "brang",
+                "sv": "brang"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Think of an action that happened yesterday.",
+              "sv": "Tänk på något som hände i går."
+            },
+            {
+              "en": "This verb changes form in the past.",
+              "sv": "Det här verbet ändrar form i dåtid."
+            },
+            {
+              "en": "Past simple: bring → brought.",
+              "sv": "Dåtid: bring → brought."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.geography-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The beach is to the right of the pier on a north-up map. Which way from the pier?",
+              "sv": "Stranden ligger till höger om piren på en karta med norr uppåt. Vilket håll från piren?"
+            },
+            "options": [
+              {
+                "en": "East",
+                "sv": "Öster"
+              },
+              {
+                "en": "West",
+                "sv": "Väster"
+              },
+              {
+                "en": "South",
+                "sv": "Söder"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Find the start and the destination.",
+              "sv": "Hitta starten och målet."
+            },
+            {
+              "en": "Use north at the top to name each part of the move.",
+              "sv": "Utgå från norr högst upp och ge varje del av förflyttningen ett väderstreck."
+            },
+            {
+              "en": "Right points east.",
+              "sv": "Höger är öster."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Start"
+                },
+                {
+                  "en": "Destination",
+                  "sv": "Mål"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.maths-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular deck is 6 m long and 5 m wide. What is its perimeter in metres?",
+              "sv": "Ett rektangulärt däck är 6 m långt och 5 m brett. Vad är omkretsen i meter?"
+            },
+            "answer": 22
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Perimeter goes around the edge.",
+              "sv": "Omkretsen går runt kanten."
+            },
+            {
+              "en": "Add two long sides and two short sides.",
+              "sv": "Addera två långa och två korta sidor."
+            },
+            {
+              "en": "2 × (6 + 5) = 22 m.",
+              "sv": "2 × (6 + 5) = 22 m."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sketch",
+                  "sv": "Skissa"
+                },
+                {
+                  "en": "Calculate",
+                  "sv": "Räkna"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.swedish-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the Swedish connector. Axel tände lampan ___ rummet var mörkt.",
+              "sv": "Välj det svenska bindeordet. Axel tände lampan ___ rummet var mörkt."
+            },
+            "options": [
+              {
+                "en": "trots att",
+                "sv": "trots att"
+              },
+              {
+                "en": "eftersom",
+                "sv": "eftersom"
+              },
+              {
+                "en": "medan",
+                "sv": "medan"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Read both parts of the sentence.",
+              "sv": "Läs båda delarna av meningen."
+            },
+            {
+              "en": "Ask how the clause after the gap explains the action.",
+              "sv": "Fråga hur den andra delen förklarar handlingen."
+            },
+            {
+              "en": "Mörkret är orsaken till att Axel tände lampan.",
+              "sv": "Mörkret är orsaken till att Axel tände lampan."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.logic-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Continue the same rule: 3, 6, 12, 24, __",
+              "sv": "Fortsätt med samma regel: 3, 6, 12, 24, __"
+            },
+            "answer": 48
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Compare the first two numbers.",
+              "sv": "Jämför de två första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Double each number. The next number is 48.",
+              "sv": "Dubbla varje tal. Nästa tal är 48."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find the rule",
+                  "sv": "Hitta regeln"
+                },
+                {
+                  "en": "Check it",
+                  "sv": "Pröva den"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.protractor",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Read the angle in degrees. Start at the zero on the right.",
+              "sv": "Läs av vinkeln i grader. Börja vid nollan till höger."
+            },
+            "answer": 60
+          },
+          "hints": [
+            {
+              "en": "Trace the sloping arm to the scale.",
+              "sv": "Följ det lutande vinkelbenet till skalan."
+            },
+            {
+              "en": "Use the numbers increasing from the right-hand zero.",
+              "sv": "Välj siffrorna som ökar från nollan till höger."
+            },
+            {
+              "en": "The arm meets 60° on the scale from the right.",
+              "sv": "Vinkelbenet korsar 60° på skalan från höger."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.example",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 60,
+              "mode": "protractor",
+              "hideDegrees": true
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.maths-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular deck is 7 m long and 5 m wide. What is its perimeter in metres?",
+              "sv": "Ett rektangulärt däck är 7 m långt och 5 m brett. Vad är omkretsen i meter?"
+            },
+            "answer": 24
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Perimeter goes around the edge.",
+              "sv": "Omkretsen går runt kanten."
+            },
+            {
+              "en": "Add two long sides and two short sides.",
+              "sv": "Addera två långa och två korta sidor."
+            },
+            {
+              "en": "2 × (7 + 5) = 24 m.",
+              "sv": "2 × (7 + 5) = 24 m."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sketch",
+                  "sv": "Skissa"
+                },
+                {
+                  "en": "Calculate",
+                  "sv": "Räkna"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.swedish-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the Swedish connector. Mira sänkte rösten ___ bebisen sov.",
+              "sv": "Välj det svenska bindeordet. Mira sänkte rösten ___ bebisen sov."
+            },
+            "options": [
+              {
+                "en": "fastän",
+                "sv": "fastän"
+              },
+              {
+                "en": "innan",
+                "sv": "innan"
+              },
+              {
+                "en": "eftersom",
+                "sv": "eftersom"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Read both parts of the sentence.",
+              "sv": "Läs båda delarna av meningen."
+            },
+            {
+              "en": "Ask how the clause after the gap explains the action.",
+              "sv": "Fråga hur den andra delen förklarar handlingen."
+            },
+            {
+              "en": "Att bebisen sov är orsaken till att Mira sänkte rösten.",
+              "sv": "Att bebisen sov är orsaken till att Mira sänkte rösten."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.logic-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Continue the same rule: 4, 8, 16, 32, __",
+              "sv": "Fortsätt med samma regel: 4, 8, 16, 32, __"
+            },
+            "answer": 64
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Compare the first two numbers.",
+              "sv": "Jämför de två första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Double each number. The next number is 64.",
+              "sv": "Dubbla varje tal. Nästa tal är 64."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find the rule",
+                  "sv": "Hitta regeln"
+                },
+                {
+                  "en": "Check it",
+                  "sv": "Pröva den"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.reading-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The clubhouse was dark. A helmet sat on the step with a note: Back after lunch. What can you infer?",
+              "sv": "The clubhouse was dark. A helmet sat on the step with a note: Back after lunch. Vad kan du lista ut?"
+            },
+            "options": [
+              {
+                "en": "The clubhouse had moved",
+                "sv": "The clubhouse had moved"
+              },
+              {
+                "en": "The helmet was broken",
+                "sv": "The helmet was broken"
+              },
+              {
+                "en": "Someone planned to return",
+                "sv": "Someone planned to return"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Find the detail that changes what you know.",
+              "sv": "Hitta detaljen som ändrar vad du vet."
+            },
+            {
+              "en": "Use both sentences as evidence.",
+              "sv": "Använd båda meningarna som ledtrådar."
+            },
+            {
+              "en": "The note gives the time the writer expects to return.",
+              "sv": "The note gives the time the writer expects to return."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.science-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two virtual cups have equal water and sugar. The left cup is warmer. Both are stirred equally. What changed?",
+              "sv": "Två virtuella koppar har lika mycket vatten och socker. Den vänstra är varmare. Båda rörs om lika mycket. Vad ändrades?"
+            },
+            "options": [
+              {
+                "en": "Amount of sugar",
+                "sv": "Sockermängd"
+              },
+              {
+                "en": "Stirring",
+                "sv": "Omrörning"
+              },
+              {
+                "en": "Temperature",
+                "sv": "Temperatur"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Compare the two cups line by line.",
+              "sv": "Jämför de två kopparna rad för rad."
+            },
+            {
+              "en": "Cross off any condition that is the same.",
+              "sv": "Stryk varje villkor som är lika."
+            },
+            {
+              "en": "The water temperature is the only difference.",
+              "sv": "Vattnets temperatur är den enda skillnaden."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Before",
+                  "sv": "Före"
+                },
+                {
+                  "en": "After",
+                  "sv": "Efter"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.missing-angle",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A triangle has angles of 35° and 65°. Find the third angle in degrees.",
+              "sv": "En triangel har vinklarna 35° och 65°. Räkna ut den tredje vinkeln i grader."
+            },
+            "answer": 80
+          },
+          "hints": [
+            {
+              "en": "Start with the total for a triangle.",
+              "sv": "Börja med triangelns vinkelsumma."
+            },
+            {
+              "en": "Add the given angles first: 35 + 65 = 100.",
+              "sv": "Addera de kända vinklarna först: 35 + 65 = 100."
+            },
+            {
+              "en": "180 − 100 = 80°.",
+              "sv": "180 − 100 = 80°."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.example"
+        },
+        {
+          "id": "day2.maths.geometry.ramps.reading-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Lea came to sail, but the flags hung still. She put the sail down and unfolded the oars. What can you infer?",
+              "sv": "Lea came to sail, but the flags hung still. She put the sail down and unfolded the oars. Vad kan du lista ut?"
+            },
+            "options": [
+              {
+                "en": "There was too little wind to sail",
+                "sv": "There was too little wind to sail"
+              },
+              {
+                "en": "The oars were broken",
+                "sv": "The oars were broken"
+              },
+              {
+                "en": "She wanted to rest on land",
+                "sv": "She wanted to rest on land"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Find the detail that changes what you know.",
+              "sv": "Hitta detaljen som ändrar vad du vet."
+            },
+            {
+              "en": "Use both sentences as evidence.",
+              "sv": "Använd båda meningarna som ledtrådar."
+            },
+            {
+              "en": "Still flags show little wind, so Lea chose the oars.",
+              "sv": "Still flags show little wind, so Lea chose the oars."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read",
+                  "sv": "Läs"
+                },
+                {
+                  "en": "Consider",
+                  "sv": "Fundera"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.science-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two virtual cups have equal amounts and temperatures. Only the right cup is stirred. What changed?",
+              "sv": "Två virtuella koppar har lika mängder och temperatur. Bara den högra rörs om. Vad ändrades?"
+            },
+            "options": [
+              {
+                "en": "Stirring",
+                "sv": "Omrörning"
+              },
+              {
+                "en": "Temperature",
+                "sv": "Temperatur"
+              },
+              {
+                "en": "Amount of water",
+                "sv": "Vattenmängd"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Compare the two cups line by line.",
+              "sv": "Jämför de två kopparna rad för rad."
+            },
+            {
+              "en": "Cross off any condition that is the same.",
+              "sv": "Stryk varje villkor som är lika."
+            },
+            {
+              "en": "Stirring is the only difference.",
+              "sv": "Omrörningen är den enda skillnaden."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Before",
+                  "sv": "Före"
+                },
+                {
+                  "en": "After",
+                  "sv": "Efter"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.rectangle-area",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A deck is 5 m by 4 m. What is its area in square metres?",
+              "sv": "En plattform är 5 m gånger 4 m. Vilken area har den i kvadratmeter?"
+            },
+            "answer": 20
+          },
+          "hints": [
+            {
+              "en": "Picture the deck as rows of square metres.",
+              "sv": "Tänk dig att plattformen är täckt av rader med kvadratmeter."
+            },
+            {
+              "en": "Multiply length by width: 5 × 4.",
+              "sv": "Multiplicera längd med bredd: 5 × 4."
+            },
+            {
+              "en": "5 × 4 = 20 m².",
+              "sv": "5 × 4 = 20 m²."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.example"
+        },
+        {
+          "id": "day2.maths.geometry.ramps.triangle-area",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A triangle has base 6 m and perpendicular height 4 m. Find its area in square metres.",
+              "sv": "En triangel har basen 6 m och vinkelrät höjd 4 m. Räkna ut arean i kvadratmeter."
+            },
+            "answer": 12
+          },
+          "hints": [
+            {
+              "en": "Imagine the matching rectangle.",
+              "sv": "Tänk dig rektangeln med samma bas och höjd."
+            },
+            {
+              "en": "The rectangle has area 24 m². Take half.",
+              "sv": "Rektangeln har arean 24 m². Ta hälften."
+            },
+            {
+              "en": "6 × 4 ÷ 2 = 12 m².",
+              "sv": "6 × 4 ÷ 2 = 12 m²."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.example"
+        },
+        {
+          "id": "day2.maths.geometry.ramps.triangle-edge",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "The sides of a triangular ramp are 3 m, 4 m and 5 m. Find its perimeter in metres.",
+              "sv": "En triangelformad ramp har sidor på 3 m, 4 m och 5 m. Räkna ut omkretsen i meter."
+            },
+            "answer": 12
+          },
+          "hints": [
+            {
+              "en": "Picture a trip around the outside.",
+              "sv": "Tänk dig en tur längs utsidan."
+            },
+            {
+              "en": "Add all three side lengths.",
+              "sv": "Addera längden på alla tre sidor."
+            },
+            {
+              "en": "3 + 4 + 5 = 12 m.",
+              "sv": "3 + 4 + 5 = 12 m."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.example"
+        },
+        {
+          "id": "day2.maths.geometry.ramps.apply-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A brace has angles of 35° and 55°. What kind of angle is the third?",
+              "sv": "Ett stöd har vinklarna 35° och 55°. Vilken typ är den tredje vinkeln?"
+            },
+            "options": [
+              {
+                "en": "Right",
+                "sv": "Rät"
+              },
+              {
+                "en": "Acute",
+                "sv": "Spetsig"
+              },
+              {
+                "en": "Obtuse",
+                "sv": "Trubbig"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "day2.maths.geometry.ramps.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "180° − 35° − 55° = 90°, a right angle.",
+              "sv": "180° − 35° − 55° = 90°, en rät vinkel."
+            }
+          ]
+        },
+        {
+          "id": "day2.maths.geometry.ramps.apply-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A 4 m by 6 m ramp pad needs tape around its edge and paint across its surface. Choose the amounts.",
+              "sv": "En rampyta på 4 m gånger 6 m ska få tejp runt kanten och färg över ytan. Välj mängderna."
+            },
+            "options": [
+              {
+                "en": "20 m tape, 24 m² paint",
+                "sv": "20 m tejp, 24 m² färg"
+              },
+              {
+                "en": "24 m tape, 20 m² paint",
+                "sv": "24 m tejp, 20 m² färg"
+              },
+              {
+                "en": "10 m tape, 24 m² paint",
+                "sv": "10 m tejp, 24 m² färg"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "day2.maths.geometry.ramps.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "The edge is 2 × (4 + 6) = 20 m. The surface is 4 × 6 = 24 m².",
+              "sv": "Kanten är 2 × (4 + 6) = 20 m. Ytan är 4 × 6 = 24 m²."
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day2.maths.geometry.ramps.angle-types",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day2.maths.geometry.ramps.measure-room",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day2.maths.geometry.ramps.english-pair-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day2.maths.geometry.ramps.rectangle-area",
+          "minutes": 10
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}

@@ -1,0 +1,1338 @@
+{
+  "unit": "day3.logic",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day3.logic.pattern-machines",
+      "subject": "maths",
+      "unit": "day3.logic",
+      "level": 7,
+      "minutes": 40,
+      "skills": [
+        "number.sequences.nthTerm",
+        "operations.expressions.substitute"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Pattern Machines",
+        "sv": "Mönstermaskiner"
+      },
+      "summary": {
+        "en": "Test rules, run number machines and work backwards from the output.",
+        "sv": "Pröva regler, kör talmaskiner och jobba baklänges från talet som kommer ut."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day3.logic.pattern-machines.inputs",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day3.logic.pattern-machines.sort",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day3.logic.pattern-machines.reading-a",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day3.logic.pattern-machines.boss-forwards",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day3.logic.pattern-machines.inputs",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Input 2",
+                  "sv": "In 2"
+                },
+                {
+                  "en": "+ 5",
+                  "sv": "+ 5"
+                },
+                {
+                  "en": "Output 7",
+                  "sv": "Ut 7"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A pattern machine follows the same rule for every input. An add-five machine turns 2 into 7.",
+                "sv": "En mönstermaskin följer samma regel för varje tal som går in. En maskin som lägger till fem gör 2 till 7."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Test the rule on two rows. Input 4 gives 9. Input 8 gives 13.",
+                "sv": "Pröva regeln på två rader. Talet 4 ger 9. Talet 8 ger 13."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.order",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Input 3",
+                  "sv": "In 3"
+                },
+                {
+                  "en": "× 2",
+                  "sv": "× 2"
+                },
+                {
+                  "en": "+ 4",
+                  "sv": "+ 4"
+                },
+                {
+                  "en": "Output 10",
+                  "sv": "Ut 10"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A two-step machine does each step in order. Double 3, then add 4. The output is 10.",
+                "sv": "En maskin med två steg gör stegen i ordning. Dubbla 3 och lägg sedan till 4. Ut kommer 10."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Try reversing the order. Add 4, then double. The output is 14. Order matters.",
+                "sv": "Prova omvänd ordning. Lägg till 4 och dubbla sedan. Ut kommer 14. Ordningen spelar roll."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.reverse",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Output 17",
+                  "sv": "Ut 17"
+                },
+                {
+                  "en": "− 2",
+                  "sv": "− 2"
+                },
+                {
+                  "en": "÷ 3",
+                  "sv": "÷ 3"
+                },
+                {
+                  "en": "Input 5",
+                  "sv": "In 5"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "To undo multiply by 3 then add 2, undo the add first. If the output is 17, subtract 2 to get 15.",
+                "sv": "För att backa från gånger 3 och sedan plus 2 tar du först bort 2. Om utvärdet är 17 får du 15."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide 15 by 3 to recover 5. Check by running 5 forwards: 5 × 3 + 2 = 17.",
+                "sv": "Dividera 15 med 3 så får du 5. Kontrollera framlänges: 5 × 3 + 2 = 17."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 → 5",
+                  "sv": "1 → 5"
+                },
+                {
+                  "en": "2 → 8",
+                  "sv": "2 → 8"
+                },
+                {
+                  "en": "4 → 14",
+                  "sv": "4 → 14"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The machine has rows 1 → 5, 2 → 8, 4 → 14. The output grows by 3 when the input grows by 1.",
+                "sv": "Maskinen har raderna 1 → 5, 2 → 8, 4 → 14. Talet ut ökar med 3 när talet in ökar med 1."
+              }
+            },
+            {
+              "show": {
+                "en": "Try multiplying by 3. Input 1 gives 3 before the second step, so add 2 to reach 5.",
+                "sv": "Prova gånger 3. Talet 1 ger 3 före andra steget, så lägg till 2 för att få 5."
+              }
+            },
+            {
+              "show": {
+                "en": "Check both other rows: 2 × 3 + 2 = 8 and 4 × 3 + 2 = 14.",
+                "sv": "Kontrollera de andra två raderna: 2 × 3 + 2 = 8 och 4 × 3 + 2 = 14."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.sort",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "1 → 4",
+              "sv": "1 → 4"
+            },
+            {
+              "en": "3 → 9",
+              "sv": "3 → 9"
+            },
+            {
+              "en": "4 → 9",
+              "sv": "4 → 9"
+            },
+            {
+              "en": "4 → 7",
+              "sv": "4 → 7"
+            },
+            {
+              "en": "5 → 15",
+              "sv": "5 → 15"
+            },
+            {
+              "en": "6 → 13",
+              "sv": "6 → 13"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Add 3",
+              "sv": "Lägg till 3"
+            },
+            {
+              "en": "Multiply by 3",
+              "sv": "Multiplicera med 3"
+            },
+            {
+              "en": "Double, add 1",
+              "sv": "Dubbla, lägg till 1"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "Each pair fits its machine.",
+            "sv": "Varje talpar passar sin maskin."
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.switchboard",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Set the switches by testing each rule.",
+            "sv": "Ställ in reglagen genom att pröva varje regel."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which rule fits 2 → 6 and 5 → 9?",
+                  "sv": "Vilken regel passar 2 → 6 och 5 → 9?"
+                },
+                "options": [
+                  {
+                    "en": "× 3",
+                    "sv": "× 3"
+                  },
+                  {
+                    "en": "× 2",
+                    "sv": "× 2"
+                  },
+                  {
+                    "en": "+ 4",
+                    "sv": "+ 4"
+                  }
+                ],
+                "answer": 2
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which rule fits 2 → 5 and 4 → 9?",
+                  "sv": "Vilken regel passar 2 → 5 och 4 → 9?"
+                },
+                "options": [
+                  {
+                    "en": "× 2 then + 1",
+                    "sv": "× 2 och sedan + 1"
+                  },
+                  {
+                    "en": "+ 3",
+                    "sv": "+ 3"
+                  },
+                  {
+                    "en": "× 3 then − 1",
+                    "sv": "× 3 och sedan − 1"
+                  }
+                ],
+                "answer": 0
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Start at 4. Add 2, then multiply by 3. Find the output.",
+                  "sv": "Börja med 4. Lägg till 2 och multiplicera sedan med 3. Vad kommer ut?"
+                },
+                "options": [
+                  {
+                    "en": "14",
+                    "sv": "14"
+                  },
+                  {
+                    "en": "18",
+                    "sv": "18"
+                  },
+                  {
+                    "en": "26",
+                    "sv": "26"
+                  }
+                ],
+                "answer": 1
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "A machine adds 7. The output is 16. Find the input.",
+                  "sv": "En maskin lägger till 7. Ut kommer 16. Vilket tal gick in?"
+                },
+                "options": [
+                  {
+                    "en": "9",
+                    "sv": "9"
+                  },
+                  {
+                    "en": "12",
+                    "sv": "12"
+                  },
+                  {
+                    "en": "23",
+                    "sv": "23"
+                  }
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.reading-a",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A red light flashed on the control board. Kay unplugged the machine. What can you infer?",
+              "sv": "A red light flashed on the control board. Kay unplugged the machine. Vad kan du lista ut?"
+            },
+            "options": [
+              {
+                "en": "Kay wanted the machine to stop",
+                "sv": "Kay wanted the machine to stop"
+              },
+              {
+                "en": "Kay wanted it to go faster",
+                "sv": "Kay wanted it to go faster"
+              },
+              {
+                "en": "The light was green",
+                "sv": "The light was green"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Look at Kay's action.",
+              "sv": "Titta på vad Kay gör."
+            },
+            {
+              "en": "What happens to the power when Kay unplugs it?",
+              "sv": "Vad händer med strömmen när Kay drar ur kontakten?"
+            },
+            {
+              "en": "Unplugging cuts power, so Kay likely wanted the machine to stop.",
+              "sv": "Kontakten dras ur för att bryta strömmen. Kay ville troligen stoppa maskinen."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Evidence",
+                  "sv": "Belägg"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.science-a",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Juice becomes an ice pop in a freezer. What change happened?",
+              "sv": "Saft blir till isglass i frysen. Vilken förändring har hänt?"
+            },
+            "options": [
+              {
+                "en": "Melting",
+                "sv": "Smältning"
+              },
+              {
+                "en": "Freezing",
+                "sv": "Frysning"
+              },
+              {
+                "en": "Evaporation",
+                "sv": "Avdunstning"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Compare the juice before and after.",
+              "sv": "Jämför saften före och efter."
+            },
+            {
+              "en": "The juice changes from liquid to solid as it cools.",
+              "sv": "Saften går från vätska till fast form när den kyls."
+            },
+            {
+              "en": "Cooling a liquid until it becomes solid is freezing.",
+              "sv": "När en vätska kyls tills den blir fast kallas det frysning."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Solid",
+                  "sv": "Fast form"
+                },
+                {
+                  "en": "Liquid",
+                  "sv": "Vätska"
+                },
+                {
+                  "en": "Gas",
+                  "sv": "Gas"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.add-six",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine adds 6. Put in 8. What comes out?",
+              "sv": "En maskin lägger till 6. Sätt in 8. Vad kommer ut?"
+            },
+            "answer": 14
+          },
+          "hints": [
+            {
+              "en": "Begin at 8.",
+              "sv": "Börja på 8."
+            },
+            {
+              "en": "Count six more.",
+              "sv": "Räkna sex steg till."
+            },
+            {
+              "en": "8 + 6 = 14.",
+              "sv": "8 + 6 = 14."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.inputs"
+        },
+        {
+          "id": "day3.logic.pattern-machines.reading-b",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Ella saw the last bus pull away. She called home and asked for a lift. What can you infer?",
+              "sv": "Ella saw the last bus pull away. She called home and asked for a lift. Vad kan du lista ut?"
+            },
+            "options": [
+              {
+                "en": "She called the driver",
+                "sv": "She called the driver"
+              },
+              {
+                "en": "She was on the bus",
+                "sv": "She was on the bus"
+              },
+              {
+                "en": "She needed another way home",
+                "sv": "She needed another way home"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Notice which bus left.",
+              "sv": "Lägg märke till vilken buss som åkte."
+            },
+            {
+              "en": "There was no later bus and she asked for a lift.",
+              "sv": "Det gick ingen senare buss och hon bad om skjuts."
+            },
+            {
+              "en": "Asking for a lift suggests she needed another way home.",
+              "sv": "Hon bad om skjuts, så hon behövde ett annat sätt att komma hem."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Evidence",
+                  "sv": "Belägg"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.science-b",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Butter turns liquid on warm toast. What change happened?",
+              "sv": "Smör blir flytande på en varm macka. Vilken förändring har hänt?"
+            },
+            "options": [
+              {
+                "en": "Melting",
+                "sv": "Smältning"
+              },
+              {
+                "en": "Freezing",
+                "sv": "Frysning"
+              },
+              {
+                "en": "Condensing",
+                "sv": "Kondensering"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Start with the solid butter.",
+              "sv": "Börja med det fasta smöret."
+            },
+            {
+              "en": "The heat makes it change from solid to liquid.",
+              "sv": "Värmen gör att det går från fast till flytande."
+            },
+            {
+              "en": "When a solid becomes liquid as it warms, it melts.",
+              "sv": "När ett fast ämne blir flytande av värme smälter det."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Solid",
+                  "sv": "Fast form"
+                },
+                {
+                  "en": "Liquid",
+                  "sv": "Vätska"
+                },
+                {
+                  "en": "Gas",
+                  "sv": "Gas"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.english-a",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the best link: I wanted to ride, ___ the park was closed.",
+              "sv": "Välj ordet som passar: I wanted to ride, ___ the park was closed."
+            },
+            "options": [
+              {
+                "en": "so",
+                "sv": "so"
+              },
+              {
+                "en": "but",
+                "sv": "but"
+              },
+              {
+                "en": "because",
+                "sv": "because"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Compare the wish with what happened.",
+              "sv": "Jämför önskan med hur det faktiskt var."
+            },
+            {
+              "en": "The second part gives an obstacle.",
+              "sv": "Den andra delen visar ett hinder."
+            },
+            {
+              "en": "But links the wish to the obstacle.",
+              "sv": "But betyder men och kopplar önskan till hindret."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Before",
+                  "sv": "Before"
+                },
+                {
+                  "en": "After",
+                  "sv": "After"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "english",
+            "band": 2
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.geography-a",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Each square on the map is 40 m wide. A straight path crosses 3 squares. How long is it?",
+              "sv": "Varje ruta på kartan är 40 m bred. En rak stig går över 3 rutor. Hur lång är stigen?"
+            },
+            "options": [
+              {
+                "en": "43 m",
+                "sv": "43 m"
+              },
+              {
+                "en": "80 m",
+                "sv": "80 m"
+              },
+              {
+                "en": "120 m",
+                "sv": "120 m"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Count one distance per square.",
+              "sv": "Räkna en sträcka för varje ruta."
+            },
+            {
+              "en": "Take three groups of 40 m.",
+              "sv": "Ta tre grupper med 40 m i varje."
+            },
+            {
+              "en": "3 × 40 m = 120 m.",
+              "sv": "3 × 40 m = 120 m."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Map",
+                  "sv": "Karta"
+                },
+                {
+                  "en": "Route",
+                  "sv": "Väg"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.two-switches",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 2, then adds 5. Put in 6. What comes out?",
+              "sv": "En maskin multiplicerar med 2 och lägger till 5. Sätt in 6. Vad kommer ut?"
+            },
+            "answer": 17
+          },
+          "hints": [
+            {
+              "en": "Follow the steps in the order shown.",
+              "sv": "Följ stegen i den ordning som står."
+            },
+            {
+              "en": "Start with 6 × 2. Then add 5.",
+              "sv": "Börja med 6 × 2. Lägg sedan till 5."
+            },
+            {
+              "en": "6 × 2 + 5 = 17.",
+              "sv": "6 × 2 + 5 = 17."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example"
+        },
+        {
+          "id": "day3.logic.pattern-machines.english-b",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the best link: The path was icy, ___ we walked slowly.",
+              "sv": "Välj ordet som passar: The path was icy, ___ we walked slowly."
+            },
+            "options": [
+              {
+                "en": "so",
+                "sv": "so"
+              },
+              {
+                "en": "but",
+                "sv": "but"
+              },
+              {
+                "en": "or",
+                "sv": "or"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "The second part tells what happened as a result.",
+              "sv": "Den andra delen berättar vad som hände som följd."
+            },
+            {
+              "en": "Look for the English word for så in this sentence.",
+              "sv": "Leta efter det engelska ordet som betyder så här."
+            },
+            {
+              "en": "So connects the ice to the slower walk.",
+              "sv": "So kopplar isen till att vi gick långsammare."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Before",
+                  "sv": "Before"
+                },
+                {
+                  "en": "After",
+                  "sv": "After"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "english",
+            "band": 2
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.geography-b",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "On a map, 1 cm represents 25 m. A lane is 4 cm long on the map. Find the real length.",
+              "sv": "På kartan motsvarar 1 cm 25 m. En bana är 4 cm lång på kartan. Hur lång är banan i verkligheten?"
+            },
+            "options": [
+              {
+                "en": "29 m",
+                "sv": "29 m"
+              },
+              {
+                "en": "100 m",
+                "sv": "100 m"
+              },
+              {
+                "en": "75 m",
+                "sv": "75 m"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Read the distance that each centimetre stands for.",
+              "sv": "Läs av sträckan som varje centimeter motsvarar."
+            },
+            {
+              "en": "Take four groups of 25 m.",
+              "sv": "Ta fyra grupper med 25 m i varje."
+            },
+            {
+              "en": "4 × 25 m = 100 m.",
+              "sv": "4 × 25 m = 100 m."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Map",
+                  "sv": "Karta"
+                },
+                {
+                  "en": "Route",
+                  "sv": "Väg"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.maths-a",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A parts bin holds 6 bags with 18 connectors in each. How many connectors are there?",
+              "sv": "En låda har 6 påsar med 18 kopplingar i varje. Hur många kopplingar är det?"
+            },
+            "answer": 108
+          },
+          "hints": [
+            {
+              "en": "The bags all hold the same number.",
+              "sv": "Påsarna innehåller lika många."
+            },
+            {
+              "en": "Break 18 into 10 and 8, then multiply each by 6.",
+              "sv": "Dela 18 i 10 och 8. Multiplicera båda med 6."
+            },
+            {
+              "en": "60 + 48 = 108 connectors.",
+              "sv": "60 + 48 = 108 kopplingar."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example",
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.swedish-a",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read: Lampan slocknade eftersom kabeln lossnade. What caused the lamp to go out?",
+              "sv": "Läs: Lampan slocknade eftersom kabeln lossnade. Varför slocknade lampan?"
+            },
+            "options": [
+              {
+                "en": "Lampan lyste",
+                "sv": "Lampan lyste"
+              },
+              {
+                "en": "Kabeln lossnade",
+                "sv": "Kabeln lossnade"
+              },
+              {
+                "en": "Någon öppnade en port",
+                "sv": "Någon öppnade en port"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Find the reason after eftersom.",
+              "sv": "Hitta orsaken efter eftersom."
+            },
+            {
+              "en": "The words after eftersom explain why.",
+              "sv": "Orden efter eftersom berättar varför."
+            },
+            {
+              "en": "The cable came loose, so the lamp went out.",
+              "sv": "Kabeln lossnade. Därför slocknade lampan."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Orsak",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Följd",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.logic-a",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 3, then adds 5. Its output is 29. What was the input?",
+              "sv": "En maskin multiplicerar med 3 och lägger till 5. Ut kommer 29. Vilket tal gick in?"
+            },
+            "answer": 8
+          },
+          "hints": [
+            {
+              "en": "Undo the last step first.",
+              "sv": "Börja med att göra det sista steget baklänges."
+            },
+            {
+              "en": "Subtract 5 from 29, then divide by 3.",
+              "sv": "Subtrahera 5 från 29 och dividera sedan med 3."
+            },
+            {
+              "en": "(29 − 5) ÷ 3 = 8.",
+              "sv": "(29 − 5) ÷ 3 = 8."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.reverse",
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.infer-rule",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine turns 2 into 11 and 3 into 15. It multiplies then adds 3. What comes out for 6?",
+              "sv": "En maskin gör 2 till 11 och 3 till 15. Den multiplicerar och lägger till 3. Vad ger 6?"
+            },
+            "answer": 27
+          },
+          "hints": [
+            {
+              "en": "Undo the add to find the multiplier.",
+              "sv": "Ta bort det som läggs till för att hitta faktorn."
+            },
+            {
+              "en": "11 − 3 = 8, so 2 was multiplied by 4.",
+              "sv": "11 − 3 = 8, så 2 multiplicerades med 4."
+            },
+            {
+              "en": "6 × 4 + 3 = 27. The same rule gives 3 × 4 + 3 = 15.",
+              "sv": "6 × 4 + 3 = 27. Samma regel ger 3 × 4 + 3 = 15."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example"
+        },
+        {
+          "id": "day3.logic.pattern-machines.maths-b",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A workshop packs 7 trays with 16 tiles on each. How many tiles are packed?",
+              "sv": "En verkstad fyller 7 brickor med 16 plattor på varje. Hur många plattor packas?"
+            },
+            "answer": 112
+          },
+          "hints": [
+            {
+              "en": "The trays all hold the same number.",
+              "sv": "Alla brickor har lika många."
+            },
+            {
+              "en": "Multiply 7 by 10 and by 6, then add.",
+              "sv": "Multiplicera 7 med 10 och med 6. Addera sedan."
+            },
+            {
+              "en": "70 + 42 = 112 tiles.",
+              "sv": "70 + 42 = 112 plattor."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example",
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.swedish-b",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read: Noor gick in när vinden ökade, så skissen låg kvar på bänken. What was a result of Noor going inside?",
+              "sv": "Läs: Noor gick in när vinden ökade, så skissen låg kvar på bänken. Vad blev en följd av att Noor gick in?"
+            },
+            "options": [
+              {
+                "en": "Vinden avtog",
+                "sv": "Vinden avtog"
+              },
+              {
+                "en": "Bänken flyttades",
+                "sv": "Bänken flyttades"
+              },
+              {
+                "en": "Skissen blev kvar",
+                "sv": "Skissen blev kvar"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Find the words after så.",
+              "sv": "Hitta orden efter så."
+            },
+            {
+              "en": "That part gives the result.",
+              "sv": "Den delen visar följden."
+            },
+            {
+              "en": "Skissen låg kvar på bänken is the result stated in the sentence.",
+              "sv": "Följden är att skissen låg kvar på bänken."
+            }
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Orsak",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Följd",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.logic-b",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 4, then adds 2. Its output is 38. What was the input?",
+              "sv": "En maskin multiplicerar med 4 och lägger till 2. Ut kommer 38. Vilket tal gick in?"
+            },
+            "answer": 9
+          },
+          "hints": [
+            {
+              "en": "Undo the last step first.",
+              "sv": "Börja med att göra det sista steget baklänges."
+            },
+            {
+              "en": "Subtract 2 from 38, then divide by 4.",
+              "sv": "Subtrahera 2 från 38 och dividera sedan med 4."
+            },
+            {
+              "en": "(38 − 2) ÷ 4 = 9.",
+              "sv": "(38 − 2) ÷ 4 = 9."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.reverse",
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.boss-forwards",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 3, then adds 4. Put in 7. What comes out?",
+              "sv": "En maskin multiplicerar med 3 och lägger till 4. Sätt in 7. Vad kommer ut?"
+            },
+            "answer": 25
+          },
+          "hints": [
+            {
+              "en": "Follow the steps in the order shown.",
+              "sv": "Följ stegen i den ordning som står."
+            },
+            {
+              "en": "Start with 7 × 3. Then add 4.",
+              "sv": "Börja med 7 × 3. Lägg sedan till 4."
+            },
+            {
+              "en": "7 × 3 + 4 = 25.",
+              "sv": "7 × 3 + 4 = 25."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example"
+        },
+        {
+          "id": "day3.logic.pattern-machines.boss-backwards",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 5, then adds 4. Its output is 34. What was the input?",
+              "sv": "En maskin multiplicerar med 5 och lägger till 4. Ut kommer 34. Vilket tal gick in?"
+            },
+            "answer": 6
+          },
+          "hints": [
+            {
+              "en": "Undo the last step first.",
+              "sv": "Börja med att göra det sista steget baklänges."
+            },
+            {
+              "en": "Subtract 4 from 34, then divide by 5.",
+              "sv": "Subtrahera 4 från 34 och dividera sedan med 5."
+            },
+            {
+              "en": "(34 − 4) ÷ 5 = 6.",
+              "sv": "(34 − 4) ÷ 5 = 6."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.reverse"
+        },
+        {
+          "id": "day3.logic.pattern-machines.boss-rule",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine gives 11 for input 3 and 17 for input 5. Its rule is × 3 then + 2. What is the output for 8?",
+              "sv": "En maskin ger 11 för 3 och 17 för 5. Regeln är × 3 och sedan + 2. Vad kommer ut för 8?"
+            },
+            "answer": 26
+          },
+          "hints": [
+            {
+              "en": "Use the same rule on 8.",
+              "sv": "Använd samma regel på 8."
+            },
+            {
+              "en": "Multiply 8 by 3 to get 24, then add two.",
+              "sv": "Multiplicera 8 med 3 så får du 24. Lägg sedan till två."
+            },
+            {
+              "en": "8 × 3 + 2 = 26.",
+              "sv": "8 × 3 + 2 = 26."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example"
+        },
+        {
+          "id": "day3.logic.pattern-machines.boss-evidence",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The table shows 1 → 4, 2 → 7 and 4 → 13. Which rule fits every row?",
+              "sv": "Tabellen visar 1 → 4, 2 → 7 och 4 → 13. Vilken regel passar alla rader?"
+            },
+            "options": [
+              {
+                "en": "Add 3",
+                "sv": "Lägg till 3"
+              },
+              {
+                "en": "Multiply by 3, then add 1",
+                "sv": "Multiplicera med 3 och lägg till 1"
+              },
+              {
+                "en": "Double, then add 2",
+                "sv": "Dubbla och lägg till 2"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Try the rule on all three rows.",
+              "sv": "Pröva regeln på alla tre rader."
+            },
+            {
+              "en": "The output grows by 3 when the input grows by 1.",
+              "sv": "Ut ökar med 3 när in ökar med 1."
+            },
+            {
+              "en": "1 × 3 + 1 = 4, 2 × 3 + 1 = 7 and 4 × 3 + 1 = 13.",
+              "sv": "1 × 3 + 1 = 4, 2 × 3 + 1 = 7 och 4 × 3 + 1 = 13."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example"
+        }
+      ]
+    }
+  ]
+}
