@@ -1,0 +1,1380 @@
+{
+  "unit": "day5.science.rust-vs-gold",
+  "interests": [
+    "precious-metals"
+  ],
+  "lessons": [
+    {
+      "id": "day5.science.rust-vs-gold",
+      "subject": "science",
+      "unit": "day5.science.rust-vs-gold",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-comp.evidence.support",
+        "read-comp.causes.connect"
+      ],
+      "prerequisites": [],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Chemistry"
+      },
+      "title": {
+        "en": "Rust vs Gold: The Alchemists",
+        "sv": "Rost mot guld: Alkemisterna"
+      },
+      "summary": {
+        "en": "Compare corrosion and investigate why alchemists hoped to turn other metals into gold.",
+        "sv": "Jämför korrosion och undersök varför alkemister hoppades kunna göra guld av andra metaller."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day5.science.rust-vs-gold.idea-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day5.science.rust-vs-gold.gallery-game",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day5.science.rust-vs-gold.maths-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day5.science.rust-vs-gold.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day5.science.rust-vs-gold.idea-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Rust",
+                  "sv": "Rost"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Rust forms when iron reacts with oxygen in the presence of water. Rust contains iron compounds with different properties from the original metal.",
+                "sv": "Rost bildas när järn reagerar med syre i närvaro av vatten. Rost innehåller järnföreningar med andra egenskaper än metallen hade från början."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.idea-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Gold",
+                  "sv": "Guld"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Gold reacts very slowly under everyday conditions. Pure gold stays shiny for a long time in ordinary air and moisture. Gold alloys may behave differently because they contain other metals.",
+                "sv": "Guld reagerar mycket långsamt under vardagliga förhållanden. Rent guld förblir blankt länge i vanlig luft och fukt. Guldlegeringar kan bete sig annorlunda eftersom de innehåller andra metaller."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.idea-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The Alchemists",
+                  "sv": "Alkemisterna"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Some alchemists in the past hoped to turn common metals into gold. Alchemy had different traditions and goals. Some of its tools and observations became part of the history of chemistry.",
+                "sv": "En del äldre tiders alkemister hoppades kunna omvandla vanliga metaller till guld. Alkemin hade olika traditioner och mål. Vissa verktyg och observationer blev en del av kemins historia."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.idea-4",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What makes gold gold?",
+                  "sv": "Vad gör guld till guld?"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Atoms of gold have 79 protons. Ordinary chemical changes rearrange atoms and do not change the proton count. A change in shine or colour is not proof of a new element.",
+                "sv": "Guldatomer har 79 protoner. Vanliga kemiska förändringar ordnar om atomer utan att ändra antalet protoner. Ny glans eller färg bevisar inte att ett nytt grundämne har bildats."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.example",
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "In a virtual display, damp iron and damp gold both have access to air.",
+                "sv": "I en virtuell monter har fuktigt järn och fuktigt guld båda tillgång till luft."
+              }
+            },
+            {
+              "show": {
+                "en": "The iron develops a rough rust layer. The pure gold stays shiny under those conditions.",
+                "sv": "Järnet får ett ojämnt rostlager. Det rena guldet förblir blankt under samma förhållanden."
+              }
+            },
+            {
+              "show": {
+                "en": "A gold-coloured coating on a third sample tells us about its surface. We still need evidence of what the sample is made of.",
+                "sv": "En guldfärgad beläggning på ett tredje prov säger något om ytan. Vi behöver fortfarande bevis för vad provet består av."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.gallery-game",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Read the virtual exhibit and choose the matching label.",
+            "sv": "Läs den virtuella utställningen och välj rätt etikett."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which three things are needed for iron to rust?",
+                  "sv": "Vilka tre saker behövs för att järn ska rosta?"
+                },
+                "options": [
+                  {
+                    "en": "Iron, oxygen and water",
+                    "sv": "Järn, syre och vatten"
+                  },
+                  {
+                    "en": "Gold, light and copper",
+                    "sv": "Guld, ljus och koppar"
+                  },
+                  {
+                    "en": "Iron, dry air and sunlight",
+                    "sv": "Järn, torr luft och solljus"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Iron reacts with oxygen when water is present.",
+                  "sv": "Järn reagerar med syre när det finns vatten."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Why can pure gold stay shiny in ordinary air?",
+                  "sv": "Varför kan rent guld förbli blankt i vanlig luft?"
+                },
+                "options": [
+                  {
+                    "en": "It contains no atoms",
+                    "sv": "Det innehåller inga atomer"
+                  },
+                  {
+                    "en": "It reacts very slowly in those conditions",
+                    "sv": "Det reagerar mycket långsamt under de förhållandena"
+                  },
+                  {
+                    "en": "It removes water from the air",
+                    "sv": "Det tar bort vatten ur luften"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "Pure gold resists corrosion in ordinary air and moisture.",
+                  "sv": "Rent guld står emot korrosion i vanlig luft och fukt."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What did some alchemists hope to make from common metals?",
+                  "sv": "Vad hoppades vissa alkemister kunna göra av vanliga metaller?"
+                },
+                "options": [
+                  {
+                    "en": "Ice",
+                    "sv": "Is"
+                  },
+                  {
+                    "en": "Glass",
+                    "sv": "Glas"
+                  },
+                  {
+                    "en": "Gold",
+                    "sv": "Guld"
+                  }
+                ],
+                "answer": 2,
+                "feedback": {
+                  "en": "Making gold was one goal of some alchemists.",
+                  "sv": "Att framställa guld var ett mål för vissa alkemister."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What identifies an atom of gold?",
+                  "sv": "Vad kännetecknar en guldatom?"
+                },
+                "options": [
+                  {
+                    "en": "79 protons",
+                    "sv": "79 protoner"
+                  },
+                  {
+                    "en": "Its yellow colour",
+                    "sv": "Dess gula färg"
+                  },
+                  {
+                    "en": "The shape of the object",
+                    "sv": "Föremålets form"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "The proton count identifies the element.",
+                  "sv": "Antalet protoner avgör vilket grundämne det är."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.case-files",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open the virtual case files and compare the clues.",
+            "sv": "Öppna de virtuella fallmapparna och jämför ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Rust",
+                  "sv": "Rost"
+                },
+                {
+                  "en": "Gold",
+                  "sv": "Guld"
+                },
+                {
+                  "en": "The Alchemists",
+                  "sv": "Alkemisterna"
+                },
+                {
+                  "en": "What makes gold gold?",
+                  "sv": "Vad gör guld till guld?"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "A gold-coloured film appears on a metal swatch. What do you know?",
+                "sv": "En guldfärgad beläggning syns på ett metallprov. Vad vet du?"
+              },
+              "reveal": {
+                "en": "Colour alone describes an appearance.",
+                "sv": "Enbart färgen beskriver ett utseende."
+              }
+            },
+            {
+              "label": {
+                "en": "Why is rusting a chemical change?",
+                "sv": "Varför är rost en kemisk förändring?"
+              },
+              "reveal": {
+                "en": "Rust contains compounds with properties different from iron.",
+                "sv": "Rost innehåller föreningar med andra egenskaper än järn."
+              }
+            },
+            {
+              "label": {
+                "en": "Which virtual comparison tests the effect of water on iron rusting?",
+                "sv": "Vilken virtuell jämförelse testar vattnets effekt på rost?"
+              },
+              "reveal": {
+                "en": "Change only whether the iron has access to water.",
+                "sv": "Ändra bara om järnet har tillgång till vatten."
+              }
+            },
+            {
+              "label": {
+                "en": "Why can an ordinary chemical reaction not turn iron atoms into gold atoms?",
+                "sv": "Varför kan en vanlig kemisk reaktion inte göra guldatomer av järnatomer?"
+              },
+              "reveal": {
+                "en": "Chemical reactions rearrange atoms without changing their nuclei.",
+                "sv": "Kemiska reaktioner ordnar om atomer utan att ändra deras kärnor."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.maths-1",
+          "type": "check",
+          "tier": "warm-up",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A virtual block is 5 cm × 2 cm × 2 cm. What is its volume?",
+              "sv": "Ett virtuellt block är 5 cm × 2 cm × 2 cm. Vilken volym har det?"
+            },
+            "options": [
+              {
+                "en": "10 cm³",
+                "sv": "10 cm³"
+              },
+              {
+                "en": "20 cm³",
+                "sv": "20 cm³"
+              },
+              {
+                "en": "9 cm³",
+                "sv": "9 cm³"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Count the cubes in one layer, then count the layers.",
+              "sv": "Räkna kuberna i ett lager och sedan antalet lager."
+            },
+            {
+              "en": "Multiply length by width and height.",
+              "sv": "Multiplicera längd med bredd och höjd."
+            },
+            {
+              "en": "20 cm³",
+              "sv": "20 cm³"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.reading-1",
+          "type": "check",
+          "tier": "warm-up",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did Noor do first?",
+              "sv": "Vad gjorde Noor först?"
+            },
+            "options": [
+              {
+                "en": "Noor took a photo",
+                "sv": "Noor took a photo"
+              },
+              {
+                "en": "Both actions at once",
+                "sv": "Both actions at once"
+              },
+              {
+                "en": "Noor dried the tray",
+                "sv": "Noor dried the tray"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Find the sentence with “before”.",
+              "sv": "Leta upp meningen med ”before”."
+            },
+            {
+              "en": "The clause starting with “before” names the later action.",
+              "sv": "Satsen som börjar med ”before” anger det som hände senare."
+            },
+            {
+              "en": "Noor dried the tray",
+              "sv": "Noor dried the tray"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "text": {
+            "en": "Noor dried the tray before Noor took a photo.",
+            "sv": "Noor dried the tray before Noor took a photo."
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.english-1",
+          "type": "check",
+          "tier": "warm-up",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is the past tense of “see”?",
+              "sv": "Vilken är dåtidsformen av ”see”?"
+            },
+            "options": [
+              {
+                "en": "saw",
+                "sv": "saw"
+              },
+              {
+                "en": "seed",
+                "sv": "seed"
+              },
+              {
+                "en": "sees",
+                "sv": "sees"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Try the word in a sentence that starts with “Yesterday”.",
+              "sv": "Prova ordet i en mening som börjar med ”Yesterday”."
+            },
+            {
+              "en": "This irregular verb changes to saw in the past.",
+              "sv": "Det oregelbundna verbet får formen saw i dåtid."
+            },
+            {
+              "en": "saw",
+              "sv": "saw"
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.swedish-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Varför torkade Mira brickan?",
+              "sv": "Varför torkade Mira brickan?"
+            },
+            "options": [
+              {
+                "en": "Visningen var slut.",
+                "sv": "Visningen var slut."
+              },
+              {
+                "en": "Visningen skulle börja.",
+                "sv": "Visningen skulle börja."
+              },
+              {
+                "en": "Det började regna.",
+                "sv": "Det började regna."
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Look for the clause starting with “eftersom”.",
+              "sv": "Leta efter satsen som börjar med ”eftersom”."
+            },
+            {
+              "en": "“Eftersom” introduces the reason, even when it comes first.",
+              "sv": "”Eftersom” inleder orsaken även när den står först."
+            },
+            {
+              "en": "Visningen skulle börja.",
+              "sv": "Visningen skulle börja."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          },
+          "text": {
+            "en": "Eftersom visningen skulle börja torkade Mira brickan.",
+            "sv": "Eftersom visningen skulle börja torkade Mira brickan."
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.geography-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "On a north-up map a marker is left of the archive. Which way is it from the archive?",
+              "sv": "På en karta med norr uppåt är märket till vänster om arkivet. I vilket väderstreck ligger märket från arkivet?"
+            },
+            "options": [
+              {
+                "en": "east",
+                "sv": "öster"
+              },
+              {
+                "en": "southwest",
+                "sv": "sydväst"
+              },
+              {
+                "en": "west",
+                "sv": "väster"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Start at the archive and follow the direction on the map.",
+              "sv": "Börja i arkivet och följ riktningen på kartan."
+            },
+            {
+              "en": "With north at the top, this direction is west.",
+              "sv": "Med norr uppåt motsvarar riktningen väster."
+            },
+            {
+              "en": "west",
+              "sv": "väster"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.logic-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which order fits both clues?",
+              "sv": "Vilken ordning passar båda ledtrådarna?"
+            },
+            "options": [
+              {
+                "en": "rust → iron → gold → silver",
+                "sv": "rost → järn → guld → silver"
+              },
+              {
+                "en": "iron → rust → gold → silver",
+                "sv": "järn → rost → guld → silver"
+              },
+              {
+                "en": "rust → silver → iron → gold",
+                "sv": "rost → silver → järn → guld"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Check the position of each label against the first clue.",
+              "sv": "Kontrollera etiketternas placering mot den första ledtråden."
+            },
+            {
+              "en": "Now check that gold comes before silver.",
+              "sv": "Kontrollera nu att guld kommer före silver."
+            },
+            {
+              "en": "rust → iron → gold → silver",
+              "sv": "rost → järn → guld → silver"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "text": {
+            "en": "The rust label is before iron and gold. The gold label is before silver.",
+            "sv": "Etiketten för rost kommer före järn och guld. Etiketten för guld kommer före silver."
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.science-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A gold-coloured film appears on a metal swatch. What do you know?",
+              "sv": "En guldfärgad beläggning syns på ett metallprov. Vad vet du?"
+            },
+            "options": [
+              {
+                "en": "The whole swatch is now gold",
+                "sv": "Hela provet består nu av guld"
+              },
+              {
+                "en": "Its surface looks different",
+                "sv": "Ytan ser annorlunda ut"
+              },
+              {
+                "en": "Its atoms all gained protons",
+                "sv": "Alla dess atomer har fått fler protoner"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Stick to what the display actually shows.",
+              "sv": "Håll dig till det som montern faktiskt visar."
+            },
+            {
+              "en": "Colour alone describes an appearance.",
+              "sv": "Enbart färgen beskriver ett utseende."
+            },
+            {
+              "en": "Its surface looks different",
+              "sv": "Ytan ser annorlunda ut"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.practice-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which virtual comparison tests the effect of water on iron rusting?",
+              "sv": "Vilken virtuell jämförelse testar vattnets effekt på rost?"
+            },
+            "options": [
+              {
+                "en": "Damp iron against dry gold",
+                "sv": "Fuktigt järn mot torrt guld"
+              },
+              {
+                "en": "Warm damp iron against cold dry iron",
+                "sv": "Varmt, fuktigt järn mot kallt, torrt järn"
+              },
+              {
+                "en": "Same iron and air, one dry and one damp",
+                "sv": "Samma järn och luft, ett torrt och ett fuktigt prov"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Keep the material and other conditions the same.",
+              "sv": "Håll materialet och de andra förhållandena lika."
+            },
+            {
+              "en": "Change only whether the iron has access to water.",
+              "sv": "Ändra bara om järnet har tillgång till vatten."
+            },
+            {
+              "en": "Same iron and air, one dry and one damp",
+              "sv": "Samma järn och luft, ett torrt och ett fuktigt prov"
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.maths-2",
+          "type": "check",
+          "tier": "core",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A virtual block is 6 cm × 3 cm × 2 cm. What is its volume?",
+              "sv": "Ett virtuellt block är 6 cm × 3 cm × 2 cm. Vilken volym har det?"
+            },
+            "options": [
+              {
+                "en": "36 cm³",
+                "sv": "36 cm³"
+              },
+              {
+                "en": "18 cm³",
+                "sv": "18 cm³"
+              },
+              {
+                "en": "11 cm³",
+                "sv": "11 cm³"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Count the cubes in one layer, then count the layers.",
+              "sv": "Räkna kuberna i ett lager och sedan antalet lager."
+            },
+            {
+              "en": "Multiply length by width and height.",
+              "sv": "Multiplicera längd med bredd och höjd."
+            },
+            {
+              "en": "36 cm³",
+              "sv": "36 cm³"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.reading-2",
+          "type": "check",
+          "tier": "core",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did Kim do first?",
+              "sv": "Vad gjorde Kim först?"
+            },
+            "options": [
+              {
+                "en": "Kim opened the cabinet",
+                "sv": "Kim opened the cabinet"
+              },
+              {
+                "en": "Kim put the sample away",
+                "sv": "Kim put the sample away"
+              },
+              {
+                "en": "Both actions at once",
+                "sv": "Both actions at once"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Find the sentence with “before”.",
+              "sv": "Leta upp meningen med ”before”."
+            },
+            {
+              "en": "The clause starting with “before” names the later action.",
+              "sv": "Satsen som börjar med ”before” anger det som hände senare."
+            },
+            {
+              "en": "Kim put the sample away",
+              "sv": "Kim put the sample away"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "text": {
+            "en": "Kim put the sample away before Kim opened the cabinet.",
+            "sv": "Kim put the sample away before Kim opened the cabinet."
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.english-2",
+          "type": "check",
+          "tier": "core",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is the past tense of “leave”?",
+              "sv": "Vilken är dåtidsformen av ”leave”?"
+            },
+            "options": [
+              {
+                "en": "leaved",
+                "sv": "leaved"
+              },
+              {
+                "en": "leaves",
+                "sv": "leaves"
+              },
+              {
+                "en": "left",
+                "sv": "left"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Try the word in a sentence that starts with “Yesterday”.",
+              "sv": "Prova ordet i en mening som börjar med ”Yesterday”."
+            },
+            {
+              "en": "This irregular verb changes to left in the past.",
+              "sv": "Det oregelbundna verbet får formen left i dåtid."
+            },
+            {
+              "en": "left",
+              "sv": "left"
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.swedish-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Varför lade Sam undan provet?",
+              "sv": "Varför lade Sam undan provet?"
+            },
+            "options": [
+              {
+                "en": "Visningen skulle börja.",
+                "sv": "Visningen skulle börja."
+              },
+              {
+                "en": "Visningen var slut.",
+                "sv": "Visningen var slut."
+              },
+              {
+                "en": "Det började regna.",
+                "sv": "Det började regna."
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Look for the clause starting with “eftersom”.",
+              "sv": "Leta efter satsen som börjar med ”eftersom”."
+            },
+            {
+              "en": "“Eftersom” introduces the reason, even when it comes first.",
+              "sv": "”Eftersom” inleder orsaken även när den står först."
+            },
+            {
+              "en": "Visningen skulle börja.",
+              "sv": "Visningen skulle börja."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 3
+          },
+          "text": {
+            "en": "Eftersom visningen skulle börja lade Sam undan provet.",
+            "sv": "Eftersom visningen skulle börja lade Sam undan provet."
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.geography-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "On a north-up map a marker is below the gallery. Which way is it from the gallery?",
+              "sv": "På en karta med norr uppåt är märket nedanför galleriet. I vilket väderstreck ligger märket från galleriet?"
+            },
+            "options": [
+              {
+                "en": "north",
+                "sv": "norr"
+              },
+              {
+                "en": "south",
+                "sv": "söder"
+              },
+              {
+                "en": "southwest",
+                "sv": "sydväst"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Start at the gallery and follow the direction on the map.",
+              "sv": "Börja i galleriet och följ riktningen på kartan."
+            },
+            {
+              "en": "With north at the top, this direction is south.",
+              "sv": "Med norr uppåt motsvarar riktningen söder."
+            },
+            {
+              "en": "south",
+              "sv": "söder"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.logic-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which order fits both clues?",
+              "sv": "Vilken ordning passar båda ledtrådarna?"
+            },
+            "options": [
+              {
+                "en": "silver → gold → rust → iron",
+                "sv": "silver → guld → rost → järn"
+              },
+              {
+                "en": "silver → rust → iron → gold",
+                "sv": "silver → rost → järn → guld"
+              },
+              {
+                "en": "rust → silver → iron → gold",
+                "sv": "rost → silver → järn → guld"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Check the position of each label against the first clue.",
+              "sv": "Kontrollera etiketternas placering mot den första ledtråden."
+            },
+            {
+              "en": "Now check that iron comes before gold.",
+              "sv": "Kontrollera nu att järn kommer före guld."
+            },
+            {
+              "en": "silver → rust → iron → gold",
+              "sv": "silver → rost → järn → guld"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "text": {
+            "en": "The silver label is before rust and iron. The iron label is before gold.",
+            "sv": "Etiketten för silver kommer före rost och järn. Etiketten för järn kommer före guld."
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.science-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why is rusting a chemical change?",
+              "sv": "Varför är rost en kemisk förändring?"
+            },
+            "options": [
+              {
+                "en": "New iron compounds form",
+                "sv": "Nya järnföreningar bildas"
+              },
+              {
+                "en": "The metal only changes shape",
+                "sv": "Metallen ändrar bara form"
+              },
+              {
+                "en": "Iron melts into a liquid",
+                "sv": "Järnet smälter till en vätska"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Ask what the rough layer is made of.",
+              "sv": "Fundera på vad det ojämna lagret består av."
+            },
+            {
+              "en": "Rust contains compounds with properties different from iron.",
+              "sv": "Rost innehåller föreningar med andra egenskaper än järn."
+            },
+            {
+              "en": "New iron compounds form",
+              "sv": "Nya järnföreningar bildas"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.science.rust-vs-gold.practice-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why can an ordinary chemical reaction not turn iron atoms into gold atoms?",
+              "sv": "Varför kan en vanlig kemisk reaktion inte göra guldatomer av järnatomer?"
+            },
+            "options": [
+              {
+                "en": "Iron has no protons",
+                "sv": "Järn har inga protoner"
+              },
+              {
+                "en": "It leaves the proton count unchanged",
+                "sv": "Antalet protoner ändras inte"
+              },
+              {
+                "en": "A colour change stops all reactions",
+                "sv": "Ett färgbyte stoppar alla reaktioner"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Remember what sets the identity of an element.",
+              "sv": "Kom ihåg vad som avgör vilket grundämne det är."
+            },
+            {
+              "en": "Chemical reactions rearrange atoms without changing their nuclei.",
+              "sv": "Kemiska reaktioner ordnar om atomer utan att ändra deras kärnor."
+            },
+            {
+              "en": "It leaves the proton count unchanged",
+              "sv": "Antalet protoner ändras inte"
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.practice-3",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which note is best for another learner checking your virtual result?",
+              "sv": "Vilken anteckning hjälper en annan elev att kontrollera ditt virtuella resultat?"
+            },
+            "options": [
+              {
+                "en": "Only a favourite result",
+                "sv": "Bara favoritresultatet"
+              },
+              {
+                "en": "An empty record",
+                "sv": "En tom anteckning"
+              },
+              {
+                "en": "A sample label, observation and reason",
+                "sv": "Provets etikett, en observation och en motivering"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Think about what someone needs to trace the result back to its sample.",
+              "sv": "Tänk på vad någon behöver för att koppla resultatet till rätt prov."
+            },
+            {
+              "en": "Connecting the label, observation and reason makes the claim checkable.",
+              "sv": "När etikett, observation och motivering hör ihop går det att kontrollera påståendet."
+            },
+            {
+              "en": "A sample label, observation and reason",
+              "sv": "Provets etikett, en observation och en motivering"
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.boss-1",
+          "type": "check",
+          "tier": "boss",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Virtual iron is damp but sealed away from oxygen. What ingredient is missing for ordinary rusting?",
+              "sv": "Virtuellt järn är fuktigt men avskärmat från syre. Vad saknas för att vanlig rost ska bildas?"
+            },
+            "options": [
+              {
+                "en": "Oxygen",
+                "sv": "Syre"
+              },
+              {
+                "en": "Water",
+                "sv": "Vatten"
+              },
+              {
+                "en": "Iron",
+                "sv": "Järn"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "List the things that are already in the description.",
+              "sv": "Räkna upp vad som redan finns med i beskrivningen."
+            },
+            {
+              "en": "Rusting requires oxygen as well as iron and water.",
+              "sv": "Rostbildning kräver syre tillsammans med järn och vatten."
+            },
+            {
+              "en": "Oxygen",
+              "sv": "Syre"
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.boss-2",
+          "type": "check",
+          "tier": "boss",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which observation best supports the claim that a chemical change took place?",
+              "sv": "Vilken observation stöder bäst påståendet att en kemisk förändring har hänt?"
+            },
+            "options": [
+              {
+                "en": "A gold bar is shaped into a sheet",
+                "sv": "En guldtacka formas till en plåt"
+              },
+              {
+                "en": "A new iron compound is identified",
+                "sv": "En ny järnförening identifieras"
+              },
+              {
+                "en": "A sample is moved to another case",
+                "sv": "Ett prov flyttas till en annan monter"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Look for evidence about what the material is made of.",
+              "sv": "Leta efter bevis om vad materialet består av."
+            },
+            {
+              "en": "Identifying a new substance supports a chemical change.",
+              "sv": "Att identifiera ett nytt ämne ger stöd för en kemisk förändring."
+            },
+            {
+              "en": "A new iron compound is identified",
+              "sv": "En ny järnförening identifieras"
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.boss-3",
+          "type": "check",
+          "tier": "boss",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A scrap of paper describes an alchemist’s hoped-for result. What does it establish?",
+              "sv": "En lapp beskriver vad en alkemist hoppades uppnå. Vad visar den?"
+            },
+            "options": [
+              {
+                "en": "That the attempt succeeded",
+                "sv": "Att försöket lyckades"
+              },
+              {
+                "en": "That every alchemist had the same goal",
+                "sv": "Att alla alkemister hade samma mål"
+              },
+              {
+                "en": "The alchemist’s aim",
+                "sv": "Alkemistens mål"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Distinguish a written goal from a measured result.",
+              "sv": "Skilj ett nedskrivet mål från ett uppmätt resultat."
+            },
+            {
+              "en": "A statement of intent tells us what one person hoped to achieve.",
+              "sv": "Ett uttalat mål visar vad en person hoppades åstadkomma."
+            },
+            {
+              "en": "The alchemist’s aim",
+              "sv": "Alkemistens mål"
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.boss-4",
+          "type": "check",
+          "tier": "boss",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A sample has gold atoms mixed with atoms of another metal. What is the soundest label?",
+              "sv": "Ett prov innehåller guldatomer blandade med atomer av en annan metall. Vilken etikett passar bäst?"
+            },
+            "options": [
+              {
+                "en": "Gold alloy",
+                "sv": "Guldlegering"
+              },
+              {
+                "en": "Pure gold",
+                "sv": "Rent guld"
+              },
+              {
+                "en": "Rust",
+                "sv": "Rost"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Check whether there is only one atom type in the sample.",
+              "sv": "Kontrollera om det bara finns en atomtyp i provet."
+            },
+            {
+              "en": "A metal mixture containing gold can be called a gold alloy.",
+              "sv": "En metallblandning som innehåller guld kan kallas en guldlegering."
+            },
+            {
+              "en": "Gold alloy",
+              "sv": "Guldlegering"
+            }
+          ]
+        },
+        {
+          "id": "day5.science.rust-vs-gold.boss-5",
+          "type": "check",
+          "tier": "boss",
+          "why": "day5.science.rust-vs-gold.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Damp gold stays unchanged while damp iron forms rust. Which conclusion fits this virtual comparison?",
+              "sv": "Fuktigt guld är oförändrat medan fuktigt järn rostar. Vilken slutsats passar den virtuella jämförelsen?"
+            },
+            "options": [
+              {
+                "en": "All metals form rust with enough time",
+                "sv": "Alla metaller rostar förr eller senare"
+              },
+              {
+                "en": "The metals react differently under the tested conditions",
+                "sv": "Metallerna reagerar olika under de testade förhållandena"
+              },
+              {
+                "en": "Water had no role",
+                "sv": "Vatten spelade ingen roll"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Keep the conclusion tied to the two materials and conditions you observed.",
+              "sv": "Knyt slutsatsen till de två materialen och förhållandena som du observerade."
+            },
+            {
+              "en": "Iron forms rust in damp air, and gold resists corrosion in those conditions.",
+              "sv": "Järn rostar i fuktig luft, och guld står emot korrosion under de förhållandena."
+            },
+            {
+              "en": "The metals react differently under the tested conditions",
+              "sv": "Metallerna reagerar olika under de testade förhållandena"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}
