@@ -1,0 +1,359 @@
+{
+  "unit": "maths.measurement.piecewise-phone-plan",
+  "lessons": [
+    {
+      "id": "maths.measurement.piecewise-phone-plan.lesson",
+      "subject": "maths",
+      "unit": "maths.measurement.piecewise-phone-plan",
+      "skills": [
+        "measurement.functions.piecewise"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "One phone plan, two rules",
+        "sv": "Ett mobilabonnemang med två regler"
+      },
+      "summary": {
+        "en": "Use the data allowance to choose the right price rule.",
+        "sv": "Välj rätt regel för priset. Utgå från hur mycket mobildata som ingår."
+      },
+      "beats": [
+        {
+          "id": "piecewise-phone-plan-model",
+          "type": "explainer",
+          "skill": "measurement.functions.piecewise",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x ≤ 2: €6",
+                  "sv": "x ≤ 2: 6 €"
+                },
+                {
+                  "en": "x > 2: €6 + €2(x − 2)",
+                  "sv": "x > 2: 6 € + 2 €(x − 2)"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The plan costs €6 for up to 2 GB. Here x is the total data used.",
+                "sv": "Abonnemanget kostar 6 € för upp till 2 GB. Här står x för hur många GB du har använt totalt."
+              },
+              "duration": 7
+            },
+            {
+              "at": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Above 2 GB, add €2 per extra GB. Only the data beyond 2 GB adds to the price.",
+                "sv": "Över 2 GB kostar varje extra GB 2 €. Du betalar extra för det du använder utöver 2 GB."
+              },
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "id": "piecewise-phone-plan-model-check",
+          "type": "check",
+          "skill": "measurement.functions.piecewise",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which price applies at exactly 2 GB?",
+              "sv": "Vilket pris gäller vid exakt 2 GB?"
+            },
+            "options": [
+              {
+                "en": "€4",
+                "sv": "4 €"
+              },
+              {
+                "en": "€6",
+                "sv": "6 €"
+              },
+              {
+                "en": "€10",
+                "sv": "10 €"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "piecewise-phone-plan-model",
+          "feedback": {
+            "en": "The symbol ≤ includes the boundary.",
+            "sv": "Symbolen ≤ betyder ”mindre än eller lika med”. Gränsvärdet räknas alltså med."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x ≤ 2: €6",
+                  "sv": "x ≤ 2: 6 €"
+                },
+                {
+                  "en": "x > 2: €6 + €2(x − 2)",
+                  "sv": "x > 2: 6 € + 2 €(x − 2)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "piecewise-phone-plan-try",
+          "skill": "measurement.functions.piecewise",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "1 GB",
+                "sv": "1 GB"
+              },
+              {
+                "en": "Base price",
+                "sv": "Grundpris"
+              }
+            ],
+            [
+              {
+                "en": "3 GB",
+                "sv": "3 GB"
+              },
+              {
+                "en": "1 extra GB",
+                "sv": "1 GB extra"
+              }
+            ],
+            [
+              {
+                "en": "5 GB",
+                "sv": "5 GB"
+              },
+              {
+                "en": "3 extra GB",
+                "sv": "3 GB extra"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "piecewise-phone-plan-worked",
+          "type": "worked",
+          "skill": "measurement.functions.piecewise",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 GB",
+                  "sv": "4 GB"
+                },
+                {
+                  "en": "€6 + 2 × €2",
+                  "sv": "6 € + 2 × 2 €"
+                },
+                {
+                  "en": "= €10",
+                  "sv": "= 10 €"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The bill is €10 for 4 GB.",
+            "sv": "Priset är 10 € för 4 GB."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "x = 4 GB",
+                      "sv": "x = 4 GB"
+                    },
+                    {
+                      "en": "2 GB included",
+                      "sv": "2 GB ingår"
+                    },
+                    {
+                      "en": "2 extra GB",
+                      "sv": "2 GB extra"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "At 4 GB, use the rule for usage above the allowance. Subtract the 2 GB included.",
+                "sv": "Vid 4 GB gäller regeln för extra data. Dra av de 2 GB som ingår."
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "€6 base",
+                      "sv": "Grundpris 6 €"
+                    },
+                    {
+                      "en": "€2 per extra GB",
+                      "sv": "2 € per extra GB"
+                    },
+                    {
+                      "en": "2 extra GB",
+                      "sv": "2 GB extra"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Add the charge for extra data to the base price.",
+                "sv": "Lägg kostnaden för extra data till grundpriset."
+              }
+            }
+          ]
+        },
+        {
+          "id": "piecewise-phone-plan-worked-check",
+          "type": "check",
+          "skill": "measurement.functions.piecewise",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the total price in euros?",
+              "sv": "Vad är totalpriset i euro?"
+            },
+            "answer": 10
+          },
+          "why": "piecewise-phone-plan-worked",
+          "feedback": {
+            "en": "Add €6 and twice €2.",
+            "sv": "Addera 6 € och två gånger 2 €."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€6 base",
+                  "sv": "Grundpris 6 €"
+                },
+                {
+                  "en": "€2 per extra GB",
+                  "sv": "2 € per extra GB"
+                },
+                {
+                  "en": "2 extra GB",
+                  "sv": "2 GB extra"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "piecewise-phone-plan-worked-2",
+          "type": "worked",
+          "skill": "measurement.functions.piecewise",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 GB",
+                  "sv": "4 GB"
+                },
+                {
+                  "en": "€6 + 2 × €2",
+                  "sv": "6 € + 2 × 2 €"
+                },
+                {
+                  "en": "= €10",
+                  "sv": "= 10 €"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The bill is €10 for 4 GB.",
+            "sv": "Priset är 10 € för 4 GB."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The bill is €10 for 4 GB.",
+                "sv": "Priset är 10 € för 4 GB."
+              }
+            }
+          ]
+        },
+        {
+          "id": "piecewise-phone-plan-check",
+          "type": "check",
+          "skill": "measurement.functions.piecewise",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x ≤ 2: €6",
+                  "sv": "x ≤ 2: 6 €"
+                },
+                {
+                  "en": "x > 2: €6 + €2(x − 2)",
+                  "sv": "x > 2: 6 € + 2 €(x − 2)"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What does this plan cost in euros at 6 GB?",
+              "sv": "Vad kostar abonnemanget i euro vid 6 GB?"
+            },
+            "answer": 14
+          },
+          "feedback": {
+            "en": "Use the rule for x > 2. Add €2 for each of the 4 extra GB.",
+            "sv": "Använd regeln för x > 2. Lägg till 2 € per GB för de 4 GB som ligger över gränsen."
+          }
+        },
+        {
+          "id": "piecewise-phone-plan-reflect",
+          "type": "reflect",
+          "skill": "measurement.functions.piecewise",
+          "prompt": {
+            "en": "Which part of using 6 GB do you pay extra for? (e.g. the data above the plan limit)",
+            "sv": "Vilken del av 6 GB får du betala extra för? (t.ex. den data som går över gränsen)"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-18",
+      "lessons": [
+        "maths.measurement.piecewise-phone-plan.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

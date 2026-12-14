@@ -1,0 +1,819 @@
+{
+  "unit": "physics.world.the-mass-myth",
+  "lessons": [
+    {
+      "id": "physics.world.the-mass-myth.change-only-mass",
+      "subject": "physics",
+      "unit": "physics.world.the-mass-myth",
+      "skills": [
+        "data.samples.compare"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Change the load, keep the car",
+        "sv": "Samma bil, olika last"
+      },
+      "summary": {
+        "en": "Test mass with the same car and ramp. Secure a small load so it cannot shift.",
+        "sv": "Använd samma bil och ramp för att se vilken skillnad massan gör. Sätt fast en liten last så att den inte glider."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Empty car",
+                  "sv": "Bil utan last"
+                },
+                {
+                  "en": "Car with coins",
+                  "sv": "Samma bil med mynt"
+                },
+                {
+                  "en": "Same release",
+                  "sv": "Samma släppunkt"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Test mass with the same car and ramp.",
+                "sv": "Använd samma bil och ramp för att se vilken skillnad massan gör."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Secure a small load so it cannot shift.",
+                "sv": "Fäst en liten last så att den inte kan glida."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Using another car can change the wheels and shape too. Then several changes could explain the result.",
+                "sv": "En annan bil kan också ha andra hjul och en annan form. Då finns det flera möjliga förklaringar till resultatet."
+              }
+            }
+          ],
+          "id": "the-mass-myth-change-only-mass-explainer",
+          "skill": "data.samples.compare"
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Independent variable",
+                "sv": "Oberoende variabel"
+              },
+              {
+                "en": "Mass added to the car",
+                "sv": "Massan du lägger till"
+              }
+            ],
+            [
+              {
+                "en": "Dependent variable",
+                "sv": "Beroende variabel"
+              },
+              {
+                "en": "How far the car rolls",
+                "sv": "Hur långt bilen rullar"
+              }
+            ],
+            [
+              {
+                "en": "Held fixed",
+                "sv": "Det som ska vara likadant"
+              },
+              {
+                "en": "Ramp height, car and release mark",
+                "sv": "Ramphöjd, bil och släppunkt"
+              }
+            ]
+          ],
+          "id": "the-mass-myth-change-only-mass-match"
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Car alone",
+                  "sv": "Bilen utan last"
+                },
+                {
+                  "en": "Car with coins",
+                  "sv": "Bil med mynt"
+                },
+                {
+                  "en": "Same floor",
+                  "sv": "Samma golv"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Tape coins onto the same car. Check that the coins stay clear of the wheels.",
+            "sv": "Tejpa mynt på samma bil. Kontrollera att mynten inte kommer i vägen för hjulen."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Tape coins onto the same car. Check that the coins stay clear of the wheels.",
+                "sv": "Tejpa mynt på samma bil. Kontrollera att mynten inte kommer i vägen för hjulen."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "A tester moves the release mark for the loaded car.",
+                "sv": "Någon flyttar släppunkten för bilen med last."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Loaded car",
+                      "sv": "Bil med last"
+                    },
+                    {
+                      "en": "Release point changed",
+                      "sv": "Släppunkten har ändrats"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What needs fixing?",
+                  "sv": "Vad behöver ändras?"
+                },
+                "options": [
+                  {
+                    "en": "Change the ramp’s surface too.",
+                    "sv": "Byt rampens yta också."
+                  },
+                  {
+                    "en": "Use the original release mark for both loads.",
+                    "sv": "Använd den ursprungliga släppunkten för båda försöken."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Starting at another mark can change the energy from height. Keep the start fixed.",
+                "sv": "En annan släppunkt kan ändra lägesenergin. Använd samma släppunkt."
+              }
+            }
+          ],
+          "id": "the-mass-myth-change-only-mass-worked",
+          "skill": "data.samples.compare"
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which comparison tests mass most fairly?",
+              "sv": "Vilken jämförelse visar bäst vilken skillnad massan gör?"
+            },
+            "options": [
+              {
+                "en": "The same car empty and loaded",
+                "sv": "Samma bil utan och med last"
+              },
+              {
+                "en": "An empty car and a loaded truck",
+                "sv": "En bil utan last och en lastbil med last"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "the-mass-myth-change-only-mass-worked",
+          "feedback": {
+            "en": "The same car keeps wheel size and shape alike across the two sets.",
+            "sv": "Med samma bil har hjulen samma storlek och form i båda försöken."
+          },
+          "id": "the-mass-myth-change-only-mass-check",
+          "skill": "data.samples.compare"
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "Why should the coins stay in the same position throughout the run?",
+            "sv": "Varför ska mynten ligga kvar på samma ställe under hela försöket?"
+          },
+          "mode": "text",
+          "id": "the-mass-myth-change-only-mass-reflect"
+        }
+      ]
+    },
+    {
+      "id": "physics.world.the-mass-myth.means-for-two-loads",
+      "subject": "physics",
+      "unit": "physics.world.the-mass-myth",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Find a mean for each load",
+        "sv": "Räkna ut medelvärdet"
+      },
+      "summary": {
+        "en": "Record every roll with its unit. Find a separate mean for each load.",
+        "sv": "Skriv upp hur långt bilen rullar varje gång och ange enheten. Räkna ut ett medelvärde för varje last."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Prediction",
+                  "sv": "Förutsägelse"
+                },
+                {
+                  "en": "Empty car rolls",
+                  "sv": "Försök utan last"
+                },
+                {
+                  "en": "Loaded car rolls",
+                  "sv": "Försök med last"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Record every roll with its unit.",
+                "sv": "Skriv upp hur långt bilen rullar varje gång och ange enheten."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Find a separate mean for each load.",
+                "sv": "Räkna ut ett medelvärde för varje last."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Add the distances for one load, then divide by the number of rolls for that load. Compare the means with your prediction.",
+                "sv": "Lägg ihop sträckorna för en last och dela med antalet försök för den lasten. Jämför medelvärdena med din förutsägelse."
+              }
+            }
+          ],
+          "id": "the-mass-myth-means-for-two-loads-explainer",
+          "skill": "data.summary.centre"
+        },
+        {
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Before the test",
+                  "sv": "Före försöket"
+                },
+                {
+                  "en": "After each roll",
+                  "sv": "Efter varje försök"
+                },
+                {
+                  "en": "After three rolls",
+                  "sv": "Efter tre försök"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Before the test",
+                "sv": "Före försöket"
+              },
+              "reveal": {
+                "en": "Write a prediction.",
+                "sv": "Skriv en förutsägelse."
+              }
+            },
+            {
+              "label": {
+                "en": "After each roll",
+                "sv": "Efter varje försök"
+              },
+              "reveal": {
+                "en": "Record the distance and unit.",
+                "sv": "Skriv sträckan och enheten."
+              }
+            },
+            {
+              "label": {
+                "en": "After three rolls per load",
+                "sv": "Efter tre försök per last"
+              },
+              "reveal": {
+                "en": "Calculate both means.",
+                "sv": "Räkna ut båda medelvärdena."
+              }
+            }
+          ],
+          "id": "the-mass-myth-means-for-two-loads-tapReveal"
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "88, 92, 96 cm",
+                  "sv": "88, 92, 96 cm"
+                },
+                {
+                  "en": "Total: 276 cm",
+                  "sv": "Summa: 276 cm"
+                },
+                {
+                  "en": "Mean: 92 cm",
+                  "sv": "Medelvärde: 92 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Add the three empty-car distances to get 276 cm. Their mean is 276 divided by three.",
+            "sv": "De tre sträckorna utan last blir tillsammans 276 cm. Dela 276 med tre för att få medelvärdet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Add the three empty-car distances to get 276 cm. Their mean is 276 divided by three.",
+                "sv": "De tre sträckorna utan last blir tillsammans 276 cm. Dela 276 med tre för att få medelvärdet."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Use the three loaded-car rolls together.",
+                "sv": "Titta nu på de tre sträckorna för bilen med last."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Loaded: 86, 93, 94 cm",
+                      "sv": "Med last: 86, 93, 94 cm"
+                    },
+                    {
+                      "en": "Total: 273 cm",
+                      "sv": "Summa: 273 cm"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is their mean?",
+                  "sv": "Vad är medelvärdet av de tre sträckorna?"
+                },
+                "options": [
+                  {
+                    "en": "91 cm",
+                    "sv": "91 cm"
+                  },
+                  {
+                    "en": "92 cm",
+                    "sv": "92 cm"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Divide 273 by three. The other mean describes the empty car’s rolls.",
+                "sv": "Dela 273 med tre. Det andra medelvärdet gäller bilen utan last."
+              }
+            }
+          ],
+          "id": "the-mass-myth-means-for-two-loads-worked",
+          "skill": "data.summary.centre"
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "An empty car rolls 68, 70 and 75 cm. What is its mean distance?",
+              "sv": "En bil utan last rullar 68, 70 och 75 cm. Vad är sträckornas medelvärde?"
+            },
+            "options": [
+              {
+                "en": "7 cm",
+                "sv": "7 cm"
+              },
+              {
+                "en": "71 cm",
+                "sv": "71 cm"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "the-mass-myth-means-for-two-loads-worked",
+          "feedback": {
+            "en": "Add to get 213 cm, then divide by three. Seven is the range.",
+            "sv": "Lägg ihop sträckorna. Summan är 213 cm. Dela den med tre. Sju är variationsbredden."
+          },
+          "id": "the-mass-myth-means-for-two-loads-check",
+          "skill": "data.summary.centre"
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "Which car distances would you record to compare the empty and loaded runs? (e.g. each roll for both cars)",
+            "sv": "Vilka rullsträckor skriver du upp för att jämföra den tomma bilen med den lastade? (t.ex. alla sträckor med och utan last)"
+          },
+          "mode": "text",
+          "id": "the-mass-myth-means-for-two-loads-reflect"
+        }
+      ]
+    },
+    {
+      "id": "physics.world.the-mass-myth.conclusion-from-spread",
+      "subject": "physics",
+      "unit": "physics.world.the-mass-myth",
+      "skills": [
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "What can your data show?",
+        "sv": "Tolka mätresultaten"
+      },
+      "summary": {
+        "en": "Compare the gap between means with how much the rolls vary within each group.",
+        "sv": "Jämför medelvärdena. Är skillnaden större eller mindre än spridningen i varje grupp?"
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Gap in means",
+                  "sv": "Skillnad mellan medelvärden"
+                },
+                {
+                  "en": "Spread within each load",
+                  "sv": "Spridning för varje last"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare the gap between means with how much the rolls vary within each group.",
+                "sv": "Jämför medelvärdena. Är skillnaden större eller mindre än spridningen i varje grupp?"
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A small gap relative to the spread gives weak evidence of a mass effect.",
+                "sv": "En liten skillnad jämfört med spridningen ger svagt stöd för att massan påverkar sträckan."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A repeat test can help check whether the gap appears again.",
+                "sv": "Gör om försöket för att se om du får samma skillnad igen."
+              }
+            }
+          ],
+          "id": "the-mass-myth-conclusion-from-spread-explainer",
+          "skill": "read-comp.evidence.support"
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Similar means and overlapping rolls",
+                "sv": "Medelvärdena ligger nära varandra och sträckorna överlappar"
+              },
+              {
+                "en": "No clear difference in this test",
+                "sv": "Ingen tydlig skillnad i försöket"
+              }
+            ],
+            [
+              {
+                "en": "More rolls per load",
+                "sv": "Fler försök per last"
+              },
+              {
+                "en": "Helps estimate the variation",
+                "sv": "Hjälper dig att uppskatta variationen"
+              }
+            ],
+            [
+              {
+                "en": "More load amounts",
+                "sv": "Fler olika laster"
+              },
+              {
+                "en": "Tests whether a pattern repeats",
+                "sv": "Hjälper dig att se om mönstret upprepas"
+              }
+            ]
+          ],
+          "id": "the-mass-myth-conclusion-from-spread-match"
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Empty: 92, 96, 100 cm",
+                  "sv": "Utan last: 92, 96, 100 cm"
+                },
+                {
+                  "en": "Loaded: 93, 97, 101 cm",
+                  "sv": "Med last: 93, 97, 101 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Means differ by 1 cm. Each set spans 8 cm, so these rolls show little difference.",
+            "sv": "Medelvärdena skiljer sig med 1 cm. I båda grupperna skiljer det 8 cm mellan kortast och längst. Jämfört med det är 1 cm lite."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Means differ by 1 cm. Each set spans 8 cm, so these rolls show little difference.",
+                "sv": "Medelvärdena skiljer sig med 1 cm. I båda grupperna skiljer det 8 cm mellan kortast och längst. Jämfört med det är 1 cm lite."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The means differ by less than the spread within either set.",
+                "sv": "Skillnaden mellan medelvärdena är mindre än spridningen inom varje grupp."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "120 vs 123 cm",
+                      "sv": "120 och 123 cm"
+                    },
+                    {
+                      "en": "Ranges: ≈10 cm",
+                      "sv": "Variationsbredd: ≈10 cm"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which conclusion fits these rolls?",
+                  "sv": "Vilken slutsats passar de här försöken?"
+                },
+                "options": [
+                  {
+                    "en": "The added mass guarantees a longer roll.",
+                    "sv": "Den extra massan ger alltid en längre rullsträcka."
+                  },
+                  {
+                    "en": "The rolls show little evidence of a difference.",
+                    "sv": "Resultaten ger svagt stöd för en skillnad."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "The rolls already vary by more than the gap between means. More trials could clarify the pattern.",
+                "sv": "Sträckorna varierar mer än skillnaden mellan medelvärdena. Fler försök kan göra mönstret tydligare."
+              }
+            }
+          ],
+          "id": "the-mass-myth-conclusion-from-spread-worked",
+          "skill": "read-comp.evidence.support"
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How could you check for a pattern across different masses?",
+              "sv": "Hur kan du se om rullsträckorna följer ett mönster när du ändrar massan?"
+            },
+            "options": [
+              {
+                "en": "Try several taped loads and repeat each setup.",
+                "sv": "Tejpa fast olika laster och gör flera försök med varje last."
+              },
+              {
+                "en": "Use a different car with each load.",
+                "sv": "Använd en annan bil för varje last."
+              }
+            ],
+            "answer": 0
+          },
+          "why": "the-mass-myth-conclusion-from-spread-worked",
+          "feedback": {
+            "en": "Keep the car fixed and vary the load. Repeat each setup to see the spread.",
+            "sv": "Använd samma bil men byt last. Gör flera försök med varje last för att se hur mycket sträckorna varierar."
+          },
+          "id": "the-mass-myth-conclusion-from-spread-check",
+          "skill": "read-comp.evidence.support"
+        },
+        {
+          "type": "realWorld",
+          "place": {
+            "en": "Clear hallway",
+            "sv": "Fri golvyta i hallen"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "Toy car",
+              "sv": "Leksaksbil"
+            },
+            {
+              "en": "Tray and books",
+              "sv": "Bricka och böcker"
+            },
+            {
+              "en": "Coins and tape",
+              "sv": "Mynt och tejp"
+            },
+            {
+              "en": "Ruler and notebook",
+              "sv": "Linjal och anteckningsbok"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Ask an adult to brace the ramp. Mark the release point and the base line.",
+              "sv": "Be en vuxen hjälpa dig att ställa rampen stadigt. Markera släppunkten och linjen längst ner vid rampen."
+            },
+            {
+              "en": "Write your prediction. Release the empty car three times and record each distance.",
+              "sv": "Skriv din förutsägelse. Släpp bilen utan last tre gånger och skriv ner varje sträcka."
+            },
+            {
+              "en": "With the adult, tape coins away from the wheels. Repeat without changing the ramp.",
+              "sv": "Tejpa fast mynten med hjälp av den vuxna. Se till att mynten inte är i vägen för hjulen. Upprepa försöket med samma ramp."
+            },
+            {
+              "en": "Find each mean and compare them with your prediction.",
+              "sv": "Räkna ut båda medelvärdena och jämför dem med din förutsägelse."
+            }
+          ],
+          "evidence": "note",
+          "id": "the-mass-myth-conclusion-from-spread-realWorld",
+          "notePrompt": {
+            "en": "Which car rolled farther on average, the empty one or the loaded one? (e.g. the empty car)",
+            "sv": "Vilken bil rullade längst i genomsnitt, den tomma eller den med last? (t.ex. den tomma bilen)"
+          }
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "What could you try again if the car with added mass rolled less far than you expected? (e.g. repeat with the same taped load)",
+            "sv": "Vad kan du testa igen om bilen med last rullade kortare än du trodde? (t.ex. upprepa med samma fasttejpade last)"
+          },
+          "mode": "text",
+          "id": "the-mass-myth-conclusion-from-spread-reflect"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "8-6",
+      "lessons": [
+        "physics.world.the-mass-myth.change-only-mass",
+        "physics.world.the-mass-myth.means-for-two-loads",
+        "physics.world.the-mass-myth.conclusion-from-spread"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "8-6",
+      "q": 0,
+      "beat": "the-mass-myth-means-for-two-loads-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-6",
+      "q": 1,
+      "beat": "the-mass-myth-change-only-mass-explainer",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "8-6",
+      "q": 2,
+      "beat": "the-mass-myth-change-only-mass-explainer",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "8-6",
+      "q": 3,
+      "beat": "the-mass-myth-means-for-two-loads-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-6",
+      "q": 4,
+      "beat": "the-mass-myth-means-for-two-loads-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-6",
+      "q": 5,
+      "beat": "the-mass-myth-conclusion-from-spread-explainer",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "8-6",
+      "q": 6,
+      "beat": "the-mass-myth-conclusion-from-spread-worked",
+      "skill": "read-comp.evidence.support"
+    }
+  ]
+}

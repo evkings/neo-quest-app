@@ -1,0 +1,300 @@
+{
+  "unit": "writing.writing.lab-plan",
+  "lessons": [
+    {
+      "id": "writing.writing.lab-plan.variables",
+      "subject": "writing",
+      "unit": "writing.writing.lab-plan",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Planning an investigation"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Writing a fair test plan",
+        "sv": "Planera rättvisa försök"
+      },
+      "summary": {
+        "en": "Change one thing, measure one result, and keep the other conditions the same.",
+        "sv": "Ändra en sak och mät resultatet. Se till att allt annat är likadant från gång till gång."
+      },
+      "beats": [
+        {
+          "id": "lab-plan-variables-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Change: ramp height",
+                  "sv": "Ändra: rampens höjd"
+                },
+                {
+                  "en": "Measure: distance",
+                  "sv": "Mät: sträckan"
+                },
+                {
+                  "en": "Keep: car, surface, release",
+                  "sv": "Samma varje gång: bil, underlag och hur du släpper bilen"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Change one thing, measure one result, and keep the other conditions the same.",
+                "sv": "Ändra en sak och mät resultatet. Se till att allt annat är likadant från gång till gång."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Ask how the ramp height affects how far the car rolls. Predict that the car will roll farther if it starts higher up.",
+                "sv": "Fråga hur rampens höjd påverkar hur långt bilen rullar. Skriv en hypotes: Bilen rullar längre om den startar högre upp."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which variable changes in the height test?",
+                "sv": "Vilken variabel ändrar du när du jämför olika ramphöjder?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which variable changes in the height test?",
+                    "sv": "Vilken variabel ändrar du när du jämför olika ramphöjder?"
+                  },
+                  "options": [
+                    {
+                      "en": "Ramp height",
+                      "sv": "Rampens höjd"
+                    },
+                    {
+                      "en": "The toy car",
+                      "sv": "Leksaksbilen"
+                    },
+                    {
+                      "en": "The floor surface",
+                      "sv": "Golvets underlag"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Name what varies, what you measure, and what stays the same.",
+                  "sv": "Skriv vad du ändrar och vad du mäter. Skriv vad som ska vara likadant varje gång."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "lab-plan-variables-connect",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "pairs": [
+            [
+              {
+                "en": "What I change",
+                "sv": "Det jag ändrar"
+              },
+              {
+                "en": "Ramp height",
+                "sv": "Rampens höjd"
+              }
+            ],
+            [
+              {
+                "en": "What I measure",
+                "sv": "Det jag mäter"
+              },
+              {
+                "en": "Distance travelled",
+                "sv": "Sträckan bilen rullar"
+              }
+            ],
+            [
+              {
+                "en": "What I keep the same",
+                "sv": "Det som ska vara likadant"
+              },
+              {
+                "en": "The car, surface and release",
+                "sv": "Bilen, underlaget och hur jag släpper bilen"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "lab-plan-variables-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Change: ramp height",
+                  "sv": "Ändra: rampens höjd"
+                },
+                {
+                  "en": "Measure: distance",
+                  "sv": "Mät: sträckan"
+                },
+                {
+                  "en": "Keep: car, surface, release",
+                  "sv": "Samma varje gång: bil, underlag och hur du släpper bilen"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Ask how the ramp height affects how far the car rolls. Predict that the car will roll farther if it starts higher up.",
+            "sv": "Fråga hur rampens höjd påverkar hur långt bilen rullar. Skriv en hypotes: Bilen rullar längre om den startar högre upp."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Ask how the ramp height affects how far the car rolls. Predict that the car will roll farther if it starts higher up.",
+                "sv": "Fråga hur rampens höjd påverkar hur långt bilen rullar. Skriv en hypotes: Bilen rullar längre om den startar högre upp."
+              }
+            },
+            {
+              "show": {
+                "en": "Try another question: how does the surface affect distance?",
+                "sv": "Prova en annan fråga: Hur påverkar underlaget hur långt bilen rullar?"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which prediction fits the surface question?",
+                  "sv": "Vilken hypotes svarar på frågan om underlaget?"
+                },
+                "options": [
+                  {
+                    "en": "If the ramp is higher, the car might travel farther.",
+                    "sv": "Om rampen är högre kan bilen rulla längre."
+                  },
+                  {
+                    "en": "If the surface is rougher, the car may roll less far because of friction.",
+                    "sv": "Om underlaget är grövre kan bilen rulla en kortare sträcka eftersom friktionen ökar."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Name what varies, what you measure, and what stays the same.",
+                "sv": "Skriv vad du ändrar och vad du mäter. Skriv vad som ska vara likadant varje gång."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lab-plan-variables-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "lab-plan-variables-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You test ramp height. Which plan lets you compare the results fairly?",
+              "sv": "Du undersöker hur rampens höjd påverkar sträckan. Vilken plan gör att du kan jämföra resultaten rättvist?"
+            },
+            "options": [
+              {
+                "en": "Use the same car, surface and release. Measure distance.",
+                "sv": "Använd samma bil och underlag varje gång. Släpp bilen på samma sätt och mät hur långt den rullar."
+              },
+              {
+                "en": "Swap the car at every height. Measure distance.",
+                "sv": "Byt bil för varje ny höjd. Mät sträckan."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Name what varies, what you measure, and what stays the same.",
+            "sv": "Skriv vad du ändrar och vad du mäter. Skriv vad som ska vara likadant varje gång."
+          }
+        },
+        {
+          "id": "lab-plan-variables-apply",
+          "notePrompt": {
+            "en": "What will you keep the same at each ramp height? (e.g. the car and the way you let go)",
+            "sv": "Vad ska vara likadant vid varje ramphöjd? (t.ex. bilen och hur du släpper den)"
+          },
+          "type": "realWorld",
+          "place": {
+            "en": "At a table",
+            "sv": "Vid ett bord"
+          },
+          "adult": false,
+          "kit": [
+            {
+              "en": "Notebook and pencil",
+              "sv": "Anteckningsbok och penna"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Write a test question and an if–then–because prediction.",
+              "sv": "Skriv en fråga att undersöka och en hypotes med orden ”om”, ”så” och ”eftersom”."
+            },
+            {
+              "en": "Label what you change and what you measure.",
+              "sv": "Skriv vad du ändrar och vad du mäter."
+            },
+            {
+              "en": "List three things that stay the same.",
+              "sv": "Lista tre saker som ska vara likadana från gång till gång."
+            }
+          ],
+          "evidence": "note"
+        },
+        {
+          "id": "lab-plan-variables-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What do you predict will happen to roll distance if the ramp starts higher? (e.g. the car rolls farther)",
+            "sv": "Vad tror du händer med rullsträckan om du höjer rampens start? (t.ex. bilen rullar längre)"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "5-9",
+      "lessons": [
+        "writing.writing.lab-plan.variables"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "5-9",
+      "q": 0,
+      "beat": "lab-plan-variables-work",
+      "skill": "read-comp.causes.connect"
+    }
+  ]
+}

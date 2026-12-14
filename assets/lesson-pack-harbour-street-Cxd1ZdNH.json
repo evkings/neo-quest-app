@@ -1,0 +1,1206 @@
+{
+  "unit": "reading.read-comp.harbour-street",
+  "lessons": [
+    {
+      "id": "reading.read-comp.harbour-street.details",
+      "subject": "reading",
+      "unit": "reading.read-comp.harbour-street",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Finding details in a story",
+        "sv": "Hitta detaljer"
+      },
+      "summary": {
+        "en": "Look for the words the question asks about. Read the whole sentence around them.",
+        "sv": "Leta upp orden som frågan gäller. Läs hela meningen där de står."
+      },
+      "beats": [
+        {
+          "id": "harbour-street-details-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Board",
+                  "sv": "Bräda"
+                },
+                {
+                  "en": "Kerb",
+                  "sv": "Trottoarkant"
+                },
+                {
+                  "en": "Notebook",
+                  "sv": "Anteckningsbok"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Look for the words the question asks about. Read the whole sentence around them.",
+                "sv": "Leta upp orden som frågan gäller. Läs hela meningen där de står."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "In “The board rested on a low wall,” the wall supports the board.",
+                "sv": "I ”Brädan vilade på en låg mur” är det muren som håller uppe brädan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "harbour-street-details-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What held up the board in the example?",
+              "sv": "Vad höll uppe brädan i exemplet?"
+            },
+            "options": [
+              {
+                "en": "The wall",
+                "sv": "Muren"
+              },
+              {
+                "en": "The rail",
+                "sv": "Räcket"
+              },
+              {
+                "en": "The ramp",
+                "sv": "Rampen"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "harbour-street-details-model",
+          "feedback": {
+            "en": "For a “where” question, look for a place phrase such as “behind the bench”.",
+            "sv": "Svar på en fråga om ”var” kan vara en plats som ”bakom bänken”."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Board",
+                  "sv": "Bräda"
+                },
+                {
+                  "en": "Kerb",
+                  "sv": "Trottoarkant"
+                },
+                {
+                  "en": "Notebook",
+                  "sv": "Anteckningsbok"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "harbour-street-details-connect",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "pairs": [
+            [
+              {
+                "en": "Where?",
+                "sv": "Var?"
+              },
+              {
+                "en": "At the park",
+                "sv": "I parken"
+              }
+            ],
+            [
+              {
+                "en": "Who?",
+                "sv": "Vem?"
+              },
+              {
+                "en": "Liv",
+                "sv": "Liv"
+              }
+            ],
+            [
+              {
+                "en": "How many?",
+                "sv": "Hur många?"
+              },
+              {
+                "en": "Two cones",
+                "sv": "Två koner"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "harbour-street-details-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Board",
+                  "sv": "Bräda"
+                },
+                {
+                  "en": "Kerb",
+                  "sv": "Trottoarkant"
+                },
+                {
+                  "en": "Notebook",
+                  "sv": "Anteckningsbok"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "In “The board rested on a low wall,” the wall supports the board.",
+            "sv": "I ”Brädan vilade på en låg mur” är det muren som håller uppe brädan."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "In “The board rested on a low wall,” the wall supports the board.",
+                "sv": "I ”Brädan vilade på en låg mur” är det muren som håller uppe brädan."
+              }
+            },
+            {
+              "show": {
+                "en": "Read: “Liv sat by the rail and drew the ramp.”",
+                "sv": "Läs: ”Liv satt vid räcket och ritade rampen.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "harbour-street-details-work-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Where was Liv sitting?",
+              "sv": "Var satt Liv?"
+            },
+            "options": [
+              {
+                "en": "On the wall",
+                "sv": "På muren"
+              },
+              {
+                "en": "By the rail",
+                "sv": "Vid räcket"
+              },
+              {
+                "en": "Under the ramp",
+                "sv": "Under rampen"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "harbour-street-details-work",
+          "feedback": {
+            "en": "For a “where” question, look for a place phrase such as “behind the bench”.",
+            "sv": "Svar på en fråga om ”var” kan vara en plats som ”bakom bänken”."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Board",
+                  "sv": "Bräda"
+                },
+                {
+                  "en": "Kerb",
+                  "sv": "Trottoarkant"
+                },
+                {
+                  "en": "Notebook",
+                  "sv": "Anteckningsbok"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "harbour-street-details-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "harbour-street-details-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "“Sam found two cones behind the bench.” Where were the cones?",
+              "sv": "”Sam hittade två koner bakom bänken.” Var låg konerna?"
+            },
+            "options": [
+              {
+                "en": "Beside the rail",
+                "sv": "Vid räcket"
+              },
+              {
+                "en": "On the bench",
+                "sv": "På bänken"
+              },
+              {
+                "en": "Behind the bench",
+                "sv": "Bakom bänken"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "For a “where” question, look for a place phrase such as “behind the bench”.",
+            "sv": "Svar på en fråga om ”var” kan vara en plats som ”bakom bänken”."
+          }
+        },
+        {
+          "id": "harbour-street-details-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which words helped you find the place?",
+            "sv": "Vilka ord hjälpte dig att hitta platsen?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "reading.read-comp.harbour-street.causes",
+      "subject": "reading",
+      "unit": "reading.read-comp.harbour-street",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Why things happen",
+        "sv": "Varför saker händer"
+      },
+      "summary": {
+        "en": "Find the event. Then look for the cause or the reason someone acted.",
+        "sv": "Hitta det som hände. Leta sedan efter vad som fick det att hända eller varför personen gjorde så."
+      },
+      "beats": [
+        {
+          "id": "harbour-street-causes-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cause",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Find the event. Then look for the cause or the reason someone acted.",
+                "sv": "Hitta det som hände. Leta sedan efter vad som fick det att hända eller varför personen gjorde så."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A loose wheel wobbled. Sanna stopped to see what was wrong.",
+                "sv": "Ett löst hjul vickade. Sanna stannade för att se vad som var fel."
+              }
+            }
+          ]
+        },
+        {
+          "id": "harbour-street-causes-model-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why did Sanna stop?",
+              "sv": "Varför stannade Sanna?"
+            },
+            "options": [
+              {
+                "en": "To lend her scooter",
+                "sv": "För att låna ut sin sparkcykel"
+              },
+              {
+                "en": "To check the wobble",
+                "sv": "För att ta reda på varför hjulet vickade"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "harbour-street-causes-model",
+          "feedback": {
+            "en": "A problem can cause an action. A test can reveal what happens.",
+            "sv": "Ett problem kan få någon att göra något. Med ett försök kan du se vad som händer."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cause",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "harbour-street-causes-connect",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "pairs": [
+            [
+              {
+                "en": "Cause",
+                "sv": "Orsak"
+              },
+              {
+                "en": "The plank dipped.",
+                "sv": "Brädan sviktade."
+              }
+            ],
+            [
+              {
+                "en": "Action",
+                "sv": "Handling"
+              },
+              {
+                "en": "Mo added support.",
+                "sv": "Mo stöttade brädan."
+              }
+            ],
+            [
+              {
+                "en": "Result",
+                "sv": "Följd"
+              },
+              {
+                "en": "The plank stayed level.",
+                "sv": "Brädan höll sig plan."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "harbour-street-causes-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cause",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A loose wheel wobbled. Sanna stopped to see what was wrong.",
+            "sv": "Ett löst hjul vickade. Sanna stannade för att se vad som var fel."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A loose wheel wobbled. Sanna stopped to see what was wrong.",
+                "sv": "Ett löst hjul vickade. Sanna stannade för att se vad som var fel."
+              }
+            },
+            {
+              "show": {
+                "en": "“The plank dipped. Mo placed a block below it.”",
+                "sv": "”Brädan sviktade. Mo lade en kloss under den.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "harbour-street-causes-work-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why did Mo add a block?",
+              "sv": "Varför lade Mo en kloss under brädan?"
+            },
+            "options": [
+              {
+                "en": "To support the plank",
+                "sv": "För att stötta brädan"
+              },
+              {
+                "en": "To make the board dip",
+                "sv": "För att få brädan att svikta"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "harbour-street-causes-work",
+          "feedback": {
+            "en": "A problem can cause an action. A test can reveal what happens.",
+            "sv": "Ett problem kan få någon att göra något. Med ett försök kan du se vad som händer."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cause",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "harbour-street-causes-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "harbour-street-causes-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Lee rolled a marble down the track. She noted where it came off. What was she testing?",
+              "sv": "Lee rullade en kula för att se var den åkte av banan. Vad undersökte Lee?"
+            },
+            "options": [
+              {
+                "en": "The colour of the marble",
+                "sv": "Vilken färg kulan hade"
+              },
+              {
+                "en": "Where the marble came off",
+                "sv": "Var kulan rullade av banan"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "A problem can cause an action. A test can reveal what happens.",
+            "sv": "Ett problem kan få någon att göra något. Med ett försök kan du se vad som händer."
+          }
+        },
+        {
+          "id": "harbour-street-causes-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How do you tell a cause from a result?",
+            "sv": "Hur skiljer du en orsak från en följd?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "reading.read-comp.harbour-street.story-shape",
+      "subject": "reading",
+      "unit": "reading.read-comp.harbour-street",
+      "skills": [
+        "read-comp.events.sequence",
+        "read-comp.ideas.main"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "From events to the main message",
+        "sv": "Berättelsens budskap"
+      },
+      "summary": {
+        "en": "Put events in order. Notice how the solution connects to the problem.",
+        "sv": "Ordna händelserna. Lägg märke till hur lösningen hänger ihop med problemet."
+      },
+      "beats": [
+        {
+          "id": "harbour-street-story-shape-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Put events in order. Notice how the solution connects to the problem.",
+                "sv": "Ordna händelserna. Lägg märke till hur lösningen hänger ihop med problemet."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A cart tipped. Bea moved its load to the middle. It stayed upright.",
+                "sv": "En kärra välte. Bea flyttade lasten till mitten. Sedan stod kärran stadigt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "harbour-street-story-shape-model-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What happened before Bea moved the load?",
+              "sv": "Vad hände innan Bea flyttade lasten?"
+            },
+            "options": [
+              {
+                "en": "The cart tipped.",
+                "sv": "Kärran välte."
+              },
+              {
+                "en": "The cart stayed upright.",
+                "sv": "Kärran stod stadigt."
+              }
+            ],
+            "answer": 0
+          },
+          "why": "harbour-street-story-shape-model",
+          "feedback": {
+            "en": "A message links several events. Look at what the characters learn by acting.",
+            "sv": "Ett budskap knyter ihop flera händelser. Fundera på vad personerna lär sig av sina handlingar."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "harbour-street-story-shape-connect",
+          "skill": "read-comp.events.sequence",
+          "type": "dragSort",
+          "text": {
+            "en": "Put Ivo’s actions and discoveries in story order.",
+            "sv": "Lägg händelserna i samma ordning som de sker i berättelsen."
+          },
+          "items": [
+            {
+              "en": "Ivo noticed a leak.",
+              "sv": "Ivo upptäckte en läcka."
+            },
+            {
+              "en": "Ivo adjusted the lid.",
+              "sv": "Ivo justerade locket."
+            },
+            {
+              "en": "Ivo checked again.",
+              "sv": "Ivo kontrollerade igen."
+            }
+          ],
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "He noticed the problem, changed one thing, and checked again.",
+            "sv": "Han upptäckte problemet, ändrade en sak och kontrollerade igen."
+          }
+        },
+        {
+          "id": "harbour-street-story-shape-work",
+          "type": "worked",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A cart tipped. Bea moved its load to the middle. It stayed upright.",
+            "sv": "En kärra välte. Bea flyttade lasten till mitten. Sedan stod kärran stadigt."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A cart tipped. Bea moved its load to the middle. It stayed upright.",
+                "sv": "En kärra välte. Bea flyttade lasten till mitten. Sedan stod kärran stadigt."
+              }
+            },
+            {
+              "show": {
+                "en": "Read: “The lid leaked. Ivo adjusted it and tried again.”",
+                "sv": "Läs: ”Locket läckte. Ivo justerade det och provade igen.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "harbour-street-story-shape-work-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did Ivo do after adjusting the lid?",
+              "sv": "Vad gjorde Ivo efter att ha justerat locket?"
+            },
+            "options": [
+              {
+                "en": "Found the original leak",
+                "sv": "Upptäckte läckan"
+              },
+              {
+                "en": "Tried again",
+                "sv": "Provade igen"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "harbour-street-story-shape-work",
+          "feedback": {
+            "en": "A message links several events. Look at what the characters learn by acting.",
+            "sv": "Ett budskap knyter ihop flera händelser. Fundera på vad personerna lär sig av sina handlingar."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "harbour-street-story-shape-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "harbour-street-story-shape-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What message fits both examples?",
+              "sv": "Vilket budskap passar båda exemplen?"
+            },
+            "options": [
+              {
+                "en": "Notice a problem and test a change.",
+                "sv": "Se vad problemet är och prova att ändra något."
+              },
+              {
+                "en": "Every object needs a lid.",
+                "sv": "Alla saker behöver ett lock."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A message links several events. Look at what the characters learn by acting.",
+            "sv": "Ett budskap knyter ihop flera händelser. Fundera på vad personerna lär sig av sina handlingar."
+          }
+        },
+        {
+          "id": "harbour-street-story-shape-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What told Bea that moving the load fixed the problem? (e.g. the cart stayed upright)",
+            "sv": "Vad visade Bea att det hjälpte att flytta lasten? (t.ex. kärran välte inte)"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "reading.read-comp.harbour-street.sound-clue",
+      "subject": "reading",
+      "unit": "reading.read-comp.harbour-street",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Using sound as a clue",
+        "sv": "Ljud som ledtråd"
+      },
+      "summary": {
+        "en": "A sound word helps you imagine how something moves or what it hits.",
+        "sv": "Lägg märke till ordet som beskriver ljudet. Ljudet kan visa hur något rör sig eller vad det träffar."
+      },
+      "beats": [
+        {
+          "id": "harbour-street-sound-clue-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Thud",
+                  "sv": "Duns"
+                },
+                {
+                  "en": "Rattle",
+                  "sv": "Skrammel"
+                },
+                {
+                  "en": "Rustle",
+                  "sv": "Prassel"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A sound word helps you imagine how something moves or what it hits.",
+                "sv": "Lägg märke till ordet som beskriver ljudet. Ljudet kan visa hur något rör sig eller vad det träffar."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“The bag hit the deck with a thud.” A thud suggests a heavy impact.",
+                "sv": "”Väskan slog i golvet med en duns.” En duns är en tung smäll."
+              }
+            }
+          ]
+        },
+        {
+          "id": "harbour-street-sound-clue-model-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sound fits the bag landing heavily?",
+              "sv": "Vilket ljud passar när väskan landar tungt?"
+            },
+            "options": [
+              {
+                "en": "A whisper",
+                "sv": "En viskning"
+              },
+              {
+                "en": "A thud",
+                "sv": "En duns"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "harbour-street-sound-clue-model",
+          "feedback": {
+            "en": "Picture the object and the sound together. That helps you infer what moved.",
+            "sv": "Föreställ dig föremålet och ljudet tillsammans. Då kan du lista ut vad som rörde sig."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Thud",
+                  "sv": "Duns"
+                },
+                {
+                  "en": "Rattle",
+                  "sv": "Skrammel"
+                },
+                {
+                  "en": "Rustle",
+                  "sv": "Prassel"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "harbour-street-sound-clue-connect",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "pairs": [
+            [
+              {
+                "en": "Thud",
+                "sv": "Duns"
+              },
+              {
+                "en": "A bag hits the floor.",
+                "sv": "En väska slår i golvet."
+              }
+            ],
+            [
+              {
+                "en": "Rattle",
+                "sv": "Skrammel"
+              },
+              {
+                "en": "Bolts shake in a tin.",
+                "sv": "Bultar skakar i en burk."
+              }
+            ],
+            [
+              {
+                "en": "Rustle",
+                "sv": "Prassel"
+              },
+              {
+                "en": "Dry leaves brush together.",
+                "sv": "Torra löv gnids mot varandra."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "harbour-street-sound-clue-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Thud",
+                  "sv": "Duns"
+                },
+                {
+                  "en": "Rattle",
+                  "sv": "Skrammel"
+                },
+                {
+                  "en": "Rustle",
+                  "sv": "Prassel"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“The bag hit the deck with a thud.” A thud suggests a heavy impact.",
+            "sv": "”Väskan slog i golvet med en duns.” En duns är en tung smäll."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“The bag hit the deck with a thud.” A thud suggests a heavy impact.",
+                "sv": "”Väskan slog i golvet med en duns.” En duns är en tung smäll."
+              }
+            },
+            {
+              "show": {
+                "en": "“The loose bolts rattled in the tin.” Picture what touched the tin.",
+                "sv": "”De lösa bultarna skramlade i burken.” Föreställ dig vad som slår mot burkens väggar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "harbour-street-sound-clue-work-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does “rattled” suggest?",
+              "sv": "Vad antyder ordet ”skramlade”?"
+            },
+            "options": [
+              {
+                "en": "The bolts knocked against the tin.",
+                "sv": "Bultarna slog mot burken."
+              },
+              {
+                "en": "The bolts lay still.",
+                "sv": "Bultarna låg stilla."
+              }
+            ],
+            "answer": 0
+          },
+          "why": "harbour-street-sound-clue-work",
+          "feedback": {
+            "en": "Picture the object and the sound together. That helps you infer what moved.",
+            "sv": "Föreställ dig föremålet och ljudet tillsammans. Då kan du lista ut vad som rörde sig."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Thud",
+                  "sv": "Duns"
+                },
+                {
+                  "en": "Rattle",
+                  "sv": "Skrammel"
+                },
+                {
+                  "en": "Rustle",
+                  "sv": "Prassel"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "harbour-street-sound-clue-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "harbour-street-sound-clue-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "“Dry leaves rustled under Lina's shoes.” What does that suggest?",
+              "sv": "”Torra löv prasslade under Linas skor.” Vad antyder det?"
+            },
+            "options": [
+              {
+                "en": "Metal parts struck each other.",
+                "sv": "Metalldelar slog mot varandra."
+              },
+              {
+                "en": "The leaves made a light crackly sound.",
+                "sv": "Löven knastrade lite."
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Picture the object and the sound together. That helps you infer what moved.",
+            "sv": "Föreställ dig föremålet och ljudet tillsammans. Då kan du lista ut vad som rörde sig."
+          }
+        },
+        {
+          "id": "harbour-street-sound-clue-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which sound would you use for two metal tools bumping together?",
+            "sv": "Vilket ljudord passar när två metallverktyg slår mot varandra?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "2-2",
+      "lessons": [
+        "reading.read-comp.harbour-street.details",
+        "reading.read-comp.harbour-street.causes",
+        "reading.read-comp.harbour-street.story-shape",
+        "reading.read-comp.harbour-street.sound-clue"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "2-2",
+      "q": 0,
+      "beat": "harbour-street-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-2",
+      "q": 1,
+      "beat": "harbour-street-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-2",
+      "q": 2,
+      "beat": "harbour-street-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-2",
+      "q": 3,
+      "beat": "harbour-street-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-2",
+      "q": 4,
+      "beat": "harbour-street-causes-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "2-2",
+      "q": 5,
+      "beat": "harbour-street-details-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-2",
+      "q": 6,
+      "beat": "harbour-street-causes-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "2-2",
+      "q": 7,
+      "beat": "harbour-street-sound-clue-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "2-2",
+      "q": 8,
+      "beat": "harbour-street-story-shape-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "2-2",
+      "q": 9,
+      "beat": "harbour-street-story-shape-work",
+      "skill": "read-comp.ideas.main"
+    }
+  ]
+}

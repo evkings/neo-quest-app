@@ -1,0 +1,816 @@
+{
+  "unit": "science.world.fair-test-planner",
+  "lessons": [
+    {
+      "id": "science.world.fair-test-planner.question",
+      "subject": "science",
+      "unit": "science.world.fair-test-planner",
+      "skills": [
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific inquiry"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "A question you can test",
+        "sv": "En fråga du kan testa"
+      },
+      "summary": {
+        "en": "A testable question links a change to an outcome you can observe or measure.",
+        "sv": "En fråga går att testa om du kan göra en ändring och se vad som händer. Du kan också mäta resultatet."
+      },
+      "beats": [
+        {
+          "id": "fair-test-planner-question-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Question",
+                  "sv": "Fråga"
+                },
+                {
+                  "en": "Prediction",
+                  "sv": "Förutsägelse"
+                },
+                {
+                  "en": "Reason",
+                  "sv": "Motivering"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A testable question links a change to an outcome you can observe or measure.",
+                "sv": "En fråga går att testa om du kan göra en ändring och se vad som händer. Du kan också mäta resultatet."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A hypothesis gives a prediction you can test and a reason for it.",
+                "sv": "En hypotes säger vad du tror händer och varför. Den går att testa."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Ask your question, predict, plan, test and record. Then use your evidence to conclude.",
+                "sv": "Ställ en fråga, gissa vad som händer och planera försöket. Testa, anteckna och dra en slutsats av resultaten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fair-test-planner-question-try",
+          "type": "dragSort",
+          "skill": "read-comp.evidence.support",
+          "text": {
+            "en": "Put the investigation steps in order.",
+            "sv": "Lägg undersökningens steg i ordning."
+          },
+          "items": [
+            {
+              "en": "Make a prediction with a reason",
+              "sv": "Gör en förutsägelse och motivera den"
+            },
+            {
+              "en": "Draw a conclusion",
+              "sv": "Dra en slutsats"
+            },
+            {
+              "en": "Ask a testable question",
+              "sv": "Ställ en fråga som går att testa"
+            },
+            {
+              "en": "Plan what changes and what stays the same",
+              "sv": "Planera vad du ska ändra och vad som ska vara likadant"
+            },
+            {
+              "en": "Test and record what happens",
+              "sv": "Testa och anteckna vad som händer"
+            }
+          ],
+          "order": [
+            2,
+            0,
+            3,
+            4,
+            1
+          ],
+          "feedback": {
+            "en": "Begin with a question. Use the recorded results to draw a conclusion.",
+            "sv": "Börja med en fråga. Använd dina antecknade resultat för att dra en slutsats."
+          }
+        },
+        {
+          "id": "fair-test-planner-question-work",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Surface",
+                  "sv": "Underlag"
+                },
+                {
+                  "en": "Roll distance",
+                  "sv": "Rullsträcka"
+                },
+                {
+                  "en": "Friction",
+                  "sv": "Friktion"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Compare a toy car rolling over carpet and tile. Measure from the same line.",
+            "sv": "Jämför hur en leksaksbil rullar på matta och kakel. Mät från samma linje."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Compare a toy car rolling over carpet and tile. Measure from the same line.",
+                "sv": "Jämför hur en leksaksbil rullar på matta och kakel. Mät från samma linje."
+              }
+            },
+            {
+              "show": {
+                "en": "Predict that it rolls a shorter distance on carpet. Give a reason you can investigate.",
+                "sv": "Du tror att bilen rullar en kortare sträcka på mattan. Välj en förklaring som går att undersöka."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which reason fits the prediction?",
+                  "sv": "Vilken motivering passar förutsägelsen?"
+                },
+                "options": [
+                  {
+                    "en": "The carpet can resist rolling more.",
+                    "sv": "Mattan kan bromsa bilen mer när den rullar."
+                  },
+                  {
+                    "en": "The car has a nice colour.",
+                    "sv": "Bilen har en fin färg."
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "A carpet can resist the turning wheels more than smooth tile does.",
+                "sv": "En matta kan bromsa hjulen mer än slätt kakel."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fair-test-planner-question-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "fair-test-planner-question-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which question can a roll test answer?",
+              "sv": "Vilken fråga kan du besvara genom att låta bilen rulla?"
+            },
+            "options": [
+              {
+                "en": "Which surface looks best?",
+                "sv": "Vilket underlag ser bäst ut?"
+              },
+              {
+                "en": "Which surface gives a longer roll?",
+                "sv": "På vilket underlag rullar bilen längre?"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Roll distance can be measured and compared across surfaces.",
+            "sv": "Rullsträckan går att mäta och jämföra på olika underlag."
+          }
+        },
+        {
+          "id": "fair-test-planner-question-reflect",
+          "type": "reflect",
+          "skill": "read-comp.evidence.support",
+          "prompt": {
+            "en": "If you guessed wood would give the longest roll, what result could change your mind? (e.g. it rolled farther on felt)",
+            "sv": "Om du trodde att kulan skulle rulla längst på trä, vilket resultat kan få dig att tänka om? (t.ex. den rullade längre på filt)"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "science.world.fair-test-planner.variables",
+      "subject": "science",
+      "unit": "science.world.fair-test-planner",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific inquiry"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Change one variable",
+        "sv": "Ändra en variabel"
+      },
+      "summary": {
+        "en": "A variable is something that can change or vary in an investigation.",
+        "sv": "En variabel är något som kan variera i en undersökning."
+      },
+      "beats": [
+        {
+          "id": "fair-test-planner-variables-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Change",
+                  "sv": "Ändra"
+                },
+                {
+                  "en": "Measure",
+                  "sv": "Mät"
+                },
+                {
+                  "en": "Keep the same",
+                  "sv": "Behåll samma"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A variable is something that can change or vary in an investigation.",
+                "sv": "En variabel är något som kan variera i en undersökning."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "You choose levels of the independent variable. You measure the dependent variable as the outcome.",
+                "sv": "Du väljer vilka värden du ska testa på den oberoende variabeln. Den beroende variabeln är det du mäter som resultat."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Keep other factors the same. Two changes make it hard to tell what caused the result.",
+                "sv": "Se till att resten är likadant. Om du ändrar två saker blir det svårt att veta vad som påverkade resultatet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fair-test-planner-variables-try",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "text": {
+            "en": "Match each role with its meaning.",
+            "sv": "Para ihop varje typ av variabel med rätt förklaring."
+          },
+          "pairs": [
+            [
+              {
+                "en": "Independent variable",
+                "sv": "Oberoende variabel"
+              },
+              {
+                "en": "What you choose to change",
+                "sv": "Det du väljer att ändra"
+              }
+            ],
+            [
+              {
+                "en": "Dependent variable",
+                "sv": "Beroende variabel"
+              },
+              {
+                "en": "The result you measure",
+                "sv": "Resultatet du mäter"
+              }
+            ],
+            [
+              {
+                "en": "Control variable",
+                "sv": "Kontrollvariabel"
+              },
+              {
+                "en": "What you keep the same",
+                "sv": "Det du ser till är likadant varje gång"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "fair-test-planner-variables-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramp surface",
+                  "sv": "Rampens yta"
+                },
+                {
+                  "en": "Roll distance",
+                  "sv": "Rullsträcka"
+                },
+                {
+                  "en": "Height and ball",
+                  "sv": "Höjd och kula"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "You change just the ramp surface to see what happens to roll distance.",
+            "sv": "Du ändrar bara rampens yta för att se vad som händer med rullsträckan."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "You change just the ramp surface to see what happens to roll distance.",
+                "sv": "Du ändrar bara rampens yta för att se vad som händer med rullsträckan."
+              }
+            },
+            {
+              "show": {
+                "en": "Use the same ball and ramp height for both surfaces.",
+                "sv": "Använd samma kula och ramphöjd med båda ytorna."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which is the dependent variable?",
+                  "sv": "Vad är den beroende variabeln?"
+                },
+                "options": [
+                  {
+                    "en": "Ramp surface",
+                    "sv": "Rampens yta"
+                  },
+                  {
+                    "en": "Roll distance",
+                    "sv": "Rullsträckan"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Roll distance is the measured outcome of the change in surface.",
+                "sv": "När du byter yta mäter du hur långt kulan rullar. Det är rullsträckan som blir resultatet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fair-test-planner-variables-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "fair-test-planner-variables-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You change a ramp’s height and switch balls. What would make the comparison fairer?",
+              "sv": "Du ändrar ramphöjden och byter kula. Vad gör jämförelsen mer rättvis?"
+            },
+            "options": [
+              {
+                "en": "Change height and use the same ball.",
+                "sv": "Ändra höjden och använd samma kula."
+              },
+              {
+                "en": "Change height and switch balls again.",
+                "sv": "Ändra höjden och byt kula igen."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Keep the ball the same so the height is the only change.",
+            "sv": "Använd samma kula så att höjden är det enda som ändras."
+          }
+        },
+        {
+          "id": "fair-test-planner-variables-reflect",
+          "type": "reflect",
+          "skill": "read-vocab.context.simple",
+          "prompt": {
+            "en": "Why can two changes hide which one affected your result?",
+            "sv": "Varför kan två ändringar göra det svårt att veta vad som påverkade resultatet?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "science.world.fair-test-planner.measure",
+      "subject": "science",
+      "unit": "science.world.fair-test-planner",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific inquiry"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Measure and repeat",
+        "sv": "Mät och upprepa"
+      },
+      "summary": {
+        "en": "Repeat a test so you can see how much the results vary.",
+        "sv": "Upprepa ett försök så ser du hur mycket resultaten varierar."
+      },
+      "beats": [
+        {
+          "id": "fair-test-planner-measure-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Same zero line",
+                  "sv": "Samma nollinje"
+                },
+                {
+                  "en": "Repeat rolls",
+                  "sv": "Upprepa försök"
+                },
+                {
+                  "en": "Total ÷ count",
+                  "sv": "Summa ÷ antal"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Repeat a test so you can see how much the results vary.",
+                "sv": "Upprepa ett försök så ser du hur mycket resultaten varierar."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use a tape measure for long rolls. Line up zero with the same mark.",
+                "sv": "Använd måttband för långa rullsträckor. Lägg nollan vid samma markering varje gång."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "An unusually different result is an anomaly. Check what happened and repeat to investigate.",
+                "sv": "Ett ovanligt resultat kallas ett avvikande värde. Undersök vad som hände och gör om försöket."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Find the mean by adding the distances and dividing by the number of rolls.",
+                "sv": "Räkna ut medelvärdet genom att lägga ihop sträckorna och dela med antalet försök."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fair-test-planner-measure-try",
+          "type": "match",
+          "skill": "data.summary.centre",
+          "text": {
+            "en": "Match each action to its purpose.",
+            "sv": "Para ihop varje handling med vad den hjälper dig att göra."
+          },
+          "pairs": [
+            [
+              {
+                "en": "Repeat under the same conditions",
+                "sv": "Upprepa under samma förhållanden"
+              },
+              {
+                "en": "See how much results vary",
+                "sv": "Se hur mycket resultaten varierar"
+              }
+            ],
+            [
+              {
+                "en": "Check a very different result",
+                "sv": "Granska ett värde som avviker mycket"
+              },
+              {
+                "en": "Look for a cause",
+                "sv": "Leta efter en orsak"
+              }
+            ],
+            [
+              {
+                "en": "Use a tape measure from zero",
+                "sv": "Mät från noll på måttbandet"
+              },
+              {
+                "en": "Compare long distances consistently",
+                "sv": "Mät långa sträckor på samma sätt"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "fair-test-planner-measure-work",
+          "type": "worked",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "90 + 96 + 99",
+                  "sv": "90 + 96 + 99"
+                },
+                {
+                  "en": "Total · 285 cm",
+                  "sv": "Summa · 285 cm"
+                },
+                {
+                  "en": "Divide by 3",
+                  "sv": "Dela med 3"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Three valid rolls add to 285 cm.",
+            "sv": "Rullsträckorna från tre försök utan störningar blir sammanlagt 285 cm."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Three valid rolls add to 285 cm.",
+                "sv": "Rullsträckorna från tre försök utan störningar blir sammanlagt 285 cm."
+              }
+            },
+            {
+              "show": {
+                "en": "Share that total equally among the three rolls to find their mean.",
+                "sv": "Dela den sammanlagda sträckan med tre för att få medelvärdet."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the mean distance?",
+                  "sv": "Vad är medelvärdet för sträckan?"
+                },
+                "options": [
+                  {
+                    "en": "95 cm",
+                    "sv": "95 cm"
+                  },
+                  {
+                    "en": "285 cm",
+                    "sv": "285 cm"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "285 divided by 3 is 95. Keep the unit in the answer.",
+                "sv": "285 delat med 3 är 95. Skriv enheten i svaret."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fair-test-planner-measure-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "why": "fair-test-planner-measure-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two rolls reach about 110 cm. One reaches 35 cm. What should you do?",
+              "sv": "Bilen rullar ungefär 110 cm i två försök och 35 cm i ett. Vad gör du?"
+            },
+            "options": [
+              {
+                "en": "Keep only the longest roll.",
+                "sv": "Spara bara det försök där bilen rullade längst."
+              },
+              {
+                "en": "Check what happened and repeat under the same conditions.",
+                "sv": "Undersök vad som hände och upprepa under samma förhållanden."
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Check for a cause and repeat before deciding what the unusual roll means.",
+            "sv": "Leta efter en orsak och upprepa innan du tolkar det ovanliga resultatet."
+          }
+        },
+        {
+          "id": "fair-test-planner-measure-apply",
+          "notePrompt": {
+            "en": "Which roll distance stood out from the others? (e.g. one was much shorter)",
+            "sv": "Vilken rullsträcka skilde sig från de andra? (t.ex. en var mycket kortare)"
+          },
+          "type": "realWorld",
+          "skill": "data.summary.centre",
+          "place": {
+            "en": "On a clear floor",
+            "sv": "På en fri golvyta"
+          },
+          "kit": [
+            {
+              "en": "Low toy ramp, toy car, tape, tape measure and paper",
+              "sv": "Låg leksaksramp, leksaksbil, tejp, måttband och papper"
+            }
+          ],
+          "steps": [
+            {
+              "en": "With an adult, place a low ramp on a clear floor. Mark a line at its foot.",
+              "sv": "Ta hjälp av en vuxen och ställ en låg ramp på en fri golvyta. Markera en linje vid rampens fot."
+            },
+            {
+              "en": "Release the same car three times from the same spot. Measure each roll from the line.",
+              "sv": "Släpp samma bil tre gånger från samma punkt. Mät varje rullsträcka från linjen."
+            },
+            {
+              "en": "Write each distance with its unit. Look for an unusual result and calculate the mean.",
+              "sv": "Skriv varje sträcka med enhet. Leta efter avvikande värden och räkna ut medelvärdet."
+            }
+          ],
+          "adult": true,
+          "evidence": "note"
+        },
+        {
+          "id": "fair-test-planner-measure-reflect",
+          "type": "reflect",
+          "skill": "data.summary.centre",
+          "prompt": {
+            "en": "What would you check first if one roll stopped much closer to the line?",
+            "sv": "Vad skulle du undersöka först om bilen stannade mycket närmare linjen i ett försök?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "5-6",
+      "lessons": [
+        "science.world.fair-test-planner.question",
+        "science.world.fair-test-planner.variables",
+        "science.world.fair-test-planner.measure"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "5-6",
+      "q": 0,
+      "beat": "fair-test-planner-variables-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "5-6",
+      "q": 1,
+      "beat": "fair-test-planner-variables-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "5-6",
+      "q": 2,
+      "beat": "fair-test-planner-variables-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "5-6",
+      "q": 3,
+      "beat": "fair-test-planner-question-model",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "5-6",
+      "q": 4,
+      "beat": "fair-test-planner-question-model",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "5-6",
+      "q": 5,
+      "beat": "fair-test-planner-measure-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "5-6",
+      "q": 6,
+      "beat": "fair-test-planner-variables-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "5-6",
+      "q": 7,
+      "beat": "fair-test-planner-variables-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "5-6",
+      "q": 8,
+      "beat": "fair-test-planner-question-model",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "5-6",
+      "q": 9,
+      "beat": "fair-test-planner-measure-work",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "5-6",
+      "q": 10,
+      "beat": "fair-test-planner-measure-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "5-6",
+      "q": 11,
+      "beat": "fair-test-planner-measure-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "5-6",
+      "q": 12,
+      "beat": "fair-test-planner-measure-model",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "5-6",
+      "q": 13,
+      "beat": "fair-test-planner-variables-model",
+      "skill": "read-vocab.context.simple"
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "unit": "physics.world.height-trials",
+  "lessons": [
+    {
+      "id": "physics.world.height-trials.measure-each-height",
+      "subject": "physics",
+      "unit": "physics.world.height-trials",
+      "skills": [
+        "measurement.length.metric"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 3,
+      "prerequisites": [],
+      "title": {
+        "en": "Measure each setup",
+        "sv": "Mät ramphöjden"
+      },
+      "summary": {
+        "en": "Book thickness can vary. Measure the actual vertical height every time you change the stack.",
+        "sv": "Böcker kan vara olika tjocka. Mät höjden lodrätt varje gång du ändrar bokhögen."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Vertical height",
+                  "sv": "Lodrät höjd"
+                },
+                {
+                  "en": "Release mark",
+                  "sv": "Släppunkt"
+                },
+                {
+                  "en": "Roll distance",
+                  "sv": "Rullsträcka"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Book thickness can vary.",
+                "sv": "Böcker kan vara olika tjocka."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Measure the actual vertical height every time you change the stack.",
+                "sv": "Mät höjden lodrätt varje gång du ändrar bokhögen."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Height is what you change. Roll distance is the dependent variable you measure after the release.",
+                "sv": "Höjden är det du ändrar. Rullsträckan är den beroende variabeln du mäter efter släppet."
+              }
+            }
+          ],
+          "id": "height-trials-measure-each-height-explainer",
+          "skill": "measurement.length.metric"
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Change on purpose",
+                "sv": "Det du ändrar"
+              },
+              {
+                "en": "Ramp height",
+                "sv": "Ramphöjd"
+              }
+            ],
+            [
+              {
+                "en": "Measure as outcome",
+                "sv": "Det du mäter"
+              },
+              {
+                "en": "Distance beyond the base line",
+                "sv": "Sträckan från rampens fot"
+              }
+            ],
+            [
+              {
+                "en": "Keep fixed",
+                "sv": "Det du håller oförändrat"
+              },
+              {
+                "en": "Marble, surface and release mark",
+                "sv": "Kula, underlag och släppunkt"
+              }
+            ]
+          ],
+          "id": "height-trials-measure-each-height-match"
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Stack A: 2 books",
+                  "sv": "Stapel A: 2 böcker"
+                },
+                {
+                  "en": "Stack B: 2 books",
+                  "sv": "Stapel B: 2 böcker"
+                },
+                {
+                  "en": "5 cm and 9 cm",
+                  "sv": "5 cm och 9 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Two stacks can have the same number of books and give different heights.",
+            "sv": "Två högar kan ha lika många böcker och ändå vara olika höga."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Two stacks can have the same number of books and give different heights.",
+                "sv": "Två högar kan ha lika många böcker och ändå vara olika höga."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "You add a book to the ramp’s support.",
+                "sv": "Du lägger en bok till i högen under rampen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Ramp raised again",
+                      "sv": "Rampen har höjts igen"
+                    },
+                    {
+                      "en": "One book added",
+                      "sv": "En bok har lagts till"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What belongs in the height column?",
+                  "sv": "Vad ska stå i kolumnen för höjd?"
+                },
+                "options": [
+                  {
+                    "en": "The number of books in the stack",
+                    "sv": "Antalet böcker i högen"
+                  },
+                  {
+                    "en": "The ruler reading from floor to top",
+                    "sv": "Höjden från golvet till toppen, mätt med linjal"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Record the measured height and its unit. Book count alone misses differences between books.",
+                "sv": "Skriv höjden du mätte och vilken enhet du använde. Antalet böcker visar inte hur tjocka de är."
+              }
+            }
+          ],
+          "id": "height-trials-measure-each-height-worked",
+          "skill": "measurement.length.metric"
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You test five heights with the same marble. Which outcome is the dependent variable?",
+              "sv": "Du testar fem höjder med samma kula. Vilket resultat är den beroende variabeln?"
+            },
+            "options": [
+              {
+                "en": "Roll distance",
+                "sv": "Rullsträckan"
+              },
+              {
+                "en": "Ramp height",
+                "sv": "Ramphöjden"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "height-trials-measure-each-height-worked",
+          "feedback": {
+            "en": "You set the height. The roll distance is what responds to the test setup.",
+            "sv": "Du väljer höjden och mäter hur långt kulan rullar med den höjden."
+          },
+          "id": "height-trials-measure-each-height-check",
+          "skill": "measurement.length.metric"
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "What might change if you switch to a different marble?",
+            "sv": "Vad kan ändras om du byter kula?"
+          },
+          "mode": "text",
+          "id": "height-trials-measure-each-height-reflect"
+        }
+      ]
+    },
+    {
+      "id": "physics.world.height-trials.mean-and-range",
+      "subject": "physics",
+      "unit": "physics.world.height-trials",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Describe each set of rolls",
+        "sv": "Medelvärde och variationsbredd"
+      },
+      "summary": {
+        "en": "Use the mean for a typical roll. The range shows the spread between extremes.",
+        "sv": "Använd medelvärdet för en typisk rullsträcka. Variationsbredden visar skillnaden mellan det största och minsta värdet."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Three trials",
+                  "sv": "Tre försök"
+                },
+                {
+                  "en": "One mean",
+                  "sv": "Ett medelvärde"
+                },
+                {
+                  "en": "One range",
+                  "sv": "En variationsbredd"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use the mean for a typical roll.",
+                "sv": "Medelvärdet ger en bild av hur långt kulan brukar rulla."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The range shows the spread between extremes.",
+                "sv": "Variationsbredden visar skillnaden mellan det största och minsta värdet."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A small range means the measurements are close together. It does not show whether they are accurate.",
+                "sv": "En liten variationsbredd betyder att mätvärdena ligger nära varandra. Den visar inte om de är korrekta."
+              }
+            }
+          ],
+          "id": "height-trials-mean-and-range-explainer",
+          "skill": "data.summary.centre"
+        },
+        {
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mean",
+                  "sv": "Medelvärde"
+                },
+                {
+                  "en": "Range",
+                  "sv": "Variationsbredd"
+                },
+                {
+                  "en": "One row",
+                  "sv": "En resultatrad"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              "reveal": {
+                "en": "Sum divided by number of trials",
+                "sv": "Summan delad med antalet försök"
+              }
+            },
+            {
+              "label": {
+                "en": "Range",
+                "sv": "Variationsbredd"
+              },
+              "reveal": {
+                "en": "Largest minus smallest",
+                "sv": "Största värdet minus det minsta"
+              }
+            },
+            {
+              "label": {
+                "en": "One results row",
+                "sv": "En rad med resultat"
+              },
+              "reveal": {
+                "en": "Height, three rolls and their mean",
+                "sv": "Höjd, tre rullsträckor och deras medelvärde"
+              }
+            }
+          ],
+          "id": "height-trials-mean-and-range-tapReveal"
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 110,
+              "max": 130,
+              "value": 120
+            }
+          },
+          "previewText": {
+            "en": "For rolls of 114, 120 and 126 cm, the marker shows the mean, 120 cm. The range is 12 cm.",
+            "sv": "Rullsträckorna är 114, 120 och 126 cm. Markören visar medelvärdet på 120 cm. Variationsbredden är 12 cm."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For rolls of 114, 120 and 126 cm, the marker shows the mean, 120 cm. The range is 12 cm.",
+                "sv": "Rullsträckorna är 114, 120 och 126 cm. Markören visar medelvärdet på 120 cm. Variationsbredden är 12 cm."
+              },
+              "highlight": "marker"
+            },
+            {
+              "show": {
+                "en": "The three readings add to 468 cm.",
+                "sv": "De tre sträckorna är sammanlagt 468 cm."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "152, 156, 160 cm",
+                      "sv": "152, 156, 160 cm"
+                    },
+                    {
+                      "en": "Total: 468 cm",
+                      "sv": "Summa: 468 cm"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the mean?",
+                  "sv": "Vad är medelvärdet?"
+                },
+                "options": [
+                  {
+                    "en": "156 cm",
+                    "sv": "156 cm"
+                  },
+                  {
+                    "en": "8 cm",
+                    "sv": "8 cm"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Divide the total by three. Eight is the range of these readings.",
+                "sv": "Dela summan med tre. Åtta är variationsbredden för de här värdena."
+              }
+            }
+          ],
+          "id": "height-trials-mean-and-range-worked",
+          "skill": "data.summary.centre"
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the range of 183, 170 and 178 cm?",
+              "sv": "Vad är variationsbredden för 183, 170 och 178 cm?"
+            },
+            "options": [
+              {
+                "en": "5 cm",
+                "sv": "5 cm"
+              },
+              {
+                "en": "13 cm",
+                "sv": "13 cm"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "height-trials-mean-and-range-worked",
+          "feedback": {
+            "en": "Subtract 170 from 183. You only need the largest and smallest readings.",
+            "sv": "Dra bort 170 från 183. Värdet i mitten behövs inte här."
+          },
+          "id": "height-trials-mean-and-range-check",
+          "skill": "data.summary.centre"
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "Why record every distance as well as the mean?",
+            "sv": "Varför ska du skriva upp både alla sträckor och medelvärdet?"
+          },
+          "mode": "text",
+          "id": "height-trials-mean-and-range-reflect"
+        }
+      ]
+    },
+    {
+      "id": "physics.world.height-trials.height-patterns",
+      "subject": "physics",
+      "unit": "physics.world.height-trials",
+      "skills": [
+        "data.samples.compare"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Read the height pattern",
+        "sv": "Höjd och rullsträcka"
+      },
+      "summary": {
+        "en": "A positive correlation means two quantities tend to rise together. Here they are height and mean roll distance.",
+        "sv": "Vid ett positivt samband brukar värdena öka tillsammans. Här jämför du rampens höjd med bilens genomsnittliga rullsträcka."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Height ↑",
+                  "sv": "Höjd ↑"
+                },
+                {
+                  "en": "Mean distance ↑",
+                  "sv": "Genomsnittlig rullsträcka ↑"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A positive correlation means two quantities tend to rise together. Here they are height and mean roll distance.",
+                "sv": "Vid ett positivt samband brukar värdena öka tillsammans. Här jämför du rampens höjd med bilens genomsnittliga rullsträcka."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A pattern can guide a prediction.",
+                "sv": "Ett mönster kan hjälpa dig att förutsäga ett värde."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Check it with more data because the pattern may change.",
+                "sv": "Gör fler mätningar för att se om mönstret håller."
+              }
+            }
+          ],
+          "id": "height-trials-height-patterns-explainer",
+          "skill": "data.samples.compare"
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Higher height, longer mean roll",
+                "sv": "Ju högre ramp, desto längre rullsträcka i genomsnitt"
+              },
+              {
+                "en": "Positive correlation",
+                "sv": "Positivt samband"
+              }
+            ],
+            [
+              {
+                "en": "Slightly different rolls at one height",
+                "sv": "Små skillnader mellan försök på samma höjd"
+              },
+              {
+                "en": "Spread within a setup",
+                "sv": "Spridning vid samma höjd"
+              }
+            ],
+            [
+              {
+                "en": "Estimate beyond the table",
+                "sv": "Uppskattning utanför tabellen"
+              },
+              {
+                "en": "A prediction to test",
+                "sv": "En förutsägelse att undersöka"
+              }
+            ]
+          ],
+          "id": "height-trials-height-patterns-match"
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5 cm → 35 cm",
+                  "sv": "5 cm → 35 cm"
+                },
+                {
+                  "en": "10 cm → 70 cm",
+                  "sv": "10 cm → 70 cm"
+                },
+                {
+                  "en": "15 cm → 105 cm",
+                  "sv": "15 cm → 105 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Here the height goes up by 5 cm per row. The roll distance rises by 35 cm.",
+            "sv": "Här ökar höjden med 5 cm per rad. Rullsträckan ökar med 35 cm."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Here the height goes up by 5 cm per row. The roll distance rises by 35 cm.",
+                "sv": "Här ökar höjden med 5 cm per rad. Rullsträckan ökar med 35 cm."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Suppose 4 cm more height adds 28 cm of roll distance.",
+                "sv": "Tänk dig att rullsträckan ökar med 28 cm för varje 4 cm högre ramp."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 cm → 28 cm",
+                      "sv": "4 cm → 28 cm"
+                    },
+                    {
+                      "en": "8 cm → 56 cm",
+                      "sv": "8 cm → 56 cm"
+                    },
+                    {
+                      "en": "12 cm → ?",
+                      "sv": "12 cm → ?"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Suppose the roll distance increases by the same amount again. What do you predict at 12 cm?",
+                  "sv": "Rullsträckan ökar lika mycket igen. Hur lång tror du att sträckan blir vid 12 cm?"
+                },
+                "options": [
+                  {
+                    "en": "60 cm",
+                    "sv": "60 cm"
+                  },
+                  {
+                    "en": "84 cm",
+                    "sv": "84 cm"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Height rises by another 4 cm. Add another 28 cm to the predicted roll.",
+                "sv": "Rampens höjd ökar med 4 cm till. Lägg till 28 cm för att uppskatta den nya rullsträckan."
+              }
+            }
+          ],
+          "id": "height-trials-height-patterns-worked",
+          "skill": "data.samples.compare"
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Means rise from 60 to 75 to 91 cm as height rises. What pattern is that?",
+              "sv": "När rampen blir högre ökar den genomsnittliga rullsträckan från 60 till 75 och sedan till 91 cm. Vad är det för samband?"
+            },
+            "options": [
+              {
+                "en": "Positive correlation",
+                "sv": "Positivt samband"
+              },
+              {
+                "en": "Negative correlation",
+                "sv": "Negativt samband"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "height-trials-height-patterns-worked",
+          "feedback": {
+            "en": "Both measured quantities go up together across those three heights.",
+            "sv": "De tre höjderna visar ett mönster. Ju högre ramp, desto längre rullsträcka i genomsnitt."
+          },
+          "id": "height-trials-height-patterns-check",
+          "skill": "data.samples.compare"
+        },
+        {
+          "type": "realWorld",
+          "place": {
+            "en": "Clear hallway",
+            "sv": "Fri golvyta i hallen"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "Tray, books and marble",
+              "sv": "Bricka, böcker och kula"
+            },
+            {
+              "en": "Tape, ruler and notebook",
+              "sv": "Tejp, linjal och anteckningsbok"
+            }
+          ],
+          "steps": [
+            {
+              "en": "With an adult, brace a low tray at five safe heights. Measure each height vertically.",
+              "sv": "Ta hjälp av en vuxen och stötta upp brickan på fem olika låga höjder. Mät varje höjd lodrätt."
+            },
+            {
+              "en": "Release the same marble three times per height from the marked spot.",
+              "sv": "Släpp samma kula tre gånger per höjd från den markerade punkten."
+            },
+            {
+              "en": "Measure from the same floor line. Make one row per height and add its mean.",
+              "sv": "Mät från samma linje på golvet. Skriv upp sträckorna och medelvärdet på en rad per höjd."
+            },
+            {
+              "en": "Write one sentence describing the pattern you see.",
+              "sv": "Skriv en mening som beskriver mönstret du ser."
+            }
+          ],
+          "evidence": "note",
+          "id": "height-trials-height-patterns-realWorld",
+          "notePrompt": {
+            "en": "What happened to roll distance as you raised the ramp? (e.g. the marble went farther)",
+            "sv": "Vad hände med rullsträckan när du höjde rampen? (t.ex. kulan rullade längre)"
+          }
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "What new trial would help test whether your pattern continues?",
+            "sv": "Vilket nytt försök kan visa om mönstret fortsätter?"
+          },
+          "mode": "text",
+          "id": "height-trials-height-patterns-reflect"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-7",
+      "lessons": [
+        "physics.world.height-trials.measure-each-height",
+        "physics.world.height-trials.mean-and-range",
+        "physics.world.height-trials.height-patterns"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-7",
+      "q": 0,
+      "beat": "height-trials-mean-and-range-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "6-7",
+      "q": 1,
+      "beat": "height-trials-mean-and-range-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "6-7",
+      "q": 2,
+      "beat": "height-trials-mean-and-range-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "6-7",
+      "q": 3,
+      "beat": "height-trials-mean-and-range-explainer",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "6-7",
+      "q": 4,
+      "beat": "height-trials-height-patterns-explainer",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "6-7",
+      "q": 5,
+      "beat": "height-trials-measure-each-height-explainer",
+      "skill": "measurement.length.metric"
+    },
+    {
+      "mission": "6-7",
+      "q": 6,
+      "beat": "height-trials-height-patterns-worked",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "6-7",
+      "q": 7,
+      "beat": "height-trials-measure-each-height-explainer",
+      "skill": "measurement.length.metric"
+    }
+  ]
+}
