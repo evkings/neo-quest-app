@@ -1,0 +1,1553 @@
+{
+  "unit": "day5.skill-map",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day5.logic.skill-map",
+      "subject": "maths",
+      "unit": "day5.skill-map",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-comp.evidence.support",
+        "fractions.amount.find",
+        "geometry.coordinates.plot",
+        "data.sort.group"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Week 1 Boss & Skill Map Reveal",
+        "sv": "Veckans final och nya kunskapskarta"
+      },
+      "summary": {
+        "en": "Bring your skills together and finish the week’s harbour route.",
+        "sv": "Använd veckans kunskaper tillsammans och slutför rutten genom hamnen."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day5.logic.skill-map.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day5.logic.skill-map.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day5.logic.skill-map.maths-pair-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day5.logic.skill-map.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day5.logic.skill-map.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read the clue",
+                  "sv": "Läs ledtråden"
+                },
+                {
+                  "en": "Check the detail",
+                  "sv": "Kolla detaljen"
+                },
+                {
+                  "en": "Choose a move",
+                  "sv": "Välj nästa steg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A clue can be a number, a word or a point on a map.",
+                "sv": "En ledtråd kan vara ett tal, ett ord eller en punkt på kartan."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Find what the task asks you to do before you choose a move.",
+                "sv": "Se vad uppgiften ber dig göra innan du väljer nästa steg."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Reason",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Rule",
+                  "sv": "Regel"
+                },
+                {
+                  "en": "Evidence",
+                  "sv": "Belägg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Use a reason to explain a choice. Use a rule to check it.",
+                "sv": "Använd en orsak för att förklara ett val. Använd en regel för att kontrollera det."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A text clue, a calculation or a comparison can support your answer.",
+                "sv": "En textledtråd, en uträkning eller en jämförelse kan ge stöd för svaret."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find a clue",
+                  "sv": "Hitta en ledtråd"
+                },
+                {
+                  "en": "Try an idea",
+                  "sv": "Pröva en idé"
+                },
+                {
+                  "en": "Use a hint",
+                  "sv": "Ta hjälp av en ledtråd"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "When a clue is tricky, try a hint and take another look.",
+                "sv": "När en uppgift känns klurig kan du ta hjälp och läsa igen."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Every thoughtful attempt helps build a picture of your skills.",
+                "sv": "Varje försök hjälper till att visa vad du kan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Pip’s note: “Bring half the flags to the east dock.”",
+                  "sv": "Pip’s note: “Bring half the flags to the east dock.”"
+                },
+                {
+                  "en": "12 flags",
+                  "sv": "12 flaggor"
+                },
+                {
+                  "en": "North-up map",
+                  "sv": "Karta med norr uppåt"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Read the instruction. We need half the flags and the east dock.",
+                "sv": "Läs instruktionen. Vi behöver hälften av flaggorna och kajen i öster."
+              }
+            },
+            {
+              "show": {
+                "en": "Split 12 flags into equal groups. Half is 6.",
+                "sv": "Dela 12 flaggor i lika stora grupper. Hälften är 6."
+              }
+            },
+            {
+              "show": {
+                "en": "East is to the right on this map. Send 6 flags to that dock.",
+                "sv": "Öster är åt höger på kartan. Skicka 6 flaggor till den kajen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each card to inspect the clues.",
+            "sv": "Öppna varje kort och granska ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Reading dock",
+                  "sv": "Läskajen"
+                },
+                {
+                  "en": "Swedish studio",
+                  "sv": "Svenska studion"
+                },
+                {
+                  "en": "Science buoy",
+                  "sv": "Naturbojen"
+                },
+                {
+                  "en": "Logic lock",
+                  "sv": "Logiklåset"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Reading dock",
+                "sv": "Läskajen"
+              },
+              "reveal": {
+                "en": "“The flag drooped.” That detail suggests little wind.",
+                "sv": "”The flag drooped.” Det tyder på svag vind."
+              }
+            },
+            {
+              "label": {
+                "en": "Swedish studio",
+                "sv": "Svenska studion"
+              },
+              "reveal": {
+                "en": "”Solen gick ner. Därför tände vi lampan.” Därför knyter följden till orsaken.",
+                "sv": "”Solen gick ner. Därför tände vi lampan.” Därför knyter följden till orsaken."
+              }
+            },
+            {
+              "label": {
+                "en": "Science buoy",
+                "sv": "Naturbojen"
+              },
+              "reveal": {
+                "en": "A floating sample has lower average density than the water.",
+                "sv": "Ett flytande prov har lägre medeldensitet än vattnet."
+              }
+            },
+            {
+              "label": {
+                "en": "Logic lock",
+                "sv": "Logiklåset"
+              },
+              "reveal": {
+                "en": "A rule must fit each step of the pattern.",
+                "sv": "En regel måste passa varje steg i mönstret."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Rain fell",
+                    "sv": "Rain fell"
+                  },
+                  {
+                    "en": "The floor was dry",
+                    "sv": "The floor was dry"
+                  },
+                  {
+                    "en": "The sun set",
+                    "sv": "The sun set"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "“Lea opened an umbrella.” Which clue might explain why?",
+                  "sv": "”Lea opened an umbrella.” Vilken ledtråd kan förklara varför?"
+                },
+                "feedback": {
+                  "en": "Rain gives Lea a reason to open the umbrella.",
+                  "sv": "Regnet ger Lea en anledning att öppna paraplyet."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "careful",
+                    "sv": "careful"
+                  },
+                  {
+                    "en": "carefully",
+                    "sv": "carefully"
+                  },
+                  {
+                    "en": "care",
+                    "sv": "care"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "Choose how Lea walked: “Lea walked ___.”",
+                  "sv": "Välj ett ord som beskriver hur Lea gick: ”Lea walked ___.”"
+                },
+                "feedback": {
+                  "en": "“Carefully” describes the action.",
+                  "sv": "”Carefully” beskriver handlingen."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "medan",
+                    "sv": "medan"
+                  },
+                  {
+                    "en": "fastän",
+                    "sv": "fastän"
+                  },
+                  {
+                    "en": "eftersom",
+                    "sv": "eftersom"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "Välj orsaken: ”Vi gick runt ___ grinden var låst.”",
+                  "sv": "Välj bindeordet som visar orsaken: ”Vi gick runt ___ grinden var låst.”"
+                },
+                "feedback": {
+                  "en": "Den låsta grinden förklarar varför vi gick runt.",
+                  "sv": "Den låsta grinden förklarar varför vi gick runt."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "6",
+                    "sv": "6"
+                  },
+                  {
+                    "en": "4",
+                    "sv": "4"
+                  },
+                  {
+                    "en": "12",
+                    "sv": "12"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "What is a quarter of 24?",
+                  "sv": "Vad är en fjärdedel av 24?"
+                },
+                "feedback": {
+                  "en": "24 ÷ 4 = 6.",
+                  "sv": "24 ÷ 4 = 6."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "It floats",
+                    "sv": "Det flyter"
+                  },
+                  {
+                    "en": "It sinks",
+                    "sv": "Det sjunker"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "A block is denser than fresh water. What happens when released in the tank?",
+                  "sv": "Ett block har högre densitet än sötvatten. Vad händer när det släpps i tanken?"
+                },
+                "feedback": {
+                  "en": "The block has greater density than the water.",
+                  "sv": "Blocket har högre densitet än vattnet."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Left",
+                    "sv": "Vänster"
+                  },
+                  {
+                    "en": "Bottom",
+                    "sv": "Nedåt"
+                  },
+                  {
+                    "en": "Right",
+                    "sv": "Höger"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "Which side is east on a north-up map?",
+                  "sv": "Vilken sida är öster på en karta med norr uppåt?"
+                },
+                "feedback": {
+                  "en": "East lies to the right when north is up.",
+                  "sv": "Öster ligger åt höger när norr är uppåt."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "48",
+                    "sv": "48"
+                  },
+                  {
+                    "en": "36",
+                    "sv": "36"
+                  },
+                  {
+                    "en": "30",
+                    "sv": "30"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "Continue: 3, 6, 12, 24, __",
+                  "sv": "Fortsätt: 3, 6, 12, 24, __"
+                },
+                "feedback": {
+                  "en": "Double each term. 24 × 2 = 48.",
+                  "sv": "Dubbla varje tal. 24 × 2 = 48."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.maths-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 21.0,
+            "prompt": {
+              "en": "Find half of 42.",
+              "sv": "Räkna ut hälften av 42."
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Split the whole equally.",
+              "sv": "Dela det hela i lika delar."
+            },
+            {
+              "en": "Divide by 2.",
+              "sv": "Dela med 2."
+            },
+            {
+              "en": "42 ÷ 2 = 21.",
+              "sv": "42 ÷ 2 = 21."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.swedish-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "innan",
+                "sv": "innan"
+              },
+              {
+                "en": "trots att",
+                "sv": "trots att"
+              },
+              {
+                "en": "eftersom",
+                "sv": "eftersom"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Vi satt kvar ___ vi väntade på kartan.",
+              "sv": "Fyll i luckan. Vi satt kvar ___ vi väntade på kartan."
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "Väntan på kartan förklarar varför vi sitter kvar.",
+              "sv": "Väntan på kartan förklarar varför vi sitter kvar."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.logic-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 33.0,
+            "prompt": {
+              "en": "Continue the rule: 21, 24, 27, 30, __",
+              "sv": "Fortsätt enligt regeln: 21, 24, 27, 30, __"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Add 3 each step.",
+              "sv": "Lägg till 3 i varje steg."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Below the mat",
+                "sv": "Below the mat"
+              },
+              {
+                "en": "In a bag",
+                "sv": "In a bag"
+              },
+              {
+                "en": "On the table",
+                "sv": "On the table"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "“The key was under the mat.” Where was the key?",
+              "sv": "”The key was under the mat.” Var låg nyckeln?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "“Under” means below.",
+              "sv": "”Under” betyder under eller nedanför."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day5.logic.skill-map.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "short",
+                "sv": "short"
+              },
+              {
+                "en": "rope",
+                "sv": "rope"
+              },
+              {
+                "en": "the",
+                "sv": "the"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which word describes “rope” in “the short rope”?",
+              "sv": "Vilket ord beskriver ”rope” i ”the short rope”?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "“Short” tells us the rope’s length.",
+              "sv": "”Short” berättar hur långt repet är."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day5.logic.skill-map.maths-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 22.0,
+            "prompt": {
+              "en": "Find half of 44.",
+              "sv": "Räkna ut hälften av 44."
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Split the whole equally.",
+              "sv": "Dela det hela i lika delar."
+            },
+            {
+              "en": "Divide by 2.",
+              "sv": "Dela med 2."
+            },
+            {
+              "en": "44 ÷ 2 = 22.",
+              "sv": "44 ÷ 2 = 22."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.swedish-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "medan",
+                "sv": "medan"
+              },
+              {
+                "en": "så att",
+                "sv": "så att"
+              },
+              {
+                "en": "eftersom",
+                "sv": "eftersom"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Fill the gap in Swedish. Eli läste skylten igen ___ texten var otydlig.",
+              "sv": "Fyll i luckan. Eli läste skylten igen ___ texten var otydlig."
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Read the whole sentence or pair.",
+              "sv": "Läs hela meningen eller meningsparet."
+            },
+            {
+              "en": "Look for a cause, a purpose or a contrast.",
+              "sv": "Leta efter en orsak, ett syfte eller en motsats."
+            },
+            {
+              "en": "Den otydliga texten är orsaken till omläsningen.",
+              "sv": "Den otydliga texten är orsaken till omläsningen."
+            }
+          ],
+          "placement": {
+            "zone": "swedish",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.logic-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 34.0,
+            "prompt": {
+              "en": "Continue the rule: 22, 25, 28, 31, __",
+              "sv": "Fortsätt enligt regeln: 22, 25, 28, 31, __"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Compare the first terms.",
+              "sv": "Jämför de första talen."
+            },
+            {
+              "en": "Check your rule on the next pair too.",
+              "sv": "Pröva även regeln på nästa talpar."
+            },
+            {
+              "en": "Add 3 each step.",
+              "sv": "Lägg till 3 i varje steg."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.reading-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Pip had two tickets",
+                "sv": "Pip had two tickets"
+              },
+              {
+                "en": "The booth was closed",
+                "sv": "The booth was closed"
+              },
+              {
+                "en": "The ticket may have fallen through the hole",
+                "sv": "The ticket may have fallen through the hole"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Pip checked both pockets. Only the torn one had held the ticket. What can you tell?",
+              "sv": "Pip checked both pockets. Only the torn one had held the ticket. Vad kan du lista ut?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "The hole offers an explanation for the missing ticket.",
+              "sv": "The hole offers an explanation for the missing ticket."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.science-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "21 g",
+                "sv": "21 g"
+              },
+              {
+                "en": "Same density",
+                "sv": "Samma densitet"
+              },
+              {
+                "en": "23 g",
+                "sv": "23 g"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Blocks have the same volume. Their masses are 21 g and 23 g. Which is denser?",
+              "sv": "Blocken har samma volym. Deras massor är 21 g och 23 g. Vilket har högst densitet?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Check what is equal.",
+              "sv": "Se vad som är lika."
+            },
+            {
+              "en": "Compare mass when volume stays fixed.",
+              "sv": "Jämför massan när volymen är lika."
+            },
+            {
+              "en": "23 g puts more mass in the same volume.",
+              "sv": "23 g innebär större massa i samma volym."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.core-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Det droppade från taket medan solen tittade fram.",
+                "sv": "Det droppade från taket medan solen tittade fram."
+              },
+              {
+                "en": "Dörren var nymålad.",
+                "sv": "Dörren var nymålad."
+              },
+              {
+                "en": "Kartan låg vikt i väskan.",
+                "sv": "Kartan låg vikt i väskan."
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which detail suggests that rain had just stopped?",
+              "sv": "Vilken detalj tyder på att regnet nyss slutade?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "Dropparna och solen visar att vädret just har ändrats.",
+              "sv": "Dropparna och solen visar att vädret just har ändrats."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day5.logic.skill-map.core-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 2.0,
+            "prompt": {
+              "en": "A virtual block has mass 18 g and volume 9 cm³. What is its density in g/cm³?",
+              "sv": "Ett virtuellt block har massan 18 g och volymen 9 cm³. Vad är densiteten i g/cm³?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "18 ÷ 9 = 2 g/cm³.",
+              "sv": "18 ÷ 9 = 2 g/cm³."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day5.logic.skill-map.reading-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The boat was drifting away",
+                "sv": "The boat was drifting away"
+              },
+              {
+                "en": "The rope was still slack",
+                "sv": "The rope was still slack"
+              },
+              {
+                "en": "Jana was pulling in the boat",
+                "sv": "Jana was pulling in the boat"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "A rope creaked and the moored boat drew closer. Jana was pulling from the dock. What can you tell?",
+              "sv": "A rope creaked and the moored boat drew closer. Jana was pulling from the dock. Vad kan du lista ut?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Look for a clue in the text.",
+              "sv": "Leta efter en ledtråd i texten."
+            },
+            {
+              "en": "Link what happened to the detail that explains it.",
+              "sv": "Koppla händelsen till detaljen som förklarar den."
+            },
+            {
+              "en": "The boat moves toward the dock as Jana pulls the rope.",
+              "sv": "The boat moves toward the dock as Jana pulls the rope."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.science-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "22 g",
+                "sv": "22 g"
+              },
+              {
+                "en": "Same density",
+                "sv": "Samma densitet"
+              },
+              {
+                "en": "24 g",
+                "sv": "24 g"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Blocks have the same volume. Their masses are 22 g and 24 g. Which is denser?",
+              "sv": "Blocken har samma volym. Deras massor är 22 g och 24 g. Vilket har högst densitet?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Check what is equal.",
+              "sv": "Se vad som är lika."
+            },
+            {
+              "en": "Compare mass when volume stays fixed.",
+              "sv": "Jämför massan när volymen är lika."
+            },
+            {
+              "en": "24 g puts more mass in the same volume.",
+              "sv": "24 g innebär större massa i samma volym."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.english-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "bore",
+                "sv": "bore"
+              },
+              {
+                "en": "beared",
+                "sv": "beared"
+              },
+              {
+                "en": "borne",
+                "sv": "borne"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Choose the past participle of “bear” after “has”.",
+              "sv": "Välj formen av ”bear” som passar efter ”has”."
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Read the helper verb first.",
+              "sv": "Läs hjälpverbet först."
+            },
+            {
+              "en": "The form after “has” can differ from simple past.",
+              "sv": "Formen efter ”has” kan skilja sig från vanlig dåtid."
+            },
+            {
+              "en": "Use “has borne”.",
+              "sv": "Skriv ”has borne”."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.geography-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 42.0,
+            "prompt": {
+              "en": "A map uses 1 cm for 2 km. How many kilometres are 21 cm?",
+              "sv": "På en karta motsvarar 1 cm 2 km. Hur många kilometer motsvarar 21 cm?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the value of one map centimetre.",
+              "sv": "Se vad en centimeter på kartan motsvarar."
+            },
+            {
+              "en": "Multiply the map length by 2.",
+              "sv": "Multiplicera kartlängden med 2."
+            },
+            {
+              "en": "21 × 2 = 42 km.",
+              "sv": "21 × 2 = 42 km."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 18.0,
+            "prompt": {
+              "en": "On a map, 1 cm represents 3 km. How many kilometres are 6 cm?",
+              "sv": "På en karta motsvarar 1 cm 3 km. Hur många kilometer motsvarar 6 cm?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "6 × 3 = 18 km.",
+              "sv": "6 × 3 = 18 km."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day5.logic.skill-map.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 3.0,
+            "prompt": {
+              "en": "There are 3 docks. Kai uses dock 1. Liv is after Jo. Which dock does Liv use?",
+              "sv": "Det finns 3 kajplatser. Kai har plats 1. Liv är efter Jo. Vilken plats har Liv?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "Jo uses dock 2, leaving dock 3 for Liv.",
+              "sv": "Jo tar plats 2 och då återstår plats 3 för Liv."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day5.logic.skill-map.english-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "shook",
+                "sv": "shook"
+              },
+              {
+                "en": "shaked",
+                "sv": "shaked"
+              },
+              {
+                "en": "shaken",
+                "sv": "shaken"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Choose the past participle of “shake” after “has”.",
+              "sv": "Välj formen av ”shake” som passar efter ”has”."
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Read the helper verb first.",
+              "sv": "Läs hjälpverbet först."
+            },
+            {
+              "en": "The form after “has” can differ from simple past.",
+              "sv": "Formen efter ”has” kan skilja sig från vanlig dåtid."
+            },
+            {
+              "en": "Use “has shaken”.",
+              "sv": "Skriv ”has shaken”."
+            }
+          ],
+          "placement": {
+            "zone": "english",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.geography-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 44.0,
+            "prompt": {
+              "en": "A map uses 1 cm for 2 km. How many kilometres are 22 cm?",
+              "sv": "På en karta motsvarar 1 cm 2 km. Hur många kilometer motsvarar 22 cm?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the value of one map centimetre.",
+              "sv": "Se vad en centimeter på kartan motsvarar."
+            },
+            {
+              "en": "Multiply the map length by 2.",
+              "sv": "Multiplicera kartlängden med 2."
+            },
+            {
+              "en": "22 × 2 = 44 km.",
+              "sv": "22 × 2 = 44 km."
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The sign",
+                "sv": "The sign"
+              },
+              {
+                "en": "The flag",
+                "sv": "The flag"
+              },
+              {
+                "en": "The bag",
+                "sv": "The bag"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Pip saw the “Closed” sign and turned back. What changed Pip’s plan?",
+              "sv": "Pip saw the “Closed” sign and turned back. Vad ändrade Pips plan?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "“Closed” tells Pip the route is unavailable.",
+              "sv": "”Closed” visar att vägen är stängd."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.logic.skill-map.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "gently",
+                "sv": "gently"
+              },
+              {
+                "en": "lifted",
+                "sv": "lifted"
+              },
+              {
+                "en": "sail",
+                "sv": "sail"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "“Mira lifted the sail gently.” Which word tells how?",
+              "sv": "Vilket ord i ”Mira lifted the sail gently” berättar hur?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "“Gently” describes how Mira lifted it.",
+              "sv": "”Gently” beskriver hur Mira lyfte seglet."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.logic.skill-map.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Därför",
+                "sv": "Därför"
+              },
+              {
+                "en": "Innan",
+                "sv": "Innan"
+              },
+              {
+                "en": "Fastän",
+                "sv": "Fastän"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Vilket ord visar följden? ”Vinden ökade. ___ tog vi ner seglet.”",
+              "sv": "Vilket ord visar följden? ”Vinden ökade. ___ tog vi ner seglet.”"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "Seglet tas ner på grund av den ökande vinden.",
+              "sv": "Seglet tas ner på grund av den ökande vinden."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.logic.skill-map.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 8.0,
+            "prompt": {
+              "en": "A ferry carries 32 riders. A quarter leave. How many leave?",
+              "sv": "En färja har 32 resenärer. En fjärdedel kliver av. Hur många kliver av?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "32 ÷ 4 = 8.",
+              "sv": "32 ÷ 4 = 8."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.logic.skill-map.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "West",
+                "sv": "Väster"
+              },
+              {
+                "en": "East",
+                "sv": "Öster"
+              },
+              {
+                "en": "North",
+                "sv": "Norr"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "The dock is east of the shed. Anika walks from the dock to the shed. Which way?",
+              "sv": "Kajen ligger öster om skjulet. Anika går från kajen till skjulet. Åt vilket håll?"
+            }
+          },
+          "why": "day5.logic.skill-map.example",
+          "hints": [
+            {
+              "en": "Find the clue that directly answers the question.",
+              "sv": "Hitta ledtråden som svarar direkt på frågan."
+            },
+            {
+              "en": "Choose the rule that fits the clue, then check it against the question.",
+              "sv": "Välj regeln som passar ledtråden och pröva den mot frågan."
+            },
+            {
+              "en": "From the eastern place back to the shed is west.",
+              "sv": "Från platsen i öster tillbaka till skjulet går hon västerut."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day5.logic.skill-map.skill-map",
+          "type": "tapReveal",
+          "text": {
+            "en": "Finale complete! Open your Skill Map to see what you explored.",
+            "sv": "Finalen är klar! Öppna kunskapskartan och se vad du har utforskat."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Words and stories",
+                  "sv": "Ord och berättelser"
+                },
+                {
+                  "en": "Numbers and patterns",
+                  "sv": "Tal och mönster"
+                },
+                {
+                  "en": "Places and materials",
+                  "sv": "Platser och material"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Words and stories",
+                "sv": "Ord och berättelser"
+              },
+              "reveal": {
+                "en": "You read English for clues, edited English descriptions and made Swedish scenes clearer.",
+                "sv": "Du hittade ledtrådar på engelska, vässade engelska beskrivningar och gjorde svenska scener tydligare."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "English reading",
+                      "sv": "Engelsk läsning"
+                    },
+                    {
+                      "en": "English words",
+                      "sv": "Engelska ord"
+                    },
+                    {
+                      "en": "Swedish",
+                      "sv": "Svenska"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Numbers and patterns",
+                "sv": "Tal och mönster"
+              },
+              "reveal": {
+                "en": "You compared shares and tested rules against patterns.",
+                "sv": "Du jämförde andelar och prövade regler mot mönster."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Maths",
+                      "sv": "Matematik"
+                    },
+                    {
+                      "en": "Logic",
+                      "sv": "Logik"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Places and materials",
+                "sv": "Platser och material"
+              },
+              "reveal": {
+                "en": "You found routes on maps and used density to predict what floats.",
+                "sv": "Du hittade rutter på kartor och använde densitet för att förutsäga vad som flyter."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Geography",
+                      "sv": "Geografi"
+                    },
+                    {
+                      "en": "Science",
+                      "sv": "Naturvetenskap"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
