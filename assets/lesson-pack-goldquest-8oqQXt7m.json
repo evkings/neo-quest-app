@@ -1,0 +1,1743 @@
+{
+  "unit": "day2.science.goldquest",
+  "interests": [
+    "precious-metals"
+  ],
+  "lessons": [
+    {
+      "id": "day2.science.goldquest",
+      "subject": "science",
+      "unit": "day2.science.goldquest",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-comp.evidence.support",
+        "read-comp.causes.connect"
+      ],
+      "prerequisites": [],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Chemistry"
+      },
+      "title": {
+        "en": "Gold Quest",
+        "sv": "Guldjakten"
+      },
+      "summary": {
+        "en": "Sort metals and identify a mystery sample by its density.",
+        "sv": "Sortera metaller. Använd densiteten för att ta reda på vilken metall det okända provet är."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day2.science.goldquest.idea-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day2.science.goldquest.symbol-game",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day2.science.goldquest.maths-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day2.science.goldquest.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day2.science.goldquest.idea-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "squareTiles": true,
+              "tiles": [
+                {
+                  "en": "Au · Gold",
+                  "sv": "Au · Guld"
+                },
+                {
+                  "en": "Ag · Silver",
+                  "sv": "Ag · Silver"
+                },
+                {
+                  "en": "Pt · Platinum",
+                  "sv": "Pt · Platina"
+                },
+                {
+                  "en": "Cu · Copper",
+                  "sv": "Cu · Koppar"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Today we use clues to spot gold. Start with matter, anything that has mass and takes up space.",
+                "sv": "I dag lär vi oss känna igen guld med hjälp av ledtrådar. Allt som har massa och tar plats är materia."
+              }
+            },
+            {
+              "at": 12,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Atoms are tiny particles. A material made of just one kind of atom is an element.",
+                "sv": "Atomer är små partiklar. Ett ämne med bara en sorts atomer är ett grundämne."
+              }
+            },
+            {
+              "at": 24,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each element has a short name called a symbol. Au means gold. Ag means silver. Check the last letter.",
+                "sv": "Varje grundämne har ett kort tecken som kallas symbol. Au står för guld. Ag står för silver. Den andra bokstaven skiljer dem åt."
+              }
+            },
+            {
+              "at": 36,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Pt means platinum. Cu means copper. These four elements are all metals.",
+                "sv": "Pt står för platina. Cu står för koppar. Alla fyra grundämnena är metaller."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.idea-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "squareTiles": true,
+              "tiles": [
+                {
+                  "en": "Au",
+                  "sv": "Au"
+                },
+                {
+                  "en": "Ag",
+                  "sv": "Ag"
+                },
+                {
+                  "en": "Pt",
+                  "sv": "Pt"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Gold, silver and platinum are rare. We call them precious metals. They let electricity pass through them.",
+                "sv": "Guld, silver och platina är sällsynta. De kallas ädelmetaller. De leder elektrisk ström."
+              }
+            },
+            {
+              "at": 12,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "They are malleable. That means they can be pressed into new shapes without breaking. Gold can become a thin sheet.",
+                "sv": "De är formbara. Det betyder att man kan pressa dem till nya former utan att de går sönder. Guld kan bli ett tunt blad."
+              }
+            },
+            {
+              "at": 24,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Pyrite looks like gold. Its nickname is fool’s gold. It contains two kinds of atoms, iron and sulfur.",
+                "sv": "Pyrit liknar guld och kallas även kattguld. Det innehåller två sorters atomer, järn och svavel."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.density",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "squareTiles": true,
+              "tiles": [
+                {
+                  "en": "Mass",
+                  "sv": "Massa"
+                },
+                {
+                  "en": "Volume",
+                  "sv": "Volym"
+                },
+                {
+                  "en": "Density",
+                  "sv": "Densitet"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Mass tells us how much matter there is. We can measure it in grams, written g.",
+                "sv": "Massan talar om hur mycket materia det finns. Vi kan mäta den i gram som förkortas g."
+              }
+            },
+            {
+              "at": 12,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Volume is the space something takes up. A cube with 1 cm sides takes up one cubic centimetre, written 1 cm³.",
+                "sv": "Volym är hur mycket plats något tar. En kub med sidan 1 cm har volymen en kubikcentimeter. Det skrivs 1 cm³."
+              }
+            },
+            {
+              "at": 24,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Density tells us the mass in each cubic centimetre. Divide mass by volume. We write grams per cubic centimetre as g/cm³.",
+                "sv": "Densitet anger massan i varje kubikcentimeter. Dela massan med volymen. Gram per kubikcentimeter skrivs g/cm³."
+              }
+            },
+            {
+              "at": 36,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Two grains are the same size. The heavier one has more mass in the same space. It is denser.",
+                "sv": "Två korn är lika stora. Det tyngre kornet har mer massa på samma utrymme. Det har högre densitet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.compare",
+          "type": "explainer",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "beads",
+              "parts": [
+                4,
+                12
+              ],
+              "filled": 2
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "bar",
+              "caption": {
+                "en": "The boxes show equal volumes. Each dot stands for one gram. The left box has 4 g and the right has 12 g.",
+                "sv": "Rutorna visar lika stora volymer. Varje prick står för ett gram. Till vänster finns 4 g och till höger 12 g."
+              }
+            },
+            {
+              "at": 12,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "The right box has more mass in the same space. The material on the right is denser.",
+                "sv": "I den högra rutan finns mer massa på samma utrymme. Materialet till höger har högre densitet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.idea-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "squareTiles": true,
+              "tiles": [
+                {
+                  "en": "Flow →",
+                  "sv": "Flöde →"
+                },
+                {
+                  "en": "Grains ↓",
+                  "sv": "Korn ↓"
+                },
+                {
+                  "en": "Ridges",
+                  "sv": "Ribbor"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Panning means washing grains in a pan. Water carries lighter grains away. Dense gold tends to sink to the bottom.",
+                "sv": "När man vaskar guld sköljer man korn i en panna. Vattnet för bort lättare korn. Guld har hög densitet och sjunker lätt."
+              }
+            },
+            {
+              "at": 12,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A sluice is a channel with small raised strips called ridges. They catch grains that settle on the bottom.",
+                "sv": "En vaskränna är en ränna med små ribbor. Ribborna fångar upp korn som sjunker till botten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.idea-4",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "squareTiles": true,
+              "tiles": [
+                {
+                  "en": "Solid",
+                  "sv": "Fasta ämnen"
+                },
+                {
+                  "en": "Liquid",
+                  "sv": "Flytande"
+                },
+                {
+                  "en": "Gas",
+                  "sv": "Gas"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Gold can have three states. In solid gold the atoms vibrate in place. A solid keeps its shape.",
+                "sv": "Guld kan ha tre former. I en guldtacka vibrerar atomerna på sina platser. Guldet behåller sin form."
+              }
+            },
+            {
+              "at": 12,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Melting turns a solid into a liquid. The atoms slide past each other. When the liquid freezes, it becomes solid again.",
+                "sv": "Fasta ämnen blir flytande när de smälter. Atomerna glider förbi varandra. När vätskan stelnar återgår den till den fasta formen."
+              }
+            },
+            {
+              "at": 24,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "With enough heat, liquid gold becomes a gas. The atoms spread out but they are still gold atoms.",
+                "sv": "Med tillräckligt mycket värme blir flytande guld en gas. Atomerna sprids ut men är fortfarande guldatomer."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.idea-5",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "squareTiles": true,
+              "tiles": [
+                {
+                  "en": "Ice",
+                  "sv": "Is"
+                },
+                {
+                  "en": "0 °C",
+                  "sv": "0 °C"
+                },
+                {
+                  "en": "Gold",
+                  "sv": "Guld"
+                },
+                {
+                  "en": "1,064 °C",
+                  "sv": "1 064 °C"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "The melting point is when a solid starts to turn into a liquid. Ice melts at 0 °C. Pure gold melts at about 1,064 °C.",
+                "sv": "Smältpunkten är den temperatur då ämnet börjar smälta. Is smälter vid 0 °C. Rent guld smälter vid ungefär 1 064 °C."
+              }
+            },
+            {
+              "at": 12,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "When gold melts or bends, it is still gold. This is a physical change. No new substance forms.",
+                "sv": "När guld smälter eller böjs är det fortfarande guld. Det är en fysikalisk förändring. Inget nytt ämne bildas."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.reaction",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "squareTiles": true,
+              "tiles": [
+                {
+                  "en": "Iron",
+                  "sv": "Järn"
+                },
+                {
+                  "en": "Water",
+                  "sv": "Vatten"
+                },
+                {
+                  "en": "Oxygen",
+                  "sv": "Syre"
+                },
+                {
+                  "en": "Rust",
+                  "sv": "Rost"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Iron reacts with oxygen and water. Rust forms. A reaction that makes new substances is a chemical change.",
+                "sv": "Järn reagerar med syre och vatten. Då bildas rost. En reaktion som bildar nya ämnen är en kemisk förändring."
+              }
+            },
+            {
+              "at": 12,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Gold hardly reacts with water and oxygen. In factories, people can separate materials that react differently. This is chemical separation.",
+                "sv": "Guld reagerar knappt med vatten och syre. I fabriker kan man skilja ämnen åt om de reagerar olika. Det kallas kemisk separation."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "squareTiles": true,
+              "tiles": [
+                {
+                  "en": "4 × 2 × 1",
+                  "sv": "4 × 2 × 1"
+                },
+                {
+                  "en": "154.4 g",
+                  "sv": "154,4 g"
+                },
+                {
+                  "en": "8 cm³",
+                  "sv": "8 cm³"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A mystery bar has two rows of four small cubes. Each cube takes up 1 cm³. The bar is one cube high.",
+                "sv": "En okänd tacka har två rader med fyra små kuber i varje. Varje kub tar upp 1 cm³. Tackan är en kub hög."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "objects": "blocks",
+                  "parts": [
+                    4,
+                    4
+                  ],
+                  "filled": 2
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Multiply length by width and height. The volume is 4 × 2 × 1 = 8 cm³. The mass is 154.4 g.",
+                "sv": "Multiplicera längd, bredd och höjd. Volymen är 4 × 2 × 1 = 8 cm³. Massan är 154,4 g."
+              }
+            },
+            {
+              "show": {
+                "en": "To get density, divide mass by volume. Here 154.4 ÷ 8 = 19.3 g/cm³.",
+                "sv": "Vi delar massan med volymen för att få densiteten. Här blir det 154,4 ÷ 8 = 19,3 g/cm³."
+              }
+            },
+            {
+              "show": {
+                "en": "Gold has a density of about 19.3 g/cm³. Pyrite is near 5 g/cm³. Our bar is a closer match for gold.",
+                "sv": "Guld har densiteten 19,3 g/cm³ och pyrit ungefär 5 g/cm³. Vår tacka stämmer bäst med guld."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.ready",
+          "type": "worked",
+          "ready": true,
+          "text": {
+            "en": "Ready?",
+            "sv": "Redo?"
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Ready?",
+                "sv": "Redo?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.symbol-game",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Choose the metal or symbol that goes with each clue.",
+            "sv": "Välj den metall eller symbol som passar till ledtråden."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which element is Au?",
+                  "sv": "Vilket grundämne har symbolen Au?"
+                },
+                "options": [
+                  {
+                    "en": "Gold",
+                    "sv": "Guld"
+                  },
+                  {
+                    "en": "Silver",
+                    "sv": "Silver"
+                  },
+                  {
+                    "en": "Copper",
+                    "sv": "Koppar"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Think of the two symbols that start with A.",
+                  "sv": "Tänk på de två symboler som börjar med A."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which element is Ag?",
+                  "sv": "Vilket grundämne har symbolen Ag?"
+                },
+                "options": [
+                  {
+                    "en": "Gold",
+                    "sv": "Guld"
+                  },
+                  {
+                    "en": "Silver",
+                    "sv": "Silver"
+                  },
+                  {
+                    "en": "Platinum",
+                    "sv": "Platina"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "Check the last letter in the symbol.",
+                  "sv": "Titta på den andra bokstaven i symbolen."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the symbol for platinum?",
+                  "sv": "Vilken symbol har platina?"
+                },
+                "options": [
+                  {
+                    "en": "Pl",
+                    "sv": "Pl"
+                  },
+                  {
+                    "en": "Au",
+                    "sv": "Au"
+                  },
+                  {
+                    "en": "Pt",
+                    "sv": "Pt"
+                  }
+                ],
+                "answer": 2,
+                "feedback": {
+                  "en": "Think back to the four symbols on the cards.",
+                  "sv": "Tänk tillbaka på de fyra symbolerna på korten."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the symbol for copper?",
+                  "sv": "Vilken symbol har koppar?"
+                },
+                "options": [
+                  {
+                    "en": "Cu",
+                    "sv": "Cu"
+                  },
+                  {
+                    "en": "Co",
+                    "sv": "Co"
+                  },
+                  {
+                    "en": "Ag",
+                    "sv": "Ag"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Which last letter looks familiar?",
+                  "sv": "Vilken andra bokstav känner du igen?"
+                }
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Picture the four metal cards.",
+              "sv": "Tänk på de fyra metallkorten."
+            },
+            {
+              "en": "Look closely at both letters.",
+              "sv": "Titta noga på båda bokstäverna."
+            },
+            {
+              "en": "Which pair of letters did you see together?",
+              "sv": "Vilka två bokstäver såg du tillsammans?"
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.case-files",
+          "type": "tapReveal",
+          "text": {
+            "en": "Tap each card to see what happened in the lab.",
+            "sv": "Tryck på varje kort för att se vad som hände i labbet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A drop of gold",
+                  "sv": "En droppe guld"
+                },
+                {
+                  "en": "A flowing stream",
+                  "sv": "En bäck"
+                },
+                {
+                  "en": "A mystery block",
+                  "sv": "Ett okänt block"
+                },
+                {
+                  "en": "An iron nail",
+                  "sv": "En järnspik"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "A drop of gold",
+                "sv": "En droppe guld"
+              },
+              "reveal": {
+                "en": "As the gold cools, the atoms stop sliding past each other. The drop keeps its shape.",
+                "sv": "När guldet svalnar slutar atomerna att glida förbi varandra. Droppen behåller sin form."
+              }
+            },
+            {
+              "label": {
+                "en": "A flowing stream",
+                "sv": "En bäck"
+              },
+              "reveal": {
+                "en": "Water carries light grains past the ridges. Some heavier grains stay behind.",
+                "sv": "Vattnet för lätta korn över ribborna. Några tyngre korn blir kvar."
+              }
+            },
+            {
+              "label": {
+                "en": "A mystery block",
+                "sv": "Ett okänt block"
+              },
+              "reveal": {
+                "en": "A block has mass 30 g and volume 3 cm³. Its density is 30 ÷ 3 = 10 g/cm³.",
+                "sv": "Ett block har massan 30 g och volymen 3 cm³. Densiteten blir 30 ÷ 3 = 10 g/cm³."
+              }
+            },
+            {
+              "label": {
+                "en": "An iron nail",
+                "sv": "En järnspik"
+              },
+              "reveal": {
+                "en": "The wet nail turns reddish brown. Iron has reacted with oxygen and water.",
+                "sv": "Den våta spiken blir rödbrun. Järnet har reagerat med syre och vatten."
+              }
+            }
+          ],
+          "hints": [
+            {
+              "en": "Read one card at a time.",
+              "sv": "Läs ett kort i taget."
+            },
+            {
+              "en": "Look for a change in the sample.",
+              "sv": "Se om provet förändras."
+            },
+            {
+              "en": "What could explain what you see?",
+              "sv": "Vad kan förklara det du ser?"
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.maths-1",
+          "type": "check",
+          "tier": "warm-up",
+          "why": "day2.science.goldquest.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A virtual block is 2 cm × 2 cm × 2 cm. What is its volume?",
+              "sv": "Ett virtuellt block är 2 cm × 2 cm × 2 cm. Vilken volym har det?"
+            },
+            "options": [
+              {
+                "en": "4 cm³",
+                "sv": "4 cm³"
+              },
+              {
+                "en": "6 cm³",
+                "sv": "6 cm³"
+              },
+              {
+                "en": "8 cm³",
+                "sv": "8 cm³"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Picture the block as layers of small cubes.",
+              "sv": "Tänk dig blocket som lager av små kuber."
+            },
+            {
+              "en": "Count the cubes in one layer.",
+              "sv": "Räkna kuberna i ett lager."
+            },
+            {
+              "en": "Have you used all three measurements?",
+              "sv": "Har du använt alla tre måtten?"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day2.science.goldquest.reading-1",
+          "type": "check",
+          "tier": "warm-up",
+          "why": "day2.science.goldquest.idea-1",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A sample contains only one kind of atom. What is it?",
+              "sv": "Ett prov innehåller bara en sorts atomer. Vad är det?"
+            },
+            "options": [
+              {
+                "en": "An element",
+                "sv": "Ett grundämne"
+              },
+              {
+                "en": "A mixture of metals",
+                "sv": "En blandning av metaller"
+              },
+              {
+                "en": "Pyrite",
+                "sv": "Pyrit"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Think about the atoms inside each material.",
+              "sv": "Tänk på atomerna i varje ämne."
+            },
+            {
+              "en": "Recall the symbols on the first four cards.",
+              "sv": "Minns du symbolerna på de fyra första korten?"
+            },
+            {
+              "en": "How many kinds of atoms belong to one symbol?",
+              "sv": "Hur många sorters atomer hör till en symbol?"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day2.science.goldquest.english-1",
+          "type": "check",
+          "tier": "warm-up",
+          "why": "day2.science.goldquest.idea-2",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A sheet of gold bends without breaking. Which word describes this property?",
+              "sv": "Ett guldblad böjs utan att gå sönder. Vilket ord beskriver egenskapen?"
+            },
+            "options": [
+              {
+                "en": "Liquid",
+                "sv": "Flytande"
+              },
+              {
+                "en": "Malleable",
+                "sv": "Formbart"
+              },
+              {
+                "en": "Rare",
+                "sv": "Sällsynt"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Imagine pressing the metal flat.",
+              "sv": "Tänk dig att du pressar metallen platt."
+            },
+            {
+              "en": "What changes about the sheet?",
+              "sv": "Vad förändras hos bladet?"
+            },
+            {
+              "en": "Which word describes how a metal can be shaped?",
+              "sv": "Vilket ord handlar om hur en metall kan formas?"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day2.science.goldquest.swedish-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day2.science.goldquest.idea-1",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the symbol for silver.",
+              "sv": "Välj symbolen för silver."
+            },
+            "options": [
+              {
+                "en": "Au",
+                "sv": "Au"
+              },
+              {
+                "en": "Cu",
+                "sv": "Cu"
+              },
+              {
+                "en": "Ag",
+                "sv": "Ag"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Picture the metal cards in a row.",
+              "sv": "Tänk dig metallkorten på rad."
+            },
+            {
+              "en": "Try to remember the first letter.",
+              "sv": "Försök minnas första bokstaven."
+            },
+            {
+              "en": "Check the lowercase letter too.",
+              "sv": "Titta också på den lilla bokstaven."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          }
+        },
+        {
+          "id": "day2.science.goldquest.geography-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day2.science.goldquest.idea-3",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "In a pan of water, where do heavy gold grains tend to collect?",
+              "sv": "Var brukar tunga guldkorn samlas i en vaskpanna med vatten?"
+            },
+            "options": [
+              {
+                "en": "At the bottom",
+                "sv": "På botten"
+              },
+              {
+                "en": "At the surface",
+                "sv": "På ytan"
+              },
+              {
+                "en": "In the air",
+                "sv": "I luften"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Picture grains moving in water.",
+              "sv": "Tänk dig korn som rör sig i vatten."
+            },
+            {
+              "en": "Follow one heavy grain and one light grain.",
+              "sv": "Följ ett tungt och ett lätt korn."
+            },
+            {
+              "en": "Imagine what happens when the water flows past a ridge.",
+              "sv": "Tänk dig vad som händer när vattnet rinner över en ribba."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day2.science.goldquest.logic-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day2.science.goldquest.compare",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two blocks take up the same space. Block A has more mass. Which is denser?",
+              "sv": "Två block tar lika stor plats. Block A har större massa. Vilket har högst densitet?"
+            },
+            "options": [
+              {
+                "en": "Block A",
+                "sv": "Block A"
+              },
+              {
+                "en": "Block B",
+                "sv": "Block B"
+              },
+              {
+                "en": "They have the same density",
+                "sv": "De har samma densitet"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Picture two bars beside each other.",
+              "sv": "Tänk dig två tackor bredvid varandra."
+            },
+            {
+              "en": "Which measurement would you get from a scale?",
+              "sv": "Vilket mått får du med en våg?"
+            },
+            {
+              "en": "Think about what you could measure with a ruler.",
+              "sv": "Tänk på vad du kan mäta med en linjal."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          }
+        },
+        {
+          "id": "day2.science.goldquest.science-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day2.science.goldquest.idea-4",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A drop of gold cools and keeps its shape. What happened?",
+              "sv": "En droppe guld svalnar och behåller sin form. Vad hände?"
+            },
+            "options": [
+              {
+                "en": "It melted",
+                "sv": "Den smälte"
+              },
+              {
+                "en": "It rusted",
+                "sv": "Den rostade"
+              },
+              {
+                "en": "It froze",
+                "sv": "Den stelnade"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Picture the sample at the start.",
+              "sv": "Föreställ dig provet från början."
+            },
+            {
+              "en": "Follow what happens to its shape.",
+              "sv": "Följ hur formen ändras."
+            },
+            {
+              "en": "How freely can the atoms move at the end?",
+              "sv": "Hur fritt kan atomerna röra sig på slutet?"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day2.science.goldquest.practice-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day2.science.goldquest.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A virtual cube is 2 cm on each side and has mass 40 g. What is its density?",
+              "sv": "En virtuell kub är 2 cm på varje sida och har massan 40 g. Vilken densitet har den?"
+            },
+            "options": [
+              {
+                "en": "5 g/cm³",
+                "sv": "5 g/cm³"
+              },
+              {
+                "en": "10 g/cm³",
+                "sv": "10 g/cm³"
+              },
+              {
+                "en": "20 g/cm³",
+                "sv": "20 g/cm³"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Find the mass in grams.",
+              "sv": "Leta upp massan i gram."
+            },
+            {
+              "en": "How many cubic centimetres are there?",
+              "sv": "Hur många kubikcentimeter finns det?"
+            },
+            {
+              "en": "Share the mass equally between those cubic centimetres.",
+              "sv": "Fördela massan jämnt mellan alla kubikcentimeter."
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.maths-2",
+          "type": "check",
+          "tier": "core",
+          "why": "day2.science.goldquest.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A virtual block is 3 cm × 3 cm × 2 cm. What is its volume?",
+              "sv": "Ett virtuellt block är 3 cm × 3 cm × 2 cm. Vilken volym har det?"
+            },
+            "options": [
+              {
+                "en": "9 cm³",
+                "sv": "9 cm³"
+              },
+              {
+                "en": "18 cm³",
+                "sv": "18 cm³"
+              },
+              {
+                "en": "8 cm³",
+                "sv": "8 cm³"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Picture the block as layers of small cubes.",
+              "sv": "Tänk dig blocket som lager av små kuber."
+            },
+            {
+              "en": "Count the cubes in one layer.",
+              "sv": "Räkna kuberna i ett lager."
+            },
+            {
+              "en": "Have you used all three measurements?",
+              "sv": "Har du använt alla tre måtten?"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day2.science.goldquest.reading-2",
+          "type": "check",
+          "tier": "core",
+          "why": "day2.science.goldquest.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A sample has a density of 5 g/cm³. Which material fits this clue best?",
+              "sv": "Ett prov har densiteten 5 g/cm³. Vilket material passar bäst?"
+            },
+            "options": [
+              {
+                "en": "Pure gold",
+                "sv": "Rent guld"
+              },
+              {
+                "en": "Gold and pyrite fit equally well",
+                "sv": "Guld och pyrit passar lika bra"
+              },
+              {
+                "en": "Pyrite",
+                "sv": "Pyrit"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Remember the mystery bar.",
+              "sv": "Tänk på den okända tackan."
+            },
+            {
+              "en": "Recall the two densities we compared.",
+              "sv": "Minns du de två värdena vi jämförde?"
+            },
+            {
+              "en": "Would this sample have more or less mass than the same volume of gold?",
+              "sv": "Skulle provet ha större eller mindre massa än lika mycket guld i volym?"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day2.science.goldquest.english-2",
+          "type": "check",
+          "tier": "core",
+          "why": "day2.science.goldquest.density",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does the word “volume” tell us about a gold bar?",
+              "sv": "Vad säger ordet ”volym” om en guldtacka?"
+            },
+            "options": [
+              {
+                "en": "How much space it takes up",
+                "sv": "Hur mycket plats den tar"
+              },
+              {
+                "en": "How rare it is",
+                "sv": "Hur sällsynt den är"
+              },
+              {
+                "en": "How easily it bends",
+                "sv": "Hur lätt den går att böja"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Picture two bars beside each other.",
+              "sv": "Tänk dig två tackor bredvid varandra."
+            },
+            {
+              "en": "Which measurement would you get from a scale?",
+              "sv": "Vilket mått får du med en våg?"
+            },
+            {
+              "en": "Think about what you could measure with a ruler.",
+              "sv": "Tänk på vad du kan mäta med en linjal."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day2.science.goldquest.swedish-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day2.science.goldquest.idea-1",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the symbol for copper.",
+              "sv": "Välj symbolen för koppar."
+            },
+            "options": [
+              {
+                "en": "Ag",
+                "sv": "Ag"
+              },
+              {
+                "en": "Cu",
+                "sv": "Cu"
+              },
+              {
+                "en": "Pt",
+                "sv": "Pt"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Picture the metal cards in a row.",
+              "sv": "Tänk dig metallkorten på rad."
+            },
+            {
+              "en": "Try to remember the first letter.",
+              "sv": "Försök minnas första bokstaven."
+            },
+            {
+              "en": "Check the lowercase letter too.",
+              "sv": "Titta också på den lilla bokstaven."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          }
+        },
+        {
+          "id": "day2.science.goldquest.geography-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day2.science.goldquest.idea-3",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is a sluice used for when looking for gold?",
+              "sv": "Vad använder man en vaskränna till när man letar guld?"
+            },
+            "options": [
+              {
+                "en": "Melting metal",
+                "sv": "Att smälta metall"
+              },
+              {
+                "en": "Measuring volume",
+                "sv": "Att mäta volym"
+              },
+              {
+                "en": "Catching grains in flowing water",
+                "sv": "Att fånga korn i rinnande vatten"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Picture grains moving in water.",
+              "sv": "Tänk dig korn som rör sig i vatten."
+            },
+            {
+              "en": "Follow one heavy grain and one light grain.",
+              "sv": "Följ ett tungt och ett lätt korn."
+            },
+            {
+              "en": "Imagine what happens when the water flows past a ridge.",
+              "sv": "Tänk dig vad som händer när vattnet rinner över en ribba."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          }
+        },
+        {
+          "id": "day2.science.goldquest.logic-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day2.science.goldquest.idea-4",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A gold bar melts. Then the liquid turns into gas. Choose the states in order.",
+              "sv": "En guldtacka smälter. Sedan blir vätskan till gas. Välj formerna i rätt ordning."
+            },
+            "options": [
+              {
+                "en": "Gas → solid → liquid",
+                "sv": "Gas → guldtacka → vätska"
+              },
+              {
+                "en": "Solid → liquid → gas",
+                "sv": "Guldtacka → vätska → gas"
+              },
+              {
+                "en": "Liquid → gas → solid",
+                "sv": "Vätska → gas → guldtacka"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Picture the sample at the start.",
+              "sv": "Föreställ dig provet från början."
+            },
+            {
+              "en": "Follow what happens to its shape.",
+              "sv": "Följ hur formen ändras."
+            },
+            {
+              "en": "How freely can the atoms move at the end?",
+              "sv": "Hur fritt kan atomerna röra sig på slutet?"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          }
+        },
+        {
+          "id": "day2.science.goldquest.science-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day2.science.goldquest.idea-3",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What helps gold stay behind in a virtual sluice?",
+              "sv": "Vad hjälper guldkorn att stanna kvar i den virtuella vaskrännan?"
+            },
+            "options": [
+              {
+                "en": "Its yellow colour",
+                "sv": "Den gula färgen"
+              },
+              {
+                "en": "High density and ridges",
+                "sv": "Hög densitet och ribbor"
+              },
+              {
+                "en": "Its ability to conduct electricity",
+                "sv": "Förmågan att leda elektricitet"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Picture grains moving in water.",
+              "sv": "Tänk dig korn som rör sig i vatten."
+            },
+            {
+              "en": "Follow one heavy grain and one light grain.",
+              "sv": "Följ ett tungt och ett lätt korn."
+            },
+            {
+              "en": "Imagine what happens when the water flows past a ridge.",
+              "sv": "Tänk dig vad som händer när vattnet rinner över en ribba."
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          }
+        },
+        {
+          "id": "day2.science.goldquest.practice-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day2.science.goldquest.reaction",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which change makes a new substance?",
+              "sv": "Vilken förändring bildar ett nytt ämne?"
+            },
+            "options": [
+              {
+                "en": "Gold melts",
+                "sv": "Guld smälter"
+              },
+              {
+                "en": "Gold is bent",
+                "sv": "Guld böjs"
+              },
+              {
+                "en": "Iron rusts",
+                "sv": "Järn rostar"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Think about the material before and after.",
+              "sv": "Tänk på ämnet före och efter."
+            },
+            {
+              "en": "Is a change in shape enough to make something new?",
+              "sv": "Räcker en ny form för att bilda ett nytt ämne?"
+            },
+            {
+              "en": "Compare a bent nail with a rusty nail.",
+              "sv": "Jämför en böjd spik med en rostig spik."
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.practice-3",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day2.science.goldquest.reaction",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How can factories use chemical separation to sort materials?",
+              "sv": "Hur kan fabriker använda kemisk separation för att skilja ämnen åt?"
+            },
+            "options": [
+              {
+                "en": "By how the materials react",
+                "sv": "Genom att jämföra hur ämnena reagerar"
+              },
+              {
+                "en": "By colour alone",
+                "sv": "Enbart efter färg"
+              },
+              {
+                "en": "By container size alone",
+                "sv": "Enbart efter kärlets storlek"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Think about the material before and after.",
+              "sv": "Tänk på ämnet före och efter."
+            },
+            {
+              "en": "Is a change in shape enough to make something new?",
+              "sv": "Räcker en ny form för att bilda ett nytt ämne?"
+            },
+            {
+              "en": "Compare a bent nail with a rusty nail.",
+              "sv": "Jämför en böjd spik med en rostig spik."
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.boss-1",
+          "type": "check",
+          "tier": "boss",
+          "why": "day2.science.goldquest.idea-1",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which pair lists two elements?",
+              "sv": "Vilket par består av två grundämnen?"
+            },
+            "options": [
+              {
+                "en": "Gold and pyrite",
+                "sv": "Guld och pyrit"
+              },
+              {
+                "en": "Gold and platinum",
+                "sv": "Guld och platina"
+              },
+              {
+                "en": "Pyrite and water",
+                "sv": "Pyrit och vatten"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Think about the atoms inside each material.",
+              "sv": "Tänk på atomerna i varje ämne."
+            },
+            {
+              "en": "Recall the symbols on the first four cards.",
+              "sv": "Minns du symbolerna på de fyra första korten?"
+            },
+            {
+              "en": "How many kinds of atoms belong to one symbol?",
+              "sv": "Hur många sorters atomer hör till en symbol?"
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.boss-2",
+          "type": "check",
+          "tier": "boss",
+          "why": "day2.science.goldquest.idea-5",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A sample starts melting near 1,064 °C. Which material fits this clue?",
+              "sv": "Ett prov börjar smälta vid ungefär 1 064 °C. Vilket material passar?"
+            },
+            "options": [
+              {
+                "en": "Ice",
+                "sv": "Is"
+              },
+              {
+                "en": "Air",
+                "sv": "Luft"
+              },
+              {
+                "en": "Pure gold",
+                "sv": "Rent guld"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Picture the two melting points.",
+              "sv": "Tänk på de två smältpunkterna."
+            },
+            {
+              "en": "Is the number close to zero or far from it?",
+              "sv": "Ligger talet nära eller långt från noll?"
+            },
+            {
+              "en": "Which sample would need a lot of heat to melt?",
+              "sv": "Vilket prov behöver mycket värme för att smälta?"
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.boss-3",
+          "type": "check",
+          "tier": "boss",
+          "why": "day2.science.goldquest.idea-3",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two same-sized grains flow along a virtual channel. One is much denser. Which is more likely to settle?",
+              "sv": "Två lika stora korn följer vattnet genom en virtuell ränna. Ett har mycket högre densitet. Vilket sjunker lättast?"
+            },
+            "options": [
+              {
+                "en": "The denser grain",
+                "sv": "Kornet med högre densitet"
+              },
+              {
+                "en": "The less dense grain",
+                "sv": "Kornet med lägre densitet"
+              },
+              {
+                "en": "Only whichever is brighter",
+                "sv": "Bara det blankaste kornet"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Picture grains moving in water.",
+              "sv": "Tänk dig korn som rör sig i vatten."
+            },
+            {
+              "en": "Follow one heavy grain and one light grain.",
+              "sv": "Följ ett tungt och ett lätt korn."
+            },
+            {
+              "en": "Imagine what happens when the water flows past a ridge.",
+              "sv": "Tänk dig vad som händer när vattnet rinner över en ribba."
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.boss-4",
+          "type": "check",
+          "tier": "boss",
+          "why": "day2.science.goldquest.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A 2 cm³ sample weighs 38.6 g. Which density is closest?",
+              "sv": "Ett prov på 2 cm³ väger 38,6 g. Vilken densitet ligger närmast?"
+            },
+            "options": [
+              {
+                "en": "5 g/cm³",
+                "sv": "5 g/cm³"
+              },
+              {
+                "en": "19.3 g/cm³",
+                "sv": "19,3 g/cm³"
+              },
+              {
+                "en": "38.6 g/cm³",
+                "sv": "38,6 g/cm³"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Find the mass in grams.",
+              "sv": "Leta upp massan i gram."
+            },
+            {
+              "en": "How many cubic centimetres are there?",
+              "sv": "Hur många kubikcentimeter finns det?"
+            },
+            {
+              "en": "Share the mass equally between those cubic centimetres.",
+              "sv": "Fördela massan jämnt mellan alla kubikcentimeter."
+            }
+          ]
+        },
+        {
+          "id": "day2.science.goldquest.boss-5",
+          "type": "check",
+          "tier": "boss",
+          "why": "day2.science.goldquest.reaction",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A liquid sample turns into gas. Its particles are still gold atoms. How should the virtual report classify this?",
+              "sv": "Ett flytande prov blir gas. Partiklarna är fortfarande guldatomer. Hur ska förändringen beskrivas i den virtuella rapporten?"
+            },
+            "options": [
+              {
+                "en": "Chemical change",
+                "sv": "Kemisk förändring"
+              },
+              {
+                "en": "Separation by density",
+                "sv": "Separation efter densitet"
+              },
+              {
+                "en": "Physical change",
+                "sv": "Fysikalisk förändring"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Think about the material before and after.",
+              "sv": "Tänk på ämnet före och efter."
+            },
+            {
+              "en": "Is a change in shape enough to make something new?",
+              "sv": "Räcker en ny form för att bilda ett nytt ämne?"
+            },
+            {
+              "en": "Compare a bent nail with a rusty nail.",
+              "sv": "Jämför en böjd spik med en rostig spik."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}

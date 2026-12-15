@@ -1,0 +1,1412 @@
+{
+  "unit": "day4.science.copper-island",
+  "interests": [
+    "precious-metals"
+  ],
+  "lessons": [
+    {
+      "id": "day4.science.copper-island",
+      "subject": "science",
+      "unit": "day4.science.copper-island",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-comp.evidence.support",
+        "read-comp.causes.connect"
+      ],
+      "prerequisites": [],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Chemistry"
+      },
+      "title": {
+        "en": "Copper Island",
+        "sv": "Kopparön"
+      },
+      "summary": {
+        "en": "Read traces of ancient copper production around the Troodos mountains.",
+        "sv": "Undersök spåren efter hur man utvann koppar kring Troodosbergen förr."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day4.science.copper-island.idea-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day4.science.copper-island.gallery-game",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day4.science.copper-island.lab-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day4.science.copper-island.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day4.science.copper-island.idea-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Copper",
+                  "sv": "Koppar"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Copper is a reddish metal with the symbol Cu. It conducts electricity well and can be drawn into wire.",
+                "sv": "Koppar är en rödaktig metall med symbolen Cu. Den leder elektricitet bra och kan dras till tråd."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.idea-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Troodos",
+                  "sv": "Troodos"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Ancient miners worked copper deposits around the Troodos mountains in Cyprus. Archaeologists study mines, tools and heaps of slag, a leftover from making metal from ore.",
+                "sv": "Redan under antiken bröt gruvarbetare kopparmalm kring Troodosbergen på Cypern. Arkeologer studerar gruvor, verktyg och slagghögar. Slagg blir över när man utvinner metall ur malm."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.idea-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A name travels",
+                  "sv": "Kopparns namn"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "The Latin term for copper, cuprum, is commonly traced to a phrase for Cypriot metal. That link helps explain the English word copper and the symbol Cu.",
+                "sv": "Koppar heter cuprum på latin. Ordet brukar kopplas till ett uttryck för metall från Cypern. Det förklarar det engelska ordet copper och symbolen Cu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.idea-4",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ore and evidence",
+                  "sv": "Malm och bevis"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Ore is rock containing enough useful material to extract. A copper object shows that people used copper. A mine and slag together give stronger evidence that people also produced it nearby.",
+                "sv": "Malm är berg som innehåller tillräckligt mycket värdefullt material för att det ska kunna utvinnas. Ett kopparföremål visar att människor använde koppar. En gruva tillsammans med slagg ger starkare stöd för att de också framställde koppar i närheten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.example",
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The virtual map shows a mine in the foothills. A copper object was found at the harbour.",
+                "sv": "Kartan visar en gruva vid bergens fot. Ett kopparföremål hittades vid hamnen."
+              }
+            },
+            {
+              "show": {
+                "en": "The harbour object could have travelled. The map also marks slag by the mine.",
+                "sv": "Föremålet i hamnen kan ha transporterats dit. Kartan visar också slagg vid gruvan."
+              }
+            },
+            {
+              "show": {
+                "en": "Together, the mine and slag support local production better than the harbour object alone.",
+                "sv": "Gruvan och slaggen tyder på att man utvann koppar här. Fyndet i hamnen säger mindre."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.gallery-game",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Read the virtual exhibit and choose the matching label.",
+            "sv": "Titta på utställningen på skärmen och välj rätt etikett."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which label belongs to copper?",
+                  "sv": "Vilken etikett hör till koppar?"
+                },
+                "options": [
+                  {
+                    "en": "Cu",
+                    "sv": "Cu"
+                  },
+                  {
+                    "en": "Au",
+                    "sv": "Au"
+                  },
+                  {
+                    "en": "Pt",
+                    "sv": "Pt"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Cu is the chemical symbol for copper.",
+                  "sv": "Cu är den kemiska symbolen för koppar."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which mountains are linked to ancient copper mines on Cyprus?",
+                  "sv": "Vilka berg förknippas med gamla koppargruvor på Cypern?"
+                },
+                "options": [
+                  {
+                    "en": "Alps",
+                    "sv": "Alperna"
+                  },
+                  {
+                    "en": "Troodos",
+                    "sv": "Troodos"
+                  },
+                  {
+                    "en": "Andes",
+                    "sv": "Anderna"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "Ancient mines cluster around Troodos deposits.",
+                  "sv": "Gamla gruvor ligger kring fyndigheterna i Troodos."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Why is copper useful in cables?",
+                  "sv": "Varför är koppar användbart i kablar?"
+                },
+                "options": [
+                  {
+                    "en": "It is transparent",
+                    "sv": "Det är genomskinligt"
+                  },
+                  {
+                    "en": "It prevents all rust nearby",
+                    "sv": "Det hindrar all rost i närheten"
+                  },
+                  {
+                    "en": "It conducts electricity",
+                    "sv": "Det leder elektricitet"
+                  }
+                ],
+                "answer": 2,
+                "feedback": {
+                  "en": "Electric current passes readily through copper.",
+                  "sv": "Elektrisk ström passerar lätt genom koppar."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What could slag near a mine suggest?",
+                  "sv": "Vad kan slagg nära en gruva tyda på?"
+                },
+                "options": [
+                  {
+                    "en": "Metal was produced nearby",
+                    "sv": "Metall framställdes i närheten"
+                  },
+                  {
+                    "en": "The rock was always pure metal",
+                    "sv": "Berget bestod alltid av ren metall"
+                  },
+                  {
+                    "en": "The site was at sea",
+                    "sv": "Platsen låg till havs"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Slag is a leftover from metal production.",
+                  "sv": "Slagg kan bli över vid metallframställning."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day4.science.copper-island.case-files",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open the virtual case files and compare the clues.",
+            "sv": "Öppna mapparna på skärmen och jämför ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Copper",
+                  "sv": "Koppar"
+                },
+                {
+                  "en": "Troodos",
+                  "sv": "Troodos"
+                },
+                {
+                  "en": "A name travels",
+                  "sv": "Kopparns namn"
+                },
+                {
+                  "en": "Ore and evidence",
+                  "sv": "Malm och bevis"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Which word helps explain the symbol Cu?",
+                "sv": "Vilket ord hjälper oss att förstå symbolen Cu?"
+              },
+              "reveal": {
+                "en": "The Latin name for copper is cuprum.",
+                "sv": "Koppar heter cuprum på latin."
+              }
+            },
+            {
+              "label": {
+                "en": "A copper cup is found at a harbour. What can you conclude from that alone?",
+                "sv": "En kopparkopp hittas i en hamn. Vad kan du dra för slutsats enbart av det?"
+              },
+              "reveal": {
+                "en": "The find locates the object; its origin needs more evidence.",
+                "sv": "Fyndet visar var koppen låg. Det behövs fler ledtrådar för att veta varifrån den kom."
+              }
+            },
+            {
+              "label": {
+                "en": "What makes rock an ore?",
+                "sv": "Vad gör att berg kallas malm?"
+              },
+              "reveal": {
+                "en": "Ore has useful material in an amount worth extracting.",
+                "sv": "Malm har så mycket värdefullt material att utvinning lönar sig."
+              }
+            },
+            {
+              "label": {
+                "en": "Which caption best fits the name evidence?",
+                "sv": "Vilken bildtext stämmer bäst med vad vi vet om namnet?"
+              },
+              "reveal": {
+                "en": "The name links copper and Cyprus. Physical finds tell us more about mining.",
+                "sv": "Namnet kopplar ihop koppar och Cypern. Fysiska fynd berättar mer om gruvdriften."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.lab-1",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The reddish metal with the symbol Cu",
+              "sv": "Vilket begrepp passar till ledtråden? Den rödaktiga metallen med beteckningen Cu"
+            },
+            "options": [
+              {
+                "en": "Ore",
+                "sv": "Malm"
+              },
+              {
+                "en": "Copper",
+                "sv": "Koppar"
+              },
+              {
+                "en": "Cyprus",
+                "sv": "Cypern"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The reddish metal with the symbol Cu → Copper",
+              "sv": "Den rödaktiga metallen med beteckningen Cu → Koppar"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.lab-2",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? Rock worth extracting useful material from",
+              "sv": "Vilket begrepp passar till ledtråden? Bergart som det lönar sig att utvinna ett ämne ur"
+            },
+            "options": [
+              {
+                "en": "Ore",
+                "sv": "Malm"
+              },
+              {
+                "en": "Slag",
+                "sv": "Slagg"
+              },
+              {
+                "en": "Electrical conductivity",
+                "sv": "Elektrisk ledningsförmåga"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "Rock worth extracting useful material from → Ore",
+              "sv": "Bergart som det lönar sig att utvinna ett ämne ur → Malm"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.lab-3",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? Material left over when making metal from ore",
+              "sv": "Vilket begrepp passar till ledtråden? Restmaterial från framställning av metall ur malm"
+            },
+            "options": [
+              {
+                "en": "Cuprum",
+                "sv": "Cuprum"
+              },
+              {
+                "en": "Metal wire",
+                "sv": "Metalltråd"
+              },
+              {
+                "en": "Slag",
+                "sv": "Slagg"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "Material left over when making metal from ore → Slag",
+              "sv": "Restmaterial från framställning av metall ur malm → Slagg"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-4",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The Latin name for copper",
+              "sv": "Vilket begrepp passar till ledtråden? Det latinska namnet på koppar"
+            },
+            "options": [
+              {
+                "en": "Cyprus",
+                "sv": "Cypern"
+              },
+              {
+                "en": "Cuprum",
+                "sv": "Cuprum"
+              },
+              {
+                "en": "Copper",
+                "sv": "Koppar"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The Latin name for copper → Cuprum",
+              "sv": "Det latinska namnet på koppar → Cuprum"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-5",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The island where the Troodos mines are found",
+              "sv": "Vilket begrepp passar till ledtråden? Ön där gruvorna i Troodos ligger"
+            },
+            "options": [
+              {
+                "en": "Cyprus",
+                "sv": "Cypern"
+              },
+              {
+                "en": "Electrical conductivity",
+                "sv": "Elektrisk ledningsförmåga"
+              },
+              {
+                "en": "Ore",
+                "sv": "Malm"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The island where the Troodos mines are found → Cyprus",
+              "sv": "Ön där gruvorna i Troodos ligger → Cypern"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-6",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The ability to carry an electric current",
+              "sv": "Vilket begrepp passar till ledtråden? Förmågan att leda elektrisk ström"
+            },
+            "options": [
+              {
+                "en": "Metal wire",
+                "sv": "Metalltråd"
+              },
+              {
+                "en": "Slag",
+                "sv": "Slagg"
+              },
+              {
+                "en": "Electrical conductivity",
+                "sv": "Elektrisk ledningsförmåga"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The ability to carry an electric current → Electrical conductivity",
+              "sv": "Förmågan att leda elektrisk ström → Elektrisk ledningsförmåga"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-7",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? A long thin strand of metal",
+              "sv": "Vilket begrepp passar till ledtråden? En lång tunn tråd av metall"
+            },
+            "options": [
+              {
+                "en": "Copper",
+                "sv": "Koppar"
+              },
+              {
+                "en": "Metal wire",
+                "sv": "Metalltråd"
+              },
+              {
+                "en": "Cuprum",
+                "sv": "Cuprum"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "A long thin strand of metal → Metal wire",
+              "sv": "En lång tunn tråd av metall → Metalltråd"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-1",
+          "type": "check",
+          "tier": "core",
+          "why": "day4.science.copper-island.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What makes rock an ore?",
+              "sv": "Vad gör att berg kallas malm?"
+            },
+            "options": [
+              {
+                "en": "It is always reddish",
+                "sv": "Det är alltid rödaktigt"
+              },
+              {
+                "en": "It sits near a harbour",
+                "sv": "Det ligger nära en hamn"
+              },
+              {
+                "en": "It contains enough useful material to extract",
+                "sv": "Det innehåller tillräckligt mycket värdefullt material för utvinning"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Think about what can be recovered from the rock.",
+              "sv": "Tänk på vad som kan utvinnas ur berget."
+            },
+            {
+              "en": "Ore has useful material in an amount worth extracting.",
+              "sv": "Malm har så mycket värdefullt material att utvinning lönar sig."
+            },
+            {
+              "en": "It contains enough useful material to extract",
+              "sv": "Det innehåller tillräckligt mycket värdefullt material för utvinning"
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.practice-8",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description fits “Copper”?",
+              "sv": "Vilken beskrivning passar till ”Koppar”?"
+            },
+            "options": [
+              {
+                "en": "The reddish metal with the symbol Cu",
+                "sv": "Den rödaktiga metallen med beteckningen Cu"
+              },
+              {
+                "en": "Material left over when making metal from ore",
+                "sv": "Restmaterial från framställning av metall ur malm"
+              },
+              {
+                "en": "The ability to carry an electric current",
+                "sv": "Förmågan att leda elektrisk ström"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The reddish metal with the symbol Cu → Copper",
+              "sv": "Den rödaktiga metallen med beteckningen Cu → Koppar"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-9",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description fits “Ore”?",
+              "sv": "Vilken beskrivning passar till ”Malm”?"
+            },
+            "options": [
+              {
+                "en": "The Latin name for copper",
+                "sv": "Det latinska namnet på koppar"
+              },
+              {
+                "en": "A long thin strand of metal",
+                "sv": "En lång tunn tråd av metall"
+              },
+              {
+                "en": "Rock worth extracting useful material from",
+                "sv": "Bergart som det lönar sig att utvinna ett ämne ur"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "Rock worth extracting useful material from → Ore",
+              "sv": "Bergart som det lönar sig att utvinna ett ämne ur → Malm"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-10",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description fits “Slag”?",
+              "sv": "Vilken beskrivning passar till ”Slagg”?"
+            },
+            "options": [
+              {
+                "en": "The island where the Troodos mines are found",
+                "sv": "Ön där gruvorna i Troodos ligger"
+              },
+              {
+                "en": "Material left over when making metal from ore",
+                "sv": "Restmaterial från framställning av metall ur malm"
+              },
+              {
+                "en": "The reddish metal with the symbol Cu",
+                "sv": "Den rödaktiga metallen med beteckningen Cu"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "Material left over when making metal from ore → Slag",
+              "sv": "Restmaterial från framställning av metall ur malm → Slagg"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-11",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description fits “Cuprum”?",
+              "sv": "Vilken beskrivning passar till ”Cuprum”?"
+            },
+            "options": [
+              {
+                "en": "The Latin name for copper",
+                "sv": "Det latinska namnet på koppar"
+              },
+              {
+                "en": "The ability to carry an electric current",
+                "sv": "Förmågan att leda elektrisk ström"
+              },
+              {
+                "en": "Rock worth extracting useful material from",
+                "sv": "Bergart som det lönar sig att utvinna ett ämne ur"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The Latin name for copper → Cuprum",
+              "sv": "Det latinska namnet på koppar → Cuprum"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-12",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description fits “Cyprus”?",
+              "sv": "Vilken beskrivning passar till ”Cypern”?"
+            },
+            "options": [
+              {
+                "en": "A long thin strand of metal",
+                "sv": "En lång tunn tråd av metall"
+              },
+              {
+                "en": "Material left over when making metal from ore",
+                "sv": "Restmaterial från framställning av metall ur malm"
+              },
+              {
+                "en": "The island where the Troodos mines are found",
+                "sv": "Ön där gruvorna i Troodos ligger"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The island where the Troodos mines are found → Cyprus",
+              "sv": "Ön där gruvorna i Troodos ligger → Cypern"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-13",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description fits “Electrical conductivity”?",
+              "sv": "Vilken beskrivning passar till ”Elektrisk ledningsförmåga”?"
+            },
+            "options": [
+              {
+                "en": "The reddish metal with the symbol Cu",
+                "sv": "Den rödaktiga metallen med beteckningen Cu"
+              },
+              {
+                "en": "The ability to carry an electric current",
+                "sv": "Förmågan att leda elektrisk ström"
+              },
+              {
+                "en": "The Latin name for copper",
+                "sv": "Det latinska namnet på koppar"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The ability to carry an electric current → Electrical conductivity",
+              "sv": "Förmågan att leda elektrisk ström → Elektrisk ledningsförmåga"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-14",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description fits “Metal wire”?",
+              "sv": "Vilken beskrivning passar till ”Metalltråd”?"
+            },
+            "options": [
+              {
+                "en": "A long thin strand of metal",
+                "sv": "En lång tunn tråd av metall"
+              },
+              {
+                "en": "Rock worth extracting useful material from",
+                "sv": "Bergart som det lönar sig att utvinna ett ämne ur"
+              },
+              {
+                "en": "The island where the Troodos mines are found",
+                "sv": "Ön där gruvorna i Troodos ligger"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Connect each word to the evidence from the copper mines.",
+              "sv": "Koppla varje ord till det vi vet om koppargruvorna."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "A long thin strand of metal → Metal wire",
+              "sv": "En lång tunn tråd av metall → Metalltråd"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "science",
+            "params": {}
+          }
+        },
+        {
+          "id": "day4.science.copper-island.practice-2",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day4.science.copper-island.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which caption best fits the name evidence?",
+              "sv": "Vilken bildtext stämmer bäst med vad vi vet om namnet?"
+            },
+            "options": [
+              {
+                "en": "Cuprum proves exactly when mining started",
+                "sv": "Cuprum bevisar exakt när gruvdriften började"
+              },
+              {
+                "en": "Cuprum is commonly linked to Cyprus",
+                "sv": "Cuprum brukar kopplas till Cypern"
+              },
+              {
+                "en": "Every ancient copper object came from Cyprus",
+                "sv": "Alla gamla kopparföremål kom från Cypern"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "A word can point to a connection without dating a mine.",
+              "sv": "Ett ord kan visa en koppling utan att datera en gruva."
+            },
+            {
+              "en": "The name links copper and Cyprus. Physical finds tell us more about mining.",
+              "sv": "Namnet kopplar ihop koppar och Cypern. Fysiska fynd berättar mer om gruvdriften."
+            },
+            {
+              "en": "Cuprum is commonly linked to Cyprus",
+              "sv": "Cuprum brukar kopplas till Cypern"
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.practice-3",
+          "type": "check",
+          "tier": "stretch",
+          "why": "day4.science.copper-island.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which note is best for another learner checking your virtual result?",
+              "sv": "Vilken anteckning hjälper en annan elev att kontrollera ditt resultat från försöket på skärmen?"
+            },
+            "options": [
+              {
+                "en": "Only a favourite result",
+                "sv": "Bara favoritresultatet"
+              },
+              {
+                "en": "An empty record",
+                "sv": "En tom anteckning"
+              },
+              {
+                "en": "A sample label, observation and reason",
+                "sv": "Provets etikett, en observation och en motivering"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Think about what someone needs to trace the result back to its sample.",
+              "sv": "Tänk på vad någon behöver för att koppla resultatet till rätt prov."
+            },
+            {
+              "en": "Connecting the label, observation and reason makes the claim checkable.",
+              "sv": "När etikett, observation och motivering hör ihop går det att kontrollera påståendet."
+            },
+            {
+              "en": "A sample label, observation and reason",
+              "sv": "Provets etikett, en observation och en motivering"
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.boss-1",
+          "type": "check",
+          "tier": "boss",
+          "why": "day4.science.copper-island.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A survey finds an old mine and a heap of slag nearby. Which claim fits both finds?",
+              "sv": "En undersökning hittar en gammal gruva och en slagghög i närheten. Vilket påstående passar båda fynden?"
+            },
+            "options": [
+              {
+                "en": "Mining and metal production likely took place nearby",
+                "sv": "Brytning och metallframställning skedde troligen i närheten"
+              },
+              {
+                "en": "All copper objects were made there",
+                "sv": "Alla kopparföremål tillverkades där"
+              },
+              {
+                "en": "The ore was pure copper",
+                "sv": "Malmen var ren koppar"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Link each finding to the activity it supports.",
+              "sv": "Vad kan varje fynd berätta om vad människor gjorde där?"
+            },
+            {
+              "en": "A mine supports extraction and slag supports production.",
+              "sv": "Gruvan tyder på att man bröt malm. Slaggen tyder på att man utvann metall."
+            },
+            {
+              "en": "Mining and metal production likely took place nearby",
+              "sv": "Brytning och metallframställning skedde troligen i närheten"
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.boss-2",
+          "type": "check",
+          "tier": "boss",
+          "why": "day4.science.copper-island.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The map scale is 1 cm to 3 km. The mine and the museum are 2 cm apart on the map. What distance is that?",
+              "sv": "Kartans skala är 1 cm till 3 km. Gruvan och museet ligger 2 cm från varandra på kartan. Vilket avstånd motsvarar det?"
+            },
+            "options": [
+              {
+                "en": "3 km",
+                "sv": "3 km"
+              },
+              {
+                "en": "6 km",
+                "sv": "6 km"
+              },
+              {
+                "en": "2 km",
+                "sv": "2 km"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Count how many 3 km stretches the map shows.",
+              "sv": "Räkna hur många sträckor på 3 km kartan visar."
+            },
+            {
+              "en": "Two centimetres correspond to 2 × 3 km.",
+              "sv": "Två centimeter motsvarar 2 × 3 km."
+            },
+            {
+              "en": "6 km",
+              "sv": "6 km"
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.boss-3",
+          "type": "check",
+          "tier": "boss",
+          "why": "day4.science.copper-island.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which virtual exhibit label compares ore and slag correctly?",
+              "sv": "Vilken virtuell skylt jämför malm och slagg korrekt?"
+            },
+            "options": [
+              {
+                "en": "Slag is always pure copper",
+                "sv": "Slagg är alltid ren koppar"
+              },
+              {
+                "en": "Ore and slag are both chemical elements",
+                "sv": "Malm och slagg är båda grundämnen"
+              },
+              {
+                "en": "Ore is a source; slag can be a leftover",
+                "sv": "Malm är en råvara; slagg kan vara en restprodukt"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Decide what is there before production and what can remain after it.",
+              "sv": "Avgör vad som finns före produktionen och vad som kan bli kvar efter den."
+            },
+            {
+              "en": "People extract metal from ore and may leave slag behind.",
+              "sv": "Metall utvinns ur malm, och slagg kan bli kvar."
+            },
+            {
+              "en": "Ore is a source; slag can be a leftover",
+              "sv": "Malm är en råvara; slagg kan vara en restprodukt"
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.boss-4",
+          "type": "check",
+          "tier": "boss",
+          "why": "day4.science.copper-island.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What can a reddish colour tell you about an unknown metal?",
+              "sv": "Vad säger rödaktig färg om en okänd metall?"
+            },
+            "options": [
+              {
+                "en": "It is a clue worth checking",
+                "sv": "Det är en ledtråd att undersöka"
+              },
+              {
+                "en": "It proves the sample is pure copper",
+                "sv": "Den bevisar att provet är ren koppar"
+              },
+              {
+                "en": "It identifies the exact mine",
+                "sv": "Den visar exakt vilken gruva provet kom från"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Consider whether different materials might look alike.",
+              "sv": "Fundera på om olika material kan se likadana ut."
+            },
+            {
+              "en": "Colour helps form a hypothesis. Other evidence strengthens identification.",
+              "sv": "Färgen ger en första ledtråd. Fler ledtrådar gör det lättare att avgöra vilken metall det är."
+            },
+            {
+              "en": "It is a clue worth checking",
+              "sv": "Det är en ledtråd att undersöka"
+            }
+          ]
+        },
+        {
+          "id": "day4.science.copper-island.boss-5",
+          "type": "check",
+          "tier": "boss",
+          "why": "day4.science.copper-island.example",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does the connection between cuprum and Cyprus help explain?",
+              "sv": "Vad hjälper kopplingen mellan cuprum och Cypern till att förklara?"
+            },
+            "options": [
+              {
+                "en": "Why copper conducts electricity",
+                "sv": "Varför koppar leder elektricitet"
+              },
+              {
+                "en": "Copper’s name and symbol",
+                "sv": "Kopparns namn och symbol"
+              },
+              {
+                "en": "How far Troodos is from the coast",
+                "sv": "Hur långt det är mellan Troodos och kusten"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Think about how words can travel with trade.",
+              "sv": "Tänk på hur ord kan spridas med handel."
+            },
+            {
+              "en": "Cuprum is linked to Cypriot metal and gives copper its symbol Cu.",
+              "sv": "Cuprum kopplas till cypriotisk metall och ger koppar symbolen Cu."
+            },
+            {
+              "en": "Copper’s name and symbol",
+              "sv": "Kopparns namn och symbol"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}

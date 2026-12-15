@@ -1,0 +1,829 @@
+{
+  "unit": "reading.read-comp.envelope-pattern",
+  "lessons": [
+    {
+      "id": "reading.read-comp.envelope-pattern.find-the-right-message",
+      "subject": "reading",
+      "unit": "reading.read-comp.envelope-pattern",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Find the right clue or message",
+        "sv": "Hitta rätt ledtråd"
+      },
+      "summary": {
+        "en": "Find the named day or object first. Then copy the detail that belongs with it.",
+        "sv": "Hitta först dagen eller föremålet som frågan gäller. Skriv sedan av detaljen som hör dit."
+      },
+      "beats": [
+        {
+          "id": "find-the-right-message-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Day",
+                  "sv": "Dag"
+                },
+                {
+                  "en": "Place",
+                  "sv": "Plats"
+                },
+                {
+                  "en": "Message",
+                  "sv": "Meddelande"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "On Monday, Ayo found a blue tag. Tuesday's tag was red and said “Look under the bench.”",
+                "sv": "På måndagen hittade Ayo en blå lapp. På tisdagen var lappen röd och på den stod det: ”Titta under bänken.”"
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Find the named day or object first. Then copy the detail that belongs with it.",
+                "sv": "Hitta först dagen eller föremålet som frågan gäller. Skriv sedan av detaljen som hör dit."
+              }
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "On Monday, Ayo found a blue tag. Tuesday's tag was red and said “Look under the bench.”",
+                "sv": "På måndagen hittade Ayo en blå lapp. På tisdagen var lappen röd och på den stod det: ”Titta under bänken.”"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "What did Tuesday's tag say?",
+                    "sv": "Vad stod det på tisdagens lapp?"
+                  },
+                  "options": [
+                    {
+                      "en": "“Look under the bench.”",
+                      "sv": "”Titta under bänken.”"
+                    },
+                    {
+                      "en": "“Look for a blue tag.”",
+                      "sv": "”Leta efter en blå lapp.”"
+                    }
+                  ],
+                  "answer": 0,
+                  "passageId": "reading.read-comp.envelope-pattern.find-the-right-message.text"
+                },
+                "feedback": {
+                  "en": "Find the named day or object first. Then copy the detail that belongs with it.",
+                  "sv": "Hitta först dagen eller föremålet som frågan gäller. Skriv sedan av detaljen som hör dit."
+                }
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.envelope-pattern.find-the-right-message.text"
+        },
+        {
+          "id": "find-the-right-message-interact",
+          "skill": "read-comp.detail.locate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Monday's tag",
+                "sv": "Måndagens lapp"
+              },
+              {
+                "en": "Blue",
+                "sv": "Blå"
+              }
+            ],
+            [
+              {
+                "en": "Tuesday's tag",
+                "sv": "Tisdagens lapp"
+              },
+              {
+                "en": "Red",
+                "sv": "Röd"
+              }
+            ]
+          ],
+          "passageId": "reading.read-comp.envelope-pattern.find-the-right-message.text"
+        },
+        {
+          "id": "find-the-right-message-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Day",
+                  "sv": "Dag"
+                },
+                {
+                  "en": "Place",
+                  "sv": "Plats"
+                },
+                {
+                  "en": "Message",
+                  "sv": "Meddelande"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The boot and mat are hiding places. The words appear when the pieces are together.",
+            "sv": "Stöveln och mattan är gömställen. När du sätter ihop bitarna kan du läsa vad det står."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "One piece lay in a boot. Two were under a mat. Together the pieces read “BOAT SHED”.",
+                "sv": "En bit låg i en stövel. Två låg under en matta. Tillsammans bildade bitarna ordet ”BÅTSKJUL”."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The boot and mat are hiding places. The words appear when the pieces are together.",
+                "sv": "Stöveln och mattan är gömställen. När du sätter ihop bitarna kan du läsa vad det står."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "One piece lay in a boot. Two were under a mat. Together the pieces read “BOAT SHED”.",
+                "sv": "En bit låg i en stövel. Två låg under en matta. Tillsammans bildade bitarna ordet ”BÅTSKJUL”."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What did the assembled pieces say?",
+                  "sv": "Vad stod det när bitarna satt ihop?"
+                },
+                "options": [
+                  {
+                    "en": "BOOT MAT",
+                    "sv": "STÖVELMATTA"
+                  },
+                  {
+                    "en": "BOAT SHED",
+                    "sv": "BÅTSKJUL"
+                  }
+                ],
+                "answer": 1,
+                "passageId": "reading.read-comp.envelope-pattern.find-the-right-message.text"
+              },
+              "feedback": {
+                "en": "The boot and mat are hiding places. The words appear when the pieces are together.",
+                "sv": "Stöveln och mattan är gömställen. När du sätter ihop bitarna kan du läsa vad det står."
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.envelope-pattern.find-the-right-message.text"
+        },
+        {
+          "id": "find-the-right-message-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "find-the-right-message-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Monday's note said “Try the pier”. Tuesday's note said “Look inland”. What did Monday's note say?",
+              "sv": "På måndagens lapp stod det ”Prova vid bryggan”. På tisdagens stod det ”Leta längre inåt land”. Vad stod det på måndagens lapp?"
+            },
+            "options": [
+              {
+                "en": "“Try the pier”.",
+                "sv": "”Prova vid bryggan”."
+              },
+              {
+                "en": "“Look inland”.",
+                "sv": "”Leta längre inåt land”."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.envelope-pattern.find-the-right-message.text"
+          },
+          "feedback": {
+            "en": "Go back to Monday's line. That note mentions the pier.",
+            "sv": "Gå tillbaka till raden om måndagen. Den lappen nämner bryggan."
+          },
+          "passageId": "reading.read-comp.envelope-pattern.find-the-right-message.text"
+        },
+        {
+          "id": "find-the-right-message-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which word in a question can lead you to the right message?",
+            "sv": "Vilket ord i en fråga kan leda dig till rätt meddelande?"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.envelope-pattern.find-the-right-message.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.envelope-pattern.find-the-right-message.text",
+        "en": "On Monday, Ayo found a blue tag. Tuesday's tag was red and said “Look under the bench.”\n\nOne piece lay in a boot. Two were under a mat. Together the pieces read “BOAT SHED”.\n\nMonday's note said “Try the pier”. Tuesday's note said “Look inland”.",
+        "sv": "På måndagen hittade Ayo en blå lapp. På tisdagen var lappen röd och på den stod det: ”Titta under bänken.”\n\nEn bit låg i en stövel. Två låg under en matta. Tillsammans bildade bitarna ordet ”BÅTSKJUL”.\n\nPå måndagens lapp stod det ”Prova vid bryggan”. På tisdagens stod det ”Leta längre inåt land”."
+      }
+    },
+    {
+      "id": "reading.read-comp.envelope-pattern.test-a-pattern",
+      "subject": "reading",
+      "unit": "reading.read-comp.envelope-pattern",
+      "skills": [
+        "read-comp.evidence.support",
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Spot and test a pattern",
+        "sv": "Pröva mönstret"
+      },
+      "summary": {
+        "en": "Check a possible pattern against each clue. Use the pattern to make a guess you can test.",
+        "sv": "Se om mönstret passar alla ledtrådar. Använd sedan mönstret för att gissa något som går att testa."
+      },
+      "beats": [
+        {
+          "id": "test-a-pattern-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Clue",
+                  "sv": "Ledtråd"
+                },
+                {
+                  "en": "Pattern",
+                  "sv": "Mönster"
+                },
+                {
+                  "en": "Guess",
+                  "sv": "Gissning"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Kit found a note by her towel and another by her goggles. Both were things she took swimming.",
+                "sv": "Kit hittade en lapp bredvid handduken och en bredvid simglasögonen. Båda sakerna brukade hon ta med sig när hon skulle bada."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Check a possible pattern against each clue. Use the pattern to make a guess you can test.",
+                "sv": "Se om mönstret passar alla ledtrådar. Använd sedan mönstret för att gissa något som går att testa."
+              }
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Kit found a note by her towel and another by her goggles. Both were things she took swimming.",
+                "sv": "Kit hittade en lapp bredvid handduken och en bredvid simglasögonen. Båda sakerna brukade hon ta med sig när hon skulle bada."
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Where should Kit look next if the pattern holds?",
+                    "sv": "Var ska Kit leta härnäst om mönstret stämmer?"
+                  },
+                  "options": [
+                    {
+                      "en": "By a television remote",
+                      "sv": "Vid en fjärrkontroll"
+                    },
+                    {
+                      "en": "By her swim fins",
+                      "sv": "Vid sina simfenor"
+                    }
+                  ],
+                  "answer": 1,
+                  "passageId": "reading.read-comp.envelope-pattern.test-a-pattern.text"
+                },
+                "feedback": {
+                  "en": "Check a possible pattern against each clue. Use the pattern to make a guess you can test.",
+                  "sv": "Se om mönstret passar alla ledtrådar. Använd sedan mönstret för att gissa något som går att testa."
+                }
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.envelope-pattern.test-a-pattern.text"
+        },
+        {
+          "id": "test-a-pattern-interact",
+          "skill": "read-comp.evidence.support",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Towel and goggles",
+                "sv": "Handduk och simglasögon"
+              },
+              {
+                "en": "Things Kit takes swimming",
+                "sv": "Saker Kit tar med när hon badar"
+              }
+            ],
+            [
+              {
+                "en": "Pen and ruler",
+                "sv": "Penna och linjal"
+              },
+              {
+                "en": "Things in a pencil case",
+                "sv": "Saker i ett pennfodral"
+              }
+            ]
+          ],
+          "passageId": "reading.read-comp.envelope-pattern.test-a-pattern.text"
+        },
+        {
+          "id": "test-a-pattern-work",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Clue",
+                  "sv": "Ledtråd"
+                },
+                {
+                  "en": "Pattern",
+                  "sv": "Mönster"
+                },
+                {
+                  "en": "Guess",
+                  "sv": "Gissning"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The letters narrow your choices. The picture gives you a way to test your guess.",
+            "sv": "Bokstäverna visar vilka ord som kan passa. Använd bilden för att se om din gissning stämmer."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The pieces spelled B O _ _. The picture showed a wooden hull in water.",
+                "sv": "På bitarna stod B Å _. Bilden visade ett träskrov i vattnet."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The letters narrow your choices. The picture gives you a way to test your guess.",
+                "sv": "Bokstäverna visar vilka ord som kan passa. Använd bilden för att se om din gissning stämmer."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The pieces spelled B O _ _. The picture showed a wooden hull in water.",
+                "sv": "På bitarna stod B Å _. Bilden visade ett träskrov i vattnet."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which word fills the blanks and names what is in the picture?",
+                  "sv": "Vilket ord fyller i luckan och passar bilden?"
+                },
+                "options": [
+                  {
+                    "en": "BOAT",
+                    "sv": "BÅT"
+                  },
+                  {
+                    "en": "BOATHOUSE",
+                    "sv": "BÅTHUS"
+                  }
+                ],
+                "answer": 0,
+                "passageId": "reading.read-comp.envelope-pattern.test-a-pattern.text"
+              },
+              "feedback": {
+                "en": "The letters narrow your choices. The picture gives you a way to test your guess.",
+                "sv": "Bokstäverna visar vilka ord som kan passa. Använd bilden för att se om din gissning stämmer."
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.envelope-pattern.test-a-pattern.text"
+        },
+        {
+          "id": "test-a-pattern-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "test-a-pattern-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two clues were under things Paz wore outside. One was under a cap and one under a coat. Where next?",
+              "sv": "Två ledtrådar låg under saker Paz bar utomhus. En låg under en keps och en under en jacka. Var ska Paz leta härnäst?"
+            },
+            "options": [
+              {
+                "en": "Under the desk lamp",
+                "sv": "Under skrivbordslampan"
+              },
+              {
+                "en": "Under the boots",
+                "sv": "Under kängorna"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.envelope-pattern.test-a-pattern.text"
+          },
+          "feedback": {
+            "en": "Both clues were under things Paz wore outside. The boots fit that pattern too.",
+            "sv": "Båda ledtrådarna låg under sådant Paz bar utomhus. Kängorna passar in i samma mönster."
+          },
+          "passageId": "reading.read-comp.envelope-pattern.test-a-pattern.text"
+        },
+        {
+          "id": "test-a-pattern-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Where could Paz find a clue that breaks the pattern of outdoor clothes? (e.g. under the kitchen table)",
+            "sv": "Var kan Paz hitta en ledtråd som bryter mönstret med utekläder? (t.ex. under köksbordet)"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.envelope-pattern.test-a-pattern.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.envelope-pattern.test-a-pattern.text",
+        "en": "Kit found a note by her towel and another by her goggles. Both were things she took swimming.\n\nThe pieces spelled B O _ _. The picture showed a wooden hull in water.\n\nTwo clues were under things Paz wore outside. One was under a cap and one under a coat.",
+        "sv": "Kit hittade en lapp bredvid handduken och en bredvid simglasögonen. Båda sakerna brukade hon ta med sig när hon skulle bada.\n\nPå bitarna stod B Å _. Bilden visade ett träskrov i vattnet.\n\nTvå ledtrådar låg under saker Paz bar utomhus. En låg under en keps och en under en jacka."
+      }
+    },
+    {
+      "id": "reading.read-comp.envelope-pattern.read-the-message",
+      "subject": "reading",
+      "unit": "reading.read-comp.envelope-pattern",
+      "skills": [
+        "read-comp.clues.infer",
+        "read-comp.ideas.main"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Infer what matters",
+        "sv": "Vad är viktigt?"
+      },
+      "summary": {
+        "en": "Read the person's final action. Then look for an idea that connects the whole story.",
+        "sv": "Läs vad personen gör i slutet. Fundera sedan på vilken tanke som knyter ihop hela berättelsen."
+      },
+      "beats": [
+        {
+          "id": "read-the-message-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Feeling",
+                  "sv": "Känsla"
+                },
+                {
+                  "en": "Message",
+                  "sv": "Budskap"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Bo solved the puzzle after trying several clues. He tucked the pieces into his favourite notebook.",
+                "sv": "Bo löste gåtan efter att ha följt flera ledtrådar. Han stoppade in bitarna i sitt favoritblock."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Read the person's final action. Then look for an idea that connects the whole story.",
+                "sv": "Läs vad personen gör i slutet. Fundera sedan på vilken tanke som knyter ihop hela berättelsen."
+              }
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Bo solved the puzzle after trying several clues. He tucked the pieces into his favourite notebook.",
+                "sv": "Bo löste gåtan efter att ha följt flera ledtrådar. Han stoppade in bitarna i sitt favoritblock."
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Why might Bo keep the pieces there?",
+                    "sv": "Varför sparade Bo bitarna där, tror du?"
+                  },
+                  "options": [
+                    {
+                      "en": "The puzzle mattered to him.",
+                      "sv": "Gåtan betydde något för honom."
+                    },
+                    {
+                      "en": "The notebook was too full.",
+                      "sv": "Blocket var för fullt."
+                    }
+                  ],
+                  "answer": 0,
+                  "passageId": "reading.read-comp.envelope-pattern.read-the-message.text"
+                },
+                "feedback": {
+                  "en": "Read the person's final action. Then look for an idea that connects the whole story.",
+                  "sv": "Läs vad personen gör i slutet. Fundera sedan på vilken tanke som knyter ihop hela berättelsen."
+                }
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.envelope-pattern.read-the-message.text"
+        },
+        {
+          "id": "read-the-message-interact",
+          "skill": "read-comp.clues.infer",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Bo saves the pieces.",
+                "sv": "Bo sparar bitarna."
+              },
+              {
+                "en": "They may be special to him.",
+                "sv": "De betyder kanske något särskilt för honom."
+              }
+            ],
+            [
+              {
+                "en": "Bo tries another clue.",
+                "sv": "Bo följer en annan ledtråd."
+              },
+              {
+                "en": "He keeps testing his ideas.",
+                "sv": "Han fortsätter pröva sina idéer."
+              }
+            ]
+          ],
+          "passageId": "reading.read-comp.envelope-pattern.read-the-message.text"
+        },
+        {
+          "id": "read-the-message-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Feeling",
+                  "sv": "Känsla"
+                },
+                {
+                  "en": "Message",
+                  "sv": "Budskap"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Sue changes her guess using a clue. That connects the setback to the result.",
+            "sv": "En ledtråd får Sue att tänka om. Det förklarar hur hon hittar lösningen när den första nyckeln fastnar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Sue tried a key that stuck. She compared its teeth with a drawing. A different key opened the box.",
+                "sv": "Sue provade en nyckel som fastnade. Hon jämförde tänderna på nyckeln med en ritning. En annan nyckel passade i låset och öppnade lådan."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Sue changes her guess using a clue. That connects the setback to the result.",
+                "sv": "En ledtråd får Sue att tänka om. Det förklarar hur hon hittar lösningen när den första nyckeln fastnar."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Sue tried a key that stuck. She compared its teeth with a drawing. A different key opened the box.",
+                "sv": "Sue provade en nyckel som fastnade. Hon jämförde tänderna på nyckeln med en ritning. En annan nyckel passade i låset och öppnade lådan."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which message fits Sue's whole story?",
+                  "sv": "Vilket budskap passar hela berättelsen om Sue?"
+                },
+                "options": [
+                  {
+                    "en": "The first guess is always right.",
+                    "sv": "Den första gissningen är alltid rätt."
+                  },
+                  {
+                    "en": "Use new clues when an idea fails.",
+                    "sv": "Använd nya ledtrådar när en idé inte fungerar."
+                  }
+                ],
+                "answer": 1,
+                "passageId": "reading.read-comp.envelope-pattern.read-the-message.text"
+              },
+              "feedback": {
+                "en": "Sue changes her guess using a clue. That connects the setback to the result.",
+                "sv": "En ledtråd får Sue att tänka om. Det förklarar hur hon hittar lösningen när den första nyckeln fastnar."
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.envelope-pattern.read-the-message.text"
+        },
+        {
+          "id": "read-the-message-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "read-the-message-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Rey guessed the wrong route. After checking landmarks, she found the hut. Which message fits?",
+              "sv": "Rey valde fel väg. När hon kollade landmärkena hittade hon stugan. Vilket budskap passar?"
+            },
+            "options": [
+              {
+                "en": "Use clues to revise a guess.",
+                "sv": "Låt ledtrådarna hjälpa dig att tänka om."
+              },
+              {
+                "en": "Keep your first guess every time.",
+                "sv": "Behåll alltid din första gissning."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.envelope-pattern.read-the-message.text"
+          },
+          "feedback": {
+            "en": "Rey found the hut after checking landmarks. Those clues helped her change her route.",
+            "sv": "Rey hittade stugan när hon kollade landmärkena. Ledtrådarna hjälpte henne att välja en annan väg."
+          },
+          "passageId": "reading.read-comp.envelope-pattern.read-the-message.text"
+        },
+        {
+          "id": "read-the-message-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which two events helped you find a message that fits the story?",
+            "sv": "Vilka två händelser hjälpte dig att hitta ett budskap som passar berättelsen?"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.envelope-pattern.read-the-message.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.envelope-pattern.read-the-message.text",
+        "en": "Bo solved the puzzle after trying several clues. He tucked the pieces into his favourite notebook.\n\nSue tried a key that stuck. She compared its teeth with a drawing. A different key opened the box.\n\nRey guessed the wrong route. After checking landmarks, she found the hut.",
+        "sv": "Bo löste gåtan efter att ha följt flera ledtrådar. Han stoppade in bitarna i sitt favoritblock.\n\nSue provade en nyckel som fastnade. Hon jämförde tänderna på nyckeln med en ritning. En annan nyckel passade i låset och öppnade lådan.\n\nRey valde fel väg. När hon kollade landmärkena hittade hon stugan."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "4-7",
+      "lessons": [
+        "reading.read-comp.envelope-pattern.find-the-right-message",
+        "reading.read-comp.envelope-pattern.test-a-pattern",
+        "reading.read-comp.envelope-pattern.read-the-message"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "4-7",
+      "q": 0,
+      "beat": "find-the-right-message-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-7",
+      "q": 1,
+      "beat": "find-the-right-message-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-7",
+      "q": 2,
+      "beat": "find-the-right-message-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-7",
+      "q": 3,
+      "beat": "test-a-pattern-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "4-7",
+      "q": 4,
+      "beat": "test-a-pattern-work",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "4-7",
+      "q": 5,
+      "beat": "find-the-right-message-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-7",
+      "q": 6,
+      "beat": "find-the-right-message-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-7",
+      "q": 7,
+      "beat": "read-the-message-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "4-7",
+      "q": 8,
+      "beat": "read-the-message-work",
+      "skill": "read-comp.ideas.main"
+    }
+  ]
+}

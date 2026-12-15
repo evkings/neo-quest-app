@@ -1,0 +1,1620 @@
+{
+  "unit": "day3.reading",
+  "lessons": [
+    {
+      "id": "day3.english.reading.lighthouse",
+      "subject": "english",
+      "unit": "day3.reading",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-comp.detail.locate",
+        "read-comp.events.sequence",
+        "read-comp.clues.infer",
+        "read-comp.evidence.support",
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "english"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "The Lighthouse Logbook",
+        "sv": "Fyrens loggbok"
+      },
+      "summary": {
+        "en": "Read a lighthouse log. Use dates and details to reconstruct a signal.",
+        "sv": "Läs fyrens loggbok. Använd datumen och ledtrådarna för att återskapa signalen."
+      },
+      "beats": [
+        {
+          "id": "day3.english.reading.lighthouse.first-entry",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Monday",
+                  "sv": "Monday"
+                },
+                {
+                  "en": "Lamp",
+                  "sv": "Lamp"
+                },
+                {
+                  "en": "Low tide",
+                  "sv": "Low tide"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A lighthouse keeper writes a logbook. Each entry starts with a date.",
+                "sv": "En fyrvaktare skriver loggbok. Varje anteckning börjar med ett datum."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use the dates to put events in order. Low tide means the water has fallen.",
+                "sv": "Använd datumen för att ordna händelserna. Vid ebb har vattnet sjunkit."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.english.reading.lighthouse.second-entry",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Tuesday",
+                  "sv": "Tuesday"
+                },
+                {
+                  "en": "Fog",
+                  "sv": "Fog"
+                },
+                {
+                  "en": "Bell",
+                  "sv": "Bell"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A steady light shines without flickering. A faint light is hard to see.",
+                "sv": "Ett stadigt ljus lyser utan att blinka. Ett svagt ljus är svårt att se."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Dense means closely packed. Look for what the keeper can see through the fog.",
+                "sv": "Tät betyder att något ligger tätt ihop. Lägg märke till vad fyrvaktaren ser genom dimman."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.english.reading.lighthouse.last-entry",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Wednesday",
+                  "sv": "Wednesday"
+                },
+                {
+                  "en": "Key",
+                  "sv": "Key"
+                },
+                {
+                  "en": "Cabinet",
+                  "sv": "Cabinet"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "An observation tells what someone noticed. An inference is an idea based on that clue.",
+                "sv": "En iakttagelse är något som någon har märkt. En slutsats bygger på en sådan ledtråd."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "For example, wet steps suggest rain. A wave could also have splashed them.",
+                "sv": "Våta trappsteg kan tyda på regn. Men en våg kan också ha stänkt på dem."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.english.reading.lighthouse.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Question",
+                  "sv": "Question"
+                },
+                {
+                  "en": "Clues",
+                  "sv": "Clues"
+                },
+                {
+                  "en": "Conclusion",
+                  "sv": "Conclusion"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Question: Why could a boat use the bell during the fog?",
+                "sv": "Fråga: Varför kunde en båt använda klocksignalen i dimman?"
+              }
+            },
+            {
+              "show": {
+                "en": "Clues: Fog hid the light. The keeper could still hear the bell.",
+                "sv": "Ledtrådar: Dimman dolde ljuset. Fyrvaktaren kunde fortfarande höra klockan."
+              }
+            },
+            {
+              "show": {
+                "en": "Conclusion: The bell gave a sound signal when the light was hard to see.",
+                "sv": "Slutsats: Klockan gav en ljudsignal när ljuset var svårt att se."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.english.reading.lighthouse.log-desk",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Key found",
+              "sv": "Key found"
+            },
+            {
+              "en": "Fog hid lamp",
+              "sv": "Fog hid lamp"
+            },
+            {
+              "en": "Chart found",
+              "sv": "Chart found"
+            },
+            {
+              "en": "Lamp shone",
+              "sv": "Lamp shone"
+            },
+            {
+              "en": "Bell heard",
+              "sv": "Bell heard"
+            },
+            {
+              "en": "Cabinet opened",
+              "sv": "Cabinet opened"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Monday",
+              "sv": "Monday"
+            },
+            {
+              "en": "Tuesday",
+              "sv": "Tuesday"
+            },
+            {
+              "en": "Wednesday",
+              "sv": "Wednesday"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "The log is filed by date.",
+            "sv": "Loggen är sorterad efter datum."
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.signal-board",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Pick the best note to explain each lighthouse signal.",
+            "sv": "Välj den bästa anteckningen för varje fyrsignal."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which note is direct evidence about visibility?",
+                  "sv": "Vilken anteckning handlar direkt om sikten?"
+                },
+                "options": [
+                  {
+                    "en": "Fog hid the lamp.",
+                    "sv": "Fog hid the lamp."
+                  },
+                  {
+                    "en": "A key opened the cabinet.",
+                    "sv": "A key opened the cabinet."
+                  },
+                  {
+                    "en": "The bell sounded.",
+                    "sv": "The bell sounded."
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "The fog made the lamp hard to see.",
+                  "sv": "Dimman gjorde lampan svår att se."
+                },
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Fog hid the lamp.",
+                        "sv": "Fog hid the lamp."
+                      },
+                      {
+                        "en": "A key opened the cabinet.",
+                        "sv": "A key opened the cabinet."
+                      },
+                      {
+                        "en": "The bell sounded.",
+                        "sv": "The bell sounded."
+                      }
+                    ]
+                  }
+                },
+                "passageId": "day3.english.reading.lighthouse.text"
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which title fits the Tuesday entry?",
+                  "sv": "Vilken rubrik passar tisdagens anteckning?"
+                },
+                "options": [
+                  {
+                    "en": "The Lost Signal Chart",
+                    "sv": "The Lost Signal Chart"
+                  },
+                  {
+                    "en": "A Bell in the Fog",
+                    "sv": "A Bell in the Fog"
+                  },
+                  {
+                    "en": "A Key at Low Tide",
+                    "sv": "A Key at Low Tide"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "Tuesday tells how the bell could still be heard in the fog.",
+                  "sv": "Tisdagen handlar om hur klockan hördes i dimman."
+                },
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "A Bell in the Fog",
+                        "sv": "A Bell in the Fog"
+                      },
+                      {
+                        "en": "The Lost Signal Chart",
+                        "sv": "The Lost Signal Chart"
+                      },
+                      {
+                        "en": "A Key at Low Tide",
+                        "sv": "A Key at Low Tide"
+                      }
+                    ]
+                  }
+                },
+                "passageId": "day3.english.reading.lighthouse.text"
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What does steady mean in “the lamp was shining steadily”?",
+                  "sv": "Vad betyder steadily i meningen om lampan?"
+                },
+                "options": [
+                  {
+                    "en": "Only once",
+                    "sv": "Only once"
+                  },
+                  {
+                    "en": "Out at sea",
+                    "sv": "Out at sea"
+                  },
+                  {
+                    "en": "Without changing",
+                    "sv": "Without changing"
+                  }
+                ],
+                "answer": 2,
+                "feedback": {
+                  "en": "A steady light keeps shining in the same way.",
+                  "sv": "Ett stadigt ljus lyser på samma sätt hela tiden."
+                },
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Without changing",
+                        "sv": "Without changing"
+                      },
+                      {
+                        "en": "Only once",
+                        "sv": "Only once"
+                      },
+                      {
+                        "en": "Out at sea",
+                        "sv": "Out at sea"
+                      }
+                    ]
+                  }
+                },
+                "passageId": "day3.english.reading.lighthouse.text"
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which signal fits a thick bank of fog?",
+                  "sv": "Vilken signal passar i tät dimma?"
+                },
+                "options": [
+                  {
+                    "en": "The bell",
+                    "sv": "The bell"
+                  },
+                  {
+                    "en": "A map",
+                    "sv": "A map"
+                  },
+                  {
+                    "en": "A dark lamp",
+                    "sv": "A dark lamp"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "The chart assigns the bell to thick fog.",
+                  "sv": "Tabellen visar att klockan används i tät dimma."
+                },
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "The bell",
+                        "sv": "The bell"
+                      },
+                      {
+                        "en": "A map",
+                        "sv": "A map"
+                      },
+                      {
+                        "en": "A dark lamp",
+                        "sv": "A dark lamp"
+                      }
+                    ]
+                  }
+                },
+                "passageId": "day3.english.reading.lighthouse.text"
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Why was finding the key useful?",
+                  "sv": "Varför var det bra att nyckeln hittades?"
+                },
+                "options": [
+                  {
+                    "en": "It made the lamp brighter.",
+                    "sv": "It made the lamp brighter."
+                  },
+                  {
+                    "en": "It opened the cabinet with the chart.",
+                    "sv": "It opened the cabinet with the chart."
+                  },
+                  {
+                    "en": "It cleared the fog.",
+                    "sv": "It cleared the fog."
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "The key gave the keeper access to the chart.",
+                  "sv": "Med nyckeln kom fyrvaktaren åt tabellen."
+                },
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "It opened the cabinet with the chart.",
+                        "sv": "It opened the cabinet with the chart."
+                      },
+                      {
+                        "en": "It made the lamp brighter.",
+                        "sv": "It made the lamp brighter."
+                      },
+                      {
+                        "en": "It cleared the fog.",
+                        "sv": "It cleared the fog."
+                      }
+                    ]
+                  }
+                },
+                "passageId": "day3.english.reading.lighthouse.text"
+              }
+            ]
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-1",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What can you infer from this clue? “Fog hid the lamp from the quay.”",
+              "sv": "Vad tyder det här på? ”Dimman dolde fyrljuset från kajen.”"
+            },
+            "options": [
+              {
+                "en": "Sound could guide people when light could not.",
+                "sv": "Ljud kunde visa vägen när ljuset inte syntes."
+              },
+              {
+                "en": "It was hard to see across the water.",
+                "sv": "Det var svårt att se över vattnet."
+              },
+              {
+                "en": "The writer kept a daily record for three days.",
+                "sv": "Skribenten skrev en gång om dagen i tre dagar."
+              }
+            ],
+            "answer": 1,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "Fog hid the lamp from the quay. → It was hard to see across the water.",
+              "sv": "Dimman dolde fyrljuset från kajen. → Det var svårt att se över vattnet."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-2",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What can you infer from this clue? “The bell could still be heard in the fog.”",
+              "sv": "Vad tyder det här på? ”Klockan hördes fortfarande i dimman.”"
+            },
+            "options": [
+              {
+                "en": "Sound could guide people when light could not.",
+                "sv": "Ljud kunde visa vägen när ljuset inte syntes."
+              },
+              {
+                "en": "The key fitted the cabinet lock.",
+                "sv": "Nyckeln passade i skåpets lås."
+              },
+              {
+                "en": "Visibility improved on Wednesday.",
+                "sv": "Sikten blev bättre på onsdagen."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The bell could still be heard in the fog. → Sound could guide people when light could not.",
+              "sv": "Klockan hördes fortfarande i dimman. → Ljud kunde visa vägen när ljuset inte syntes."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.cabinet",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Where was the signal chart?",
+              "sv": "Var fanns signaltabellen?"
+            },
+            "options": [
+              {
+                "en": "Inside the cabinet",
+                "sv": "Inside the cabinet"
+              },
+              {
+                "en": "Below the steps",
+                "sv": "Below the steps"
+              },
+              {
+                "en": "On the quay",
+                "sv": "On the quay"
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "why": "day3.english.reading.lighthouse.example",
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "The Wednesday entry places the chart inside the cabinet.",
+              "sv": "Onsdagens anteckning säger att tabellen låg i skåpet."
+            }
+          ],
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-3",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What can you infer from this clue? “The brass key opened the cabinet.”",
+              "sv": "Vad tyder det här på? ”Mässingsnyckeln öppnade skåpet.”"
+            },
+            "options": [
+              {
+                "en": "The signal depended on the weather.",
+                "sv": "Signalen berodde på vädret."
+              },
+              {
+                "en": "Rising water might cover the key.",
+                "sv": "Nyckeln kunde hamna under vatten vid högvatten."
+              },
+              {
+                "en": "The key fitted the cabinet lock.",
+                "sv": "Nyckeln passade i skåpets lås."
+              }
+            ],
+            "answer": 2,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The brass key opened the cabinet. → The key fitted the cabinet lock.",
+              "sv": "Mässingsnyckeln öppnade skåpet. → Nyckeln passade i skåpets lås."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-4",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What can you infer from this clue? “The chart listed a light for clear weather and a bell for fog.”",
+              "sv": "Vad tyder det här på? ”På tavlan stod det ljus vid klart väder och en ljudsignal vid dimma.”"
+            },
+            "options": [
+              {
+                "en": "The writer kept a daily record for three days.",
+                "sv": "Skribenten skrev en gång om dagen i tre dagar."
+              },
+              {
+                "en": "The signal depended on the weather.",
+                "sv": "Signalen berodde på vädret."
+              },
+              {
+                "en": "It was hard to see across the water.",
+                "sv": "Det var svårt att se över vattnet."
+              }
+            ],
+            "answer": 1,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The chart listed a light for clear weather and a bell for fog. → The signal depended on the weather.",
+              "sv": "På tavlan stod det ljus vid klart väder och en ljudsignal vid dimma. → Signalen berodde på vädret."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-5",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What can you infer from this clue? “The entries begin Monday, Tuesday and Wednesday.”",
+              "sv": "Vad tyder det här på? ”Anteckningarna börjar med måndag, tisdag och onsdag.”"
+            },
+            "options": [
+              {
+                "en": "The writer kept a daily record for three days.",
+                "sv": "Skribenten skrev en gång om dagen i tre dagar."
+              },
+              {
+                "en": "Visibility improved on Wednesday.",
+                "sv": "Sikten blev bättre på onsdagen."
+              },
+              {
+                "en": "Sound could guide people when light could not.",
+                "sv": "Ljud kunde visa vägen när ljuset inte syntes."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The entries begin Monday, Tuesday and Wednesday. → The writer kept a daily record for three days.",
+              "sv": "Anteckningarna börjar med måndag, tisdag och onsdag. → Skribenten skrev en gång om dagen i tre dagar."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-6",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What can you infer from this clue? “On Wednesday the fog cleared.”",
+              "sv": "Vad tyder det här på? ”På onsdagen lättade dimman.”"
+            },
+            "options": [
+              {
+                "en": "Rising water might cover the key.",
+                "sv": "Nyckeln kunde hamna under vatten vid högvatten."
+              },
+              {
+                "en": "The key fitted the cabinet lock.",
+                "sv": "Nyckeln passade i skåpets lås."
+              },
+              {
+                "en": "Visibility improved on Wednesday.",
+                "sv": "Sikten blev bättre på onsdagen."
+              }
+            ],
+            "answer": 2,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "On Wednesday the fog cleared. → Visibility improved on Wednesday.",
+              "sv": "På onsdagen lättade dimman. → Sikten blev bättre på onsdagen."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.cleared",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "“The fog cleared.” What changed?",
+              "sv": "Vad förändrades när “the fog cleared”?"
+            },
+            "options": [
+              {
+                "en": "The air became easier to see through.",
+                "sv": "The air became easier to see through."
+              },
+              {
+                "en": "The bell became louder.",
+                "sv": "The bell became louder."
+              },
+              {
+                "en": "The key became cleaner.",
+                "sv": "The key became cleaner."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "why": "day3.english.reading.lighthouse.example",
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "When fog clears, you can see more clearly again.",
+              "sv": "När dimman skingras går det att se bättre igen."
+            }
+          ],
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-7",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What can you infer from this clue? “The key lay below the steps at low tide.”",
+              "sv": "Vad tyder det här på? ”Nyckeln låg nedanför trappan vid lågvatten.”"
+            },
+            "options": [
+              {
+                "en": "It was hard to see across the water.",
+                "sv": "Det var svårt att se över vattnet."
+              },
+              {
+                "en": "Rising water might cover the key.",
+                "sv": "Nyckeln kunde hamna under vatten vid högvatten."
+              },
+              {
+                "en": "The signal depended on the weather.",
+                "sv": "Signalen berodde på vädret."
+              }
+            ],
+            "answer": 1,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The key lay below the steps at low tide. → Rising water might cover the key.",
+              "sv": "Nyckeln låg nedanför trappan vid lågvatten. → Nyckeln kunde hamna under vatten vid högvatten."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-8",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which detail best supports this idea? “It was hard to see across the water.”",
+              "sv": "Vilken ledtråd stöder tanken? ”Det var svårt att se över vattnet.”"
+            },
+            "options": [
+              {
+                "en": "Fog hid the lamp from the quay.",
+                "sv": "Dimman dolde fyrljuset från kajen."
+              },
+              {
+                "en": "The brass key opened the cabinet.",
+                "sv": "Mässingsnyckeln öppnade skåpet."
+              },
+              {
+                "en": "On Wednesday the fog cleared.",
+                "sv": "På onsdagen lättade dimman."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "Fog hid the lamp from the quay. → It was hard to see across the water.",
+              "sv": "Dimman dolde fyrljuset från kajen. → Det var svårt att se över vattnet."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-9",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which detail best supports this idea? “Sound could guide people when light could not.”",
+              "sv": "Vilken ledtråd stöder tanken? ”Ljud kunde visa vägen när ljuset inte syntes.”"
+            },
+            "options": [
+              {
+                "en": "The chart listed a light for clear weather and a bell for fog.",
+                "sv": "På tavlan stod det ljus vid klart väder och en ljudsignal vid dimma."
+              },
+              {
+                "en": "The key lay below the steps at low tide.",
+                "sv": "Nyckeln låg nedanför trappan vid lågvatten."
+              },
+              {
+                "en": "The bell could still be heard in the fog.",
+                "sv": "Klockan hördes fortfarande i dimman."
+              }
+            ],
+            "answer": 2,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The bell could still be heard in the fog. → Sound could guide people when light could not.",
+              "sv": "Klockan hördes fortfarande i dimman. → Ljud kunde visa vägen när ljuset inte syntes."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-10",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which detail best supports this idea? “The key fitted the cabinet lock.”",
+              "sv": "Vilken ledtråd stöder tanken? ”Nyckeln passade i skåpets lås.”"
+            },
+            "options": [
+              {
+                "en": "The entries begin Monday, Tuesday and Wednesday.",
+                "sv": "Anteckningarna börjar med måndag, tisdag och onsdag."
+              },
+              {
+                "en": "The brass key opened the cabinet.",
+                "sv": "Mässingsnyckeln öppnade skåpet."
+              },
+              {
+                "en": "Fog hid the lamp from the quay.",
+                "sv": "Dimman dolde fyrljuset från kajen."
+              }
+            ],
+            "answer": 1,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The brass key opened the cabinet. → The key fitted the cabinet lock.",
+              "sv": "Mässingsnyckeln öppnade skåpet. → Nyckeln passade i skåpets lås."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-11",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which detail best supports this idea? “The signal depended on the weather.”",
+              "sv": "Vilken ledtråd stöder tanken? ”Signalen berodde på vädret.”"
+            },
+            "options": [
+              {
+                "en": "The chart listed a light for clear weather and a bell for fog.",
+                "sv": "På tavlan stod det ljus vid klart väder och en ljudsignal vid dimma."
+              },
+              {
+                "en": "On Wednesday the fog cleared.",
+                "sv": "På onsdagen lättade dimman."
+              },
+              {
+                "en": "The bell could still be heard in the fog.",
+                "sv": "Klockan hördes fortfarande i dimman."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The chart listed a light for clear weather and a bell for fog. → The signal depended on the weather.",
+              "sv": "På tavlan stod det ljus vid klart väder och en ljudsignal vid dimma. → Signalen berodde på vädret."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.lighthouse-view",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which claim goes beyond what the log tells us?",
+              "sv": "Vilket påstående säger mer än vi vet från loggen?"
+            },
+            "options": [
+              {
+                "en": "The fog hid the lamp from the quay.",
+                "sv": "The fog hid the lamp from the quay."
+              },
+              {
+                "en": "The keeper heard the bell.",
+                "sv": "The keeper heard the bell."
+              },
+              {
+                "en": "Every boat heard the bell.",
+                "sv": "Every boat heard the bell."
+              }
+            ],
+            "answer": 2,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "why": "day3.english.reading.lighthouse.example",
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "The keeper reports one listening position. We do not know what every boat heard.",
+              "sv": "Fyrvaktaren hörde signalen från en plats. Vi vet inte vad varje båt hörde."
+            }
+          ],
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-12",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which detail best supports this idea? “The writer kept a daily record for three days.”",
+              "sv": "Vilken ledtråd stöder tanken? ”Skribenten skrev en gång om dagen i tre dagar.”"
+            },
+            "options": [
+              {
+                "en": "The key lay below the steps at low tide.",
+                "sv": "Nyckeln låg nedanför trappan vid lågvatten."
+              },
+              {
+                "en": "The brass key opened the cabinet.",
+                "sv": "Mässingsnyckeln öppnade skåpet."
+              },
+              {
+                "en": "The entries begin Monday, Tuesday and Wednesday.",
+                "sv": "Anteckningarna börjar med måndag, tisdag och onsdag."
+              }
+            ],
+            "answer": 2,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The entries begin Monday, Tuesday and Wednesday. → The writer kept a daily record for three days.",
+              "sv": "Anteckningarna börjar med måndag, tisdag och onsdag. → Skribenten skrev en gång om dagen i tre dagar."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-13",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which detail best supports this idea? “Visibility improved on Wednesday.”",
+              "sv": "Vilken ledtråd stöder tanken? ”Sikten blev bättre på onsdagen.”"
+            },
+            "options": [
+              {
+                "en": "Fog hid the lamp from the quay.",
+                "sv": "Dimman dolde fyrljuset från kajen."
+              },
+              {
+                "en": "On Wednesday the fog cleared.",
+                "sv": "På onsdagen lättade dimman."
+              },
+              {
+                "en": "The chart listed a light for clear weather and a bell for fog.",
+                "sv": "På tavlan stod det ljus vid klart väder och en ljudsignal vid dimma."
+              }
+            ],
+            "answer": 1,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "On Wednesday the fog cleared. → Visibility improved on Wednesday.",
+              "sv": "På onsdagen lättade dimman. → Sikten blev bättre på onsdagen."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.practice-14",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which detail best supports this idea? “Rising water might cover the key.”",
+              "sv": "Vilken ledtråd stöder tanken? ”Nyckeln kunde hamna under vatten vid högvatten.”"
+            },
+            "options": [
+              {
+                "en": "The key lay below the steps at low tide.",
+                "sv": "Nyckeln låg nedanför trappan vid lågvatten."
+              },
+              {
+                "en": "The bell could still be heard in the fog.",
+                "sv": "Klockan hördes fortfarande i dimman."
+              },
+              {
+                "en": "The entries begin Monday, Tuesday and Wednesday.",
+                "sv": "Anteckningarna börjar med måndag, tisdag och onsdag."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use a detail from the story to support your idea.",
+              "sv": "Leta efter en detalj i berättelsen som stöder din tanke."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The key lay below the steps at low tide. → Rising water might cover the key.",
+              "sv": "Nyckeln låg nedanför trappan vid lågvatten. → Nyckeln kunde hamna under vatten vid högvatten."
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "reading",
+            "params": {}
+          },
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.order",
+          "type": "check",
+          "question": {
+            "kind": "drag",
+            "prompt": {
+              "en": "Rebuild the order of the three discoveries.",
+              "sv": "Lägg de tre upptäckterna i rätt ordning."
+            },
+            "items": [
+              {
+                "en": "The chart explained the signals.",
+                "sv": "The chart explained the signals."
+              },
+              {
+                "en": "A brass key lay by the steps.",
+                "sv": "A brass key lay by the steps."
+              },
+              {
+                "en": "The lamp could not be seen from the quay.",
+                "sv": "The lamp could not be seen from the quay."
+              }
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ],
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "why": "day3.english.reading.lighthouse.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Start with the oldest dated entry.",
+              "sv": "Börja med den äldsta anteckningen."
+            },
+            {
+              "en": "The key was found on Monday. The fog came on Tuesday.",
+              "sv": "Nyckeln hittades på måndagen. Dimman kom på tisdagen."
+            },
+            {
+              "en": "Monday: key. Tuesday: hidden lamp. Wednesday: signal chart.",
+              "sv": "Måndag: nyckel. Tisdag: dold lampa. Onsdag: signaltabell."
+            }
+          ],
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.final-0",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A later note says the lamp was faint. Which clue best explains faint?",
+              "sv": "I en senare anteckning står det att lampan var faint. Vilken ledtråd förklarar ordet bäst?"
+            },
+            "options": [
+              {
+                "en": "I could barely see it from the quay.",
+                "sv": "I could barely see it from the quay."
+              },
+              {
+                "en": "The chart had two rows.",
+                "sv": "The chart had two rows."
+              },
+              {
+                "en": "The cabinet door was open.",
+                "sv": "The cabinet door was open."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "why": "day3.english.reading.lighthouse.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "Barely visible means the light looked weak.",
+              "sv": "Barely visible betyder att ljuset knappt syntes."
+            }
+          ],
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.final-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which log sentence is an inference?",
+              "sv": "Vilken loggmening är en slutsats?"
+            },
+            "options": [
+              {
+                "en": "The keeper probably owned the key.",
+                "sv": "The keeper probably owned the key."
+              },
+              {
+                "en": "The lamp was shining.",
+                "sv": "The lamp was shining."
+              },
+              {
+                "en": "The chart was inside the cabinet.",
+                "sv": "The chart was inside the cabinet."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "why": "day3.english.reading.lighthouse.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "Probably signals that the writer draws a conclusion from clues.",
+              "sv": "Probably visar att skribenten drar en slutsats av ledtrådarna."
+            }
+          ],
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.final-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the clearest summary of the three entries.",
+              "sv": "Välj den tydligaste sammanfattningen av de tre anteckningarna."
+            },
+            "options": [
+              {
+                "en": "A key led to a chart that explained the fog signal.",
+                "sv": "A key led to a chart that explained the fog signal."
+              },
+              {
+                "en": "A bell broke after a boat reached the quay.",
+                "sv": "A bell broke after a boat reached the quay."
+              },
+              {
+                "en": "A missing chart forced the lighthouse to close.",
+                "sv": "A missing chart forced the lighthouse to close."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "why": "day3.english.reading.lighthouse.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "The key, chart and bell are linked across the entries.",
+              "sv": "Nyckeln, tabellen och klockan hör ihop i anteckningarna."
+            }
+          ],
+          "passageId": "day3.english.reading.lighthouse.text"
+        },
+        {
+          "id": "day3.english.reading.lighthouse.final-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "If the fog returns, what would the chart suggest and why?",
+              "sv": "Om dimman återvänder, vad säger tabellen att man ska göra och varför?"
+            },
+            "options": [
+              {
+                "en": "Use the bell, because sound can still be heard.",
+                "sv": "Use the bell, because sound can still be heard."
+              },
+              {
+                "en": "Hide the key, because it opens the cabinet.",
+                "sv": "Hide the key, because it opens the cabinet."
+              },
+              {
+                "en": "Use fewer signals, because the sky is clear.",
+                "sv": "Use fewer signals, because the sky is clear."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day3.english.reading.lighthouse.text"
+          },
+          "why": "day3.english.reading.lighthouse.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Read the conditions in the question again.",
+              "sv": "Läs villkoren i frågan igen."
+            },
+            {
+              "en": "Try ruling out a choice that conflicts with one detail.",
+              "sv": "Försök stryka ett alternativ som krockar med en detalj."
+            },
+            {
+              "en": "The bell is the chart’s fog signal.",
+              "sv": "Enligt tabellen ska klockan ljuda när det är dimma."
+            }
+          ],
+          "passageId": "day3.english.reading.lighthouse.text"
+        }
+      ],
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day3.english.reading.lighthouse.first-entry",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day3.english.reading.lighthouse.log-desk",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day3.english.reading.lighthouse.practice-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day3.english.reading.lighthouse.order",
+          "minutes": 10
+        }
+      ],
+      "passage": {
+        "id": "day3.english.reading.lighthouse.text",
+        "en": "Monday. At low tide I found a brass key below the lighthouse steps. The lamp was shining steadily, without a flicker.\n\nTuesday. Dense fog hid the lamp from the quay. I could still hear the bell from the lighthouse door.\n\nWednesday. The fog cleared. The brass key opened the cabinet below the bell. Inside lay the signal chart. It listed a steady light for clear weather and a bell for thick fog.\n\nLater the lamp looked faint. I could barely see it from the quay.",
+        "sv": "Måndag. Vid ebb hittade jag en mässingsnyckel nedanför fyrtrappan. Lampan lyste stadigt utan att blinka.\n\nTisdag. Tät dimma dolde lampan från kajen. Jag kunde fortfarande höra klockan från fyrens dörr.\n\nOnsdag. Dimman lättade. Mässingsnyckeln öppnade skåpet under klockan. Där låg signaltabellen. Den angav fast sken vid klart väder och en klocka vid tät dimma.\n\nSenare lyste lampan svagt. Jag kunde knappt se den från kajen."
+      }
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}

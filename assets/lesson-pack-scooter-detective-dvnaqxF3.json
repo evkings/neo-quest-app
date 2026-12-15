@@ -1,0 +1,828 @@
+{
+  "unit": "reading.read-comp.scooter-detective",
+  "lessons": [
+    {
+      "id": "reading.read-comp.scooter-detective.find-the-facts",
+      "subject": "reading",
+      "unit": "reading.read-comp.scooter-detective",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Find the exact detail",
+        "sv": "Hitta den exakta detaljen"
+      },
+      "summary": {
+        "en": "Use the question word to guide your search. Check that the detail fits the question.",
+        "sv": "Ta hjälp av frågeordet när du letar. Kolla att detaljen svarar på frågan."
+      },
+      "beats": [
+        {
+          "id": "find-the-facts-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "How long?",
+                  "sv": "Hur länge?"
+                },
+                {
+                  "en": "What?",
+                  "sv": "Vad?"
+                },
+                {
+                  "en": "Which?",
+                  "sv": "Vilken?"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Nora had her helmet for six days. A crack ran across the visor.",
+                "sv": "Nora hade haft hjälmen i sex dagar. En spricka gick tvärs över visiret."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use the question word to guide your search. Check that the detail fits the question.",
+                "sv": "Ta hjälp av frågeordet när du letar. Kolla att detaljen svarar på frågan."
+              }
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Nora had her helmet for six days. A crack ran across the visor.",
+                "sv": "Nora hade haft hjälmen i sex dagar. En spricka gick tvärs över visiret."
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "How long had Nora had the helmet?",
+                    "sv": "Hur länge hade Nora haft hjälmen?"
+                  },
+                  "options": [
+                    {
+                      "en": "Six days",
+                      "sv": "Sex dagar"
+                    },
+                    {
+                      "en": "Six weeks",
+                      "sv": "Sex veckor"
+                    }
+                  ],
+                  "answer": 0,
+                  "passageId": "reading.read-comp.scooter-detective.find-the-facts.text"
+                },
+                "feedback": {
+                  "en": "Use the question word to guide your search. Check that the detail fits the question.",
+                  "sv": "Ta hjälp av frågeordet när du letar. Kolla att detaljen svarar på frågan."
+                }
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.scooter-detective.find-the-facts.text"
+        },
+        {
+          "id": "find-the-facts-interact",
+          "skill": "read-comp.detail.locate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "How long did Bo have the gloves?",
+                "sv": "Hur länge hade Bo haft handskarna?"
+              },
+              {
+                "en": "Four days",
+                "sv": "Fyra dagar"
+              }
+            ],
+            [
+              {
+                "en": "What was torn?",
+                "sv": "Vad var trasigt?"
+              },
+              {
+                "en": "A glove",
+                "sv": "En handske"
+              }
+            ]
+          ],
+          "passageId": "reading.read-comp.scooter-detective.find-the-facts.text"
+        },
+        {
+          "id": "find-the-facts-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "How long?",
+                  "sv": "Hur länge?"
+                },
+                {
+                  "en": "What?",
+                  "sv": "Vad?"
+                },
+                {
+                  "en": "Which?",
+                  "sv": "Vilken?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“How long” asks for a length of time. “Three days” gives that detail.",
+            "sv": "”Hur länge” frågar efter hur lång tid något tar eller varar. ”Tre dagar” svarar på frågan."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A scooter stood by the bench for three days. Its back wheel was bent.",
+                "sv": "En sparkcykel stod vid bänken i tre dagar. Bakhjulet var skevt."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "“How long” asks for a length of time. “Three days” gives that detail.",
+                "sv": "”Hur länge” frågar efter hur lång tid något tar eller varar. ”Tre dagar” svarar på frågan."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "A scooter stood by the bench for three days. Its back wheel was bent.",
+                "sv": "En sparkcykel stod vid bänken i tre dagar. Bakhjulet var skevt."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which part was bent?",
+                  "sv": "Vilken del var skev?"
+                },
+                "options": [
+                  {
+                    "en": "The bench",
+                    "sv": "Bänken"
+                  },
+                  {
+                    "en": "The back wheel",
+                    "sv": "Bakhjulet"
+                  }
+                ],
+                "answer": 1,
+                "passageId": "reading.read-comp.scooter-detective.find-the-facts.text"
+              },
+              "feedback": {
+                "en": "“How long” asks for a length of time. “Three days” gives that detail.",
+                "sv": "”Hur länge” frågar efter hur lång tid något tar eller varar. ”Tre dagar” svarar på frågan."
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.scooter-detective.find-the-facts.text"
+        },
+        {
+          "id": "find-the-facts-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "find-the-facts-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The blue pads were damp. The red pads had torn straps. Which pads had torn straps?",
+              "sv": "De blå skydden var fuktiga. Remmarna på de röda skydden var trasiga. Vilka skydd hade trasiga remmar?"
+            },
+            "options": [
+              {
+                "en": "The red pads",
+                "sv": "De röda skydden"
+              },
+              {
+                "en": "The blue pads",
+                "sv": "De blå skydden"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.scooter-detective.find-the-facts.text"
+          },
+          "feedback": {
+            "en": "Both colours are mentioned. Follow “torn straps” to the red pads.",
+            "sv": "Båda färgerna nämns. ”Trasiga remmar” hör till de röda skydden."
+          },
+          "passageId": "reading.read-comp.scooter-detective.find-the-facts.text"
+        },
+        {
+          "id": "find-the-facts-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which question word helped you find a detail?",
+            "sv": "Vilket frågeord hjälpte dig att hitta en detalj?"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.scooter-detective.find-the-facts.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.scooter-detective.find-the-facts.text",
+        "en": "Nora had her helmet for six days. A crack ran across the visor.\n\nA scooter stood by the bench for three days. Its back wheel was bent.\n\nThe blue pads were damp. The red pads had torn straps.",
+        "sv": "Nora hade haft hjälmen i sex dagar. En spricka gick tvärs över visiret.\n\nEn sparkcykel stod vid bänken i tre dagar. Bakhjulet var skevt.\n\nDe blå skydden var fuktiga. Remmarna på de röda skydden var trasiga."
+      }
+    },
+    {
+      "id": "reading.read-comp.scooter-detective.clues-to-meaning",
+      "subject": "reading",
+      "unit": "reading.read-comp.scooter-detective",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Let nearby words help",
+        "sv": "Ord som ledtrådar"
+      },
+      "summary": {
+        "en": "Use nearby words to guess the meaning. Try your guess in the sentence.",
+        "sv": "Ta hjälp av orden runt det nya ordet. Gissa vad det betyder och kolla om det passar i meningen."
+      },
+      "beats": [
+        {
+          "id": "clues-to-meaning-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "New word",
+                  "sv": "Nytt ord"
+                },
+                {
+                  "en": "Nearby clue",
+                  "sv": "Ledtråd"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Liv tightened the clamp. Its metal jaws held the two boards together.",
+                "sv": "Liv drog åt klämman. Metallkäftarna höll ihop de två brädorna."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use nearby words to guess the meaning. Try your guess in the sentence.",
+                "sv": "Ta hjälp av orden runt det nya ordet. Gissa vad det betyder och kolla om det passar i meningen."
+              }
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Liv tightened the clamp. Its metal jaws held the two boards together.",
+                "sv": "Liv drog åt klämman. Metallkäftarna höll ihop de två brädorna."
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "What does the clamp do?",
+                    "sv": "Vad gör klämman?"
+                  },
+                  "options": [
+                    {
+                      "en": "Cuts boards in half",
+                      "sv": "Delar brädor på mitten"
+                    },
+                    {
+                      "en": "Holds things together",
+                      "sv": "Håller ihop saker"
+                    }
+                  ],
+                  "answer": 1,
+                  "passageId": "reading.read-comp.scooter-detective.clues-to-meaning.text"
+                },
+                "feedback": {
+                  "en": "Use nearby words to guess the meaning. Try your guess in the sentence.",
+                  "sv": "Ta hjälp av orden runt det nya ordet. Gissa vad det betyder och kolla om det passar i meningen."
+                }
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.scooter-detective.clues-to-meaning.text"
+        },
+        {
+          "id": "clues-to-meaning-interact",
+          "skill": "read-vocab.context.simple",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "The grip kept the handle from slipping out of the hand.",
+                "sv": "Greppet gjorde att handtaget inte gled ur handen."
+              },
+              {
+                "en": "Grip helps you hold on.",
+                "sv": "Med ett bra grepp kan du hålla fast något utan att det glider."
+              }
+            ],
+            [
+              {
+                "en": "The latch kept the gate shut.",
+                "sv": "Spärren höll grinden stängd."
+              },
+              {
+                "en": "A latch holds something closed.",
+                "sv": "En spärr håller något stängt."
+              }
+            ]
+          ],
+          "passageId": "reading.read-comp.scooter-detective.clues-to-meaning.text"
+        },
+        {
+          "id": "clues-to-meaning-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "New word",
+                  "sv": "Nytt ord"
+                },
+                {
+                  "en": "Nearby clue",
+                  "sv": "Ledtråd"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Finding the buoy is the clue. “Back on track” means heading the right way again.",
+            "sv": "Ledtråden är att Jo hittar bojen. ”På rätt spår igen” betyder att de är på väg åt rätt håll igen."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The map was wrong. Jo found the buoy and said, “We're back on track.”",
+                "sv": "Kartan stämde inte. Jo hittade bojen och sa: ”Nu är vi på rätt spår igen.”"
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Finding the buoy is the clue. “Back on track” means heading the right way again.",
+                "sv": "Ledtråden är att Jo hittar bojen. ”På rätt spår igen” betyder att de är på väg åt rätt håll igen."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The map was wrong. Jo found the buoy and said, “We're back on track.”",
+                "sv": "Kartan stämde inte. Jo hittade bojen och sa: ”Nu är vi på rätt spår igen.”"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What helped you work out the phrase?",
+                  "sv": "Vad hjälpte dig att förstå uttrycket?"
+                },
+                "options": [
+                  {
+                    "en": "Jo found a marker.",
+                    "sv": "Jo hittade ett sjömärke."
+                  },
+                  {
+                    "en": "Jo looked at a map.",
+                    "sv": "Jo tittade på en karta."
+                  }
+                ],
+                "answer": 0,
+                "passageId": "reading.read-comp.scooter-detective.clues-to-meaning.text"
+              },
+              "feedback": {
+                "en": "Finding the buoy is the clue. “Back on track” means heading the right way again.",
+                "sv": "Ledtråden är att Jo hittar bojen. ”På rätt spår igen” betyder att de är på väg åt rätt håll igen."
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.scooter-detective.clues-to-meaning.text"
+        },
+        {
+          "id": "clues-to-meaning-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "clues-to-meaning-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Ada fit the last tile. “That ties it all together,” she said. What did Ada mean?",
+              "sv": "Ada lade dit den sista plattan. ”Nu faller allt på plats”, sa hon. Vad menade Ada?"
+            },
+            "options": [
+              {
+                "en": "She tied the tiles with string.",
+                "sv": "Hon band ihop plattorna med snöre."
+              },
+              {
+                "en": "The last piece completed the design.",
+                "sv": "Med den sista biten blev mönstret färdigt."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.scooter-detective.clues-to-meaning.text"
+          },
+          "feedback": {
+            "en": "The last tile completes the design. “Ties it together” describes how the pieces now fit.",
+            "sv": "Den sista plattan gör mönstret färdigt. När allt ”faller på plats” passar bitarna ihop."
+          },
+          "passageId": "reading.read-comp.scooter-detective.clues-to-meaning.text"
+        },
+        {
+          "id": "clues-to-meaning-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What clue helped you understand an expression?",
+            "sv": "Vilken ledtråd hjälpte dig att förstå ett uttryck?"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.scooter-detective.clues-to-meaning.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.scooter-detective.clues-to-meaning.text",
+        "en": "Liv tightened the clamp. Its metal jaws held the two boards together.\n\nThe map was wrong. Jo found the buoy and said, “We're back on track.”\n\nAda fit the last tile. “That ties it all together,” she said.",
+        "sv": "Liv drog åt klämman. Metallkäftarna höll ihop de två brädorna.\n\nKartan stämde inte. Jo hittade bojen och sa: ”Nu är vi på rätt spår igen.”\n\nAda lade dit den sista plattan. ”Nu faller allt på plats”, sa hon."
+      }
+    },
+    {
+      "id": "reading.read-comp.scooter-detective.track-the-investigation",
+      "subject": "reading",
+      "unit": "reading.read-comp.scooter-detective",
+      "skills": [
+        "read-comp.clues.infer",
+        "read-comp.causes.connect",
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Follow a detective's clues",
+        "sv": "Detektivens ledtrådar"
+      },
+      "summary": {
+        "en": "Put the events in order. Use actions and results to infer what someone thinks or feels.",
+        "sv": "Lägg händelserna i rätt ordning. Titta på vad personen gör och vad som händer sedan. Vad kan det säga om vad personen tänker eller känner?"
+      },
+      "beats": [
+        {
+          "id": "track-the-investigation-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "First",
+                  "sv": "Först"
+                },
+                {
+                  "en": "Then",
+                  "sv": "Sedan"
+                },
+                {
+                  "en": "Clue",
+                  "sv": "Ledtråd"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The beach gate rattled. Ivo held it still, and the sound stopped.",
+                "sv": "Grinden vid stranden skallrade. När Ivo höll den stilla blev det tyst."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Put the events in order. Use actions and results to infer what someone thinks or feels.",
+                "sv": "Lägg händelserna i rätt ordning. Titta på vad personen gör och vad som händer sedan. Vad kan det säga om vad personen tänker eller känner?"
+              }
+            },
+            {
+              "at": 20,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "The beach gate rattled. Ivo held it still, and the sound stopped.",
+                "sv": "Grinden vid stranden skallrade. När Ivo höll den stilla blev det tyst."
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Why might Ivo think the gate made the sound?",
+                    "sv": "Vad fick Ivo att tro att ljudet kom från grinden?"
+                  },
+                  "options": [
+                    {
+                      "en": "Holding it stopped the sound.",
+                      "sv": "Det blev tyst när han höll grinden stilla."
+                    },
+                    {
+                      "en": "The gate was by the beach.",
+                      "sv": "Grinden stod vid stranden."
+                    }
+                  ],
+                  "answer": 0,
+                  "passageId": "reading.read-comp.scooter-detective.track-the-investigation.text"
+                },
+                "feedback": {
+                  "en": "Put the events in order. Use actions and results to infer what someone thinks or feels.",
+                  "sv": "Lägg händelserna i rätt ordning. Titta på vad personen gör och vad som händer sedan. Vad kan det säga om vad personen tänker eller känner?"
+                }
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.scooter-detective.track-the-investigation.text"
+        },
+        {
+          "id": "track-the-investigation-interact",
+          "skill": "read-comp.clues.infer",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Notice the sound stop",
+              "sv": "Märk att det blir tyst"
+            },
+            {
+              "en": "Hold the gate",
+              "sv": "Håll i grinden"
+            },
+            {
+              "en": "Hear a rattle",
+              "sv": "Hör ett skallrande ljud"
+            }
+          ],
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "feedback": {
+            "en": "Put the events in order. Use actions and results to infer what someone thinks or feels.",
+            "sv": "Lägg händelserna i rätt ordning. Titta på vad personen gör och vad som händer sedan. Vad kan det säga om vad personen tänker eller känner?"
+          },
+          "passageId": "reading.read-comp.scooter-detective.track-the-investigation.text"
+        },
+        {
+          "id": "track-the-investigation-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "First",
+                  "sv": "Först"
+                },
+                {
+                  "en": "Then",
+                  "sv": "Sedan"
+                },
+                {
+                  "en": "Clue",
+                  "sv": "Ledtråd"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Finn picks up bolts that Tess dropped. His action suggests he wants to help.",
+            "sv": "Finn plockar upp bultarna som Tess tappade. Det tyder på att han vill hjälpa till."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Tess dropped a box of bolts. Finn knelt to pick them up.",
+                "sv": "Tess tappade en låda med bultar. Finn satte sig på knä för att plocka upp dem."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Finn picks up bolts that Tess dropped. His action suggests he wants to help.",
+                "sv": "Finn plockar upp bultarna som Tess tappade. Det tyder på att han vill hjälpa till."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Tess dropped a box of bolts. Finn knelt to pick them up.",
+                "sv": "Tess tappade en låda med bultar. Finn satte sig på knä för att plocka upp dem."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which action came after Tess dropped the box?",
+                  "sv": "Vad hände efter att Tess tappade lådan?"
+                },
+                "options": [
+                  {
+                    "en": "Tess put the bolts in the box.",
+                    "sv": "Tess lade bultarna i lådan."
+                  },
+                  {
+                    "en": "Finn picked up bolts.",
+                    "sv": "Finn plockade upp bultar."
+                  }
+                ],
+                "answer": 1,
+                "passageId": "reading.read-comp.scooter-detective.track-the-investigation.text"
+              },
+              "feedback": {
+                "en": "Finn picks up bolts that Tess dropped. His action suggests he wants to help.",
+                "sv": "Finn plockar upp bultarna som Tess tappade. Det tyder på att han vill hjälpa till."
+              }
+            }
+          ],
+          "passageId": "reading.read-comp.scooter-detective.track-the-investigation.text"
+        },
+        {
+          "id": "track-the-investigation-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "track-the-investigation-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Mira found a loose screw. She put it beside her repair kit. Why might she do that?",
+              "sv": "Mira hittade en lös skruv. Hon lade den bredvid sina verktyg. Varför gjorde hon det, tror du?"
+            },
+            "options": [
+              {
+                "en": "To remember to fix something",
+                "sv": "För att komma ihåg att laga något"
+              },
+              {
+                "en": "To hide the repair kit",
+                "sv": "För att gömma verktygen"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.scooter-detective.track-the-investigation.text"
+          },
+          "feedback": {
+            "en": "The repair kit points to fixing the loose screw. Putting it nearby can help Mira remember.",
+            "sv": "Verktygen tyder på att Mira tänker laga något. Skruven bredvid verktygen kan påminna henne om lagningen."
+          },
+          "passageId": "reading.read-comp.scooter-detective.track-the-investigation.text"
+        },
+        {
+          "id": "track-the-investigation-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which action told you something about a character?",
+            "sv": "Vilken handling fick dig att förstå något om en person i texten?"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.scooter-detective.track-the-investigation.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.scooter-detective.track-the-investigation.text",
+        "en": "The beach gate rattled. Ivo held it still, and the sound stopped.\n\nTess dropped a box of bolts. Finn knelt to pick them up.\n\nMira found a loose screw. She put it beside her repair kit.",
+        "sv": "Grinden vid stranden skallrade. När Ivo höll den stilla blev det tyst.\n\nTess tappade en låda med bultar. Finn satte sig på knä för att plocka upp dem.\n\nMira hittade en lös skruv. Hon lade den bredvid sina verktyg."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "0-2",
+      "lessons": [
+        "reading.read-comp.scooter-detective.find-the-facts",
+        "reading.read-comp.scooter-detective.clues-to-meaning",
+        "reading.read-comp.scooter-detective.track-the-investigation"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "0-2",
+      "q": 0,
+      "beat": "find-the-facts-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-2",
+      "q": 1,
+      "beat": "find-the-facts-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-2",
+      "q": 2,
+      "beat": "track-the-investigation-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-2",
+      "q": 3,
+      "beat": "clues-to-meaning-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "0-2",
+      "q": 4,
+      "beat": "find-the-facts-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-2",
+      "q": 5,
+      "beat": "track-the-investigation-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "0-2",
+      "q": 6,
+      "beat": "clues-to-meaning-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "0-2",
+      "q": 7,
+      "beat": "track-the-investigation-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "0-2",
+      "q": 8,
+      "beat": "find-the-facts-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-2",
+      "q": 9,
+      "beat": "track-the-investigation-work",
+      "skill": "read-comp.clues.infer"
+    }
+  ]
+}

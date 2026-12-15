@@ -1,0 +1,303 @@
+{
+  "unit": "reading.read-decode.decode-clause-boundaries",
+  "lessons": [
+    {
+      "id": "reading.read-decode.decode-clause-boundaries.lesson",
+      "subject": "reading",
+      "unit": "reading.read-decode.decode-clause-boundaries",
+      "skills": [
+        "read-decode.syntax.chunk"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "phaseOrYear": "MYP4",
+        "strand": "Decoding and fluency"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Read across clause boundaries",
+        "sv": "Hitta satsgränser"
+      },
+      "summary": {
+        "en": "Group words around their verbs. A dependent clause often sets up the main clause.",
+        "sv": "Hitta verben och se vilka ord som hör till varje verb. En bisats kan ge bakgrund till det som står i huvudsatsen."
+      },
+      "beats": [
+        {
+          "id": "decode-clause-boundaries-explainer",
+          "type": "explainer",
+          "skill": "read-decode.syntax.chunk",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Although the hall was empty",
+                  "sv": "Trots att salen var tom"
+                },
+                {
+                  "en": "the microphone was still on",
+                  "sv": "var mikrofonen fortfarande på"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Group words around their verbs. A dependent clause often sets up the main clause.",
+                "sv": "Hitta verben och se vilka ord som hör till varje verb. En bisats kan ge bakgrund till det som står i huvudsatsen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Although” sets the scene. The microphone clause carries the main statement.",
+                "sv": "”Trots att” inleder bisatsen. Den säger att salen var tom. Huvudsatsen berättar att mikrofonen fortfarande var på."
+              }
+            }
+          ]
+        },
+        {
+          "id": "decode-clause-boundaries-model-check",
+          "type": "check",
+          "skill": "read-decode.syntax.chunk",
+          "why": "decode-clause-boundaries-explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Although the hall was empty",
+                  "sv": "Trots att salen var tom"
+                },
+                {
+                  "en": "the microphone was still on",
+                  "sv": "var mikrofonen fortfarande på"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Although the hall was empty, the microphone was still on.\nWhich part is the main statement?",
+              "sv": "Trots att salen var tom var mikrofonen fortfarande på.\nVilken del innehåller huvudbudskapet?"
+            },
+            "options": [
+              {
+                "en": "The hall was empty",
+                "sv": "Salen var tom"
+              },
+              {
+                "en": "The microphone was still on",
+                "sv": "Mikrofonen var fortfarande på"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-decode.decode-clause-boundaries.lesson.text"
+          },
+          "feedback": {
+            "en": "“Although” frames the situation. The microphone clause can stand on its own.",
+            "sv": "Den första satsen börjar med ”trots att” och ger bakgrunden. Huvudsatsen kan stå för sig själv."
+          },
+          "passageId": "reading.read-decode.decode-clause-boundaries.lesson.text"
+        },
+        {
+          "id": "decode-clause-boundaries-match",
+          "type": "match",
+          "skill": "read-decode.syntax.chunk",
+          "pairs": [
+            [
+              {
+                "en": "Concession",
+                "sv": "Medgivande"
+              },
+              {
+                "en": "Although the hall was empty",
+                "sv": "Trots att salen var tom"
+              }
+            ],
+            [
+              {
+                "en": "Main statement",
+                "sv": "Huvudbudskap"
+              },
+              {
+                "en": "The microphone was still on",
+                "sv": "Mikrofonen var fortfarande på"
+              }
+            ],
+            [
+              {
+                "en": "Condition",
+                "sv": "Villkor"
+              },
+              {
+                "en": "If the doors are locked",
+                "sv": "Om dörrarna är låsta"
+              }
+            ]
+          ],
+          "passageId": "reading.read-decode.decode-clause-boundaries.lesson.text"
+        },
+        {
+          "id": "decode-clause-boundaries-worked",
+          "type": "worked",
+          "skill": "read-decode.syntax.chunk",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "When the board approved the plan, the library ordered new shelves.",
+                  "sv": "När styrelsen godkände planen beställde biblioteket nya hyllor."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Find the verb in the opening clause. Keep its subject and object together.",
+            "sv": "Hitta verbet i den första satsen. Läs det tillsammans med subjektet och objektet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "When the board approved the plan, the library ordered new shelves.",
+                "sv": "När styrelsen godkände planen beställde biblioteket nya hyllor."
+              }
+            },
+            {
+              "show": {
+                "en": "Find the verb in the opening clause. Keep its subject and object together.",
+                "sv": "Hitta verbet i den första satsen. Läs det tillsammans med subjektet och objektet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "decode-clause-boundaries-worked-check",
+          "type": "check",
+          "skill": "read-decode.syntax.chunk",
+          "why": "decode-clause-boundaries-worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "When the board approved the plan, the library ordered new shelves.",
+                  "sv": "När styrelsen godkände planen beställde biblioteket nya hyllor."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which words complete the opening clause?",
+              "sv": "Vilka ord kommer sist i den första satsen?"
+            },
+            "options": [
+              {
+                "en": "Approved the plan",
+                "sv": "Godkände planen"
+              },
+              {
+                "en": "The library ordered",
+                "sv": "Beställde biblioteket"
+              },
+              {
+                "en": "New shelves",
+                "sv": "Nya hyllor"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-decode.decode-clause-boundaries.lesson.text"
+          },
+          "feedback": {
+            "en": "The plan is what the board approved. Keep it with the opening clause.",
+            "sv": "Det var planen som styrelsen godkände. Därför hör ”planen” till den första satsen."
+          },
+          "passageId": "reading.read-decode.decode-clause-boundaries.lesson.text"
+        },
+        {
+          "id": "decode-clause-boundaries-check",
+          "type": "check",
+          "skill": "read-decode.syntax.chunk",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "If the gallery accepts the proposal, the group can build the installation indoors.",
+                  "sv": "Om galleriet antar förslaget kan gruppen bygga installationen inomhus."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "If the gallery accepts the proposal, the group can build the installation indoors.\nWhere does the condition end?",
+              "sv": "Om galleriet antar förslaget kan gruppen bygga installationen inomhus.\nVar slutar villkoret?"
+            },
+            "options": [
+              {
+                "en": "After “gallery”",
+                "sv": "Efter ”galleriet”"
+              },
+              {
+                "en": "After “group”",
+                "sv": "Efter ”gruppen”"
+              },
+              {
+                "en": "After “proposal”",
+                "sv": "Efter ”förslaget”"
+              }
+            ],
+            "answer": 2,
+            "passageId": "reading.read-decode.decode-clause-boundaries.lesson.text"
+          },
+          "feedback": {
+            "en": "The approval is the condition. The rest says what becomes possible.",
+            "sv": "Villkoret är att galleriet antar förslaget. Resten säger vad som då blir möjligt."
+          },
+          "passageId": "reading.read-decode.decode-clause-boundaries.lesson.text"
+        },
+        {
+          "id": "decode-clause-boundaries-reflect",
+          "type": "reflect",
+          "skill": "read-decode.syntax.chunk",
+          "prompt": {
+            "en": "How can clause boundaries help when a sentence has several verbs?",
+            "sv": "Hur kan satsgränser hjälpa dig att läsa en mening med flera verb?"
+          },
+          "mode": "text",
+          "passageId": "reading.read-decode.decode-clause-boundaries.lesson.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-decode.decode-clause-boundaries.lesson.text",
+        "en": "Although the hall was empty, the microphone was still on.\n\nWhen the board approved the plan, the library ordered new shelves.\n\nIf the gallery accepts the proposal, the group can build the installation indoors.",
+        "sv": "Trots att salen var tom var mikrofonen fortfarande på.\n\nNär styrelsen godkände planen beställde biblioteket nya hyllor.\n\nOm galleriet antar förslaget kan gruppen bygga installationen inomhus."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "102-1",
+      "lessons": [
+        "reading.read-decode.decode-clause-boundaries.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

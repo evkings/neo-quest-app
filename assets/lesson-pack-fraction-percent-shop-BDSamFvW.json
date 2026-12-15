@@ -1,0 +1,1292 @@
+{
+  "unit": "day4.fraction-percent-shop",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day4.maths.fraction-percent-shop",
+      "subject": "maths",
+      "unit": "day4.fraction-percent-shop",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "fractions.amount.find",
+        "fractions.convert.forms",
+        "fractions.percent.change"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Fraction & Percent Shop",
+        "sv": "Bråk- och procentbutiken"
+      },
+      "summary": {
+        "en": "Read model shelves and compare deals in a virtual shop.",
+        "sv": "Läs av bilderna som visar bråk och jämför erbjudandena i butiken på skärmen."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day4.maths.fraction-percent-shop.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day4.maths.fraction-percent-shop.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day4.maths.fraction-percent-shop.practice-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day4.maths.fraction-percent-shop.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day4.maths.fraction-percent-shop.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "bar",
+              "caption": {
+                "en": "The bottom number tells how many equal parts make the whole.",
+                "sv": "Nämnaren visar hur många lika stora delar helheten består av."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The top number tells how many parts you have.",
+                "sv": "Täljaren visar hur många delar du har."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "bar",
+              "caption": {
+                "en": "Percent means out of 100.",
+                "sv": "Procent betyder delar av 100."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "A quarter is 25%. Three quarters are 75%.",
+                "sv": "En fjärdedel är 25 %. Tre fjärdedelar är 75 %."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Original price",
+                  "sv": "Ordinarie pris"
+                },
+                {
+                  "en": "Discount",
+                  "sv": "Rabatt"
+                },
+                {
+                  "en": "Final price",
+                  "sv": "Slutpris"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Find the discount as a fraction of the original price.",
+                "sv": "Räkna ut rabatten som en del av det ordinarie priset."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Subtract that amount to find what you pay.",
+                "sv": "Dra av rabatten från priset för att se vad du ska betala."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.example",
+          "type": "worked",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 4
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A bag costs €40 and the discount is 25%.",
+                "sv": "En väska kostar 40 € och rabatten är 25 %."
+              }
+            },
+            {
+              "show": {
+                "en": "Find a quarter of 40. Divide by 4 to get 10.",
+                "sv": "Räkna ut en fjärdedel av 40. Dela med 4 och få 10."
+              }
+            },
+            {
+              "show": {
+                "en": "Subtract the discount. The new price is €30.",
+                "sv": "Dra av rabatten. Det nya priset är 30 €."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each card to inspect the clues.",
+            "sv": "Öppna varje kort och granska ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Half",
+                  "sv": "Hälften"
+                },
+                {
+                  "en": "Quarter",
+                  "sv": "Fjärdedel"
+                },
+                {
+                  "en": "Three quarters",
+                  "sv": "Tre fjärdedelar"
+                },
+                {
+                  "en": "Tenth",
+                  "sv": "Tiondel"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Half",
+                "sv": "Hälften"
+              },
+              "reveal": {
+                "en": "One of 2 equal parts covers 50%.",
+                "sv": "En av 2 lika stora delar täcker 50 %."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 1,
+                  "total": 2
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Quarter",
+                "sv": "Fjärdedel"
+              },
+              "reveal": {
+                "en": "One of 4 equal parts covers 25%.",
+                "sv": "En av 4 lika stora delar täcker 25 %."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 1,
+                  "total": 4
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Three quarters",
+                "sv": "Tre fjärdedelar"
+              },
+              "reveal": {
+                "en": "Three of 4 equal parts cover 75%.",
+                "sv": "Tre av 4 lika stora delar täcker 75 %."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 3,
+                  "total": 4
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Tenth",
+                "sv": "Tiondel"
+              },
+              "reveal": {
+                "en": "One of 10 equal parts covers 10%.",
+                "sv": "En av 10 lika stora delar täcker 10 %."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 1,
+                  "total": 10
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "1/4",
+                    "sv": "1/4"
+                  },
+                  {
+                    "en": "1/2",
+                    "sv": "1/2"
+                  },
+                  {
+                    "en": "1/10",
+                    "sv": "1/10"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "Which fraction equals 50%?",
+                  "sv": "Vilket bråk motsvarar 50 %?"
+                },
+                "feedback": {
+                  "en": "Half of 100 is 50.",
+                  "sv": "Hälften av 100 är 50."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "10",
+                    "sv": "10"
+                  },
+                  {
+                    "en": "50",
+                    "sv": "50"
+                  },
+                  {
+                    "en": "6",
+                    "sv": "6"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "Find 10% of 60.",
+                  "sv": "Räkna ut 10 % av 60."
+                },
+                "feedback": {
+                  "en": "60 ÷ 10 = 6.",
+                  "sv": "60 ÷ 10 = 6."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "25%",
+                    "sv": "25%"
+                  },
+                  {
+                    "en": "50%",
+                    "sv": "50%"
+                  },
+                  {
+                    "en": "75%",
+                    "sv": "75%"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "Which deal takes a quarter off?",
+                  "sv": "Vilket erbjudande ger en fjärdedels rabatt?"
+                },
+                "feedback": {
+                  "en": "A quarter equals 25%.",
+                  "sv": "En fjärdedel motsvarar 25 %."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "€6",
+                    "sv": "6 €"
+                  },
+                  {
+                    "en": "€12",
+                    "sv": "12 €"
+                  },
+                  {
+                    "en": "€18",
+                    "sv": "18 €"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "A €24 bag is half price. What do you pay?",
+                  "sv": "En väska för 24 € säljs till halva priset. Vad betalar du?"
+                },
+                "feedback": {
+                  "en": "Half of 24 is 12.",
+                  "sv": "Hälften av 24 är 12."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-1",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 1/2 of its 6 caps. How many caps does it sell?",
+              "sv": "En butik säljer 1/2 av sina 6 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 3
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 2 equal groups.",
+              "sv": "Dela upp kepsarna i 2 lika stora grupper."
+            },
+            {
+              "en": "6 ÷ 2 = 3",
+              "sv": "6 ÷ 2 = 3"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-2",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 1/4 of its 16 caps. How many caps does it sell?",
+              "sv": "En butik säljer 1/4 av sina 16 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 4
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 4 equal groups.",
+              "sv": "Dela upp kepsarna i 4 lika stora grupper."
+            },
+            {
+              "en": "16 ÷ 4 = 4",
+              "sv": "16 ÷ 4 = 4"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 4
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 9,
+            "prompt": {
+              "en": "What is half of 18?",
+              "sv": "Vad är hälften av 18?"
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "18 ÷ 2 = 9.",
+              "sv": "18 ÷ 2 = 9."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "10%",
+                "sv": "10%"
+              },
+              {
+                "en": "25%",
+                "sv": "25%"
+              },
+              {
+                "en": "50%",
+                "sv": "50%"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Which percent matches 1/4?",
+              "sv": "Vilket procenttal motsvarar 1/4?"
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "A quarter of 100 is 25.",
+              "sv": "En fjärdedel av 100 är 25."
+            }
+          ],
+          "tier": "warm-up"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-3",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 1/5 of its 25 caps. How many caps does it sell?",
+              "sv": "En butik säljer 1/5 av sina 25 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 5
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 5 equal groups.",
+              "sv": "Dela upp kepsarna i 5 lika stora grupper."
+            },
+            {
+              "en": "25 ÷ 5 = 5",
+              "sv": "25 ÷ 5 = 5"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 5
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-4",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 1/10 of its 60 caps. How many caps does it sell?",
+              "sv": "En butik säljer 1/10 av sina 60 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 6
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 10 equal groups.",
+              "sv": "Dela upp kepsarna i 10 lika stora grupper."
+            },
+            {
+              "en": "60 ÷ 10 = 6",
+              "sv": "60 ÷ 10 = 6"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 10
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-5",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 1/2 of its 14 caps. How many caps does it sell?",
+              "sv": "En butik säljer 1/2 av sina 14 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 7
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 2 equal groups.",
+              "sv": "Dela upp kepsarna i 2 lika stora grupper."
+            },
+            {
+              "en": "14 ÷ 2 = 7",
+              "sv": "14 ÷ 2 = 7"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-6",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 1/4 of its 32 caps. How many caps does it sell?",
+              "sv": "En butik säljer 1/4 av sina 32 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 8
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 4 equal groups.",
+              "sv": "Dela upp kepsarna i 4 lika stora grupper."
+            },
+            {
+              "en": "32 ÷ 4 = 8",
+              "sv": "32 ÷ 4 = 8"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 4
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-7",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 1/5 of its 45 caps. How many caps does it sell?",
+              "sv": "En butik säljer 1/5 av sina 45 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 9
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 5 equal groups.",
+              "sv": "Dela upp kepsarna i 5 lika stora grupper."
+            },
+            {
+              "en": "45 ÷ 5 = 9",
+              "sv": "45 ÷ 5 = 9"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 5
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.core-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 21,
+            "prompt": {
+              "en": "Find 3/4 of 28.",
+              "sv": "Räkna ut 3/4 av 28."
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "28 ÷ 4 = 7. 7 × 3 = 21.",
+              "sv": "28 ÷ 4 = 7. 7 × 3 = 21."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.core-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 54,
+            "prompt": {
+              "en": "A €60 deck has 10% off. What is the new price in euros?",
+              "sv": "En bräda för 60 € har 10 % rabatt. Vad är det nya priset i euro?"
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "60 ÷ 10 = 6. 60 − 6 = 54.",
+              "sv": "60 ÷ 10 = 6. 60 − 6 = 54."
+            }
+          ],
+          "tier": "core"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-8",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 10% of its 100 caps. How many caps does it sell?",
+              "sv": "En butik säljer 10 % av sina 100 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 10
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 10 equal groups.",
+              "sv": "Dela upp kepsarna i 10 lika stora grupper."
+            },
+            {
+              "en": "100 ÷ 10 = 10",
+              "sv": "100 ÷ 10 = 10"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 10
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-9",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 50% of its 22 caps. How many caps does it sell?",
+              "sv": "En butik säljer 50 % av sina 22 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 11
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 2 equal groups.",
+              "sv": "Dela upp kepsarna i 2 lika stora grupper."
+            },
+            {
+              "en": "22 ÷ 2 = 11",
+              "sv": "22 ÷ 2 = 11"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-10",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 25% of its 48 caps. How many caps does it sell?",
+              "sv": "En butik säljer 25 % av sina 48 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 12
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 4 equal groups.",
+              "sv": "Dela upp kepsarna i 4 lika stora grupper."
+            },
+            {
+              "en": "48 ÷ 4 = 12",
+              "sv": "48 ÷ 4 = 12"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 4
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-11",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 20% of its 65 caps. How many caps does it sell?",
+              "sv": "En butik säljer 20 % av sina 65 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 13
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 5 equal groups.",
+              "sv": "Dela upp kepsarna i 5 lika stora grupper."
+            },
+            {
+              "en": "65 ÷ 5 = 13",
+              "sv": "65 ÷ 5 = 13"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 5
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-12",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 10% of its 140 caps. How many caps does it sell?",
+              "sv": "En butik säljer 10 % av sina 140 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 14
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 10 equal groups.",
+              "sv": "Dela upp kepsarna i 10 lika stora grupper."
+            },
+            {
+              "en": "140 ÷ 10 = 14",
+              "sv": "140 ÷ 10 = 14"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 10
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 36,
+            "prompt": {
+              "en": "A €48 bag has 25% off. What is the new price in euros?",
+              "sv": "En väska för 48 € har 25 % rabatt. Vad är det nya priset i euro?"
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "48 ÷ 4 = 12. 48 − 12 = 36.",
+              "sv": "48 ÷ 4 = 12. 48 − 12 = 36."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "50% off €20",
+                "sv": "50 % rabatt på 20 €"
+              },
+              {
+                "en": "25% off €48",
+                "sv": "25 % rabatt på 48 €"
+              },
+              {
+                "en": "Same savings",
+                "sv": "Lika stor rabatt"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Which saves more: 50% off €20 or 25% off €48?",
+              "sv": "Vad sparar mest: 50 % rabatt på 20 € eller 25 % rabatt på 48 €?"
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "The discounts are €12 and €10 respectively.",
+              "sv": "Rabatterna är 12 € respektive 10 €."
+            }
+          ],
+          "tier": "stretch"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-13",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 50% of its 30 caps. How many caps does it sell?",
+              "sv": "En butik säljer 50 % av sina 30 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 15
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 2 equal groups.",
+              "sv": "Dela upp kepsarna i 2 lika stora grupper."
+            },
+            {
+              "en": "30 ÷ 2 = 15",
+              "sv": "30 ÷ 2 = 15"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.practice-14",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A shop sells 25% of its 64 caps. How many caps does it sell?",
+              "sv": "En butik säljer 25 % av sina 64 kepsar. Hur många kepsar säljer butiken?"
+            },
+            "answer": 16
+          },
+          "hints": [
+            {
+              "en": "Find the part sold.",
+              "sv": "Räkna ut hur stor del som såldes."
+            },
+            {
+              "en": "Split the caps into 4 equal groups.",
+              "sv": "Dela upp kepsarna i 4 lika stora grupper."
+            },
+            {
+              "en": "64 ÷ 4 = 16",
+              "sv": "64 ÷ 4 = 16"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "fractions",
+            "params": {
+              "a": 1,
+              "b": 4
+            }
+          }
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "25%",
+                "sv": "25%"
+              },
+              {
+                "en": "75%",
+                "sv": "75%"
+              },
+              {
+                "en": "34%",
+                "sv": "34%"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "What percent equals 3/4?",
+              "sv": "Vilket procenttal motsvarar 3/4?"
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "Three quarters of 100 is 75.",
+              "sv": "Tre fjärdedelar av 100 är 75."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 8,
+            "prompt": {
+              "en": "Find 25% of 32.",
+              "sv": "Räkna ut 25 % av 32."
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "32 ÷ 4 = 8.",
+              "sv": "32 ÷ 4 = 8."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 9,
+            "prompt": {
+              "en": "Find 10% of 90.",
+              "sv": "Räkna ut 10 % av 90."
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "90 ÷ 10 = 9.",
+              "sv": "90 ÷ 10 = 9."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 8,
+            "prompt": {
+              "en": "A €16 light has 50% off. What do you pay in euros?",
+              "sv": "En lampa för 16 € har 50 % rabatt. Vad betalar du i euro?"
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "16 ÷ 2 = 8.",
+              "sv": "16 ÷ 2 = 8."
+            }
+          ],
+          "tier": "boss"
+        },
+        {
+          "id": "day4.maths.fraction-percent-shop.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 10,
+            "prompt": {
+              "en": "A €40 helmet has 75% off. What do you pay in euros?",
+              "sv": "En hjälm för 40 € har 75 % rabatt. Vad betalar du i euro?"
+            }
+          },
+          "why": "day4.maths.fraction-percent-shop.example",
+          "hints": [
+            {
+              "en": "Find the whole and the requested share.",
+              "sv": "Hitta helheten och ta reda på vilken del du ska räkna ut."
+            },
+            {
+              "en": "Use equal shares. For a sale price, subtract the discount.",
+              "sv": "Dela in helheten i lika stora delar. Dra av rabatten om du ska räkna ut reapriset."
+            },
+            {
+              "en": "You pay the remaining 25%. 40 ÷ 4 = 10.",
+              "sv": "Du betalar de återstående 25 %. 40 ÷ 4 = 10."
+            }
+          ],
+          "tier": "boss"
+        }
+      ]
+    }
+  ]
+}

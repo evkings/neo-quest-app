@@ -1,0 +1,299 @@
+{
+  "unit": "reading.read-comp.synthesise-media-sources",
+  "lessons": [
+    {
+      "id": "reading.read-comp.synthesise-media-sources.lesson",
+      "subject": "reading",
+      "unit": "reading.read-comp.synthesise-media-sources",
+      "skills": [
+        "read-comp.sources.synthesiseMedia"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "phaseOrYear": "MYP5",
+        "strand": "Reading comprehension"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "Synthesise sources and qualify conclusions",
+        "sv": "Väg samman källor"
+      },
+      "summary": {
+        "en": "Put together what the sources show. Make clear how far the evidence goes when you draw a conclusion.",
+        "sv": "Väg ihop det källorna visar. Visa i slutsatsen hur långt underlaget räcker."
+      },
+      "beats": [
+        {
+          "id": "synthesise-media-sources-explainer",
+          "type": "explainer",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Operator: trips rose on the pilot route.",
+                  "sv": "Operatören: fler resor på försökslinjen."
+                },
+                {
+                  "en": "Audit: nearby routes were excluded.",
+                  "sv": "Granskningen: närliggande linjer ingick inte."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Put together what the sources show. Make clear how far the evidence goes when you draw a conclusion.",
+                "sv": "Väg ihop det källorna visar. Visa i slutsatsen hur långt underlaget räcker."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The operator reports one route. The audit explains why that figure cannot describe the network.",
+                "sv": "Operatören visar siffror för en linje. Granskningen förklarar varför siffrorna inte säger hur resandet ser ut i hela linjenätet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthesise-media-sources-model-check",
+          "type": "check",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "why": "synthesise-media-sources-explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Operator: trips rose on the pilot route.",
+                  "sv": "Operatören: fler resor på försökslinjen."
+                },
+                {
+                  "en": "Audit: nearby routes were excluded.",
+                  "sv": "Granskningen: närliggande linjer ingick inte."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Trips rose on the pilot route. The audit says nearby routes were excluded.\nWhat remains unknown?",
+              "sv": "Resandet ökade på försökslinjen. Enligt granskningen ingick inte närliggande linjer.\nVad vet vi fortfarande inte?"
+            },
+            "options": [
+              {
+                "en": "Whether the pilot route was measured",
+                "sv": "Om man räknade resorna på försökslinjen"
+              },
+              {
+                "en": "Whether the network gained trips overall",
+                "sv": "Om resandet ökade i hela nätet"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.synthesise-media-sources.lesson.text"
+          },
+          "feedback": {
+            "en": "The sources support the route result. A network conclusion needs wider evidence.",
+            "sv": "Källorna ger stöd för resultatet på försökslinjen. För att säga något om hela linjenätet behövs uppgifter från fler linjer."
+          },
+          "passageId": "reading.read-comp.synthesise-media-sources.lesson.text"
+        },
+        {
+          "id": "synthesise-media-sources-match",
+          "type": "match",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "pairs": [
+            [
+              {
+                "en": "Promotional tone",
+                "sv": "Reklamton"
+              },
+              {
+                "en": "Our pilot transformed local travel.",
+                "sv": "Vårt försök förändrade hur människor reser i området."
+              }
+            ],
+            [
+              {
+                "en": "Finding with a limited scope",
+                "sv": "Avgränsat resultat"
+              },
+              {
+                "en": "Trips rose on the pilot route.",
+                "sv": "Resandet ökade på försökslinjen."
+              }
+            ],
+            [
+              {
+                "en": "Limitation",
+                "sv": "Begränsning"
+              },
+              {
+                "en": "Nearby routes were excluded.",
+                "sv": "Närliggande linjer ingick inte."
+              }
+            ]
+          ],
+          "passageId": "reading.read-comp.synthesise-media-sources.lesson.text"
+        },
+        {
+          "id": "synthesise-media-sources-worked",
+          "type": "worked",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "An article praises a tree scheme. Its survey covers the centre, while council records show outer areas received fewer trees.",
+                  "sv": "En artikel hyllar ett projekt där man planterade träd. Enkäten gäller centrum. Kommunens uppgifter visar att områdena längre ut fick färre träd."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Identify what each source measured. Form a conclusion that fits both sets of observations.",
+            "sv": "Kolla vad varje källa undersökte. Dra en slutsats som stämmer med vad båda källorna visar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "An article praises a tree scheme. Its survey covers the centre, while council records show outer areas received fewer trees.",
+                "sv": "En artikel hyllar ett projekt där man planterade träd. Enkäten gäller centrum. Kommunens uppgifter visar att områdena längre ut fick färre träd."
+              }
+            },
+            {
+              "show": {
+                "en": "Identify what each source measured. Form a conclusion that fits both sets of observations.",
+                "sv": "Kolla vad varje källa undersökte. Dra en slutsats som stämmer med vad båda källorna visar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "synthesise-media-sources-worked-check",
+          "type": "check",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "why": "synthesise-media-sources-worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "An article praises a tree scheme. Its survey covers the centre, while council records show outer areas received fewer trees.",
+                  "sv": "En artikel hyllar ett projekt där man planterade träd. Enkäten gäller centrum. Kommunens uppgifter visar att områdena längre ut fick färre träd."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the safest combined conclusion?",
+              "sv": "Vilken slutsats passar bäst med uppgifterna från båda källorna?"
+            },
+            "options": [
+              {
+                "en": "The scheme was praised, but its coverage varied",
+                "sv": "Projektet fick beröm, men olika områden fick olika många träd"
+              },
+              {
+                "en": "Every area got the same benefit",
+                "sv": "Alla områden hade lika stor nytta av projektet"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.synthesise-media-sources.lesson.text"
+          },
+          "feedback": {
+            "en": "The survey has a limited reach. The council’s records add information about distribution.",
+            "sv": "Enkäten gäller bara centrum. Kommunens uppgifter visar också hur träden fördelades i andra delar av området."
+          },
+          "passageId": "reading.read-comp.synthesise-media-sources.lesson.text"
+        },
+        {
+          "id": "synthesise-media-sources-check",
+          "type": "check",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A review calls a park “revived” after new benches. An access audit finds the entrance still lacks a ramp.",
+                  "sv": "Enligt recensionen gav bänkarna parken ”nytt liv”. Enligt en granskning saknar entrén fortfarande ramp."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A review calls a park “revived” after new benches. An access audit finds the entrance still lacks a ramp.\nWhich sentence combines the claims fairly?",
+              "sv": "Enligt recensionen gav bänkarna parken ”nytt liv”. Enligt en granskning saknar entrén fortfarande ramp.\nVilken mening stämmer med båda källorna?"
+            },
+            "options": [
+              {
+                "en": "The refurbishment removed every access barrier.",
+                "sv": "Upprustningen tog bort alla hinder för att komma in."
+              },
+              {
+                "en": "The benches improved seating, while an access barrier remains.",
+                "sv": "De nya bänkarna gav bättre sittplatser, men det finns fortfarande ett hinder vid entrén."
+              },
+              {
+                "en": "The audit found the park had no benches.",
+                "sv": "Granskningen visade att parken saknade bänkar."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.synthesise-media-sources.lesson.text"
+          },
+          "feedback": {
+            "en": "The review welcomes the seating. The audit addresses a separate aspect of the refurbishment.",
+            "sv": "Recensionen lyfter fram bänkarna. Granskningen handlar om hur lätt det är att komma in i parken."
+          },
+          "passageId": "reading.read-comp.synthesise-media-sources.lesson.text"
+        },
+        {
+          "id": "synthesise-media-sources-reflect",
+          "type": "reflect",
+          "skill": "read-comp.sources.synthesiseMedia",
+          "prompt": {
+            "en": "How would you revise a confident headline after discovering a limit in its evidence?",
+            "sv": "Hur skulle du ändra en tvärsäker rubrik som säger mer än källorna visar?"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.synthesise-media-sources.lesson.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.synthesise-media-sources.lesson.text",
+        "en": "Trips rose on the pilot route. The audit says nearby routes were excluded.\n\nAn article praises a tree scheme. Its survey covers the centre, while council records show outer areas received fewer trees.\n\nA review calls a park “revived” after new benches. An access audit finds the entrance still lacks a ramp.",
+        "sv": "Resandet ökade på försökslinjen. Enligt granskningen ingick inte närliggande linjer.\n\nEn artikel hyllar ett projekt där man planterade träd. Enkäten gäller centrum. Kommunens uppgifter visar att områdena längre ut fick färre träd.\n\nEnligt recensionen gav bänkarna parken ”nytt liv”. Enligt en granskning saknar entrén fortfarande ramp."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "102-6",
+      "lessons": [
+        "reading.read-comp.synthesise-media-sources.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

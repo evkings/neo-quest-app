@@ -1,0 +1,966 @@
+{
+  "unit": "reading.read-comp.bowl-mystery",
+  "lessons": [
+    {
+      "id": "reading.read-comp.bowl-mystery.sound-and-setting",
+      "subject": "reading",
+      "unit": "reading.read-comp.bowl-mystery",
+      "skills": [
+        "read-comp.detail.locate",
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Find details about a sound",
+        "sv": "Detaljer om ljud"
+      },
+      "summary": {
+        "en": "Match the question to the detail. For “why,” look for what explains a choice.",
+        "sv": "Leta efter den detalj som svarar på frågan. Om frågan börjar med ”varför” behöver du hitta orsaken."
+      },
+      "beats": [
+        {
+          "id": "sound-and-setting-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sound",
+                  "sv": "Ljud"
+                },
+                {
+                  "en": "Place",
+                  "sv": "Plats"
+                },
+                {
+                  "en": "Reason",
+                  "sv": "Orsak"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A hum rose from the pier. Rina stayed on shore because the boards were slippery.",
+                "sv": "Det brummade ute på bryggan. Rina stannade på land eftersom brädorna var hala."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Match the question to the detail. For “why,” look for what explains a choice.",
+                "sv": "Leta efter den detalj som svarar på frågan. Om frågan börjar med ”varför” behöver du hitta orsaken."
+              }
+            }
+          ]
+        },
+        {
+          "id": "sound-and-setting-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why did Rina stay on shore?",
+              "sv": "Varför stannade Rina på land?"
+            },
+            "options": [
+              {
+                "en": "The sound was a hum.",
+                "sv": "Ljudet var ett brummande."
+              },
+              {
+                "en": "The boards were slippery.",
+                "sv": "Brädorna var hala."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bowl-mystery.sound-and-setting.text"
+          },
+          "why": "sound-and-setting-model",
+          "feedback": {
+            "en": "Match the question to the detail. For “why,” look for what explains a choice.",
+            "sv": "Leta efter den detalj som svarar på frågan. Om frågan börjar med ”varför” behöver du hitta orsaken."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sound",
+                  "sv": "Ljud"
+                },
+                {
+                  "en": "Place",
+                  "sv": "Plats"
+                },
+                {
+                  "en": "Reason",
+                  "sv": "Orsak"
+                }
+              ]
+            }
+          },
+          "passageId": "reading.read-comp.bowl-mystery.sound-and-setting.text"
+        },
+        {
+          "id": "sound-and-setting-interact",
+          "skill": "read-comp.detail.locate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "What was the sound?",
+                "sv": "Hur lät det?"
+              },
+              {
+                "en": "A hum",
+                "sv": "Ett brummande"
+              }
+            ],
+            [
+              {
+                "en": "Where did it come from?",
+                "sv": "Varifrån kom det?"
+              },
+              {
+                "en": "The pier",
+                "sv": "Bryggan"
+              }
+            ],
+            [
+              {
+                "en": "Why was it unsafe to walk on the boards?",
+                "sv": "Varför var det riskabelt att gå på brädorna?"
+              },
+              {
+                "en": "They were slippery.",
+                "sv": "De var hala."
+              }
+            ]
+          ],
+          "passageId": "reading.read-comp.bowl-mystery.sound-and-setting.text"
+        },
+        {
+          "id": "sound-and-setting-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sound",
+                  "sv": "Ljud"
+                },
+                {
+                  "en": "Place",
+                  "sv": "Plats"
+                },
+                {
+                  "en": "Reason",
+                  "sv": "Orsak"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The sign made the noise. The shells help you imagine what it sounded like.",
+            "sv": "Det var skylten som lät. Jämförelsen med skalen hjälper dig att föreställa dig ljudet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A loose sign clacked against a post. The keeper said it sounded like two shells knocking.",
+                "sv": "En lös skylt slog mot en stolpe. Vakten sa att det lät som när två skal slår mot varandra."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The sign made the noise. The shells help you imagine what it sounded like.",
+                "sv": "Det var skylten som lät. Jämförelsen med skalen hjälper dig att föreställa dig ljudet."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "A loose sign clacked against a post. The keeper said it sounded like two shells knocking.",
+                "sv": "En lös skylt slog mot en stolpe. Vakten sa att det lät som när två skal slår mot varandra."
+              }
+            }
+          ]
+        },
+        {
+          "id": "sound-and-setting-work-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What was the sound compared to?",
+              "sv": "Vad jämfördes ljudet med?"
+            },
+            "options": [
+              {
+                "en": "Two shells knocking",
+                "sv": "Två skal som slår mot varandra"
+              },
+              {
+                "en": "A post moving",
+                "sv": "En stolpe som rörde sig"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bowl-mystery.sound-and-setting.text"
+          },
+          "why": "sound-and-setting-work",
+          "feedback": {
+            "en": "The sign made the noise. The shells help you imagine what it sounded like.",
+            "sv": "Det var skylten som lät. Jämförelsen med skalen hjälper dig att föreställa dig ljudet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sound",
+                  "sv": "Ljud"
+                },
+                {
+                  "en": "Place",
+                  "sv": "Plats"
+                },
+                {
+                  "en": "Reason",
+                  "sv": "Orsak"
+                }
+              ]
+            }
+          },
+          "passageId": "reading.read-comp.bowl-mystery.sound-and-setting.text"
+        },
+        {
+          "id": "sound-and-setting-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "sound-and-setting-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A tin cup buzzed on the shelf. It sounded like a bee. What actually buzzed?",
+              "sv": "En plåtmugg surrade på hyllan. Det lät som ett bi. Vad surrade egentligen?"
+            },
+            "options": [
+              {
+                "en": "A bee",
+                "sv": "Ett bi"
+              },
+              {
+                "en": "The cup",
+                "sv": "Muggen"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bowl-mystery.sound-and-setting.text"
+          },
+          "feedback": {
+            "en": "Ask what made the sound. The cup buzzed, while the bee is the comparison.",
+            "sv": "Fundera på var ljudet kom ifrån. Muggen surrade, och ljudet liknade ett bis surr."
+          },
+          "passageId": "reading.read-comp.bowl-mystery.sound-and-setting.text"
+        },
+        {
+          "id": "sound-and-setting-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which thing buzzed on the shelf, and what did it sound like? (e.g. the cup sounded like a bee)",
+            "sv": "Vad surrade på hyllan och vad lät det som? (t.ex. koppen lät som ett bi)"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.bowl-mystery.sound-and-setting.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.bowl-mystery.sound-and-setting.text",
+        "en": "A hum rose from the pier. Rina stayed on shore because the boards were slippery.\n\nA loose sign clacked against a post. The keeper said it sounded like two shells knocking.\n\nA tin cup buzzed on the shelf. It sounded like a bee.",
+        "sv": "Det brummade ute på bryggan. Rina stannade på land eftersom brädorna var hala.\n\nEn lös skylt slog mot en stolpe. Vakten sa att det lät som när två skal slår mot varandra.\n\nEn plåtmugg surrade på hyllan. Det lät som ett bi."
+      }
+    },
+    {
+      "id": "reading.read-comp.bowl-mystery.follow-a-test",
+      "subject": "reading",
+      "unit": "reading.read-comp.bowl-mystery",
+      "skills": [
+        "read-comp.events.sequence",
+        "read-comp.clues.infer",
+        "read-comp.causes.connect",
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Follow an experiment",
+        "sv": "Följ ett experiment"
+      },
+      "summary": {
+        "en": "Track the puzzle, the test and the result. A test changes one thing to see what happens.",
+        "sv": "Börja med att hitta gåtan, försöket och resultatet. I ett försök ändrar du en sak och ser vad som händer."
+      },
+      "beats": [
+        {
+          "id": "follow-a-test-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Puzzle",
+                  "sv": "Gåta"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Försök"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The locker door clicked in the wind. Sam wedged a cloth in the gap, and the clicking stopped.",
+                "sv": "Skåpdörren klickade när det blåste. Sam kilade in en trasa i springan. Då slutade dörren klicka."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Track the puzzle, the test and the result. A test changes one thing to see what happens.",
+                "sv": "Börja med att hitta gåtan, försöket och resultatet. I ett försök ändrar du en sak och ser vad som händer."
+              }
+            }
+          ]
+        },
+        {
+          "id": "follow-a-test-model-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did Sam do to test his idea?",
+              "sv": "Vad gjorde Sam för att testa sin idé?"
+            },
+            "options": [
+              {
+                "en": "Wedging cloth in the gap",
+                "sv": "Att kila in trasan i springan"
+              },
+              {
+                "en": "Hearing the click",
+                "sv": "Att höra klicket"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bowl-mystery.follow-a-test.text"
+          },
+          "why": "follow-a-test-model",
+          "feedback": {
+            "en": "Track the puzzle, the test and the result. A test changes one thing to see what happens.",
+            "sv": "Börja med att hitta gåtan, försöket och resultatet. I ett försök ändrar du en sak och ser vad som händer."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Puzzle",
+                  "sv": "Gåta"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Försök"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "passageId": "reading.read-comp.bowl-mystery.follow-a-test.text"
+        },
+        {
+          "id": "follow-a-test-interact",
+          "skill": "read-comp.events.sequence",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Notice the clicking stop",
+              "sv": "Märk att dörren slutar klicka"
+            },
+            {
+              "en": "Wedge cloth in the gap",
+              "sv": "Kila in trasan i springan"
+            },
+            {
+              "en": "Hear the door click",
+              "sv": "Hör dörren klicka"
+            }
+          ],
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "feedback": {
+            "en": "Track the puzzle, the test and the result. A test changes one thing to see what happens.",
+            "sv": "Börja med att hitta gåtan, försöket och resultatet. I ett försök ändrar du en sak och ser vad som händer."
+          },
+          "passageId": "reading.read-comp.bowl-mystery.follow-a-test.text"
+        },
+        {
+          "id": "follow-a-test-work",
+          "type": "worked",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Puzzle",
+                  "sv": "Gåta"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Försök"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Hearing the buzz gives Mo a reason to investigate. Moving the screen tests a possible cause.",
+            "sv": "Surret får Mo att undersöka saken. Hon flyttar nätet för att se om ljudet kommer därifrån."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Mo heard a buzz by the window. She moved a loose screen, and the buzz stopped.",
+                "sv": "Mo hörde ett surr vid fönstret. Hon flyttade på ett löst nät. Då försvann surret."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Hearing the buzz gives Mo a reason to investigate. Moving the screen tests a possible cause.",
+                "sv": "Surret får Mo att undersöka saken. Hon flyttar nätet för att se om ljudet kommer därifrån."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Mo heard a buzz by the window. She moved a loose screen, and the buzz stopped.",
+                "sv": "Mo hörde ett surr vid fönstret. Hon flyttade på ett löst nät. Då försvann surret."
+              }
+            }
+          ]
+        },
+        {
+          "id": "follow-a-test-work-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What happened after Mo moved the screen?",
+              "sv": "Vad hände efter att Mo flyttade nätet?"
+            },
+            "options": [
+              {
+                "en": "Mo heard the buzz for the first time.",
+                "sv": "Mo hörde surret för första gången."
+              },
+              {
+                "en": "The buzz stopped.",
+                "sv": "Surret försvann."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bowl-mystery.follow-a-test.text"
+          },
+          "why": "follow-a-test-work",
+          "feedback": {
+            "en": "Hearing the buzz gives Mo a reason to investigate. Moving the screen tests a possible cause.",
+            "sv": "Surret får Mo att undersöka saken. Hon flyttar nätet för att se om ljudet kommer därifrån."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Puzzle",
+                  "sv": "Gåta"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Försök"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "passageId": "reading.read-comp.bowl-mystery.follow-a-test.text"
+        },
+        {
+          "id": "follow-a-test-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "follow-a-test-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Zoe saw ripples in a cup. She lifted the cup from a rattling shelf. The ripples vanished. What was the result?",
+              "sv": "Zoe såg krusningar i en kopp. Hon lyfte koppen från en skakande hylla. Krusningarna försvann. Vad blev resultatet?"
+            },
+            "options": [
+              {
+                "en": "The ripples vanished.",
+                "sv": "Krusningarna försvann."
+              },
+              {
+                "en": "Zoe lifted the cup.",
+                "sv": "Zoe lyfte koppen."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bowl-mystery.follow-a-test.text"
+          },
+          "feedback": {
+            "en": "Lifting the cup was the test. The result was the change that followed.",
+            "sv": "Att lyfta koppen var försöket. Det som hände sedan var resultatet."
+          },
+          "passageId": "reading.read-comp.bowl-mystery.follow-a-test.text"
+        },
+        {
+          "id": "follow-a-test-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What changed after Zoe took the cup off the rattling shelf? (e.g. the ripples stopped)",
+            "sv": "Vad ändrades när Zoe tog bort koppen från den skramlande hyllan? (t.ex. vågorna försvann)"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.bowl-mystery.follow-a-test.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.bowl-mystery.follow-a-test.text",
+        "en": "The locker door clicked in the wind. Sam wedged a cloth in the gap, and the clicking stopped.\n\nMo heard a buzz by the window. She moved a loose screen, and the buzz stopped.\n\nZoe saw ripples in a cup. She lifted the cup from a rattling shelf. The ripples vanished.",
+        "sv": "Skåpdörren klickade när det blåste. Sam kilade in en trasa i springan. Då slutade dörren klicka.\n\nMo hörde ett surr vid fönstret. Hon flyttade på ett löst nät. Då försvann surret.\n\nZoe såg krusningar i en kopp. Hon lyfte koppen från en skakande hylla. Krusningarna försvann."
+      }
+    },
+    {
+      "id": "reading.read-comp.bowl-mystery.meaning-of-the-mystery",
+      "subject": "reading",
+      "unit": "reading.read-comp.bowl-mystery",
+      "skills": [
+        "read-comp.ideas.main",
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Read beyond the mystery",
+        "sv": "Bakom mysteriet"
+      },
+      "summary": {
+        "en": "Use the ending to check your idea. A message should fit the whole story.",
+        "sv": "Använd slutet för att pröva din tolkning. Ett budskap ska passa hela berättelsen."
+      },
+      "beats": [
+        {
+          "id": "meaning-of-the-mystery-model",
+          "type": "explainer",
+          "skill": "read-comp.ideas.main",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Detail",
+                  "sv": "Detalj"
+                },
+                {
+                  "en": "Reaction",
+                  "sv": "Reaktion"
+                },
+                {
+                  "en": "Message",
+                  "sv": "Budskap"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Ana thought a light was a sea monster. Up close, she saw it was a fishing boat.",
+                "sv": "Ana trodde att ljuset kom från ett sjöodjur. När hon kom närmare såg hon att det var en fiskebåt."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use the ending to check your idea. A message should fit the whole story.",
+                "sv": "Använd slutet för att pröva din tolkning. Ett budskap ska passa hela berättelsen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "meaning-of-the-mystery-model-check",
+          "type": "check",
+          "skill": "read-comp.ideas.main",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which message fits the story?",
+              "sv": "Vilket budskap passar berättelsen?"
+            },
+            "options": [
+              {
+                "en": "All fishing boats look the same.",
+                "sv": "Alla fiskebåtar ser likadana ut."
+              },
+              {
+                "en": "Looking closer can explain odd sights.",
+                "sv": "Om du tittar närmare kan du förstå det som verkar märkligt."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bowl-mystery.meaning-of-the-mystery.text"
+          },
+          "why": "meaning-of-the-mystery-model",
+          "feedback": {
+            "en": "Use the ending to check your idea. A message should fit the whole story.",
+            "sv": "Använd slutet för att pröva din tolkning. Ett budskap ska passa hela berättelsen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Detail",
+                  "sv": "Detalj"
+                },
+                {
+                  "en": "Reaction",
+                  "sv": "Reaktion"
+                },
+                {
+                  "en": "Message",
+                  "sv": "Budskap"
+                }
+              ]
+            }
+          },
+          "passageId": "reading.read-comp.bowl-mystery.meaning-of-the-mystery.text"
+        },
+        {
+          "id": "meaning-of-the-mystery-interact",
+          "skill": "read-comp.ideas.main",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "One detail",
+                "sv": "En detalj"
+              },
+              {
+                "en": "A light shines at sea.",
+                "sv": "Ett ljus syns på havet."
+              }
+            ],
+            [
+              {
+                "en": "A message",
+                "sv": "Ett budskap"
+              },
+              {
+                "en": "Check what you think you saw.",
+                "sv": "Titta närmare för att se om du såg rätt."
+              }
+            ]
+          ],
+          "passageId": "reading.read-comp.bowl-mystery.meaning-of-the-mystery.text"
+        },
+        {
+          "id": "meaning-of-the-mystery-work",
+          "type": "worked",
+          "skill": "read-comp.ideas.main",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Detail",
+                  "sv": "Detalj"
+                },
+                {
+                  "en": "Reaction",
+                  "sv": "Reaktion"
+                },
+                {
+                  "en": "Message",
+                  "sv": "Budskap"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The sigh follows a letdown. It suggests Nils wanted the mystery to have a different answer.",
+            "sv": "Sucken kommer efter att Nils upptäckt avloppet. Han hade nog hoppats på en annan förklaring."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Nils hoped for a hidden tunnel. He found a drain instead. He sighed and folded his map.",
+                "sv": "Nils hoppades hitta en dold tunnel. I stället hittade han ett avlopp. Han suckade och vek ihop kartan."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The sigh follows a letdown. It suggests Nils wanted the mystery to have a different answer.",
+                "sv": "Sucken kommer efter att Nils upptäckt avloppet. Han hade nog hoppats på en annan förklaring."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Nils hoped for a hidden tunnel. He found a drain instead. He sighed and folded his map.",
+                "sv": "Nils hoppades hitta en dold tunnel. I stället hittade han ett avlopp. Han suckade och vek ihop kartan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "meaning-of-the-mystery-work-check",
+          "type": "check",
+          "skill": "read-comp.ideas.main",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How did Nils likely feel?",
+              "sv": "Hur kände sig Nils, tror du?"
+            },
+            "options": [
+              {
+                "en": "Disappointed",
+                "sv": "Besviken"
+              },
+              {
+                "en": "Relieved",
+                "sv": "Lättad"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bowl-mystery.meaning-of-the-mystery.text"
+          },
+          "why": "meaning-of-the-mystery-work",
+          "feedback": {
+            "en": "The sigh follows a letdown. It suggests Nils wanted the mystery to have a different answer.",
+            "sv": "Sucken kommer efter att Nils upptäckt avloppet. Han hade nog hoppats på en annan förklaring."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Detail",
+                  "sv": "Detalj"
+                },
+                {
+                  "en": "Reaction",
+                  "sv": "Reaktion"
+                },
+                {
+                  "en": "Message",
+                  "sv": "Budskap"
+                }
+              ]
+            }
+          },
+          "passageId": "reading.read-comp.bowl-mystery.meaning-of-the-mystery.text"
+        },
+        {
+          "id": "meaning-of-the-mystery-check",
+          "type": "check",
+          "skill": "read-comp.ideas.main",
+          "why": "meaning-of-the-mystery-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Eva thought the sand moved by itself. She watched and saw crabs digging. What idea fits both events?",
+              "sv": "Eva trodde att sanden rörde sig av sig själv. När hon tittade en stund såg hon krabbor gräva. Vilken tanke passar båda händelserna?"
+            },
+            "options": [
+              {
+                "en": "Sand only moves near water.",
+                "sv": "Sand rör sig bara nära vatten."
+              },
+              {
+                "en": "Watching can help solve a mystery.",
+                "sv": "Ett mysterium kan få sin förklaring om du tittar noga."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bowl-mystery.meaning-of-the-mystery.text"
+          },
+          "feedback": {
+            "en": "Eva starts puzzled and finds an explanation by watching. A message should connect both events.",
+            "sv": "Eva undrar först varför sanden rör sig. När hon tittar närmare upptäcker hon varför. Budskapet ska passa båda händelserna."
+          },
+          "passageId": "reading.read-comp.bowl-mystery.meaning-of-the-mystery.text"
+        },
+        {
+          "id": "meaning-of-the-mystery-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What did Eva see that explained why the sand moved? (e.g. crabs digging)",
+            "sv": "Vad såg Eva som förklarade varför sanden rörde sig? (t.ex. krabbor som grävde)"
+          },
+          "mode": "text",
+          "passageId": "reading.read-comp.bowl-mystery.meaning-of-the-mystery.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.bowl-mystery.meaning-of-the-mystery.text",
+        "en": "Ana thought a light was a sea monster. Up close, she saw it was a fishing boat.\n\nNils hoped for a hidden tunnel. He found a drain instead. He sighed and folded his map.\n\nEva thought the sand moved by itself. She watched and saw crabs digging.",
+        "sv": "Ana trodde att ljuset kom från ett sjöodjur. När hon kom närmare såg hon att det var en fiskebåt.\n\nNils hoppades hitta en dold tunnel. I stället hittade han ett avlopp. Han suckade och vek ihop kartan.\n\nEva trodde att sanden rörde sig av sig själv. När hon tittade en stund såg hon krabbor gräva."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "0-6",
+      "lessons": [
+        "reading.read-comp.bowl-mystery.sound-and-setting",
+        "reading.read-comp.bowl-mystery.follow-a-test",
+        "reading.read-comp.bowl-mystery.meaning-of-the-mystery"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "0-6",
+      "q": 0,
+      "beat": "sound-and-setting-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-6",
+      "q": 1,
+      "beat": "follow-a-test-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "0-6",
+      "q": 2,
+      "beat": "sound-and-setting-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-6",
+      "q": 3,
+      "beat": "sound-and-setting-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-6",
+      "q": 4,
+      "beat": "follow-a-test-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-6",
+      "q": 5,
+      "beat": "sound-and-setting-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-6",
+      "q": 6,
+      "beat": "follow-a-test-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "0-6",
+      "q": 7,
+      "beat": "meaning-of-the-mystery-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "0-6",
+      "q": 8,
+      "beat": "follow-a-test-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-6",
+      "q": 9,
+      "beat": "meaning-of-the-mystery-work",
+      "skill": "read-comp.ideas.main"
+    }
+  ]
+}

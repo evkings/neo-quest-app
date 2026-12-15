@@ -1,0 +1,1838 @@
+{
+  "unit": "review.boss.1-11",
+  "lessons": [
+    {
+      "id": "review.boss.1-11.boss-1-11-money",
+      "subject": "maths",
+      "unit": "review.boss.1-11",
+      "skills": [
+        "operations.decimal.calculate",
+        "fractions.equivalence.rename",
+        "fractions.amount.find"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "operations"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Money and fractions",
+        "sv": "Pengar och bråk"
+      },
+      "summary": {
+        "en": "Line up euros with euros and cents with cents. Exchange one euro for 100 cents if needed.",
+        "sv": "Ställ euro under euro och cent under cent. Växla en euro till 100 cent om det behövs."
+      },
+      "beats": [
+        {
+          "id": "boss-1-11-money-model",
+          "type": "explainer",
+          "skill": "operations.decimal.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Subtract prices",
+                  "sv": "Subtrahera priser"
+                },
+                {
+                  "en": "Rename equal fractions",
+                  "sv": "Skriv likvärdiga bråk"
+                },
+                {
+                  "en": "Find a share",
+                  "sv": "Räkna ut en andel"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Line up euros with euros and cents with cents. Exchange one euro for 100 cents if needed.",
+                "sv": "Ställ euro under euro och cent under cent. Växla en euro till 100 cent om det behövs."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Split every part the same way. The number of shaded pieces changes, but their share stays equal.",
+                "sv": "Dela varje del på samma sätt. Antalet färgade delar ändras, men andelen är lika stor."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide by the bottom number. Then multiply by the top number.",
+                "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-money-worked-money",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Subtract prices",
+                  "sv": "Subtrahera priser"
+                }
+              ]
+            }
+          },
+          "skill": "operations.decimal.calculate",
+          "previewText": {
+            "en": "Line up euros with euros and cents with cents. Exchange one euro for 100 cents if needed.",
+            "sv": "Ställ euro under euro och cent under cent. Växla en euro till 100 cent om det behövs."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "From €4.00, take away €1.50. Take €2 away, then add 50 cents back to get €2.50.",
+                "sv": "Dra €1,50 från €4. Dra bort €2 och lägg tillbaka 50 cent. Då blir det €2,50."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Subtract prices",
+                "sv": "Subtrahera priser"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is €6.00 minus €2.40?",
+                  "sv": "Vad är €6 minus €2,40?"
+                },
+                "options": [
+                  {
+                    "en": "€4.40",
+                    "sv": "€4,40"
+                  },
+                  {
+                    "en": "€3.60",
+                    "sv": "€3,60"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Line up euros with euros and cents with cents. Exchange one euro for 100 cents if needed.",
+                "sv": "Ställ euro under euro och cent under cent. Växla en euro till 100 cent om det behövs."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-money-worked-equivalence",
+          "type": "worked",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 6,
+              "filled": 3
+            }
+          },
+          "skill": "fractions.equivalence.rename",
+          "previewText": {
+            "en": "Split every part the same way. The number of shaded pieces changes, but their share stays equal.",
+            "sv": "Dela varje del på samma sätt. Antalet färgade delar ändras, men andelen är lika stor."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Split each half into three. One shaded half now covers three of six pieces.",
+                "sv": "Dela varje halva i tre lika stora delar. Den färgade halvan består nu av tre av de sex delarna."
+              },
+              "highlight": "bar"
+            },
+            {
+              "show": {
+                "en": "Rename equal fractions",
+                "sv": "Skriv likvärdiga bråk"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which fraction covers the same share as 3/6?",
+                  "sv": "Vilket bråk är lika stort som 3/6?"
+                },
+                "options": [
+                  {
+                    "en": "1/3",
+                    "sv": "1/3"
+                  },
+                  {
+                    "en": "1/2",
+                    "sv": "1/2"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Split every part the same way. The number of shaded pieces changes, but their share stays equal.",
+                "sv": "Dela varje del på samma sätt. Antalet färgade delar ändras, men andelen är lika stor."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-money-worked-share",
+          "type": "worked",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 4,
+              "filled": 3
+            }
+          },
+          "skill": "fractions.amount.find",
+          "previewText": {
+            "en": "Divide by the bottom number. Then multiply by the top number.",
+            "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 3/4 of 28, split 28 into four sevens. Take three sevens.",
+                "sv": "Dela 28 i fyra grupper med sju i varje. Tre av grupperna är 3/4 av 28."
+              },
+              "highlight": "bar"
+            },
+            {
+              "show": {
+                "en": "Find a share",
+                "sv": "Räkna ut en andel"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is 3/4 of 16?",
+                  "sv": "Vad är 3/4 av 16?"
+                },
+                "options": [
+                  {
+                    "en": "4",
+                    "sv": "4"
+                  },
+                  {
+                    "en": "12",
+                    "sv": "12"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Divide by the bottom number. Then multiply by the top number.",
+                "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Whole: 16",
+                      "sv": "Helhet: 16"
+                    },
+                    {
+                      "en": "Share: 3/4",
+                      "sv": "Andel: 3/4"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-money-check",
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "why": "boss-1-11-money-worked-money",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is €7.00 minus €2.25?",
+              "sv": "Vad är €7 minus €2,25?"
+            },
+            "options": [
+              {
+                "en": "€4.75",
+                "sv": "€4,75"
+              },
+              {
+                "en": "€5.25",
+                "sv": "€5,25"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Line up euros with euros and cents with cents. Exchange one euro for 100 cents if needed.",
+            "sv": "Ställ euro under euro och cent under cent. Växla en euro till 100 cent om det behövs."
+          }
+        },
+        {
+          "id": "boss-1-11-money-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "How could you take €2.25 away from €7 in two steps? (e.g. take away two euros first)",
+            "sv": "Hur kan du dra av 2,25 euro från 7 euro i två steg? (t.ex. dra av två euro först)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.1-11.boss-1-11-steam",
+      "subject": "chemistry",
+      "unit": "review.boss.1-11",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "read-vocab"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "States and solutions",
+        "sv": "Vatten och lösningar"
+      },
+      "summary": {
+        "en": "Ice is solid, liquid water flows, and water vapour is a gas. Water vapour is invisible.",
+        "sv": "Is är vatten i fast form. Flytande vatten rinner och vattenånga är en gas. Vattenånga är osynlig."
+      },
+      "beats": [
+        {
+          "id": "boss-1-11-steam-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Water in three forms",
+                  "sv": "Vatten i tre former"
+                },
+                {
+                  "en": "Dissolving",
+                  "sv": "Ämnen som löses"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Ice is solid, liquid water flows, and water vapour is a gas.",
+                "sv": "Is är vatten i fast form. Flytande vatten rinner och vattenånga är en gas."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Water vapour is invisible.",
+                "sv": "Vattenånga är osynlig."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "In a solution, particles of the dissolved substance spread evenly through the liquid.",
+                "sv": "I en lösning sprids partiklarna från det lösta ämnet jämnt i vätskan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-steam-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Water in three forms",
+                  "sv": "Vatten i tre former"
+                },
+                {
+                  "en": "Dissolving",
+                  "sv": "Ämnen som löses"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Water in three forms",
+                "sv": "Vatten i tre former"
+              },
+              "reveal": {
+                "en": "A white mist is made of tiny liquid droplets. The water vapour itself is invisible.",
+                "sv": "Vit dimma består av pyttesmå vattendroppar. Själva vattenångan är osynlig."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Water in three forms",
+                      "sv": "Vatten i tre former"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "Dissolving",
+                "sv": "Ämnen som löses"
+              },
+              "reveal": {
+                "en": "Salt can dissolve in water. The grains disappear from view, but the salt is still there.",
+                "sv": "Salt kan lösas i vatten. Kornen syns inte längre, men saltet finns kvar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Dissolving",
+                      "sv": "Ämnen som löses"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-steam-worked-steam",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Water in three forms",
+                  "sv": "Vatten i tre former"
+                }
+              ]
+            }
+          },
+          "skill": "read-vocab.context.simple",
+          "previewText": {
+            "en": "Ice is solid, liquid water flows, and water vapour is a gas. Water vapour is invisible.",
+            "sv": "Is är vatten i fast form. Flytande vatten rinner och vattenånga är en gas. Vattenånga är osynlig."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A white mist is made of tiny liquid droplets. The water vapour itself is invisible.",
+                "sv": "Vit dimma består av pyttesmå vattendroppar. Själva vattenångan är osynlig."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Water in three forms",
+                "sv": "Vatten i tre former"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What are the visible specks in mist?",
+                  "sv": "Vad består den synliga dimman av?"
+                },
+                "options": [
+                  {
+                    "en": "Grains of salt",
+                    "sv": "Saltkorn"
+                  },
+                  {
+                    "en": "Liquid droplets",
+                    "sv": "Små vätskedroppar"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Ice is solid, liquid water flows, and water vapour is a gas. Water vapour is invisible.",
+                "sv": "Is är vatten i fast form. Flytande vatten rinner och vattenånga är en gas. Vattenånga är osynlig."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-steam-worked-solution",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Dissolving",
+                  "sv": "Ämnen som löses"
+                }
+              ]
+            }
+          },
+          "skill": "read-vocab.context.simple",
+          "previewText": {
+            "en": "In a solution, particles of the dissolved substance spread evenly through the liquid.",
+            "sv": "I en lösning sprids partiklarna från det lösta ämnet jämnt i vätskan."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Salt can dissolve in water. The grains disappear from view, but the salt is still there.",
+                "sv": "Salt kan lösas i vatten. Kornen syns inte längre, men saltet finns kvar."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Dissolving",
+                "sv": "Ämnen som löses"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Where is the dissolved salt?",
+                  "sv": "Var är saltet som lösts upp?"
+                },
+                "options": [
+                  {
+                    "en": "Gone from the mixture",
+                    "sv": "Borta ur blandningen"
+                  },
+                  {
+                    "en": "Spread through the liquid",
+                    "sv": "Utspritt i vätskan"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "In a solution, particles of the dissolved substance spread evenly through the liquid.",
+                "sv": "I en lösning sprids partiklarna från det lösta ämnet jämnt i vätskan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-steam-check",
+          "visual": {
+            "type": "science",
+            "params": {
+              "motif": "cycle"
+            }
+          },
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "boss-1-11-steam-worked-steam",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which form fills the space available to it?",
+              "sv": "Vilken form fyller det utrymme den har tillgång till?"
+            },
+            "options": [
+              {
+                "en": "Gas",
+                "sv": "Gas"
+              },
+              {
+                "en": "Solid",
+                "sv": "Fast form"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Ice is solid, liquid water flows, and water vapour is a gas. Water vapour is invisible.",
+            "sv": "Is är vatten i fast form. Flytande vatten rinner och vattenånga är en gas. Vattenånga är osynlig."
+          }
+        },
+        {
+          "id": "boss-1-11-steam-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What happens to steam when it has room to spread out? (e.g. it fills the space)",
+            "sv": "Vad händer med vattenånga när den får plats att sprida sig? (t.ex. den fyller utrymmet)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.1-11.boss-1-11-wheel",
+      "subject": "history",
+      "unit": "review.boss.1-11",
+      "skills": [
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "read-comp"
+      },
+      "level": 2,
+      "prerequisites": [],
+      "title": {
+        "en": "Early wheels",
+        "sv": "Tidiga hjul"
+      },
+      "summary": {
+        "en": "Some early evidence of wheeled transport dates to about 3500 BCE. That's roughly 5,500 years ago.",
+        "sv": "Tidiga spår av hjulfordon är från ungefär 3500 f.Kr. Det är cirka 5 500 år sedan."
+      },
+      "beats": [
+        {
+          "id": "boss-1-11-wheel-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Date early wheels",
+                  "sv": "Hur gamla är hjulen?"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Some early evidence of wheeled transport dates to about 3500 BCE.",
+                "sv": "Tidiga spår av hjulfordon är från ungefär 3500 f.Kr."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "That's roughly 5,500 years ago.",
+                "sv": "Det är cirka 5 500 år sedan."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A dated wheel or a dated drawing can help place wheeled transport in history.",
+                "sv": "Ett daterat hjul eller en daterad bild kan visa hur tidigt hjulfordon användes."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-wheel-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Date early wheels",
+                  "sv": "Hur gamla är hjulen?"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 50,
+              "y": 75,
+              "label": {
+                "en": "Date early wheels",
+                "sv": "Hur gamla är hjulen?"
+              },
+              "reveal": {
+                "en": "Estimate the gap from 3500 BCE to 2000 CE by adding both numbers.",
+                "sv": "Lägg ihop årtalen för att uppskatta hur lång tid det gick från 3500 f.Kr. till 2000 e.Kr."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Date early wheels",
+                      "sv": "Hur gamla är hjulen?"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-wheel-worked-wheel",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Date early wheels",
+                  "sv": "Hur gamla är hjulen?"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.events.sequence",
+          "previewText": {
+            "en": "Some early evidence of wheeled transport dates to about 3500 BCE. That's roughly 5,500 years ago.",
+            "sv": "Tidiga spår av hjulfordon är från ungefär 3500 f.Kr. Det är cirka 5 500 år sedan."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Estimate the gap from 3500 BCE to 2000 CE by adding both numbers.",
+                "sv": "Lägg ihop årtalen för att uppskatta hur lång tid det gick från 3500 f.Kr. till 2000 e.Kr."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Date early wheels",
+                "sv": "Hur gamla är hjulen?"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which era includes evidence of early wheeled transport?",
+                  "sv": "Hur gamla är spåren av tidiga hjulfordon?"
+                },
+                "options": [
+                  {
+                    "en": "A few decades ago",
+                    "sv": "För några årtionden sedan"
+                  },
+                  {
+                    "en": "Thousands of years ago",
+                    "sv": "För flera tusen år sedan"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Some early evidence of wheeled transport dates to about 3500 BCE. That's roughly 5,500 years ago.",
+                "sv": "Tidiga spår av hjulfordon är från ungefär 3500 f.Kr. Det är cirka 5 500 år sedan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-wheel-check",
+          "visual": {
+            "type": "timeline",
+            "params": {
+              "motif": "🛞"
+            }
+          },
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "boss-1-11-wheel-worked-wheel",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which could help date the invention?",
+              "sv": "Vad kan hjälpa oss att datera uppfinningen?"
+            },
+            "options": [
+              {
+                "en": "A securely dated ancient wheel",
+                "sv": "Ett forntida hjul med säker datering"
+              },
+              {
+                "en": "A modern picture of a wheel",
+                "sv": "En modern bild av ett hjul"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A securely dated wheel shows when wheeled transport already existed.",
+            "sv": "Ett hjul med säker datering visar när hjulfordon redan fanns."
+          }
+        },
+        {
+          "id": "boss-1-11-wheel-paper",
+          "type": "realWorld",
+          "adult": true,
+          "place": {
+            "en": "At home",
+            "sv": "Hemma"
+          },
+          "kit": [
+            {
+              "en": "Paper",
+              "sv": "Papper"
+            },
+            {
+              "en": "Pencil",
+              "sv": "Penna"
+            }
+          ],
+          "evidence": "none",
+          "steps": [
+            {
+              "en": "Work with an adult.",
+              "sv": "Gör uppgiften med en vuxen."
+            },
+            {
+              "en": "Draw a line with marks for 3500 BCE and today.",
+              "sv": "Rita en linje och markera 3500 f.Kr. och i dag."
+            },
+            {
+              "en": "Mark where the early wheel evidence belongs. Explain how you estimated the gap.",
+              "sv": "Markera var de tidiga spåren av hjul hör hemma. Förklara hur du uppskattade hur lång tid som gått."
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-wheel-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What could an old wheel tell you if you knew when it was made? (e.g. wheels existed by then)",
+            "sv": "Vad kan ett gammalt hjul berätta om du vet när det tillverkades? (t.ex. hjul fanns redan då)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.1-11.boss-1-11-different",
+      "subject": "english",
+      "unit": "review.boss.1-11",
+      "skills": [
+        "english-lang.words.spelling",
+        "english-lang.sentences.past"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "english-lang"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Spelling and past forms",
+        "sv": "Stavning och dåtid"
+      },
+      "summary": {
+        "en": "Keep two f letters in different. After them, listen for the parts er and ent.",
+        "sv": "Skriv different med två f. Lyssna sedan efter delarna er och ent."
+      },
+      "beats": [
+        {
+          "id": "boss-1-11-different-model",
+          "type": "explainer",
+          "skill": "english-lang.words.spelling",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spell different",
+                  "sv": "Stava different"
+                },
+                {
+                  "en": "Irregular past",
+                  "sv": "Oregelbunden dåtid"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Keep two f letters in different.",
+                "sv": "Skriv different med två f."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "After them, listen for the parts er and ent.",
+                "sv": "Lyssna efter delarna er och ent efter de två f:en."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Some verbs change shape in the past. Learn go with went, and see with saw.",
+                "sv": "Vissa verb byter form i dåtid. I dåtid blir go till went och see till saw."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-different-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spell different",
+                  "sv": "Stava different"
+                },
+                {
+                  "en": "Irregular past",
+                  "sv": "Oregelbunden dåtid"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Spell different",
+                "sv": "Stava different"
+              },
+              "reveal": {
+                "en": "Build it as dif + fer + ent. The f letters meet across the split.",
+                "sv": "Bygg ordet av dif + fer + ent. Första delen slutar på f och nästa börjar på f."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Spell different",
+                      "sv": "Stava different"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "Irregular past",
+                "sv": "Oregelbunden dåtid"
+              },
+              "reveal": {
+                "en": "I go to the park becomes I went to the park. It already happened.",
+                "sv": "I go to the park blir I went to the park. Det har redan hänt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Irregular past",
+                      "sv": "Oregelbunden dåtid"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-different-worked-different",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spell different",
+                  "sv": "Stava different"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.words.spelling",
+          "previewText": {
+            "en": "Keep two f letters in different. After them, listen for the parts er and ent.",
+            "sv": "Skriv different med två f. Lyssna sedan efter delarna er och ent."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Build it as dif + fer + ent. The f letters meet across the split.",
+                "sv": "Bygg ordet av dif + fer + ent. Första delen slutar på f och nästa börjar på f."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Spell different",
+                "sv": "Stava different"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which chunk completes dif + fer + ___?",
+                  "sv": "Vilken del avslutar dif + fer + ___?"
+                },
+                "options": [
+                  {
+                    "en": "ant",
+                    "sv": "ant"
+                  },
+                  {
+                    "en": "ent",
+                    "sv": "ent"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Keep two f letters in different. After them, listen for the parts er and ent.",
+                "sv": "Skriv different med två f. Lyssna sedan efter delarna er och ent."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-different-worked-past",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Irregular past",
+                  "sv": "Oregelbunden dåtid"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.sentences.past",
+          "previewText": {
+            "en": "Some verbs change shape in the past. Learn go with went, and see with saw.",
+            "sv": "Vissa verb byter form i dåtid. I dåtid blir go till went och see till saw."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "I go to the park becomes I went to the park. It already happened.",
+                "sv": "I go to the park blir I went to the park. Det har redan hänt."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Irregular past",
+                "sv": "Oregelbunden dåtid"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which is the past form of see?",
+                  "sv": "Vilken är dåtidsformen av see?"
+                },
+                "options": [
+                  {
+                    "en": "seed",
+                    "sv": "seed"
+                  },
+                  {
+                    "en": "saw",
+                    "sv": "saw"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Some verbs change shape in the past. Learn go with went, and see with saw.",
+                "sv": "Vissa verb byter form i dåtid. I dåtid blir go till went och see till saw."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-different-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "why": "boss-1-11-different-worked-different",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word keeps both f letters and both e letters?",
+              "sv": "Vilket ord har kvar båda f:en och båda e:na?"
+            },
+            "options": [
+              {
+                "en": "different",
+                "sv": "different"
+              },
+              {
+                "en": "diffrent",
+                "sv": "diffrent"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Keep two f letters in different. After them, listen for the parts er and ent.",
+            "sv": "Skriv different med två f. Lyssna sedan efter delarna er och ent."
+          }
+        },
+        {
+          "id": "boss-1-11-different-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "Which pair of letters would you double-check in the word “different”? (e.g. the two f letters)",
+            "sv": "Vilka dubbla bokstäver kan du titta extra noga efter i ordet ”different”? (t.ex. de två f:en)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.1-11.boss-1-11-cake",
+      "subject": "english",
+      "unit": "review.boss.1-11",
+      "skills": [
+        "english-lang.words.figurative"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "english-lang"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Read idioms in context",
+        "sv": "Idiom i sitt sammanhang"
+      },
+      "summary": {
+        "en": "An idiom has a meaning beyond its words. A piece of cake can mean an easy task.",
+        "sv": "Orden i ett idiom betyder något annat tillsammans än var för sig. A piece of cake kan betyda att något är lätt."
+      },
+      "beats": [
+        {
+          "id": "boss-1-11-cake-model",
+          "type": "explainer",
+          "skill": "english-lang.words.figurative",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read an idiom",
+                  "sv": "Tolka ett idiom"
+                },
+                {
+                  "en": "Idioms in conversation",
+                  "sv": "Idiom i samtal"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An idiom has a meaning beyond its words.",
+                "sv": "Orden i ett idiom betyder något annat tillsammans än var för sig."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A piece of cake can mean an easy task.",
+                "sv": "A piece of cake kan betyda en enkel uppgift."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Break the ice means helping people feel comfortable enough to start talking.",
+                "sv": "Break the ice betyder att få folk att våga börja prata."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-cake-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read an idiom",
+                  "sv": "Tolka ett idiom"
+                },
+                {
+                  "en": "Idioms in conversation",
+                  "sv": "Idiom i samtal"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Read an idiom",
+                "sv": "Tolka ett idiom"
+              },
+              "reveal": {
+                "en": "Lee calls a puzzle a piece of cake after solving it without help.",
+                "sv": "Lee löser pusslet utan hjälp och säger att det var a piece of cake."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Read an idiom",
+                      "sv": "Tolka ett idiom"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "Idioms in conversation",
+                "sv": "Idiom i samtal"
+              },
+              "reveal": {
+                "en": "At a new club, Jo asks about everyone's favourite games. People start chatting.",
+                "sv": "På en ny klubb frågar Jo vilka spel alla gillar. Folk börjar prata."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Idioms in conversation",
+                      "sv": "Idiom i samtal"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-cake-worked-cake",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read an idiom",
+                  "sv": "Tolka ett idiom"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.words.figurative",
+          "previewText": {
+            "en": "An idiom has a meaning beyond its words. A piece of cake can mean an easy task.",
+            "sv": "Orden i ett idiom betyder något annat tillsammans än var för sig. A piece of cake kan betyda att något är lätt."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Lee calls a puzzle a piece of cake after solving it without help.",
+                "sv": "Lee löser pusslet utan hjälp och säger att det var a piece of cake."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Read an idiom",
+                "sv": "Tolka ett idiom"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What does the phrase tell you about the puzzle?",
+                  "sv": "Vad säger uttrycket om pusslet?"
+                },
+                "options": [
+                  {
+                    "en": "Lee baked it.",
+                    "sv": "Lee bakade det."
+                  },
+                  {
+                    "en": "Lee found it easy.",
+                    "sv": "Lee tyckte att det var lätt."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "An idiom has a meaning beyond its words. A piece of cake can mean an easy task.",
+                "sv": "Orden i ett idiom betyder något annat tillsammans än var för sig. A piece of cake kan betyda att något är lätt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-cake-worked-ice",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Idioms in conversation",
+                  "sv": "Idiom i samtal"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.words.figurative",
+          "previewText": {
+            "en": "Break the ice means helping people feel comfortable enough to start talking.",
+            "sv": "Break the ice betyder att få folk att våga börja prata."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "At a new club, Jo asks about everyone's favourite games. People start chatting.",
+                "sv": "På en ny klubb frågar Jo vilka spel alla gillar. Folk börjar prata."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Idioms in conversation",
+                "sv": "Idiom i samtal"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What did Jo's question do?",
+                  "sv": "Vad hände när Jo ställde sin fråga?"
+                },
+                "options": [
+                  {
+                    "en": "Made drinks colder",
+                    "sv": "Gjorde drycker kallare"
+                  },
+                  {
+                    "en": "Helped people start talking",
+                    "sv": "Hjälpte folk att börja prata"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Break the ice means helping people feel comfortable enough to start talking.",
+                "sv": "Break the ice betyder att få folk att våga börja prata."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-cake-check",
+          "type": "check",
+          "skill": "english-lang.words.figurative",
+          "why": "boss-1-11-cake-worked-cake",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which clue points to the idiom's meaning?",
+              "sv": "Vilken ledtråd hjälper dig att förstå uttrycket?"
+            },
+            "options": [
+              {
+                "en": "Lee solved it without help.",
+                "sv": "Lee löste det utan hjälp."
+              },
+              {
+                "en": "Pieces can fit on plates.",
+                "sv": "Bitar får plats på tallrikar."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "An idiom has a meaning beyond its words. A piece of cake can mean an easy task.",
+            "sv": "Orden i ett idiom betyder något annat tillsammans än var för sig. A piece of cake kan betyda att något är lätt."
+          }
+        },
+        {
+          "id": "boss-1-11-cake-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What did Lee do that shows the task was a piece of cake? (e.g. solved it without help)",
+            "sv": "Vad gjorde Lee som visar att uppgiften var lätt som en plätt? (t.ex. löste den utan hjälp)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.1-11.boss-1-11-bridge",
+      "subject": "reading",
+      "unit": "review.boss.1-11",
+      "skills": [
+        "read-comp.causes.connect",
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "read-comp"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Actions and details",
+        "sv": "Handlingar och detaljer"
+      },
+      "summary": {
+        "en": "A story can have several attempts. Match the exact problem to the action that solves it.",
+        "sv": "I en berättelse kan någon göra flera försök att lösa ett problem. Para ihop varje problem med det som löser det."
+      },
+      "beats": [
+        {
+          "id": "boss-1-11-bridge-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Separate two fixes",
+                  "sv": "Skilj mellan två lösningar"
+                },
+                {
+                  "en": "Check what is missing",
+                  "sv": "Kolla vad som saknas"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A story can have several attempts.",
+                "sv": "I en berättelse kan någon göra flera försök att lösa ett problem."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Match the exact problem to the action that solves it.",
+                "sv": "Para ihop varje problem med det som löser det."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "To find what was absent, cross off choices that the text mentions as used.",
+                "sv": "Stryk först alternativen som nämns som använda i texten. Se sedan vad som saknas."
+              }
+            }
+          ]
+        },
+        {
+          "id": "boss-1-11-bridge-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Separate two fixes",
+                  "sv": "Skilj mellan två lösningar"
+                },
+                {
+                  "en": "Check what is missing",
+                  "sv": "Kolla vad som saknas"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Separate two fixes",
+                "sv": "Skilj mellan två lösningar"
+              },
+              "reveal": {
+                "en": "A shelf reaches both ends but slides on its supports. A strap can stop the sliding.",
+                "sv": "Hyllan når hela vägen men glider på stöden. Ett band kan hålla den på plats."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Separate two fixes",
+                      "sv": "Skilj mellan två lösningar"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "Check what is missing",
+                "sv": "Kolla vad som saknas"
+              },
+              "reveal": {
+                "en": "A group plays cards and tells stories. Cross those off when asked what the group skipped.",
+                "sv": "En grupp spelar kort och berättar historier. Stryk båda om frågan gäller vad de hoppade över."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Check what is missing",
+                      "sv": "Kolla vad som saknas"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "passageId": "review.boss.1-11.boss-1-11-bridge.text"
+        },
+        {
+          "id": "boss-1-11-bridge-worked-bridge",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Separate two fixes",
+                  "sv": "Skilj mellan två lösningar"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.causes.connect",
+          "previewText": {
+            "en": "A story can have several attempts. Match the exact problem to the action that solves it.",
+            "sv": "I en berättelse kan någon göra flera försök att lösa ett problem. Para ihop varje problem med det som löser det."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A shelf reaches both ends but slides on its supports. A strap can stop the sliding.",
+                "sv": "Hyllan når hela vägen men glider på stöden. Ett band kan hålla den på plats."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Separate two fixes",
+                "sv": "Skilj mellan två lösningar"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What does the strap fix?",
+                  "sv": "Vilket problem löser bandet?"
+                },
+                "options": [
+                  {
+                    "en": "The length",
+                    "sv": "Hyllans längd"
+                  },
+                  {
+                    "en": "The sliding",
+                    "sv": "Att hyllan glider"
+                  }
+                ],
+                "answer": 1,
+                "passageId": "review.boss.1-11.boss-1-11-bridge.text"
+              },
+              "feedback": {
+                "en": "A story can have several attempts. Match the exact problem to the action that solves it.",
+                "sv": "I en berättelse kan någon göra flera försök att lösa ett problem. Para ihop varje problem med det som löser det."
+              }
+            }
+          ],
+          "passageId": "review.boss.1-11.boss-1-11-bridge.text"
+        },
+        {
+          "id": "boss-1-11-bridge-worked-screens",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Check what is missing",
+                  "sv": "Kolla vad som saknas"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.detail.locate",
+          "previewText": {
+            "en": "To find what was absent, cross off choices that the text mentions as used.",
+            "sv": "Stryk först alternativen som nämns som använda i texten. Se sedan vad som saknas."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A group plays cards and tells stories. Cross those off when asked what the group skipped.",
+                "sv": "En grupp spelar kort och berättar historier. Stryk båda om frågan gäller vad de hoppade över."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Check what is missing",
+                "sv": "Kolla vad som saknas"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which did the group skip?",
+                  "sv": "Vad hoppade gruppen över?"
+                },
+                "options": [
+                  {
+                    "en": "Playing cards",
+                    "sv": "Att spela kort"
+                  },
+                  {
+                    "en": "Watching a film",
+                    "sv": "Att se en film"
+                  }
+                ],
+                "answer": 1,
+                "passageId": "review.boss.1-11.boss-1-11-bridge.text"
+              },
+              "feedback": {
+                "en": "To find what was absent, cross off choices that the text mentions as used.",
+                "sv": "Stryk först alternativen som nämns som använda i texten. Se sedan vad som saknas."
+              }
+            }
+          ],
+          "passageId": "review.boss.1-11.boss-1-11-bridge.text"
+        },
+        {
+          "id": "boss-1-11-bridge-check",
+          "visual": {
+            "type": "reading",
+            "params": {
+              "motif": "🌉"
+            }
+          },
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "boss-1-11-bridge-worked-bridge",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which scene in Robo-Builder has the clue about wobbling?",
+              "sv": "Var i Robo-Builder finns ledtråden om varför bron vickar?"
+            },
+            "options": [
+              {
+                "en": "The planks slide after they already reach across.",
+                "sv": "Brädorna når redan över, men sedan glider de."
+              },
+              {
+                "en": "Bolt first sees the golden gear.",
+                "sv": "Bolt ser det gyllene kugghjulet för första gången."
+              }
+            ],
+            "answer": 0,
+            "passageId": "review.boss.1-11.boss-1-11-bridge.text"
+          },
+          "feedback": {
+            "en": "A story can have several attempts. Match the exact problem to the action that solves it.",
+            "sv": "I en berättelse kan någon göra flera försök att lösa ett problem. Para ihop varje problem med det som löser det."
+          },
+          "passageId": "review.boss.1-11.boss-1-11-bridge.text"
+        },
+        {
+          "id": "boss-1-11-bridge-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What happened to the bridge planks after they reached the other side? (e.g. they slid)",
+            "sv": "Vad hände med plankorna när de nådde över till andra sidan? (t.ex. de gled)"
+          },
+          "passageId": "review.boss.1-11.boss-1-11-bridge.text"
+        }
+      ],
+      "passage": {
+        "id": "review.boss.1-11.boss-1-11-bridge.text",
+        "en": "A shelf reaches both ends but slides on its supports. A strap can stop the sliding.\n\nA group plays cards and tells stories. Cross those off when asked what the group skipped.\n\nBolt saw the golden gear. The planks reached across, but they slid and the bridge wobbled.",
+        "sv": "Hyllan når hela vägen men glider på stöden. Ett band kan hålla den på plats.\n\nEn grupp spelar kort och berättar historier. Stryk båda om frågan gäller vad de hoppade över.\n\nBolt såg det gyllene kugghjulet. Brädorna nådde över, men de gled och bron vickade."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "1-11",
+      "lessons": [
+        "review.boss.1-11.boss-1-11-money",
+        "review.boss.1-11.boss-1-11-steam",
+        "review.boss.1-11.boss-1-11-wheel",
+        "review.boss.1-11.boss-1-11-different",
+        "review.boss.1-11.boss-1-11-cake",
+        "review.boss.1-11.boss-1-11-bridge"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "1-11",
+      "q": 0,
+      "beat": "boss-1-11-money-worked-money",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-11",
+      "q": 1,
+      "beat": "boss-1-11-money-worked-equivalence",
+      "skill": "fractions.equivalence.rename"
+    },
+    {
+      "mission": "1-11",
+      "q": 10,
+      "beat": "boss-1-11-money-worked-share",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "1-11",
+      "q": 2,
+      "beat": "boss-1-11-steam-worked-steam",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "1-11",
+      "q": 3,
+      "beat": "boss-1-11-steam-worked-solution",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "1-11",
+      "q": 4,
+      "beat": "boss-1-11-wheel-worked-wheel",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "1-11",
+      "q": 5,
+      "beat": "boss-1-11-different-worked-different",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "1-11",
+      "q": 6,
+      "beat": "boss-1-11-different-worked-past",
+      "skill": "english-lang.sentences.past"
+    },
+    {
+      "mission": "1-11",
+      "q": 7,
+      "beat": "boss-1-11-cake-worked-cake",
+      "skill": "english-lang.words.figurative"
+    },
+    {
+      "mission": "1-11",
+      "q": 8,
+      "beat": "boss-1-11-cake-worked-ice",
+      "skill": "english-lang.words.figurative"
+    },
+    {
+      "mission": "1-11",
+      "q": 9,
+      "beat": "boss-1-11-bridge-worked-bridge",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "1-11",
+      "q": 11,
+      "beat": "boss-1-11-bridge-worked-screens",
+      "skill": "read-comp.detail.locate"
+    }
+  ]
+}
