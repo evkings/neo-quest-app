@@ -1,0 +1,1040 @@
+{
+  "unit": "maths.operations.expressions",
+  "lessons": [
+    {
+      "id": "maths.operations.expressions.translate",
+      "subject": "maths",
+      "unit": "maths.operations.expressions",
+      "skills": [
+        "operations.expressions.substitute"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Writing an expression",
+        "sv": "Skriv ett uttryck"
+      },
+      "summary": {
+        "en": "Use a letter for an unknown amount. Show what happens to it.",
+        "sv": "Låt en bokstav stå för ett okänt tal. Skriv ett uttryck som visar hur du räknar med talet."
+      },
+      "beats": [
+        {
+          "id": "expressions-translate-model",
+          "type": "explainer",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "n tickets",
+                  "sv": "n biljetter"
+                },
+                {
+                  "en": "€4 each",
+                  "sv": "4 euro styck"
+                },
+                {
+                  "en": "€3 booking fee",
+                  "sv": "3 euro i bokningsavgift"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use a letter for an unknown amount. Show what happens to it.",
+                "sv": "Låt en bokstav stå för ett okänt tal. Skriv ett uttryck som visar hur du räknar med talet."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Four euros per ticket makes 4n. Add the fee once: 4n + 3.",
+                "sv": "Fyra euro per biljett ger 4n. Lägg till avgiften en gång: 4n + 3."
+              }
+            }
+          ]
+        },
+        {
+          "id": "expressions-translate-model-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which part means the ticket cost only?",
+              "sv": "Vilken del visar bara biljettkostnaden?"
+            },
+            "options": [
+              {
+                "en": "4n",
+                "sv": "4n"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "n + 4",
+                "sv": "n + 4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "expressions-translate-model",
+          "feedback": {
+            "en": "Multiply the number of tickets by the price per ticket. Add the booking fee once.",
+            "sv": "Multiplicera bokstaven med styckpriset. Lägg till avgiften en gång."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "n tickets",
+                  "sv": "n biljetter"
+                },
+                {
+                  "en": "€4 each",
+                  "sv": "4 euro styck"
+                },
+                {
+                  "en": "€3 booking fee",
+                  "sv": "3 euro i bokningsavgift"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "expressions-translate-connect",
+          "skill": "operations.expressions.substitute",
+          "type": "build",
+          "text": {
+            "en": "Build the cost of n tickets at €4 each, plus one €3 fee. Put the ticket cost first.",
+            "sv": "Bygg uttrycket för n biljetter à 4 euro plus en avgift på 3 euro. Sätt biljettkostnaden först."
+          },
+          "parts": [
+            {
+              "en": "4n",
+              "sv": "4n"
+            },
+            {
+              "en": "3n",
+              "sv": "3n"
+            },
+            {
+              "en": "+",
+              "sv": "+"
+            },
+            {
+              "en": "3",
+              "sv": "3"
+            },
+            {
+              "en": "4",
+              "sv": "4"
+            }
+          ],
+          "target": [
+            0,
+            2,
+            3
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cost",
+                  "sv": "Kostnad"
+                }
+              ]
+            }
+          },
+          "feedback": {
+            "en": "4n + 3 puts the ticket cost first. 3 + 4n gives the same total.",
+            "sv": "4n + 3 sätter biljettkostnaden först. 3 + 4n ger samma totalsumma."
+          }
+        },
+        {
+          "id": "expressions-translate-work",
+          "type": "worked",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "n tickets",
+                  "sv": "n biljetter"
+                },
+                {
+                  "en": "€4 each",
+                  "sv": "4 euro styck"
+                },
+                {
+                  "en": "€2 booking fee",
+                  "sv": "2 euro i bokningsavgift"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Tickets cost €4 each and the new booking fee is €2. The total is 4n + 2.",
+            "sv": "Biljetterna kostar 4 euro styck och den nya bokningsavgiften är 2 euro. Totalt blir det 4n + 2."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Four euros per ticket makes 4n. Add the fee once: 4n + 3.",
+                "sv": "Fyra euro per biljett ger 4n. Lägg till avgiften en gång: 4n + 3."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "n tickets",
+                      "sv": "n biljetter"
+                    },
+                    {
+                      "en": "€4 each",
+                      "sv": "4 euro styck"
+                    },
+                    {
+                      "en": "€3 booking fee",
+                      "sv": "3 euro i bokningsavgift"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "The fee changes to €2. Keep the ticket price unchanged.",
+                "sv": "Avgiften blir 2 euro. Biljettpriset är detsamma."
+              }
+            }
+          ]
+        },
+        {
+          "id": "expressions-translate-work-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which expression includes the new fee?",
+              "sv": "Vilket uttryck innehåller den nya avgiften?"
+            },
+            "options": [
+              {
+                "en": "2n + 4",
+                "sv": "2n + 4"
+              },
+              {
+                "en": "4n + 2",
+                "sv": "4n + 2"
+              },
+              {
+                "en": "6n",
+                "sv": "6n"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "expressions-translate-work",
+          "feedback": {
+            "en": "Multiply the €4 ticket price by n, then add the new €2 fee once.",
+            "sv": "Multiplicera biljettpriset på 4 euro med n. Lägg sedan till den nya avgiften på 2 euro en gång."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "n tickets",
+                  "sv": "n biljetter"
+                },
+                {
+                  "en": "€4 each",
+                  "sv": "4 euro styck"
+                },
+                {
+                  "en": "€2 booking fee",
+                  "sv": "2 euro i bokningsavgift"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "expressions-translate-check",
+          "visual": { "type": "expression", "params": { "a": 5, "b": 2, "motif": "beads" } },
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Share x beads among 5 trays, then add 2 to each. How many per tray?",
+              "sv": "Fördela x pärlor jämnt på 5 brickor. Lägg sedan 2 pärlor till på varje bricka. Hur många pärlor blir det per bricka?"
+            },
+            "options": [
+              {
+                "en": "5x + 2",
+                "sv": "5x + 2"
+              },
+              {
+                "en": "x ÷ 7",
+                "sv": "x ÷ 7"
+              },
+              {
+                "en": "x ÷ 5 + 2",
+                "sv": "x ÷ 5 + 2"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "Divide x beads among 5 trays first. Then add 2 to each tray: x ÷ 5 + 2.",
+            "sv": "Dela först x pärlor på 5 brickor. Lägg sedan 2 till på varje bricka: x ÷ 5 + 2."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x beads",
+                  "sv": "x pärlor"
+                },
+                {
+                  "en": "5 trays",
+                  "sv": "5 brickor"
+                },
+                {
+                  "en": "2 extra per tray",
+                  "sv": "2 extra per bricka"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "expressions-translate-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can you tell which amount is added just once?",
+            "sv": "Hur ser du vilket tal du bara ska lägga till en gång?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.expressions.substitute",
+      "subject": "maths",
+      "unit": "maths.operations.expressions",
+      "skills": [
+        "operations.expressions.substitute"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Replacing a letter with a number",
+        "sv": "Sätt in ett tal"
+      },
+      "summary": {
+        "en": "Replace each letter with its value. Do powers and multiplication before adding or subtracting.",
+        "sv": "Sätt in talet som varje bokstav står för. Räkna ut potenser och multiplikationer före addition och subtraktion."
+      },
+      "beats": [
+        {
+          "id": "expressions-substitute-model",
+          "type": "explainer",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "k = 3",
+                  "sv": "k = 3"
+                },
+                {
+                  "en": "2k + 5",
+                  "sv": "2k + 5"
+                },
+                {
+                  "en": "2 × 3 + 5",
+                  "sv": "2 × 3 + 5"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Replace each letter with its value. Do powers and multiplication before adding or subtracting.",
+                "sv": "Sätt in talet som varje bokstav står för. Räkna ut potenser och multiplikationer före addition och subtraktion."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "With k = 3, 2 × 3 gives 6. Adding 5 gives 11.",
+                "sv": "När k = 3 blir 2 × 3 lika med 6. Lägg till 5 så får du 11."
+              }
+            }
+          ]
+        },
+        {
+          "id": "expressions-substitute-model-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which expression replaces 2k when k = 3?",
+              "sv": "Hur skriver du 2k när k = 3?"
+            },
+            "options": [
+              {
+                "en": "2 + 3",
+                "sv": "2 + 3"
+              },
+              {
+                "en": "2 × 3",
+                "sv": "2 × 3"
+              },
+              {
+                "en": "23",
+                "sv": "23"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "expressions-substitute-model",
+          "feedback": {
+            "en": "Replace k with 3. Multiplication comes before addition.",
+            "sv": "Ersätt k med 3. Multiplikation kommer före addition."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "k = 3",
+                  "sv": "k = 3"
+                },
+                {
+                  "en": "2k + 5",
+                  "sv": "2k + 5"
+                },
+                {
+                  "en": "2 × 3 + 5",
+                  "sv": "2 × 3 + 5"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "expressions-substitute-connect",
+          "type": "match",
+          "skill": "operations.expressions.substitute",
+          "pairs": [
+            [
+              {
+                "en": "p = 4: 2p",
+                "sv": "p = 4: 2p"
+              },
+              {
+                "en": "8",
+                "sv": "8"
+              }
+            ],
+            [
+              {
+                "en": "p = 4: p²",
+                "sv": "p = 4: p²"
+              },
+              {
+                "en": "16",
+                "sv": "16"
+              }
+            ],
+            [
+              {
+                "en": "p = 4: p + 1",
+                "sv": "p = 4: p + 1"
+              },
+              {
+                "en": "5",
+                "sv": "5"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "expressions-substitute-work",
+          "type": "worked",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "k = 3",
+                  "sv": "k = 3"
+                },
+                {
+                  "en": "2k + 5",
+                  "sv": "2k + 5"
+                },
+                {
+                  "en": "2 × 3 + 5",
+                  "sv": "2 × 3 + 5"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "With k = 3, 2 × 3 gives 6. Adding 5 gives 11.",
+            "sv": "När k = 3 blir 2 × 3 lika med 6. Lägg till 5 så får du 11."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "With k = 3, 2 × 3 gives 6. Adding 5 gives 11.",
+                "sv": "När k = 3 blir 2 × 3 lika med 6. Lägg till 5 så får du 11."
+              }
+            },
+            {
+              "show": {
+                "en": "Keep k = 3. Square its value before adding.",
+                "sv": "Låt k vara 3. Multiplicera talet med sig självt innan du adderar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "k = 3",
+                      "sv": "k = 3"
+                    },
+                    {
+                      "en": "3 × 3 + 2",
+                      "sv": "3 × 3 + 2"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "expressions-substitute-work-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is k² + 2 when k = 3?",
+              "sv": "Vad är k² + 2 när k = 3?"
+            },
+            "answer": 11
+          },
+          "why": "expressions-substitute-work",
+          "feedback": {
+            "en": "Start with 3 × 3. Add 2 to that result.",
+            "sv": "Börja med 3 × 3. Lägg till 2."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "k = 3",
+                  "sv": "k = 3"
+                },
+                {
+                  "en": "3 × 3 + 2",
+                  "sv": "3 × 3 + 2"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "expressions-substitute-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "why": "expressions-substitute-work",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 18 − 4m when m = 3?",
+              "sv": "Vad är 18 − 4m när m = 3?"
+            },
+            "answer": 6
+          },
+          "feedback": {
+            "en": "Work out 4 × 3 first. Subtract the result from 18.",
+            "sv": "Räkna först ut 4 × 3. Dra sedan resultatet från 18."
+          }
+        },
+        {
+          "id": "expressions-substitute-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How would you compare two expressions at the same value of k?",
+            "sv": "Hur jämför du två uttryck med samma värde på k i båda?"
+          },
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.expressions.like-terms",
+      "subject": "maths",
+      "unit": "maths.operations.expressions",
+      "skills": [
+        "operations.expressions.evaluate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Combining like terms",
+        "sv": "Samla likartade termer"
+      },
+      "summary": {
+        "en": "Add or subtract the counts of terms with the same letter and power.",
+        "sv": "När termerna har samma bokstav och exponent kan du addera eller subtrahera talen framför bokstaven. De kallas koefficienter."
+      },
+      "beats": [
+        {
+          "id": "expressions-like-terms-model",
+          "type": "explainer",
+          "skill": "operations.expressions.evaluate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3a",
+                  "sv": "3a"
+                },
+                {
+                  "en": "2a",
+                  "sv": "2a"
+                },
+                {
+                  "en": "b",
+                  "sv": "b"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Add or subtract the counts of terms with the same letter and power.",
+                "sv": "När termerna har samma bokstav och exponent kan du addera eller subtrahera talen framför bokstaven. De kallas koefficienter."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Three a terms plus two a terms make 5a. The b stays separate.",
+                "sv": "Tre a-termer plus två a-termer blir 5a. Termen b står kvar för sig."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The letter and its power must match. You cannot combine a and a².",
+                "sv": "Både bokstaven och exponenten måste vara samma. Du kan inte slå ihop a med a²."
+              }
+            }
+          ]
+        },
+        {
+          "id": "expressions-like-terms-model-check",
+          "type": "check",
+          "skill": "operations.expressions.evaluate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term can combine with 3a?",
+              "sv": "Vilken term kan slås ihop med 3a?"
+            },
+            "options": [
+              {
+                "en": "b",
+                "sv": "b"
+              },
+              {
+                "en": "a²",
+                "sv": "a²"
+              },
+              {
+                "en": "2a",
+                "sv": "2a"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "expressions-like-terms-model",
+          "feedback": {
+            "en": "Count each kind of term separately. A missing coefficient means one.",
+            "sv": "Räkna varje sorts term för sig. Om det inte står något tal framför bokstaven är koefficienten ett."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3a",
+                  "sv": "3a"
+                },
+                {
+                  "en": "2a",
+                  "sv": "2a"
+                },
+                {
+                  "en": "b",
+                  "sv": "b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "expressions-like-terms-connect",
+          "type": "match",
+          "skill": "operations.expressions.evaluate",
+          "pairs": [
+            [
+              {
+                "en": "2a + a",
+                "sv": "2a + a"
+              },
+              {
+                "en": "3a",
+                "sv": "3a"
+              }
+            ],
+            [
+              {
+                "en": "5b − b",
+                "sv": "5b − b"
+              },
+              {
+                "en": "4b",
+                "sv": "4b"
+              }
+            ],
+            [
+              {
+                "en": "2a + b",
+                "sv": "2a + b"
+              },
+              {
+                "en": "Leave as written",
+                "sv": "Behåll uttrycket som det är"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "expressions-like-terms-work",
+          "type": "worked",
+          "skill": "operations.expressions.evaluate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3a",
+                  "sv": "3a"
+                },
+                {
+                  "en": "2a",
+                  "sv": "2a"
+                },
+                {
+                  "en": "b",
+                  "sv": "b"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Three a terms plus two a terms make 5a. The b stays separate.",
+            "sv": "Tre a-termer plus två a-termer blir 5a. Termen b står kvar för sig."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Three a terms plus two a terms make 5a. The b stays separate.",
+                "sv": "Tre a-termer plus två a-termer blir 5a. Termen b står kvar för sig."
+              }
+            },
+            {
+              "show": {
+                "en": "Keep the a terms together. Set the b term aside.",
+                "sv": "Räkna ihop a-termerna. Låt b-termen stå för sig."
+              }
+            }
+          ]
+        },
+        {
+          "id": "expressions-like-terms-work-check",
+          "type": "check",
+          "skill": "operations.expressions.evaluate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Simplify 7a − 3a + b.",
+              "sv": "Förenkla 7a − 3a + b."
+            },
+            "options": [
+              {
+                "en": "4a + b",
+                "sv": "4a + b"
+              },
+              {
+                "en": "5ab",
+                "sv": "5ab"
+              },
+              {
+                "en": "3a + b",
+                "sv": "3a + b"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "expressions-like-terms-work",
+          "feedback": {
+            "en": "Subtract the coefficients of the a terms. The b term stays separate.",
+            "sv": "Subtrahera koefficienterna framför a. Termen b står kvar för sig."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "7a",
+                  "sv": "7a"
+                },
+                {
+                  "en": "−3a",
+                  "sv": "−3a"
+                },
+                {
+                  "en": "b",
+                  "sv": "b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "expressions-like-terms-check",
+          "type": "check",
+          "skill": "operations.expressions.evaluate",
+          "why": "expressions-like-terms-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Simplify 2x + y + 5x − x.",
+              "sv": "Förenkla 2x + y + 5x − x."
+            },
+            "options": [
+              {
+                "en": "7x",
+                "sv": "7x"
+              },
+              {
+                "en": "6x + y",
+                "sv": "6x + y"
+              },
+              {
+                "en": "7x + y",
+                "sv": "7x + y"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Add the x terms and subtract the final x. Keep the y term separate.",
+            "sv": "Addera x-termerna och dra bort det sista x. Behåll y-termen för sig."
+          }
+        },
+        {
+          "id": "expressions-like-terms-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Why can you combine 2x with x but not with x²?",
+            "sv": "Varför kan du slå ihop 2x med x men inte med x²?"
+          },
+          "mode": "text"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "5-2",
+      "lessons": [
+        "maths.operations.expressions.translate",
+        "maths.operations.expressions.substitute",
+        "maths.operations.expressions.like-terms"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "5-2",
+      "q": 0,
+      "beat": "expressions-translate-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 1,
+      "beat": "expressions-translate-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 2,
+      "beat": "expressions-substitute-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 3,
+      "beat": "expressions-substitute-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 4,
+      "beat": "expressions-substitute-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 5,
+      "beat": "expressions-translate-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 6,
+      "beat": "expressions-like-terms-work",
+      "skill": "operations.expressions.evaluate"
+    },
+    {
+      "mission": "5-2",
+      "q": 7,
+      "beat": "expressions-like-terms-work",
+      "skill": "operations.expressions.evaluate"
+    },
+    {
+      "mission": "5-2",
+      "q": 8,
+      "beat": "expressions-like-terms-work",
+      "skill": "operations.expressions.evaluate"
+    },
+    {
+      "mission": "5-2",
+      "q": 9,
+      "beat": "expressions-substitute-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 10,
+      "beat": "expressions-translate-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 11,
+      "beat": "expressions-substitute-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 12,
+      "beat": "expressions-translate-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 13,
+      "beat": "expressions-substitute-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 14,
+      "beat": "expressions-like-terms-work",
+      "skill": "operations.expressions.evaluate"
+    },
+    {
+      "mission": "5-2",
+      "q": 15,
+      "beat": "expressions-substitute-work",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "5-2",
+      "q": 16,
+      "beat": "expressions-substitute-work",
+      "skill": "operations.expressions.substitute"
+    }
+  ]
+}
