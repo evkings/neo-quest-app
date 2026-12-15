@@ -1,0 +1,1174 @@
+{
+  "unit": "english.english-lang.clause-and-voice",
+  "lessons": [
+    {
+      "id": "english.english-lang.clause-and-voice.main-dependent",
+      "subject": "english",
+      "unit": "english.english-lang.clause-and-voice",
+      "skills": [
+        "english-lang.clauses.connect"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Clauses and voice"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Which part can stand alone?",
+        "sv": "Huvudsats och bisats"
+      },
+      "summary": {
+        "en": "A main clause can stand alone. A subordinate clause depends on a main clause.",
+        "sv": "En huvudsats kan stå som en egen mening. En bisats behöver en huvudsats."
+      },
+      "beats": [
+        {
+          "id": "clause-and-voice-main-dependent-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "we sheltered",
+                  "sv": "we sheltered",
+                  "englishPractice": true
+                },
+                {
+                  "en": "because it rained",
+                  "sv": "because it rained",
+                  "englishPractice": true
+                },
+                {
+                  "en": "although it leaked",
+                  "sv": "although it leaked",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A main clause can stand alone. A subordinate clause depends on a main clause.",
+                "sv": "En huvudsats kan stå som en egen mening. En bisats behöver en huvudsats."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Because” opens a reason. “Although” opens a contrast. “So” can introduce a result.",
+                "sv": "”Because” inleder en förklaring. ”Although” inleder något som går emot det du väntar dig. ”So” kan visa vad något ledde till."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which part stands alone?",
+                "sv": "Vilken del kan stå som en egen mening?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which part stands alone?",
+                    "sv": "Vilken del kan stå som en egen mening?"
+                  },
+                  "options": [
+                    {
+                      "en": "because the rain fell",
+                      "sv": "because the rain fell",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "we sheltered inside",
+                      "sv": "we sheltered inside",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "“We sheltered inside” tells a complete thought.",
+                  "sv": "”We sheltered inside” kan stå som en hel mening."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Which part can stand alone?",
+                "sv": "Huvudsats och bisats"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "A complete thought",
+                "sv": "En hel tanke"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“We stopped” makes sense on its own. “Because it rained” leaves you waiting to hear what happened.",
+                "sv": "”We stopped” fungerar som en egen mening. Efter ”Because it rained” väntar du på att få höra vad som hände."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "We stopped.",
+                      "sv": "We stopped."
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.connect",
+            "which-part-can-stand-alone"
+          ],
+          "teaches": [
+            "english-lang.clauses.connect",
+            "which-part-can-stand-alone",
+            "clause"
+          ]
+        },
+        {
+          "id": "clause-and-voice-main-dependent-match",
+          "type": "match",
+          "skill": "english-lang.clauses.connect",
+          "pairs": [
+            [
+              {
+                "en": "because",
+                "sv": "because",
+                "englishPractice": true
+              },
+              {
+                "en": "cause",
+                "sv": "orsak"
+              }
+            ],
+            [
+              {
+                "en": "so",
+                "sv": "so",
+                "englishPractice": true
+              },
+              {
+                "en": "result",
+                "sv": "resultat"
+              }
+            ],
+            [
+              {
+                "en": "but",
+                "sv": "but",
+                "englishPractice": true
+              },
+              {
+                "en": "contrast",
+                "sv": "kontrast"
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.clauses.connect",
+            "which-part-can-stand-alone"
+          ]
+        },
+        {
+          "id": "clause-and-voice-main-dependent-build",
+          "type": "build",
+          "skill": "english-lang.clauses.connect",
+          "parts": [
+            {
+              "en": "the deck was wet,",
+              "sv": "the deck was wet,",
+              "englishPractice": true
+            },
+            {
+              "en": "we crossed it.",
+              "sv": "we crossed it.",
+              "englishPractice": true
+            },
+            {
+              "en": "Although",
+              "sv": "Although",
+              "englishPractice": true
+            }
+          ],
+          "target": [
+            2,
+            0,
+            1
+          ],
+          "text": {
+            "en": "Build a sentence that begins with the contrast.",
+            "sv": "Bygg en mening som börjar med en bisats med ”Although”."
+          },
+          "feedback": {
+            "en": "Start with “Although”. Put the main clause after the words ending in a comma.",
+            "sv": "Börja med ”Although”. Sätt huvudsatsen efter kommatecknet."
+          },
+          "uses": [
+            "english-lang.clauses.connect",
+            "which-part-can-stand-alone"
+          ]
+        },
+        {
+          "id": "clause-and-voice-main-dependent-work",
+          "type": "worked",
+          "skill": "english-lang.clauses.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Although the roof leaked,",
+                  "sv": "Although the roof leaked,",
+                  "englishPractice": true
+                },
+                {
+                  "en": "we stayed inside.",
+                  "sv": "we stayed inside.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“Although the roof leaked” sets up a contrast. The main clause tells what happened.",
+            "sv": "”Although the roof leaked” säger vad som gör det oväntat att de stannade. Huvudsatsen berättar vad de gjorde."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“Although the roof leaked” sets up a contrast. The main clause tells what happened.",
+                "sv": "”Although the roof leaked” säger vad som gör det oväntat att de stannade. Huvudsatsen berättar vad de gjorde."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Find the part that gives the result or main action.",
+                "sv": "Leta efter delen som berättar hur det gick eller vad någon gjorde."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which order puts a main clause after the opening clause?",
+                  "sv": "I vilket alternativ kommer huvudsatsen efter bisatsen?"
+                },
+                "options": [
+                  {
+                    "en": "Although the deck was wet, we crossed it.",
+                    "sv": "Although the deck was wet, we crossed it.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "Although we crossed, the wet deck it.",
+                    "sv": "Although we crossed, the wet deck it.",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "“We crossed it” can stand alone. It completes the thought.",
+                "sv": "”We crossed it” kan stå som en egen mening och avslutar meningen här."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.connect",
+            "which-part-can-stand-alone",
+            "clause"
+          ]
+        },
+        {
+          "id": "clause-and-voice-main-dependent-check",
+          "type": "check",
+          "skill": "english-lang.clauses.connect",
+          "why": "clause-and-voice-main-dependent-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which version gives a reason for staying inside?",
+              "sv": "Vilken version ger en orsak till att stanna inne?"
+            },
+            "options": [
+              {
+                "en": "Because it rained, we stayed in.",
+                "sv": "Because it rained, we stayed in.",
+                "englishPractice": true
+              },
+              {
+                "en": "We stayed in, but it rained.",
+                "sv": "We stayed in, but it rained.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "“Because” introduces why we stayed in.",
+            "sv": "Efter ”because” kommer förklaringen till att vi stannade inne."
+          },
+          "uses": [
+            "english-lang.clauses.connect",
+            "which-part-can-stand-alone"
+          ]
+        },
+        {
+          "id": "clause-and-voice-main-dependent-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can you test which clause is the main clause?",
+            "sv": "Hur kan du testa vilken sats som är huvudsatsen?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.clauses.connect",
+            "which-part-can-stand-alone",
+            "clause"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.clause-and-voice.relative",
+      "subject": "english",
+      "unit": "english.english-lang.clause-and-voice",
+      "skills": [
+        "english-lang.clauses.connect"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Clauses and voice"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Details that attach to a noun",
+        "sv": "Relativa bisatser"
+      },
+      "summary": {
+        "en": "A relative clause adds information about a person, a thing or a place.",
+        "sv": "En relativ bisats ger mer information om en person, en sak eller en plats."
+      },
+      "beats": [
+        {
+          "id": "clause-and-voice-relative-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "who waved",
+                  "sv": "who waved",
+                  "englishPractice": true
+                },
+                {
+                  "en": "that cracked",
+                  "sv": "that cracked",
+                  "englishPractice": true
+                },
+                {
+                  "en": "whose wheel",
+                  "sv": "whose wheel",
+                  "englishPractice": true
+                },
+                {
+                  "en": "where we met",
+                  "sv": "where we met",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A relative clause adds information about a person, a thing or a place.",
+                "sv": "En relativ bisats ger mer information om en person, en sak eller en plats."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Whose” introduces something that belongs to someone. “Where” points to a place.",
+                "sv": "”Whose” visar vem något tillhör. ”Where” syftar på en plats."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which word links the broken wheel to its owner?",
+                "sv": "Vilket ord kopplar det trasiga hjulet till ägaren?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which word links the broken wheel to its owner?",
+                    "sv": "Vilket ord kopplar det trasiga hjulet till ägaren?"
+                  },
+                  "options": [
+                    {
+                      "en": "who",
+                      "sv": "who",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "whose",
+                      "sv": "whose",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "“Whose wheel” tells you the wheel belongs to the rider.",
+                  "sv": "”Whose wheel” visar att hjulet tillhör åkaren."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Details that attach to a noun",
+                "sv": "Relativa bisatser"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "A relative clause",
+                "sv": "En relativ bisats"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In “the kid who waved”, the words “who waved” tell you which kid. The extra detail follows the person it describes.",
+                "sv": "I ”the kid who waved” visar ”who waved” vilket barn det gäller. Beskrivningen kommer direkt efter personen."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "the kid → who waved",
+                      "sv": "the kid → who waved"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.connect",
+            "details-that-attach-to-a-noun"
+          ],
+          "teaches": [
+            "english-lang.clauses.connect",
+            "details-that-attach-to-a-noun"
+          ]
+        },
+        {
+          "id": "clause-and-voice-relative-match",
+          "type": "match",
+          "skill": "english-lang.clauses.connect",
+          "pairs": [
+            [
+              {
+                "en": "who",
+                "sv": "who",
+                "englishPractice": true
+              },
+              {
+                "en": "a person",
+                "sv": "en person"
+              }
+            ],
+            [
+              {
+                "en": "that",
+                "sv": "that",
+                "englishPractice": true
+              },
+              {
+                "en": "a thing in these examples",
+                "sv": "en sak i de här exemplen"
+              }
+            ],
+            [
+              {
+                "en": "where",
+                "sv": "where",
+                "englishPractice": true
+              },
+              {
+                "en": "a place",
+                "sv": "en plats"
+              }
+            ],
+            [
+              {
+                "en": "whose",
+                "sv": "whose",
+                "englishPractice": true
+              },
+              {
+                "en": "belonging",
+                "sv": "ägande"
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.clauses.connect",
+            "details-that-attach-to-a-noun"
+          ]
+        },
+        {
+          "id": "clause-and-voice-relative-work",
+          "type": "worked",
+          "skill": "english-lang.clauses.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The ramp that we repaired is open.",
+                  "sv": "The ramp that we repaired is open.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“That we repaired” tells us which ramp is open.",
+            "sv": "”That we repaired” visar vilken ramp som är öppen."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“That we repaired” tells us which ramp is open.",
+                "sv": "”That we repaired” visar vilken ramp som är öppen."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Find the noun before the extra clause.",
+                "sv": "Leta efter substantivet som står före den relativa bisatsen."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which fits “That is the workshop ___ we met”?",
+                  "sv": "Vilket ord passar i ”That is the workshop ___ we met”?"
+                },
+                "options": [
+                  {
+                    "en": "where",
+                    "sv": "where",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "whose",
+                    "sv": "whose",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "You met in a place. Use “where” to link that place to the meeting.",
+                "sv": "Verkstaden är platsen där ni träffades. Använd ”where” för att berätta det."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.connect",
+            "details-that-attach-to-a-noun"
+          ]
+        },
+        {
+          "id": "clause-and-voice-relative-check",
+          "type": "check",
+          "skill": "english-lang.clauses.connect",
+          "why": "clause-and-voice-relative-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which fits “The builder ___ saw broke needed a new one”?",
+              "sv": "Vilket ord passar i ”The builder ___ saw broke needed a new one”?"
+            },
+            "options": [
+              {
+                "en": "who",
+                "sv": "who",
+                "englishPractice": true
+              },
+              {
+                "en": "whose",
+                "sv": "whose",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The saw belongs to the builder. Use “whose”.",
+            "sv": "Sågen tillhör byggaren. Använd ”whose”."
+          },
+          "uses": [
+            "english-lang.clauses.connect",
+            "details-that-attach-to-a-noun"
+          ]
+        },
+        {
+          "id": "clause-and-voice-relative-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can you tell when a sentence needs “whose”?",
+            "sv": "Hur märker du att en mening behöver ”whose”?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.clauses.connect",
+            "details-that-attach-to-a-noun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.clause-and-voice.voice-register",
+      "subject": "english",
+      "unit": "english.english-lang.clause-and-voice",
+      "skills": [
+        "english-lang.voice.passive",
+        "english-lang.language.register",
+        "english-lang.sentences.present"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Clauses and voice"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Who acts, and how does it sound?",
+        "sv": "Aktiv och passiv form"
+      },
+      "summary": {
+        "en": "In active voice, the subject acts. In passive voice, the subject receives the action.",
+        "sv": "I aktiv form utför subjektet handlingen. I passiv form påverkas subjektet av handlingen."
+      },
+      "beats": [
+        {
+          "id": "clause-and-voice-voice-register-model",
+          "type": "explainer",
+          "skill": "english-lang.voice.passive",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mira painted it.",
+                  "sv": "Mira painted it.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "It was painted by Mira.",
+                  "sv": "It was painted by Mira.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "In active voice, the subject acts. In passive voice, the subject receives the action.",
+                "sv": "I aktiv form utför subjektet handlingen. I passiv form påverkas subjektet av handlingen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Was painted” brings the sign into focus. “By Mira” tells who did it.",
+                "sv": "”Was painted” lyfter fram skylten. ”By Mira” visar vem som gjorde det."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which sentence is passive?",
+                "sv": "Vilken mening står i passiv form?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which sentence is passive?",
+                    "sv": "Vilken mening står i passiv form?"
+                  },
+                  "options": [
+                    {
+                      "en": "Mira painted the sign.",
+                      "sv": "Mira painted the sign.",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "The sign was painted by Mira.",
+                      "sv": "The sign was painted by Mira.",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "The sign receives the action. “Was painted” is the passive verb phrase.",
+                  "sv": "Någon målar skylten. ”Was painted” är verbfrasen i passiv form."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Who acts, and how does it sound?",
+                "sv": "Aktiv och passiv form"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Who did it?",
+                "sv": "Vem gjorde det?"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“Jo tested the ramp” puts Jo first. The passive version “The ramp was tested by Jo” puts the ramp first.",
+                "sv": "I ”Jo tested the ramp” kommer Jo först. I den passiva meningen ”The ramp was tested by Jo” kommer rampen först."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Jo tested → was tested",
+                      "sv": "Jo tested → was tested"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.voice.passive",
+            "who-acts-and-how-does-it-sound",
+            "passive"
+          ],
+          "teaches": [
+            "english-lang.voice.passive",
+            "who-acts-and-how-does-it-sound",
+            "passive",
+            "verb",
+            "adverb"
+          ]
+        },
+        {
+          "id": "clause-and-voice-voice-register-match",
+          "type": "match",
+          "skill": "english-lang.voice.passive",
+          "pairs": [
+            [
+              {
+                "en": "carefully",
+                "sv": "carefully",
+                "englishPractice": true
+              },
+              {
+                "en": "adverb showing how",
+                "sv": "adverb som visar hur"
+              }
+            ],
+            [
+              {
+                "en": "should",
+                "sv": "should",
+                "englishPractice": true
+              },
+              {
+                "en": "modal verb giving advice",
+                "sv": "modalt hjälpverb som ger råd"
+              }
+            ],
+            [
+              {
+                "en": "We kindly request that you sign in.",
+                "sv": "We kindly request that you sign in.",
+                "englishPractice": true
+              },
+              {
+                "en": "formal request",
+                "sv": "formell uppmaning"
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.voice.passive",
+            "who-acts-and-how-does-it-sound",
+            "verb",
+            "adverb"
+          ]
+        },
+        {
+          "id": "clause-and-voice-voice-register-work",
+          "type": "worked",
+          "skill": "english-lang.voice.passive",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The gate was closed.",
+                  "sv": "The gate was closed.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Mira carefully closed it.",
+                  "sv": "Mira carefully closed it.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "To make the sentence active, put Mira before “closed”. “Carefully” describes how she did it.",
+            "sv": "Sätt Mira före ”closed” så att meningen står i aktiv form. ”Carefully” visar hur hon stängde."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "To make the sentence active, put Mira before “closed”. “Carefully” describes how she did it.",
+                "sv": "Sätt Mira före ”closed” så att meningen står i aktiv form. ”Carefully” visar hur hon stängde."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Find who carried out the action.",
+                "sv": "Hitta den som utförde handlingen."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which active sentence says the same as “The sign was painted by Mira”?",
+                  "sv": "Vilken aktiv mening betyder samma sak som ”The sign was painted by Mira”?"
+                },
+                "options": [
+                  {
+                    "en": "Mira painted the sign.",
+                    "sv": "Mira painted the sign.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "The sign painted Mira.",
+                    "sv": "The sign painted Mira.",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Mira did the painting. Put her first in this active sentence.",
+                "sv": "Mira målade. Sätt henne först i den aktiva meningen."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.voice.passive",
+            "who-acts-and-how-does-it-sound"
+          ]
+        },
+        {
+          "id": "clause-and-voice-voice-register-check",
+          "type": "check",
+          "skill": "english-lang.voice.passive",
+          "why": "clause-and-voice-voice-register-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which line best fits a formal notice?",
+              "sv": "Vilken mening passar bäst på ett formellt anslag?"
+            },
+            "options": [
+              {
+                "en": "Oi, keep out!",
+                "sv": "Oi, keep out!",
+                "englishPractice": true
+              },
+              {
+                "en": "We kindly request that visitors use the main entrance.",
+                "sv": "We kindly request that visitors use the main entrance.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "“We kindly request” fits the polite style of a formal notice.",
+            "sv": "”We kindly request” är en artig formulering som passar på ett formellt anslag."
+          },
+          "uses": [
+            "english-lang.voice.passive",
+            "who-acts-and-how-does-it-sound"
+          ]
+        },
+        {
+          "id": "clause-and-voice-voice-register-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "When might you want the reader to notice the object first?",
+            "sv": "När kan du vilja att läsaren lägger märke till föremålet först?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.voice.passive",
+            "who-acts-and-how-does-it-sound"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "4-4",
+      "lessons": [
+        "english.english-lang.clause-and-voice.main-dependent",
+        "english.english-lang.clause-and-voice.relative",
+        "english.english-lang.clause-and-voice.voice-register"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "4-4",
+      "q": 0,
+      "beat": "clause-and-voice-main-dependent-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 1,
+      "beat": "clause-and-voice-main-dependent-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 2,
+      "beat": "clause-and-voice-main-dependent-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 3,
+      "beat": "clause-and-voice-main-dependent-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 4,
+      "beat": "clause-and-voice-main-dependent-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 5,
+      "beat": "clause-and-voice-relative-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 6,
+      "beat": "clause-and-voice-relative-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 7,
+      "beat": "clause-and-voice-relative-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 8,
+      "beat": "clause-and-voice-relative-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 9,
+      "beat": "clause-and-voice-voice-register-work",
+      "skill": "english-lang.voice.passive"
+    },
+    {
+      "mission": "4-4",
+      "q": 10,
+      "beat": "clause-and-voice-voice-register-work",
+      "skill": "english-lang.voice.passive"
+    },
+    {
+      "mission": "4-4",
+      "q": 11,
+      "beat": "clause-and-voice-voice-register-work",
+      "skill": "english-lang.sentences.present"
+    },
+    {
+      "mission": "4-4",
+      "q": 12,
+      "beat": "clause-and-voice-voice-register-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "4-4",
+      "q": 13,
+      "beat": "clause-and-voice-main-dependent-work",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "4-4",
+      "q": 14,
+      "beat": "clause-and-voice-voice-register-work",
+      "skill": "english-lang.language.register"
+    }
+  ]
+}

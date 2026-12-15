@@ -1,0 +1,804 @@
+{
+  "unit": "maths.operations.one-step-equations",
+  "lessons": [
+    {
+      "id": "maths.operations.one-step-equations.undo-add",
+      "subject": "maths",
+      "unit": "maths.operations.one-step-equations",
+      "skills": [
+        "operations.inverse.oneStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Undoing addition and subtraction",
+        "sv": "Plus och minus"
+      },
+      "summary": {
+        "en": "Keep the equation balanced by doing the same operation on both sides.",
+        "sv": "Gör samma sak i båda leden så att ekvationen håller balansen."
+      },
+      "beats": [
+        {
+          "id": "one-step-equations-undo-add-model",
+          "type": "explainer",
+          "skill": "operations.inverse.oneStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x + 4",
+                  "sv": "x + 4"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "13",
+                  "sv": "13"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Keep the equation balanced by doing the same operation on both sides.",
+                "sv": "Gör samma sak i båda leden så att ekvationen håller balansen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Subtract 4 on each side of x + 4 = 13. That leaves x = 9.",
+                "sv": "Subtrahera 4 i båda leden av x + 4 = 13. Då får du x = 9."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Undoing addition and subtraction",
+                "sv": "Plus och minus"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Keep the balance",
+                "sv": "Behåll balansen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An equation says both sides have the same value. In 2x = 10, dividing both sides by 2 leaves x = 5.",
+                "sv": "En ekvation säger att båda sidor är lika mycket värda. I 2x = 10 delar du båda sidor med 2 och får x = 5."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2x = 10 → x = 5",
+                      "sv": "2x = 10 → x = 5"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-add-model-check",
+          "type": "check",
+          "skill": "operations.inverse.oneStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What undoes adding 4?",
+              "sv": "Vilken räkneoperation tar bort additionen av 4?"
+            },
+            "options": [
+              {
+                "en": "Subtract 4",
+                "sv": "Subtrahera 4"
+              },
+              {
+                "en": "Add 4",
+                "sv": "Addera 4"
+              },
+              {
+                "en": "Divide by 4",
+                "sv": "Dela med 4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "one-step-equations-undo-add-model",
+          "feedback": {
+            "en": "Use the inverse operation. Put your answer back into the original equation to check.",
+            "sv": "Använd motsatt räknesätt. Sätt in svaret i den ursprungliga ekvationen för att kontrollera."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x + 4",
+                  "sv": "x + 4"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "13",
+                  "sv": "13"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-add-connect",
+          "type": "match",
+          "skill": "operations.inverse.oneStep",
+          "pairs": [
+            [
+              {
+                "en": "x + 2",
+                "sv": "x + 2"
+              },
+              {
+                "en": "Subtract 2",
+                "sv": "Subtrahera 2"
+              }
+            ],
+            [
+              {
+                "en": "x − 7",
+                "sv": "x − 7"
+              },
+              {
+                "en": "Add 7",
+                "sv": "Addera 7"
+              }
+            ],
+            [
+              {
+                "en": "4 + x",
+                "sv": "4 + x"
+              },
+              {
+                "en": "Subtract 4",
+                "sv": "Subtrahera 4"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-add-work",
+          "type": "worked",
+          "skill": "operations.inverse.oneStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x + 4",
+                  "sv": "x + 4"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "13",
+                  "sv": "13"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Subtract 4 on each side of x + 4 = 13. That leaves x = 9.",
+            "sv": "Subtrahera 4 i båda leden av x + 4 = 13. Då får du x = 9."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Subtract 4 on each side of x + 4 = 13. That leaves x = 9.",
+                "sv": "Subtrahera 4 i båda leden av x + 4 = 13. Då får du x = 9."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Now you have x minus 3. Use the inverse operation.",
+                "sv": "Nu har du x minus 3. Använd motsatt räknesätt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "x − 3 + 3",
+                      "sv": "x − 3 + 3"
+                    },
+                    {
+                      "en": "=",
+                      "sv": "="
+                    },
+                    {
+                      "en": "8 + 3",
+                      "sv": "8 + 3"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-add-work-check",
+          "type": "check",
+          "skill": "operations.inverse.oneStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is x in x − 3 = 8?",
+              "sv": "Vad är x i x − 3 = 8?"
+            },
+            "answer": 11
+          },
+          "why": "one-step-equations-undo-add-work",
+          "feedback": {
+            "en": "Adding 3 cancels the subtraction of 3 on the left. What is 8 + 3?",
+            "sv": "När du lägger till 3 försvinner minus 3 i vänsterledet. Vad är 8 + 3?"
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x − 3 + 3",
+                  "sv": "x − 3 + 3"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "8 + 3",
+                  "sv": "8 + 3"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-add-check",
+          "type": "check",
+          "skill": "operations.inverse.oneStep",
+          "why": "one-step-equations-undo-add-work",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is x in 1.5 + x = 6?",
+              "sv": "Vad är x i 1,5 + x = 6?"
+            },
+            "answer": 4.5
+          },
+          "feedback": {
+            "en": "Take 1.5 away on both sides. The right side becomes 6 − 1.5.",
+            "sv": "Dra bort 1,5 i båda leden. Då blir högerledet 6 − 1,5."
+          },
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-add-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Why do you change both sides of the equals sign?",
+            "sv": "Varför gör du samma sak på båda sidor om likhetstecknet?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.one-step-equations.undo-scale",
+      "subject": "maths",
+      "unit": "maths.operations.one-step-equations",
+      "skills": [
+        "operations.inverse.oneStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Undoing multiplication and division",
+        "sv": "Multiplikation och division"
+      },
+      "summary": {
+        "en": "Divide to undo multiplication. Multiply to undo division.",
+        "sv": "Använd division för att ta bort en multiplikation. Använd multiplikation för att ta bort en division."
+      },
+      "beats": [
+        {
+          "id": "one-step-equations-undo-scale-model",
+          "type": "explainer",
+          "skill": "operations.inverse.oneStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 equal groups",
+                  "sv": "4 lika stora grupper"
+                },
+                {
+                  "en": "x in each",
+                  "sv": "x i varje grupp"
+                },
+                {
+                  "en": "28 altogether",
+                  "sv": "28 sammanlagt"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide to undo multiplication. Multiply to undo division.",
+                "sv": "Använd division för att ta bort en multiplikation. Använd multiplikation för att ta bort en division."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Four groups of x make 28. Divide both sides by 4 to find x = 7.",
+                "sv": "Fyra grupper med x i varje blir 28 sammanlagt. Dela båda leden med 4. Då får du x = 7."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Undoing multiplication and division",
+                "sv": "Multiplikation och division"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Keep the balance",
+                "sv": "Behåll balansen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An equation says both sides have the same value. In 2x = 10, dividing both sides by 2 leaves x = 5.",
+                "sv": "En ekvation säger att båda sidor är lika mycket värda. I 2x = 10 delar du båda sidor med 2 och får x = 5."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2x = 10 → x = 5",
+                      "sv": "2x = 10 → x = 5"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-scale-model-check",
+          "type": "check",
+          "skill": "operations.inverse.oneStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does 4x mean?",
+              "sv": "Vad betyder 4x?"
+            },
+            "options": [
+              {
+                "en": "x plus 4",
+                "sv": "x plus 4"
+              },
+              {
+                "en": "4 groups of x",
+                "sv": "4 grupper med x"
+              },
+              {
+                "en": "One quarter of x",
+                "sv": "En fjärdedel av x"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "one-step-equations-undo-scale-model",
+          "feedback": {
+            "en": "The unknown can be on either side. Use the same inverse operation on both sides.",
+            "sv": "Det okända talet kan stå i vänsterledet eller högerledet. Använd motsatt räknesätt i båda leden."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 equal groups",
+                  "sv": "4 lika stora grupper"
+                },
+                {
+                  "en": "x in each",
+                  "sv": "x i varje grupp"
+                },
+                {
+                  "en": "28 altogether",
+                  "sv": "28 sammanlagt"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-scale-connect",
+          "type": "match",
+          "skill": "operations.inverse.oneStep",
+          "pairs": [
+            [
+              {
+                "en": "3x",
+                "sv": "3x"
+              },
+              {
+                "en": "Divide by 3",
+                "sv": "Dela med 3"
+              }
+            ],
+            [
+              {
+                "en": "x ÷ 5",
+                "sv": "x ÷ 5"
+              },
+              {
+                "en": "Multiply by 5",
+                "sv": "Multiplicera med 5"
+              }
+            ],
+            [
+              {
+                "en": "8x",
+                "sv": "8x"
+              },
+              {
+                "en": "Divide by 8",
+                "sv": "Dela med 8"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-scale-work",
+          "type": "worked",
+          "skill": "operations.inverse.oneStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 equal groups",
+                  "sv": "4 lika stora grupper"
+                },
+                {
+                  "en": "x in each",
+                  "sv": "x i varje grupp"
+                },
+                {
+                  "en": "28 altogether",
+                  "sv": "28 sammanlagt"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Four groups of x make 28. Divide both sides by 4 to find x = 7.",
+            "sv": "Fyra grupper med x i varje blir 28 sammanlagt. Dela båda leden med 4. Då får du x = 7."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Four groups of x make 28. Divide both sides by 4 to find x = 7.",
+                "sv": "Fyra grupper med x i varje blir 28 sammanlagt. Dela båda leden med 4. Då får du x = 7."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Now one quarter of x is given. Think about four such parts.",
+                "sv": "Nu vet du vad en fjärdedel av x är. Tänk dig fyra sådana delar tillsammans."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "One part: 6",
+                      "sv": "En del: 6"
+                    },
+                    {
+                      "en": "Four equal parts",
+                      "sv": "Fyra lika stora delar"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-scale-work-check",
+          "type": "check",
+          "skill": "operations.inverse.oneStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is x in x ÷ 4 = 6?",
+              "sv": "Vad är x i x ÷ 4 = 6?"
+            },
+            "answer": 24
+          },
+          "why": "one-step-equations-undo-scale-work",
+          "feedback": {
+            "en": "Each of the four parts is 6. Multiply 6 by 4.",
+            "sv": "Varje del är 6, och det finns fyra lika stora delar. Multiplicera 6 med 4."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One part: 6",
+                  "sv": "En del: 6"
+                },
+                {
+                  "en": "Four equal parts",
+                  "sv": "Fyra lika stora delar"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-scale-check",
+          "type": "check",
+          "skill": "operations.inverse.oneStep",
+          "why": "one-step-equations-undo-scale-work",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is x in 42 = 7x?",
+              "sv": "Vad är x i 42 = 7x?"
+            },
+            "answer": 6
+          },
+          "feedback": {
+            "en": "Split 42 into seven equal groups. The number in each group is x.",
+            "sv": "Dela 42 i sju lika stora grupper. Antalet i varje grupp är x."
+          },
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "one-step-equations-undo-scale-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How would you check x = 6 in 42 = 7x?",
+            "sv": "Hur kontrollerar du x = 6 i 42 = 7x?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-1",
+      "lessons": [
+        "maths.operations.one-step-equations.undo-add",
+        "maths.operations.one-step-equations.undo-scale"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-1",
+      "q": 0,
+      "beat": "one-step-equations-undo-add-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 1,
+      "beat": "one-step-equations-undo-add-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 2,
+      "beat": "one-step-equations-undo-scale-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 3,
+      "beat": "one-step-equations-undo-scale-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 4,
+      "beat": "one-step-equations-undo-add-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 5,
+      "beat": "one-step-equations-undo-scale-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 6,
+      "beat": "one-step-equations-undo-add-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 7,
+      "beat": "one-step-equations-undo-scale-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 8,
+      "beat": "one-step-equations-undo-scale-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 9,
+      "beat": "one-step-equations-undo-add-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 10,
+      "beat": "one-step-equations-undo-scale-work",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-1",
+      "q": 11,
+      "beat": "one-step-equations-undo-add-work",
+      "skill": "operations.inverse.oneStep"
+    }
+  ]
+}

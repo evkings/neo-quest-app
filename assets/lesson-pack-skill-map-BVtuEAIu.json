@@ -1,0 +1,2845 @@
+{
+  "unit": "day5.skill-map",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day5.logic.skill-map",
+      "subject": "maths",
+      "unit": "day5.skill-map",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "number.sequences.nthTerm"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Week 1 Boss & Skill Map Reveal",
+        "sv": "Final och kunskapskarta"
+      },
+      "summary": {
+        "en": "Bring your skills together and finish the week’s harbour route.",
+        "sv": "Ta dig genom hela hamnen. Använd det du har lärt dig i veckan."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day5.logic.skill-map.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day5.logic.skill-map.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day5.logic.skill-map.maths-pair-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day5.logic.skill-map.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day5.logic.skill-map.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Gate 2 → Gate 4 → ?",
+                  "sv": "Port 2 → Port 4 → ?"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Boats use numbered gates. Find the rule linking the numbers to predict the next gate or fill a gap.",
+                "sv": "Båtarna använder numrerade portar. Hitta regeln som binder ihop talen för att räkna ut nästa port eller fylla en lucka."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Crack the harbour codes",
+                "sv": "Knäck hamnens koder"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Boats use numbered gates. Find the rule linking the numbers to predict the next gate or fill a gap.",
+                "sv": "Båtarna använder numrerade portar. Hitta regeln som binder ihop talen för att räkna ut nästa port eller fylla en lucka."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Gate 2 → Gate 4 → ?",
+                      "sv": "Port 2 → Port 4 → ?"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "pattern",
+                    "params": {
+                      "values": [
+                        2,
+                        4
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "rule"
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2 → 5 → 8",
+                  "sv": "2 → 5 → 8"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Subtract each number from the next one to find the step. If every step is +3, add 3 again.",
+                "sv": "Ta nästa tal minus talet före för att hitta steget. Om varje steg är +3 lägger du till 3 igen."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "If the numbers get smaller, find how much you take away each time. To fill a gap, check the step on both sides.",
+                "sv": "Om talen blir mindre tar du reda på hur mycket du drar bort varje gång. Kontrollera steget på båda sidor om en lucka."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Equal steps",
+                "sv": "Lika stora steg"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Subtract each number from the next one to find the step. If every step is +3, add 3 again.",
+                "sv": "Ta nästa tal minus talet före för att hitta steget. Om varje steg är +3 lägger du till 3 igen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 → 5 → 8",
+                      "sv": "2 → 5 → 8"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "pattern",
+                    "params": {
+                      "values": [
+                        2,
+                        5,
+                        8
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Count backwards",
+                "sv": "Räkna bakåt"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "If the numbers get smaller, find how much you take away each time. To fill a gap, check the step on both sides.",
+                "sv": "Om talen blir mindre tar du reda på hur mycket du drar bort varje gång. Kontrollera steget på båda sidor om en lucka."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "14 → 10 → 6",
+                      "sv": "14 → 10 → 6"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "pattern",
+                    "params": {
+                      "values": [
+                        14,
+                        10,
+                        6
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "step",
+            "gap"
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2 → 4 → 8 → 16",
+                  "sv": "2 → 4 → 8 → 16"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Doubling means multiplying by two. If the gaps alternate, repeat the two steps in the same order, like +2, +5, +2, +5.",
+                "sv": "Att dubbla är att multiplicera med två. Om stegen växlar upprepar du dem i samma ordning, till exempel +2, +5, +2, +5."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Double or alternate",
+                "sv": "Dubbla eller växla"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Doubling means multiplying by two. If the gaps alternate, repeat the two steps in the same order, like +2, +5, +2, +5.",
+                "sv": "Att dubbla är att multiplicera med två. Om stegen växlar upprepar du dem i samma ordning, till exempel +2, +5, +2, +5."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 → 4 → 8 → 16",
+                      "sv": "2 → 4 → 8 → 16"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "pattern",
+                    "params": {
+                      "values": [
+                        2,
+                        4,
+                        8,
+                        16
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "double",
+            "alternate"
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3 → 5 → 10 → 12 → 17",
+                  "sv": "3 → 5 → 10 → 12 → 17"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 3, 5, 10, 12 the gaps are +2, +5, +2. The next step is +5, so the boat goes to gate 17.",
+                "sv": "I följden 3, 5, 10, 12 är stegen +2, +5, +2. Nästa steg är +5, så båten går till port 17."
+              },
+              "card": {
+                "heading": {
+                  "en": "Two steps that repeat",
+                  "sv": "Två steg som upprepas"
+                },
+                "example": true,
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each gate to review a pattern rule.",
+            "sv": "Öppna varje port för att repetera en mönsterregel."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Crack the harbour codes",
+                  "sv": "Knäck hamnens koder"
+                },
+                {
+                  "en": "Equal steps",
+                  "sv": "Lika stora steg"
+                },
+                {
+                  "en": "Count backwards",
+                  "sv": "Räkna bakåt"
+                },
+                {
+                  "en": "Double or alternate",
+                  "sv": "Dubbla eller växla"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Crack the harbour codes",
+                "sv": "Knäck hamnens koder"
+              },
+              "reveal": {
+                "en": "Boats use numbered gates. Find the rule linking the numbers to predict the next gate or fill a gap.",
+                "sv": "Båtarna använder numrerade portar. Hitta regeln som binder ihop talen för att räkna ut nästa port eller fylla en lucka."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Gate 2 → Gate 4 → ?",
+                      "sv": "Port 2 → Port 4 → ?"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Equal steps",
+                "sv": "Lika stora steg"
+              },
+              "reveal": {
+                "en": "Subtract each number from the next one to find the step. If every step is +3, add 3 again.",
+                "sv": "Ta nästa tal minus talet före för att hitta steget. Om varje steg är +3 lägger du till 3 igen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 → 5 → 8",
+                      "sv": "2 → 5 → 8"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Count backwards",
+                "sv": "Räkna bakåt"
+              },
+              "reveal": {
+                "en": "If the numbers get smaller, find how much you take away each time. To fill a gap, check the step on both sides.",
+                "sv": "Om talen blir mindre tar du reda på hur mycket du drar bort varje gång. Kontrollera steget på båda sidor om en lucka."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "14 → 10 → 6",
+                      "sv": "14 → 10 → 6"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Double or alternate",
+                "sv": "Dubbla eller växla"
+              },
+              "reveal": {
+                "en": "Doubling means multiplying by two. If the gaps alternate, repeat the two steps in the same order, like +2, +5, +2, +5.",
+                "sv": "Att dubbla är att multiplicera med två. Om stegen växlar upprepar du dem i samma ordning, till exempel +2, +5, +2, +5."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 → 4 → 8 → 16",
+                      "sv": "2 → 4 → 8 → 16"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "rule",
+            "step",
+            "gap",
+            "double",
+            "alternate"
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Use equal steps. Which gate comes next? 1, 2, 3, 4, 5, ?",
+                  "sv": "Använd lika stora steg. Vilken port kommer sedan? 1, 2, 3, 4, 5, ?"
+                },
+                "options": [
+                  {
+                    "en": "6",
+                    "sv": "6"
+                  },
+                  {
+                    "en": "5",
+                    "sv": "5"
+                  },
+                  {
+                    "en": "8",
+                    "sv": "8"
+                  }
+                ],
+                "answer": 0,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "1",
+                        "sv": "1"
+                      },
+                      {
+                        "en": "2",
+                        "sv": "2"
+                      },
+                      {
+                        "en": "3",
+                        "sv": "3"
+                      },
+                      {
+                        "en": "4",
+                        "sv": "4"
+                      },
+                      {
+                        "en": "5",
+                        "sv": "5"
+                      },
+                      {
+                        "en": "?",
+                        "sv": "?"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Add 1 each time. From 5 you reach 6.",
+                  "sv": "Lägg till 1 varje gång. Från 5 kommer du till 6."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Use equal steps. Which gate comes next? 2, 4, 6, 8, 10, ?",
+                  "sv": "Använd lika stora steg. Vilken port kommer sedan? 2, 4, 6, 8, 10, ?"
+                },
+                "options": [
+                  {
+                    "en": "11",
+                    "sv": "11"
+                  },
+                  {
+                    "en": "12",
+                    "sv": "12"
+                  },
+                  {
+                    "en": "14",
+                    "sv": "14"
+                  }
+                ],
+                "answer": 1,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "2",
+                        "sv": "2"
+                      },
+                      {
+                        "en": "4",
+                        "sv": "4"
+                      },
+                      {
+                        "en": "6",
+                        "sv": "6"
+                      },
+                      {
+                        "en": "8",
+                        "sv": "8"
+                      },
+                      {
+                        "en": "10",
+                        "sv": "10"
+                      },
+                      {
+                        "en": "?",
+                        "sv": "?"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Add 2 each time. From 10 you reach 12.",
+                  "sv": "Lägg till 2 varje gång. Från 10 kommer du till 12."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Use equal steps. Which gate comes next? 3, 6, 9, 12, 15, ?",
+                  "sv": "Använd lika stora steg. Vilken port kommer sedan? 3, 6, 9, 12, 15, ?"
+                },
+                "options": [
+                  {
+                    "en": "17",
+                    "sv": "17"
+                  },
+                  {
+                    "en": "20",
+                    "sv": "20"
+                  },
+                  {
+                    "en": "18",
+                    "sv": "18"
+                  }
+                ],
+                "answer": 2,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "3",
+                        "sv": "3"
+                      },
+                      {
+                        "en": "6",
+                        "sv": "6"
+                      },
+                      {
+                        "en": "9",
+                        "sv": "9"
+                      },
+                      {
+                        "en": "12",
+                        "sv": "12"
+                      },
+                      {
+                        "en": "15",
+                        "sv": "15"
+                      },
+                      {
+                        "en": "?",
+                        "sv": "?"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Add 3 each time. From 15 you reach 18.",
+                  "sv": "Lägg till 3 varje gång. Från 15 kommer du till 18."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Use equal steps. Which gate comes next? 4, 8, 12, 16, 20, ?",
+                  "sv": "Använd lika stora steg. Vilken port kommer sedan? 4, 8, 12, 16, 20, ?"
+                },
+                "options": [
+                  {
+                    "en": "24",
+                    "sv": "24"
+                  },
+                  {
+                    "en": "23",
+                    "sv": "23"
+                  },
+                  {
+                    "en": "26",
+                    "sv": "26"
+                  }
+                ],
+                "answer": 0,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "4",
+                        "sv": "4"
+                      },
+                      {
+                        "en": "8",
+                        "sv": "8"
+                      },
+                      {
+                        "en": "12",
+                        "sv": "12"
+                      },
+                      {
+                        "en": "16",
+                        "sv": "16"
+                      },
+                      {
+                        "en": "20",
+                        "sv": "20"
+                      },
+                      {
+                        "en": "?",
+                        "sv": "?"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Add 4 each time. From 20 you reach 24.",
+                  "sv": "Lägg till 4 varje gång. Från 20 kommer du till 24."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Use the same multiplier each time. Which gate comes next? 5, 10, 20, 40, 80, ?",
+                  "sv": "Multiplicera med samma tal varje gång. Vilken port kommer sedan? 5, 10, 20, 40, 80, ?"
+                },
+                "options": [
+                  {
+                    "en": "159",
+                    "sv": "159"
+                  },
+                  {
+                    "en": "160",
+                    "sv": "160"
+                  },
+                  {
+                    "en": "162",
+                    "sv": "162"
+                  }
+                ],
+                "answer": 1,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "5",
+                        "sv": "5"
+                      },
+                      {
+                        "en": "10",
+                        "sv": "10"
+                      },
+                      {
+                        "en": "20",
+                        "sv": "20"
+                      },
+                      {
+                        "en": "40",
+                        "sv": "40"
+                      },
+                      {
+                        "en": "80",
+                        "sv": "80"
+                      },
+                      {
+                        "en": "?",
+                        "sv": "?"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Double the previous number. From 80 you reach 160.",
+                  "sv": "Dubbla talet före luckan. Från 80 kommer du till 160."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Use equal steps. Which gate comes next? 6, 7, 8, 9, 10, ?",
+                  "sv": "Använd lika stora steg. Vilken port kommer sedan? 6, 7, 8, 9, 10, ?"
+                },
+                "options": [
+                  {
+                    "en": "10",
+                    "sv": "10"
+                  },
+                  {
+                    "en": "13",
+                    "sv": "13"
+                  },
+                  {
+                    "en": "11",
+                    "sv": "11"
+                  }
+                ],
+                "answer": 2,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "6",
+                        "sv": "6"
+                      },
+                      {
+                        "en": "7",
+                        "sv": "7"
+                      },
+                      {
+                        "en": "8",
+                        "sv": "8"
+                      },
+                      {
+                        "en": "9",
+                        "sv": "9"
+                      },
+                      {
+                        "en": "10",
+                        "sv": "10"
+                      },
+                      {
+                        "en": "?",
+                        "sv": "?"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Add 1 each time. From 10 you reach 11.",
+                  "sv": "Lägg till 1 varje gång. Från 10 kommer du till 11."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Use equal steps. Which gate comes next? 7, 9, 11, 13, 15, ?",
+                  "sv": "Använd lika stora steg. Vilken port kommer sedan? 7, 9, 11, 13, 15, ?"
+                },
+                "options": [
+                  {
+                    "en": "17",
+                    "sv": "17"
+                  },
+                  {
+                    "en": "16",
+                    "sv": "16"
+                  },
+                  {
+                    "en": "19",
+                    "sv": "19"
+                  }
+                ],
+                "answer": 0,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "7",
+                        "sv": "7"
+                      },
+                      {
+                        "en": "9",
+                        "sv": "9"
+                      },
+                      {
+                        "en": "11",
+                        "sv": "11"
+                      },
+                      {
+                        "en": "13",
+                        "sv": "13"
+                      },
+                      {
+                        "en": "15",
+                        "sv": "15"
+                      },
+                      {
+                        "en": "?",
+                        "sv": "?"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Add 2 each time. From 15 you reach 17.",
+                  "sv": "Lägg till 2 varje gång. Från 15 kommer du till 17."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "rule",
+            "step",
+            "double"
+          ]
+        },
+        {
+          "id": "day5.logic.skill-map.maths-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule fits every gate? 2, 4, 6, 8",
+              "sv": "Vilken regel stämmer för varje port? 2, 4, 6, 8"
+            },
+            "options": [
+              {
+                "en": "Add 2",
+                "sv": "Lägg till 2"
+              },
+              {
+                "en": "Double",
+                "sv": "Dubbla"
+              },
+              {
+                "en": "Subtract 1",
+                "sv": "Dra bort 1"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Compare the first two gates.",
+              "sv": "Jämför de två första portarna."
+            },
+            {
+              "en": "Check the next pair as well.",
+              "sv": "Kontrollera nästa par också."
+            },
+            {
+              "en": "Add 2 to go from 2 to 4.",
+              "sv": "Lägg till 2 för att gå från 2 till 4."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2",
+                  "sv": "2"
+                },
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.swedish-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Find the missing gate. 3, 6, 9, 12, 15, ?",
+              "sv": "Använd lika stora steg. Hitta porten som saknas. 3, 6, 9, 12, 15, ?"
+            },
+            "options": [
+              {
+                "en": "17",
+                "sv": "17"
+              },
+              {
+                "en": "18",
+                "sv": "18"
+              },
+              {
+                "en": "20",
+                "sv": "20"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Add 3 each time.",
+              "sv": "Lägg till 3 varje gång."
+            },
+            {
+              "en": "Add 3 each time. From 15 you reach 18.",
+              "sv": "Lägg till 3 varje gång. Från 15 kommer du till 18."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3",
+                  "sv": "3"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "9",
+                  "sv": "9"
+                },
+                {
+                  "en": "12",
+                  "sv": "12"
+                },
+                {
+                  "en": "15",
+                  "sv": "15"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.logic-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Find the missing gate. 4, 8, 12, 16, 20, ?",
+              "sv": "Använd lika stora steg. Hitta porten som saknas. 4, 8, 12, 16, 20, ?"
+            },
+            "options": [
+              {
+                "en": "23",
+                "sv": "23"
+              },
+              {
+                "en": "26",
+                "sv": "26"
+              },
+              {
+                "en": "24",
+                "sv": "24"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Add 4 each time.",
+              "sv": "Lägg till 4 varje gång."
+            },
+            {
+              "en": "Add 4 each time. From 20 you reach 24.",
+              "sv": "Lägg till 4 varje gång. Från 20 kommer du till 24."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "12",
+                  "sv": "12"
+                },
+                {
+                  "en": "16",
+                  "sv": "16"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule fits every gate? 5, 10, 15, 20",
+              "sv": "Vilken regel stämmer för varje port? 5, 10, 15, 20"
+            },
+            "options": [
+              {
+                "en": "Add 5",
+                "sv": "Lägg till 5"
+              },
+              {
+                "en": "Add 1",
+                "sv": "Lägg till 1"
+              },
+              {
+                "en": "Double",
+                "sv": "Dubbla"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Compare the first two gates.",
+              "sv": "Jämför de två första portarna."
+            },
+            {
+              "en": "Check the next pair as well.",
+              "sv": "Kontrollera nästa par också."
+            },
+            {
+              "en": "Add 5 to go from 5 to 10.",
+              "sv": "Lägg till 5 för att gå från 5 till 10."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5",
+                  "sv": "5"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "15",
+                  "sv": "15"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Which gate is wrong? 6, 8, 11, 12, 14, 16",
+              "sv": "Ta lika stora steg. Vilken port är fel? 6, 8, 11, 12, 14, 16"
+            },
+            "options": [
+              {
+                "en": "8",
+                "sv": "8"
+              },
+              {
+                "en": "11",
+                "sv": "11"
+              },
+              {
+                "en": "16",
+                "sv": "16"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Start at the first gate.",
+              "sv": "Börja vid första porten."
+            },
+            {
+              "en": "Follow the rule until a number breaks it.",
+              "sv": "Följ regeln tills ett tal bryter mot den."
+            },
+            {
+              "en": "After 8 you need 10, so 11 is wrong.",
+              "sv": "Efter 8 ska det stå 10, så 11 är fel."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "11",
+                  "sv": "11"
+                },
+                {
+                  "en": "12",
+                  "sv": "12"
+                },
+                {
+                  "en": "14",
+                  "sv": "14"
+                },
+                {
+                  "en": "16",
+                  "sv": "16"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.maths-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Find the missing gate. 7, 10, 13, 16, 19, ?",
+              "sv": "Använd lika stora steg. Hitta porten som saknas. 7, 10, 13, 16, 19, ?"
+            },
+            "options": [
+              {
+                "en": "21",
+                "sv": "21"
+              },
+              {
+                "en": "24",
+                "sv": "24"
+              },
+              {
+                "en": "22",
+                "sv": "22"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Add 3 each time.",
+              "sv": "Lägg till 3 varje gång."
+            },
+            {
+              "en": "Add 3 each time. From 19 you reach 22.",
+              "sv": "Lägg till 3 varje gång. Från 19 kommer du till 22."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "13",
+                  "sv": "13"
+                },
+                {
+                  "en": "16",
+                  "sv": "16"
+                },
+                {
+                  "en": "19",
+                  "sv": "19"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.swedish-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule fits every gate? 8, 12, 16, 20",
+              "sv": "Vilken regel stämmer för varje port? 8, 12, 16, 20"
+            },
+            "options": [
+              {
+                "en": "Add 4",
+                "sv": "Lägg till 4"
+              },
+              {
+                "en": "Double",
+                "sv": "Dubbla"
+              },
+              {
+                "en": "Subtract 1",
+                "sv": "Dra bort 1"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Compare the first two gates.",
+              "sv": "Jämför de två första portarna."
+            },
+            {
+              "en": "Check the next pair as well.",
+              "sv": "Kontrollera nästa par också."
+            },
+            {
+              "en": "Add 4 to go from 8 to 12.",
+              "sv": "Lägg till 4 för att gå från 8 till 12."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "12",
+                  "sv": "12"
+                },
+                {
+                  "en": "16",
+                  "sv": "16"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.logic-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Find the missing gate. 9, 14, 19, 24, 29, ?",
+              "sv": "Använd lika stora steg. Hitta porten som saknas. 9, 14, 19, 24, 29, ?"
+            },
+            "options": [
+              {
+                "en": "33",
+                "sv": "33"
+              },
+              {
+                "en": "34",
+                "sv": "34"
+              },
+              {
+                "en": "36",
+                "sv": "36"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Add 5 each time.",
+              "sv": "Lägg till 5 varje gång."
+            },
+            {
+              "en": "Add 5 each time. From 29 you reach 34.",
+              "sv": "Lägg till 5 varje gång. Från 29 kommer du till 34."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "9",
+                  "sv": "9"
+                },
+                {
+                  "en": "14",
+                  "sv": "14"
+                },
+                {
+                  "en": "19",
+                  "sv": "19"
+                },
+                {
+                  "en": "24",
+                  "sv": "24"
+                },
+                {
+                  "en": "29",
+                  "sv": "29"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.reading-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule fits every gate? 48, 46, 44, 42",
+              "sv": "Vilken regel stämmer för varje port? 48, 46, 44, 42"
+            },
+            "options": [
+              {
+                "en": "Double",
+                "sv": "Dubbla"
+              },
+              {
+                "en": "Subtract 1",
+                "sv": "Dra bort 1"
+              },
+              {
+                "en": "Subtract 2",
+                "sv": "Dra bort 2"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Compare the first two gates.",
+              "sv": "Jämför de två första portarna."
+            },
+            {
+              "en": "Check the next pair as well.",
+              "sv": "Kontrollera nästa par också."
+            },
+            {
+              "en": "Subtract 2 to go from 48 to 46.",
+              "sv": "Dra bort 2 för att gå från 48 till 46."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "48",
+                  "sv": "48"
+                },
+                {
+                  "en": "46",
+                  "sv": "46"
+                },
+                {
+                  "en": "44",
+                  "sv": "44"
+                },
+                {
+                  "en": "42",
+                  "sv": "42"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.science-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Which gate is wrong? 49, 46, 44, 40, 37, 34",
+              "sv": "Ta lika stora steg. Vilken port är fel? 49, 46, 44, 40, 37, 34"
+            },
+            "options": [
+              {
+                "en": "44",
+                "sv": "44"
+              },
+              {
+                "en": "46",
+                "sv": "46"
+              },
+              {
+                "en": "34",
+                "sv": "34"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Start at the first gate.",
+              "sv": "Börja vid första porten."
+            },
+            {
+              "en": "Follow the rule until a number breaks it.",
+              "sv": "Följ regeln tills ett tal bryter mot den."
+            },
+            {
+              "en": "After 46 you need 43, so 44 is wrong.",
+              "sv": "Efter 46 ska det stå 43, så 44 är fel."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "49",
+                  "sv": "49"
+                },
+                {
+                  "en": "46",
+                  "sv": "46"
+                },
+                {
+                  "en": "44",
+                  "sv": "44"
+                },
+                {
+                  "en": "40",
+                  "sv": "40"
+                },
+                {
+                  "en": "37",
+                  "sv": "37"
+                },
+                {
+                  "en": "34",
+                  "sv": "34"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.core-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Find the missing gate. 50, 46, 42, ?, 34, 30.",
+              "sv": "Använd lika stora steg. Hitta porten som saknas. 50, 46, 42, ?, 34, 30."
+            },
+            "options": [
+              {
+                "en": "37",
+                "sv": "37"
+              },
+              {
+                "en": "38",
+                "sv": "38"
+              },
+              {
+                "en": "40",
+                "sv": "40"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Subtract 4 each time.",
+              "sv": "Dra bort 4 varje gång."
+            },
+            {
+              "en": "Subtract 4 each time. From 42 you reach 38.",
+              "sv": "Dra bort 4 varje gång. Från 42 kommer du till 38."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "rule",
+            "step",
+            "gap"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "50",
+                  "sv": "50"
+                },
+                {
+                  "en": "46",
+                  "sv": "46"
+                },
+                {
+                  "en": "42",
+                  "sv": "42"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                },
+                {
+                  "en": "34",
+                  "sv": "34"
+                },
+                {
+                  "en": "30",
+                  "sv": "30"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.core-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule fits every gate? 51, 46, 41, 36",
+              "sv": "Vilken regel stämmer för varje port? 51, 46, 41, 36"
+            },
+            "options": [
+              {
+                "en": "Add 1",
+                "sv": "Lägg till 1"
+              },
+              {
+                "en": "Double",
+                "sv": "Dubbla"
+              },
+              {
+                "en": "Subtract 5",
+                "sv": "Dra bort 5"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Compare the first two gates.",
+              "sv": "Jämför de två första portarna."
+            },
+            {
+              "en": "Check the next pair as well.",
+              "sv": "Kontrollera nästa par också."
+            },
+            {
+              "en": "Subtract 5 to go from 51 to 46.",
+              "sv": "Dra bort 5 för att gå från 51 till 46."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "51",
+                  "sv": "51"
+                },
+                {
+                  "en": "46",
+                  "sv": "46"
+                },
+                {
+                  "en": "41",
+                  "sv": "41"
+                },
+                {
+                  "en": "36",
+                  "sv": "36"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.reading-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Which gate is wrong? 52, 50, 49, 46, 44, 42",
+              "sv": "Ta lika stora steg. Vilken port är fel? 52, 50, 49, 46, 44, 42"
+            },
+            "options": [
+              {
+                "en": "49",
+                "sv": "49"
+              },
+              {
+                "en": "50",
+                "sv": "50"
+              },
+              {
+                "en": "42",
+                "sv": "42"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Start at the first gate.",
+              "sv": "Börja vid första porten."
+            },
+            {
+              "en": "Follow the rule until a number breaks it.",
+              "sv": "Följ regeln tills ett tal bryter mot den."
+            },
+            {
+              "en": "After 50 you need 48, so 49 is wrong.",
+              "sv": "Efter 50 ska det stå 48, så 49 är fel."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "52",
+                  "sv": "52"
+                },
+                {
+                  "en": "50",
+                  "sv": "50"
+                },
+                {
+                  "en": "49",
+                  "sv": "49"
+                },
+                {
+                  "en": "46",
+                  "sv": "46"
+                },
+                {
+                  "en": "44",
+                  "sv": "44"
+                },
+                {
+                  "en": "42",
+                  "sv": "42"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.science-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule fits every gate? 53, 50, 47, 44",
+              "sv": "Vilken regel stämmer för varje port? 53, 50, 47, 44"
+            },
+            "options": [
+              {
+                "en": "Add 1",
+                "sv": "Lägg till 1"
+              },
+              {
+                "en": "Subtract 3",
+                "sv": "Dra bort 3"
+              },
+              {
+                "en": "Double",
+                "sv": "Dubbla"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Compare the first two gates.",
+              "sv": "Jämför de två första portarna."
+            },
+            {
+              "en": "Check the next pair as well.",
+              "sv": "Kontrollera nästa par också."
+            },
+            {
+              "en": "Subtract 3 to go from 53 to 50.",
+              "sv": "Dra bort 3 för att gå från 53 till 50."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "53",
+                  "sv": "53"
+                },
+                {
+                  "en": "50",
+                  "sv": "50"
+                },
+                {
+                  "en": "47",
+                  "sv": "47"
+                },
+                {
+                  "en": "44",
+                  "sv": "44"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.english-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Find the missing gate. 14, 17, 20, ?, 26, 29.",
+              "sv": "Använd lika stora steg. Hitta porten som saknas. 14, 17, 20, ?, 26, 29."
+            },
+            "options": [
+              {
+                "en": "22",
+                "sv": "22"
+              },
+              {
+                "en": "25",
+                "sv": "25"
+              },
+              {
+                "en": "23",
+                "sv": "23"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Add 3 each time.",
+              "sv": "Lägg till 3 varje gång."
+            },
+            {
+              "en": "Add 3 each time. From 20 you reach 23.",
+              "sv": "Lägg till 3 varje gång. Från 20 kommer du till 23."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "uses": [
+            "rule",
+            "step",
+            "gap"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "14",
+                  "sv": "14"
+                },
+                {
+                  "en": "17",
+                  "sv": "17"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                },
+                {
+                  "en": "26",
+                  "sv": "26"
+                },
+                {
+                  "en": "29",
+                  "sv": "29"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.geography-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use the same multiplier each time. Find the missing gate. 5, 10, 20, 40, 80, ?",
+              "sv": "Multiplicera med samma tal varje gång. Hitta porten som saknas. 5, 10, 20, 40, 80, ?"
+            },
+            "options": [
+              {
+                "en": "160",
+                "sv": "160"
+              },
+              {
+                "en": "159",
+                "sv": "159"
+              },
+              {
+                "en": "162",
+                "sv": "162"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Double the previous number.",
+              "sv": "Dubbla talet före luckan."
+            },
+            {
+              "en": "Double the previous number. From 80 you reach 160.",
+              "sv": "Dubbla talet före luckan. Från 80 kommer du till 160."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "uses": [
+            "rule",
+            "double"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5",
+                  "sv": "5"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                },
+                {
+                  "en": "40",
+                  "sv": "40"
+                },
+                {
+                  "en": "80",
+                  "sv": "80"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule fits every gate? 16, 19, 22, 25",
+              "sv": "Vilken regel stämmer för varje port? 16, 19, 22, 25"
+            },
+            "options": [
+              {
+                "en": "Double",
+                "sv": "Dubbla"
+              },
+              {
+                "en": "Add 3",
+                "sv": "Lägg till 3"
+              },
+              {
+                "en": "Subtract 1",
+                "sv": "Dra bort 1"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Compare the first two gates.",
+              "sv": "Jämför de två första portarna."
+            },
+            {
+              "en": "Check the next pair as well.",
+              "sv": "Kontrollera nästa par också."
+            },
+            {
+              "en": "Add 3 to go from 16 to 19.",
+              "sv": "Lägg till 3 för att gå från 16 till 19."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "rule",
+            "step"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "16",
+                  "sv": "16"
+                },
+                {
+                  "en": "19",
+                  "sv": "19"
+                },
+                {
+                  "en": "22",
+                  "sv": "22"
+                },
+                {
+                  "en": "25",
+                  "sv": "25"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Double each time. Which gate is wrong? 7, 14, 29, 56, 112, 224",
+              "sv": "Dubbla varje gång. Vilken port är fel? 7, 14, 29, 56, 112, 224"
+            },
+            "options": [
+              {
+                "en": "14",
+                "sv": "14"
+              },
+              {
+                "en": "224",
+                "sv": "224"
+              },
+              {
+                "en": "29",
+                "sv": "29"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Start at the first gate.",
+              "sv": "Börja vid första porten."
+            },
+            {
+              "en": "Follow the rule until a number breaks it.",
+              "sv": "Följ regeln tills ett tal bryter mot den."
+            },
+            {
+              "en": "After 14 you need 28, so 29 is wrong.",
+              "sv": "Efter 14 ska det stå 28, så 29 är fel."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "rule",
+            "double"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "14",
+                  "sv": "14"
+                },
+                {
+                  "en": "29",
+                  "sv": "29"
+                },
+                {
+                  "en": "56",
+                  "sv": "56"
+                },
+                {
+                  "en": "112",
+                  "sv": "112"
+                },
+                {
+                  "en": "224",
+                  "sv": "224"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.english-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Use equal steps. Find the missing gate. 18, 21, 24, ?, 30, 33.",
+              "sv": "Använd lika stora steg. Hitta porten som saknas. 18, 21, 24, ?, 30, 33."
+            },
+            "options": [
+              {
+                "en": "27",
+                "sv": "27"
+              },
+              {
+                "en": "26",
+                "sv": "26"
+              },
+              {
+                "en": "29",
+                "sv": "29"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Add 3 each time.",
+              "sv": "Lägg till 3 varje gång."
+            },
+            {
+              "en": "Add 3 each time. From 24 you reach 27.",
+              "sv": "Lägg till 3 varje gång. Från 24 kommer du till 27."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "uses": [
+            "rule",
+            "step",
+            "gap"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "18",
+                  "sv": "18"
+                },
+                {
+                  "en": "21",
+                  "sv": "21"
+                },
+                {
+                  "en": "24",
+                  "sv": "24"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                },
+                {
+                  "en": "30",
+                  "sv": "30"
+                },
+                {
+                  "en": "33",
+                  "sv": "33"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.geography-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule fits every gate? 9, 18, 36, 72",
+              "sv": "Vilken regel stämmer för varje port? 9, 18, 36, 72"
+            },
+            "options": [
+              {
+                "en": "Add 1",
+                "sv": "Lägg till 1"
+              },
+              {
+                "en": "Double",
+                "sv": "Dubbla"
+              },
+              {
+                "en": "Subtract 1",
+                "sv": "Dra bort 1"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Compare the first two gates.",
+              "sv": "Jämför de två första portarna."
+            },
+            {
+              "en": "Check the next pair as well.",
+              "sv": "Kontrollera nästa par också."
+            },
+            {
+              "en": "Double to go from 9 to 18.",
+              "sv": "Dubbla för att gå från 9 till 18."
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "uses": [
+            "rule",
+            "double"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "9",
+                  "sv": "9"
+                },
+                {
+                  "en": "18",
+                  "sv": "18"
+                },
+                {
+                  "en": "36",
+                  "sv": "36"
+                },
+                {
+                  "en": "72",
+                  "sv": "72"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The steps repeat in pairs. Find the missing gate. 5, 9, 14, ?, 23, 27.",
+              "sv": "Stegen upprepas i par. Hitta porten som saknas. 5, 9, 14, ?, 23, 27."
+            },
+            "options": [
+              {
+                "en": "17",
+                "sv": "17"
+              },
+              {
+                "en": "20",
+                "sv": "20"
+              },
+              {
+                "en": "18",
+                "sv": "18"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Alternate +4 and +5.",
+              "sv": "Växla mellan +4 och +5."
+            },
+            {
+              "en": "Alternate +4 and +5. From 14 you reach 18.",
+              "sv": "Växla mellan +4 och +5. Från 14 kommer du till 18."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "rule",
+            "alternate",
+            "gap"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5",
+                  "sv": "5"
+                },
+                {
+                  "en": "9",
+                  "sv": "9"
+                },
+                {
+                  "en": "14",
+                  "sv": "14"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                },
+                {
+                  "en": "23",
+                  "sv": "23"
+                },
+                {
+                  "en": "27",
+                  "sv": "27"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Alternate +2 and +6. Which gate is wrong? 6, 8, 14, 16, 23, 24",
+              "sv": "Växla mellan +2 och +6. Vilken port är fel? 6, 8, 14, 16, 23, 24"
+            },
+            "options": [
+              {
+                "en": "23",
+                "sv": "23"
+              },
+              {
+                "en": "8",
+                "sv": "8"
+              },
+              {
+                "en": "24",
+                "sv": "24"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Start at the first gate.",
+              "sv": "Börja vid första porten."
+            },
+            {
+              "en": "Follow the rule until a number breaks it.",
+              "sv": "Följ regeln tills ett tal bryter mot den."
+            },
+            {
+              "en": "After 16 you need 22, so 23 is wrong.",
+              "sv": "Efter 16 ska det stå 22, så 23 är fel."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "rule",
+            "alternate"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "14",
+                  "sv": "14"
+                },
+                {
+                  "en": "16",
+                  "sv": "16"
+                },
+                {
+                  "en": "23",
+                  "sv": "23"
+                },
+                {
+                  "en": "24",
+                  "sv": "24"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The steps repeat in pairs. Find the missing gate. 7, 10, 17, ?, 27, 30.",
+              "sv": "Stegen upprepas i par. Hitta porten som saknas. 7, 10, 17, ?, 27, 30."
+            },
+            "options": [
+              {
+                "en": "19",
+                "sv": "19"
+              },
+              {
+                "en": "20",
+                "sv": "20"
+              },
+              {
+                "en": "22",
+                "sv": "22"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Alternate +3 and +7.",
+              "sv": "Växla mellan +3 och +7."
+            },
+            {
+              "en": "Alternate +3 and +7. From 17 you reach 20.",
+              "sv": "Växla mellan +3 och +7. Från 17 kommer du till 20."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "rule",
+            "alternate",
+            "gap"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "10",
+                  "sv": "10"
+                },
+                {
+                  "en": "17",
+                  "sv": "17"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                },
+                {
+                  "en": "27",
+                  "sv": "27"
+                },
+                {
+                  "en": "30",
+                  "sv": "30"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Alternate +4 and +8. Which gate is wrong? 8, 12, 20, 24, 33, 36",
+              "sv": "Växla mellan +4 och +8. Vilken port är fel? 8, 12, 20, 24, 33, 36"
+            },
+            "options": [
+              {
+                "en": "12",
+                "sv": "12"
+              },
+              {
+                "en": "36",
+                "sv": "36"
+              },
+              {
+                "en": "33",
+                "sv": "33"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Start at the first gate.",
+              "sv": "Börja vid första porten."
+            },
+            {
+              "en": "Follow the rule until a number breaks it.",
+              "sv": "Följ regeln tills ett tal bryter mot den."
+            },
+            {
+              "en": "After 24 you need 32, so 33 is wrong.",
+              "sv": "Efter 24 ska det stå 32, så 33 är fel."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "rule",
+            "alternate"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "12",
+                  "sv": "12"
+                },
+                {
+                  "en": "20",
+                  "sv": "20"
+                },
+                {
+                  "en": "24",
+                  "sv": "24"
+                },
+                {
+                  "en": "33",
+                  "sv": "33"
+                },
+                {
+                  "en": "36",
+                  "sv": "36"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The steps repeat in pairs. Find the missing gate. 9, 11, 16, ?, 23, 25.",
+              "sv": "Stegen upprepas i par. Hitta porten som saknas. 9, 11, 16, ?, 23, 25."
+            },
+            "options": [
+              {
+                "en": "18",
+                "sv": "18"
+              },
+              {
+                "en": "17",
+                "sv": "17"
+              },
+              {
+                "en": "20",
+                "sv": "20"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Look at the first three gates.",
+              "sv": "Titta på de tre första portarna."
+            },
+            {
+              "en": "Alternate +2 and +5.",
+              "sv": "Växla mellan +2 och +5."
+            },
+            {
+              "en": "Alternate +2 and +5. From 16 you reach 18.",
+              "sv": "Växla mellan +2 och +5. Från 16 kommer du till 18."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "rule",
+            "alternate",
+            "gap"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "9",
+                  "sv": "9"
+                },
+                {
+                  "en": "11",
+                  "sv": "11"
+                },
+                {
+                  "en": "16",
+                  "sv": "16"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                },
+                {
+                  "en": "23",
+                  "sv": "23"
+                },
+                {
+                  "en": "25",
+                  "sv": "25"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.logic.skill-map.skill-map",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each gate to review a pattern rule.",
+            "sv": "Öppna varje port för att repetera en mönsterregel."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Equal steps",
+                  "sv": "Lika stora steg"
+                },
+                {
+                  "en": "Count backwards",
+                  "sv": "Räkna bakåt"
+                },
+                {
+                  "en": "Double or alternate",
+                  "sv": "Dubbla eller växla"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Equal steps",
+                "sv": "Lika stora steg"
+              },
+              "reveal": {
+                "en": "Subtract each number from the next one to find the step. If every step is +3, add 3 again.",
+                "sv": "Ta nästa tal minus talet före för att hitta steget. Om varje steg är +3 lägger du till 3 igen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 → 5 → 8",
+                      "sv": "2 → 5 → 8"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Count backwards",
+                "sv": "Räkna bakåt"
+              },
+              "reveal": {
+                "en": "If the numbers get smaller, find how much you take away each time. To fill a gap, check the step on both sides.",
+                "sv": "Om talen blir mindre tar du reda på hur mycket du drar bort varje gång. Kontrollera steget på båda sidor om en lucka."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "14 → 10 → 6",
+                      "sv": "14 → 10 → 6"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Double or alternate",
+                "sv": "Dubbla eller växla"
+              },
+              "reveal": {
+                "en": "Doubling means multiplying by two. If the gaps alternate, repeat the two steps in the same order, like +2, +5, +2, +5.",
+                "sv": "Att dubbla är att multiplicera med två. Om stegen växlar upprepar du dem i samma ordning, till exempel +2, +5, +2, +5."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 → 4 → 8 → 16",
+                      "sv": "2 → 4 → 8 → 16"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "rule",
+            "step",
+            "gap",
+            "double",
+            "alternate"
+          ]
+        }
+      ]
+    }
+  ]
+}

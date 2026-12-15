@@ -1,0 +1,1218 @@
+{
+  "unit": "reading.read-comp.balloon-article",
+  "lessons": [
+    {
+      "id": "reading.read-comp.balloon-article.definitions",
+      "subject": "reading",
+      "unit": "reading.read-comp.balloon-article",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Finding a definition in context",
+        "sv": "Förklaringar i texten"
+      },
+      "summary": {
+        "en": "Look for a term beside its definition. Writers often connect them with “called”.",
+        "sv": "Leta efter en förklaring bredvid begreppet. Ord som ”kallas” binder ofta ihop dem."
+      },
+      "beats": [
+        {
+          "id": "balloon-article-definitions-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Term",
+                  "sv": "Begrepp"
+                },
+                {
+                  "en": "Definition",
+                  "sv": "Förklaring"
+                },
+                {
+                  "en": "Example",
+                  "sv": "Exempel"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Look for a term beside its definition. Writers often connect them with “called”.",
+                "sv": "Leta efter en förklaring bredvid begreppet. Ord som ”kallas” binder ofta ihop dem."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Starting substances are called reactants.” Read backwards from “reactants” to find its meaning.",
+                "sv": "”Ämnena man börjar med kallas reaktanter.” Läs orden före ”kallas”."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Finding a definition in context",
+                "sv": "Förklaringar i texten"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Picture the scene as you read. Nearby words help you choose the meaning that fits.",
+                "sv": "Tänk dig hur det ser ut när du läser. Orden runt omkring hjälper dig att välja rätt betydelse."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Context clues",
+                "sv": "Ledtrådar i texten"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The path was narrow, so we had to walk one behind the other.” The last part helps you work out that narrow means there was little room across.",
+                "sv": "”Stigen var smal, så vi fick gå på led.” Slutet hjälper dig att förstå att smal betyder att det är ont om plats på bredden."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Narrow → single file",
+                      "sv": "Smalt → gå på led"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-vocab.context.simple"
+          ]
+        },
+        {
+          "id": "balloon-article-definitions-model-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which phrase defines “reactants”?",
+              "sv": "Vilka ord förklarar ”reaktanter”?"
+            },
+            "options": [
+              {
+                "en": "Starting substances",
+                "sv": "Ämnena man börjar med"
+              },
+              {
+                "en": "The container",
+                "sv": "Behållaren"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.balloon-article.definitions.text"
+          },
+          "why": "balloon-article-definitions-model",
+          "feedback": {
+            "en": "Read on both sides of the clue word. Find the term and its explanation.",
+            "sv": "Läs på båda sidor om ordet som ger dig en ledtråd. Hitta begreppet och förklaringen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Term",
+                  "sv": "Begrepp"
+                },
+                {
+                  "en": "Definition",
+                  "sv": "Förklaring"
+                },
+                {
+                  "en": "Example",
+                  "sv": "Exempel"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.balloon-article.definitions.text"
+        },
+        {
+          "id": "balloon-article-definitions-connect",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "pairs": [
+            [
+              {
+                "en": "Reactant",
+                "sv": "Reaktant"
+              },
+              {
+                "en": "A starting substance",
+                "sv": "Ett ämne man börjar med"
+              }
+            ],
+            [
+              {
+                "en": "Product",
+                "sv": "Produkt"
+              },
+              {
+                "en": "A substance formed in a reaction",
+                "sv": "Ett ämne som bildas i en reaktion"
+              }
+            ],
+            [
+              {
+                "en": "Glucose",
+                "sv": "Glukos"
+              },
+              {
+                "en": "A kind of sugar",
+                "sv": "En sorts socker"
+              }
+            ]
+          ],
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.balloon-article.definitions.text"
+        },
+        {
+          "id": "balloon-article-definitions-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Term",
+                  "sv": "Begrepp"
+                },
+                {
+                  "en": "Definition",
+                  "sv": "Förklaring"
+                },
+                {
+                  "en": "Example",
+                  "sv": "Exempel"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“Starting substances are called reactants.” Read backwards from “reactants” to find its meaning.",
+            "sv": "”Ämnena man börjar med kallas reaktanter.” Läs orden före ”kallas”."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“Starting substances are called reactants.” Read backwards from “reactants” to find its meaning.",
+                "sv": "”Ämnena man börjar med kallas reaktanter.” Läs orden före ”kallas”."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "“The new substances are known as products.” Follow the same clue.",
+                "sv": "”De nya ämnena kallas produkter.” Använd samma ledtråd."
+              }
+            }
+          ]
+        },
+        {
+          "id": "balloon-article-definitions-work-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What are products in this passage?",
+              "sv": "Vad betyder ”produkter” i den här texten?"
+            },
+            "options": [
+              {
+                "en": "Starting substances",
+                "sv": "Ämnena man börjar med"
+              },
+              {
+                "en": "New substances",
+                "sv": "Nya ämnen"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.balloon-article.definitions.text"
+          },
+          "why": "balloon-article-definitions-work",
+          "feedback": {
+            "en": "Read on both sides of the clue word. Find the term and its explanation.",
+            "sv": "Läs på båda sidor om ordet som ger dig en ledtråd. Hitta begreppet och förklaringen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Term",
+                  "sv": "Begrepp"
+                },
+                {
+                  "en": "Definition",
+                  "sv": "Förklaring"
+                },
+                {
+                  "en": "Example",
+                  "sv": "Exempel"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.balloon-article.definitions.text"
+        },
+        {
+          "id": "balloon-article-definitions-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "balloon-article-definitions-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "“Plants make a sugar called glucose.” Which word names the sugar?",
+              "sv": "”Växter bildar ett socker som kallas glukos.” Vad heter sockret?"
+            },
+            "options": [
+              {
+                "en": "Plants",
+                "sv": "Växter"
+              },
+              {
+                "en": "Sugar",
+                "sv": "Socker"
+              },
+              {
+                "en": "Glucose",
+                "sv": "Glukos"
+              }
+            ],
+            "answer": 2,
+            "passageId": "reading.read-comp.balloon-article.definitions.text"
+          },
+          "feedback": {
+            "en": "Read on both sides of the clue word. Find the term and its explanation.",
+            "sv": "Läs på båda sidor om ordet som ger dig en ledtråd. Hitta begreppet och förklaringen."
+          },
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.balloon-article.definitions.text"
+        },
+        {
+          "id": "balloon-article-definitions-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What other phrase can signal a definition?",
+            "sv": "Vilka andra ord kan visa att något förklaras?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.balloon-article.definitions.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.balloon-article.definitions.text",
+        "en": "“Starting substances are called reactants.” Read backwards from “reactants” to find its meaning.\n\n“The new substances are known as products.” Follow the same clue.\n\n“Plants make a sugar called glucose.”",
+        "sv": "”Ämnena man börjar med kallas reaktanter.” Läs orden före ”kallas”.\n\n”De nya ämnena kallas produkter.” Använd samma ledtråd.\n\n”Växter bildar ett socker som kallas glukos.”"
+      }
+    },
+    {
+      "id": "reading.read-comp.balloon-article.explanations",
+      "subject": "reading",
+      "unit": "reading.read-comp.balloon-article",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Linking observations to explanations",
+        "sv": "Observation och förklaring"
+      },
+      "summary": {
+        "en": "An observation describes what you notice. An explanation tells why it happens.",
+        "sv": "En observation beskriver vad du märker. En förklaring berättar varför det händer."
+      },
+      "beats": [
+        {
+          "id": "balloon-article-explanations-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Observation",
+                  "sv": "Observation"
+                },
+                {
+                  "en": "Explanation",
+                  "sv": "Förklaring"
+                },
+                {
+                  "en": "Evidence",
+                  "sv": "Belägg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An observation describes what you notice. An explanation tells why it happens.",
+                "sv": "En observation beskriver vad du märker. En förklaring berättar varför det händer."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“The balloon grew because gas entered it.” The word “because” introduces a cause.",
+                "sv": "”Ballongen blev större för att gas kom in.” Orsaken står efter ”för att”."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Linking observations to explanations",
+                "sv": "Observation och förklaring"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Put the events in order. Then you can tell what happened first and what changed next.",
+                "sv": "Ordna händelserna i tur och ordning. Då ser du vad som hände först och vad som ändrades sedan."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Cause and effect",
+                "sv": "Orsak och följd"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The path flooded because it rained.” Rain is the cause, and water on the path is the effect.",
+                "sv": "”Stigen svämmade över för att det regnade.” Regnet är orsaken och vattnet på stigen är följden."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Rain",
+                      "sv": "Regn"
+                    },
+                    {
+                      "en": "Flooded path",
+                      "sv": "Översvämmad stig"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "evidence",
+            "gas",
+            "melting",
+            "clue"
+          ]
+        },
+        {
+          "id": "balloon-article-explanations-model-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did people notice about the balloon?",
+              "sv": "Vad lade man märke till hos ballongen?"
+            },
+            "options": [
+              {
+                "en": "A hole let vapour out.",
+                "sv": "Ånga kom ut genom ett hål."
+              },
+              {
+                "en": "It grew.",
+                "sv": "Den blev större."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.balloon-article.explanations.text"
+          },
+          "why": "balloon-article-explanations-model",
+          "feedback": {
+            "en": "To connect evidence to an idea, name the detail that supports the explanation.",
+            "sv": "Peka på den detalj som visar varför förklaringen är rimlig."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Observation",
+                  "sv": "Observation"
+                },
+                {
+                  "en": "Explanation",
+                  "sv": "Förklaring"
+                },
+                {
+                  "en": "Evidence",
+                  "sv": "Belägg"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "evidence"
+          ],
+          "passageId": "reading.read-comp.balloon-article.explanations.text"
+        },
+        {
+          "id": "balloon-article-explanations-connect",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "pairs": [
+            [
+              {
+                "en": "What did you see?",
+                "sv": "Vad såg du?"
+              },
+              {
+                "en": "The balloon grew.",
+                "sv": "Ballongen blev större."
+              }
+            ],
+            [
+              {
+                "en": "What caused it?",
+                "sv": "Vad orsakade det?"
+              },
+              {
+                "en": "Gas entered the balloon.",
+                "sv": "Det kom in gas i ballongen."
+              }
+            ],
+            [
+              {
+                "en": "Which detail points to a physical change?",
+                "sv": "Vad tyder på en fysikalisk förändring?"
+              },
+              {
+                "en": "The substance stayed the same.",
+                "sv": "Det var fortfarande samma ämne."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "gas"
+          ],
+          "passageId": "reading.read-comp.balloon-article.explanations.text"
+        },
+        {
+          "id": "balloon-article-explanations-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Observation",
+                  "sv": "Observation"
+                },
+                {
+                  "en": "Explanation",
+                  "sv": "Förklaring"
+                },
+                {
+                  "en": "Evidence",
+                  "sv": "Belägg"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“The balloon grew because gas entered it.” The word “because” introduces a cause.",
+            "sv": "”Ballongen blev större för att gas kom in.” Orsaken står efter ”för att”."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“The balloon grew because gas entered it.” The word “because” introduces a cause.",
+                "sv": "”Ballongen blev större för att gas kom in.” Orsaken står efter ”för att”."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "“The lid stayed dry because the vapour escaped through a hole.”",
+                "sv": "”Locket höll sig torrt eftersom ångan kom ut genom ett hål.”"
+              }
+            }
+          ]
+        },
+        {
+          "id": "balloon-article-explanations-work-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What explains the dry lid?",
+              "sv": "Vad förklarar att locket var torrt?"
+            },
+            "options": [
+              {
+                "en": "Vapour escaped through a hole.",
+                "sv": "Ångan kom ut genom ett hål."
+              },
+              {
+                "en": "The lid stayed dry.",
+                "sv": "Locket höll sig torrt."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.balloon-article.explanations.text"
+          },
+          "why": "balloon-article-explanations-work",
+          "feedback": {
+            "en": "To connect evidence to an idea, name the detail that supports the explanation.",
+            "sv": "Peka på den detalj som visar varför förklaringen är rimlig."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Observation",
+                  "sv": "Observation"
+                },
+                {
+                  "en": "Explanation",
+                  "sv": "Förklaring"
+                },
+                {
+                  "en": "Evidence",
+                  "sv": "Belägg"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "evidence"
+          ],
+          "passageId": "reading.read-comp.balloon-article.explanations.text"
+        },
+        {
+          "id": "balloon-article-explanations-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "balloon-article-explanations-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "“Wax melted beside the heater. It was still wax.” Which detail supports a physical change?",
+              "sv": "”Vax smälte vid elementet. Det var fortfarande vax.” Vilken detalj tyder på en fysikalisk förändring?"
+            },
+            "options": [
+              {
+                "en": "It was beside the heater.",
+                "sv": "Det var vid elementet."
+              },
+              {
+                "en": "It was still wax.",
+                "sv": "Det var fortfarande vax."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.balloon-article.explanations.text"
+          },
+          "feedback": {
+            "en": "To connect evidence to an idea, name the detail that supports the explanation.",
+            "sv": "Peka på den detalj som visar varför förklaringen är rimlig."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "melting"
+          ],
+          "passageId": "reading.read-comp.balloon-article.explanations.text"
+        },
+        {
+          "id": "balloon-article-explanations-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which clue would distinguish escaping gas from gas staying inside?",
+            "sv": "Vilken ledtråd visar om gasen kommer ut eller stannar kvar?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect",
+            "clue",
+            "gas"
+          ],
+          "passageId": "reading.read-comp.balloon-article.explanations.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.balloon-article.explanations.text",
+        "en": "“The balloon grew because gas entered it.” The word “because” introduces a cause.\n\n“The lid stayed dry because the vapour escaped through a hole.”\n\n“Wax melted beside the heater. It was still wax.”",
+        "sv": "”Ballongen blev större för att gas kom in.” Orsaken står efter ”för att”.\n\n”Locket höll sig torrt eftersom ångan kom ut genom ett hål.”\n\n”Vax smälte vid elementet. Det var fortfarande vax.”"
+      }
+    },
+    {
+      "id": "reading.read-comp.balloon-article.main-idea",
+      "subject": "reading",
+      "unit": "reading.read-comp.balloon-article",
+      "skills": [
+        "read-comp.ideas.main"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "The hook and the main idea",
+        "sv": "Inledning och huvudtanke"
+      },
+      "summary": {
+        "en": "An opening can raise a question. The main idea connects the details that answer it.",
+        "sv": "En inledning kan väcka en fråga. Huvudtanken knyter ihop detaljerna som svarar på den."
+      },
+      "beats": [
+        {
+          "id": "balloon-article-main-idea-model",
+          "type": "explainer",
+          "skill": "read-comp.ideas.main",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Opening question",
+                  "sv": "Inledande fråga"
+                },
+                {
+                  "en": "Supporting details",
+                  "sv": "Detaljer som stöder huvudtanken"
+                },
+                {
+                  "en": "Main idea",
+                  "sv": "Huvudtanke"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An opening can raise a question. The main idea connects the details that answer it.",
+                "sv": "En inledning kan väcka en fråga. Huvudtanken knyter ihop detaljerna som svarar på den."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Why is the glass wet?” draws you in. The rest explains condensation.",
+                "sv": "”Varför är glaset vått?” väcker nyfikenhet. Resten förklarar kondensation."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "The hook and the main idea",
+                "sv": "Inledning och huvudtanke"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "What should someone remember afterwards? Pick the main point and the details that bring it to life.",
+                "sv": "Vad ska man minnas efteråt? Välj ut det viktigaste och detaljerna som gör det levande."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "The main idea",
+                "sv": "Huvudtanken"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Three pages might describe one team trying again after mistakes. A good summary keeps that big idea even when it leaves out the scores.",
+                "sv": "Tre sidor kan handla om ett lag som försöker igen efter misstag. En bra sammanfattning tar med den tanken även om poängen inte är med."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Mistake → try again",
+                      "sv": "Misstag → försök igen"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.ideas.main",
+            "main-idea",
+            "condensation"
+          ]
+        },
+        {
+          "id": "balloon-article-main-idea-model-check",
+          "type": "check",
+          "skill": "read-comp.ideas.main",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why open with a wet glass?",
+              "sv": "Varför börja med ett vått glas?"
+            },
+            "options": [
+              {
+                "en": "To raise a question the text answers",
+                "sv": "För att väcka en fråga som texten besvarar"
+              },
+              {
+                "en": "To list every detail",
+                "sv": "För att räkna upp alla detaljer"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.balloon-article.main-idea.text"
+          },
+          "why": "balloon-article-main-idea-model",
+          "feedback": {
+            "en": "Pick the idea supported by several details. A single interesting fact may be too narrow.",
+            "sv": "Välj tanken som stöds av flera detaljer. Ett enda intressant faktum kanske bara täcker en liten del av texten."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Opening question",
+                  "sv": "Inledande fråga"
+                },
+                {
+                  "en": "Supporting details",
+                  "sv": "Detaljer som stöder huvudtanken"
+                },
+                {
+                  "en": "Main idea",
+                  "sv": "Huvudtanke"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.ideas.main",
+            "main-idea"
+          ],
+          "passageId": "reading.read-comp.balloon-article.main-idea.text"
+        },
+        {
+          "id": "balloon-article-main-idea-connect",
+          "type": "match",
+          "skill": "read-comp.ideas.main",
+          "pairs": [
+            [
+              {
+                "en": "Hook",
+                "sv": "Inledning som väcker nyfikenhet"
+              },
+              {
+                "en": "Why is the glass wet?",
+                "sv": "Varför är glaset vått?"
+              }
+            ],
+            [
+              {
+                "en": "Detail",
+                "sv": "Detalj"
+              },
+              {
+                "en": "Droplets appear on the glass.",
+                "sv": "Droppar bildas på glaset."
+              }
+            ],
+            [
+              {
+                "en": "Main idea",
+                "sv": "Huvudtanke"
+              },
+              {
+                "en": "Water vapour can condense.",
+                "sv": "Vattenånga kan kondensera."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.ideas.main",
+            "main-idea",
+            "condensation"
+          ],
+          "passageId": "reading.read-comp.balloon-article.main-idea.text"
+        },
+        {
+          "id": "balloon-article-main-idea-work",
+          "type": "worked",
+          "skill": "read-comp.ideas.main",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Opening question",
+                  "sv": "Inledande fråga"
+                },
+                {
+                  "en": "Supporting details",
+                  "sv": "Detaljer som stöder huvudtanken"
+                },
+                {
+                  "en": "Main idea",
+                  "sv": "Huvudtanke"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“Why is the glass wet?” draws you in. The rest explains condensation.",
+            "sv": "”Varför är glaset vått?” väcker nyfikenhet. Resten förklarar kondensation."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“Why is the glass wet?” draws you in. The rest explains condensation.",
+                "sv": "”Varför är glaset vått?” väcker nyfikenhet. Resten förklarar kondensation."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "A text starts with a fogged mirror. Then it explains where droplets come from.",
+                "sv": "En text börjar med en immig spegel. Sedan förklarar den var vattendropparna kommer från."
+              }
+            }
+          ]
+        },
+        {
+          "id": "balloon-article-main-idea-work-check",
+          "type": "check",
+          "skill": "read-comp.ideas.main",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which idea covers the mirror example?",
+              "sv": "Vilken tanke förklarar exemplet med spegeln?"
+            },
+            "options": [
+              {
+                "en": "Mirrors can be square.",
+                "sv": "Speglar kan vara fyrkantiga."
+              },
+              {
+                "en": "Water vapour can form droplets on a cooler surface.",
+                "sv": "Vattenånga kan bilda droppar på en svalare yta."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.balloon-article.main-idea.text"
+          },
+          "why": "balloon-article-main-idea-work",
+          "feedback": {
+            "en": "Pick the idea supported by several details. A single interesting fact may be too narrow.",
+            "sv": "Välj tanken som stöds av flera detaljer. Ett enda intressant faktum kanske bara täcker en liten del av texten."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Opening question",
+                  "sv": "Inledande fråga"
+                },
+                {
+                  "en": "Supporting details",
+                  "sv": "Detaljer som stöder huvudtanken"
+                },
+                {
+                  "en": "Main idea",
+                  "sv": "Huvudtanke"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.ideas.main",
+            "main-idea"
+          ],
+          "passageId": "reading.read-comp.balloon-article.main-idea.text"
+        },
+        {
+          "id": "balloon-article-main-idea-check",
+          "type": "check",
+          "skill": "read-comp.ideas.main",
+          "why": "balloon-article-main-idea-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A text explains why a spoon warms in soup. What is its main idea?",
+              "sv": "En text förklarar varför en sked blir varm i soppa. Vad är huvudtanken?"
+            },
+            "options": [
+              {
+                "en": "Heat moves from the soup into the spoon.",
+                "sv": "Värme överförs från soppan till skeden."
+              },
+              {
+                "en": "The spoon is silver.",
+                "sv": "Skeden är silverfärgad."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.balloon-article.main-idea.text"
+          },
+          "feedback": {
+            "en": "Pick the idea supported by several details. A single interesting fact may be too narrow.",
+            "sv": "Välj tanken som stöds av flera detaljer. Ett enda intressant faktum kanske bara täcker en liten del av texten."
+          },
+          "uses": [
+            "read-comp.ideas.main",
+            "main-idea"
+          ],
+          "passageId": "reading.read-comp.balloon-article.main-idea.text"
+        },
+        {
+          "id": "balloon-article-main-idea-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What was the main thing the text taught you about the spoon in the soup? (e.g. heat moved into the spoon)",
+            "sv": "Vad var det viktigaste texten berättade om skeden i soppan? (t.ex. värmen gick över till skeden)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.ideas.main"
+          ],
+          "passageId": "reading.read-comp.balloon-article.main-idea.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.balloon-article.main-idea.text",
+        "en": "“Why is the glass wet?” draws you in. The rest explains condensation.\n\nA text starts with a fogged mirror. Then it explains where droplets come from.\n\nA text explains why a spoon warms in soup.",
+        "sv": "”Varför är glaset vått?” väcker nyfikenhet. Resten förklarar kondensation.\n\nEn text börjar med en immig spegel. Sedan förklarar den var vattendropparna kommer från.\n\nEn text förklarar varför en sked blir varm i soppa."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-3",
+      "lessons": [
+        "reading.read-comp.balloon-article.definitions",
+        "reading.read-comp.balloon-article.explanations",
+        "reading.read-comp.balloon-article.main-idea"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-3",
+      "q": 0,
+      "beat": "balloon-article-definitions-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "6-3",
+      "q": 1,
+      "beat": "balloon-article-definitions-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "6-3",
+      "q": 2,
+      "beat": "balloon-article-definitions-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "6-3",
+      "q": 3,
+      "beat": "balloon-article-explanations-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "6-3",
+      "q": 4,
+      "beat": "balloon-article-explanations-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "6-3",
+      "q": 5,
+      "beat": "balloon-article-explanations-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "6-3",
+      "q": 6,
+      "beat": "balloon-article-definitions-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "6-3",
+      "q": 7,
+      "beat": "balloon-article-explanations-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "6-3",
+      "q": 8,
+      "beat": "balloon-article-main-idea-work",
+      "skill": "read-comp.ideas.main"
+    },
+    {
+      "mission": "6-3",
+      "q": 9,
+      "beat": "balloon-article-main-idea-work",
+      "skill": "read-comp.ideas.main"
+    }
+  ]
+}

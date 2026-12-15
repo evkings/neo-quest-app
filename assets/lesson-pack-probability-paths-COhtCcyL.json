@@ -1,0 +1,464 @@
+{
+  "unit": "maths.data.probability-paths",
+  "lessons": [
+    {
+      "id": "maths.data.probability-paths.lesson",
+      "subject": "maths",
+      "unit": "maths.data.probability-paths",
+      "skills": [
+        "data.chance.trees"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Statistics and probability"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Multiply along probability paths",
+        "sv": "Sannolikhet i träddiagram"
+      },
+      "summary": {
+        "en": "Multiply branch probabilities along a path. Add separate paths that satisfy the same event.",
+        "sv": "Multiplicera grenarnas sannolikheter längs en väg. Addera sannolikheterna för skilda vägar som uppfyller samma villkor."
+      },
+      "beats": [
+        {
+          "id": "probability-paths-model",
+          "type": "explainer",
+          "skill": "data.chance.trees",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start → blue (3/5)",
+                  "sv": "Start → blå (3/5)"
+                },
+                {
+                  "en": "Blue → red (2/4)",
+                  "sv": "Blå → röd (2/4)"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Draw from three blue and two red tokens without replacement. After blue, four tokens remain.",
+                "sv": "Dra en bricka bland tre blå och två röda. Lägg inte tillbaka den. Efter en blå bricka finns fyra brickor kvar."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Multiply along probability paths",
+                "sv": "Sannolikhet i träddiagram"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "You cannot know the next random result for sure. Count the possible results to judge how likely each one is.",
+                "sv": "Du kan inte veta säkert hur nästa slumpförsök går. Räkna de möjliga resultaten för att bedöma hur troliga de är."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Possible paths",
+                "sv": "Möjliga vägar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Toss a coin twice. Heads then tails and tails then heads are two different paths, even though both give one of each.",
+                "sv": "Kasta ett mynt två gånger. Krona följt av klave och klave följt av krona är två olika vägar, trots att båda ger en av varje."
+              }
+            },
+            {
+              "heading": {
+                "en": "Without replacement",
+                "sv": "Utan återläggning"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Keep the first token out. If you take a red token from two red and two blue, just one of the three left is red.",
+                "sv": "Lägg den första brickan åt sidan. Tar du en röd av två röda och två blå är bara en av de tre som är kvar röd."
+              }
+            },
+            {
+              "heading": {
+                "en": "Combined probability",
+                "sv": "Sannolikhet i flera steg"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Probability means the chance of an event. Multiply along a path, so two independent halves give ½ × ½ = ¼. Add paths that cannot both happen.",
+                "sv": "Sannolikhet betyder chansen att något händer. Multiplicera längs en väg, så två oberoende halvor ger ½ × ½ = ¼. Addera vägar som inte kan inträffa samtidigt."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "½ × ½ = ¼",
+                      "sv": "½ × ½ = ¼"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "data.chance.trees",
+            "probability"
+          ]
+        },
+        {
+          "id": "probability-paths-model-check",
+          "type": "check",
+          "skill": "data.chance.trees",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the chance of red on the next draw after blue?",
+              "sv": "Du drog först en blå bricka. Vad är sannolikheten att nästa bricka är röd?"
+            },
+            "options": [
+              {
+                "en": "2/4",
+                "sv": "2/4"
+              },
+              {
+                "en": "2/5",
+                "sv": "2/5"
+              },
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "probability-paths-model",
+          "feedback": {
+            "en": "Both red tokens remain, but the total has dropped to four.",
+            "sv": "Båda röda brickorna är kvar. Nu finns det bara fyra brickor totalt."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start → blue (3/5)",
+                  "sv": "Start → blå (3/5)"
+                },
+                {
+                  "en": "Blue → red (2/4)",
+                  "sv": "Blå → röd (2/4)"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "data.chance.trees",
+            "probability"
+          ]
+        },
+        {
+          "id": "probability-paths-try",
+          "type": "match",
+          "skill": "data.chance.trees",
+          "pairs": [
+            [
+              {
+                "en": "Blue then red",
+                "sv": "Blå sedan röd"
+              },
+              {
+                "en": "3/5 × 2/4",
+                "sv": "3/5 × 2/4"
+              }
+            ],
+            [
+              {
+                "en": "Red then blue",
+                "sv": "Röd sedan blå"
+              },
+              {
+                "en": "2/5 × 3/4",
+                "sv": "2/5 × 3/4"
+              }
+            ],
+            [
+              {
+                "en": "Red then red",
+                "sv": "Röd sedan röd"
+              },
+              {
+                "en": "2/5 × 1/4",
+                "sv": "2/5 × 1/4"
+              }
+            ]
+          ],
+          "uses": [
+            "data.chance.trees"
+          ]
+        },
+        {
+          "id": "probability-paths-worked",
+          "type": "worked",
+          "skill": "data.chance.trees",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6/20 + 6/20",
+                  "sv": "6/20 + 6/20"
+                },
+                {
+                  "en": "= 12/20",
+                  "sv": "= 12/20"
+                },
+                {
+                  "en": "= 3/5",
+                  "sv": "= 3/5"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Find the chance of drawing one of each colour. The two paths are blue-red and red-blue.",
+                "sv": "Beräkna chansen att dra en av varje färg. Vägarna är blå–röd och röd–blå."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Bl → R",
+                      "sv": "Bl → R"
+                    },
+                    {
+                      "en": "R → Bl",
+                      "sv": "R → Bl"
+                    }
+                  ]
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Multiply along each path. The path probabilities are 6/20 and 6/20.",
+                "sv": "Multiplicera längs varje väg. Båda vägarna har sannolikheten 6/20."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "3/5 × 2/4",
+                      "sv": "3/5 × 2/4"
+                    },
+                    {
+                      "en": "2/5 × 3/4",
+                      "sv": "2/5 × 3/4"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "probability-paths-worked-check",
+          "type": "check",
+          "skill": "data.chance.trees",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the total probability of one of each colour?",
+              "sv": "Vad är sannolikheten för en bricka av varje färg?"
+            },
+            "options": [
+              {
+                "en": "6/20",
+                "sv": "6/20"
+              },
+              {
+                "en": "12/20",
+                "sv": "12/20"
+              },
+              {
+                "en": "36/400",
+                "sv": "36/400"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "probability-paths-worked",
+          "feedback": {
+            "en": "In two draws, you can follow only one of these paths. Add the probabilities of the two paths.",
+            "sv": "Vid två dragningar kan du bara följa en av vägarna. Addera sannolikheterna för de två vägarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3/5 × 2/4",
+                  "sv": "3/5 × 2/4"
+                },
+                {
+                  "en": "2/5 × 3/4",
+                  "sv": "2/5 × 3/4"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "data.chance.trees",
+            "probability"
+          ]
+        },
+        {
+          "id": "probability-paths-worked-2",
+          "type": "worked",
+          "skill": "data.chance.trees",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6/20 + 6/20",
+                  "sv": "6/20 + 6/20"
+                },
+                {
+                  "en": "= 12/20",
+                  "sv": "= 12/20"
+                },
+                {
+                  "en": "= 3/5",
+                  "sv": "= 3/5"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The combined probability is 12/20, which simplifies to 3/5.",
+                "sv": "Den sammanlagda sannolikheten är 12/20. Det kan du förkorta till 3/5."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "6/20 + 6/20",
+                      "sv": "6/20 + 6/20"
+                    },
+                    {
+                      "en": "= 12/20",
+                      "sv": "= 12/20"
+                    },
+                    {
+                      "en": "= 3/5",
+                      "sv": "= 3/5"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "probability-paths-check",
+          "type": "check",
+          "skill": "data.chance.trees",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A bag contains two white and two black tokens. Draw twice without replacement. What is P(both white)?",
+              "sv": "I en påse finns två vita och två svarta brickor. Dra två utan återläggning. Vad är P(båda vita)?"
+            },
+            "options": [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "1/3",
+                "sv": "1/3"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              }
+            ],
+            "answer": 3
+          },
+          "why": "probability-paths-worked-2",
+          "feedback": {
+            "en": "Follow one path. Multiply 2/4 by 1/3 after removing a white token.",
+            "sv": "Följ vägen för två vita brickor. Multiplicera 2/4 för den första dragningen med 1/3 för den andra."
+          },
+          "uses": [
+            "data.chance.trees"
+          ]
+        },
+        {
+          "id": "probability-paths-reflect",
+          "type": "reflect",
+          "skill": "data.chance.trees",
+          "prompt": {
+            "en": "When do you add path probabilities? When do you multiply branch probabilities?",
+            "sv": "När adderar du sannolikheterna för olika vägar? När multiplicerar du sannolikheterna längs en väg?"
+          },
+          "mode": "text",
+          "uses": [
+            "data.chance.trees"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-13",
+      "lessons": [
+        "maths.data.probability-paths.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

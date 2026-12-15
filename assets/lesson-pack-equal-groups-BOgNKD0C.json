@@ -1,0 +1,932 @@
+{
+  "unit": "maths.operations.equal-groups",
+  "lessons": [
+    {
+      "id": "maths.operations.equal-groups.group-products",
+      "subject": "maths",
+      "unit": "maths.operations.equal-groups",
+      "skills": [
+        "operations.multiplication.groups"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Number"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Multiplying equal groups",
+        "sv": "Lika stora grupper"
+      },
+      "summary": {
+        "en": "Break the multiplication into smaller calculations you know.",
+        "sv": "Dela upp multiplikationen i mindre uträkningar som du redan kan."
+      },
+      "beats": [
+        {
+          "id": "group-products-model",
+          "type": "explainer",
+          "skill": "operations.multiplication.groups",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "spaces",
+              "parts": [
+                24,
+                16
+              ],
+              "filled": 2
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "A skate rack has five rows with eight spaces in each.",
+                "sv": "Ett ställ har fem rader med åtta platser i varje rad."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "label",
+              "target": "label",
+              "caption": {
+                "en": "Three rows of eight give twenty-four spaces.",
+                "sv": "Tre rader med åtta ger tjugofyra platser."
+              },
+              "params": {
+                "text": {
+                  "en": "3 × 8 = 24",
+                  "sv": "3 × 8 = 24"
+                }
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "label",
+              "target": "label",
+              "caption": {
+                "en": "Two more rows of eight give sixteen spaces.",
+                "sv": "De två andra raderna har också åtta platser var. Det blir sexton platser."
+              },
+              "params": {
+                "text": {
+                  "en": "2 × 8 = 16",
+                  "sv": "2 × 8 = 16"
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Multiplying equal groups",
+                "sv": "Lika stora grupper"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal groups help you find a total quickly or share it fairly.",
+                "sv": "Med lika stora grupper kan du räkna ut summan eller dela rättvist."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 × 8 = 16",
+                      "sv": "2 × 8 = 16"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "group-products-model-check",
+          "type": "check",
+          "skill": "operations.multiplication.groups",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many spaces are there altogether?",
+              "sv": "Hur många platser finns det sammanlagt?"
+            },
+            "options": [
+              {
+                "en": "32",
+                "sv": "32"
+              },
+              {
+                "en": "40",
+                "sv": "40"
+              },
+              {
+                "en": "48",
+                "sv": "48"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "group-products-model",
+          "feedback": {
+            "en": "Keep the groups equal. Split one factor into two easier parts.",
+            "sv": "Låt grupperna vara lika stora. Dela upp en faktor i två delar som är lättare att räkna med."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "spaces",
+              "parts": [
+                24,
+                16
+              ],
+              "filled": 2
+            }
+          },
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "group-products-interact",
+          "skill": "operations.multiplication.groups",
+          "type": "build",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "spaces",
+              "parts": [
+                24,
+                16
+              ],
+              "filled": 2
+            }
+          },
+          "parts": [
+            {
+              "en": "= 40",
+              "sv": "= 40"
+            },
+            {
+              "en": "24",
+              "sv": "24"
+            },
+            {
+              "en": "+ 16",
+              "sv": "+ 16"
+            }
+          ],
+          "target": [
+            1,
+            2,
+            0
+          ],
+          "feedback": {
+            "en": "Both parts together make five groups of eight.",
+            "sv": "Delarna bildar tillsammans fem grupper med åtta i varje."
+          },
+          "text": {
+            "en": "Add the two parts of the bar. Tap the tiles in equation order.",
+            "sv": "Tryck på delarna i ordning. Bygg en likhet som visar summan av stapelns två delar."
+          },
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "group-products-work",
+          "type": "worked",
+          "skill": "operations.multiplication.groups",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "spaces",
+              "parts": [
+                24,
+                16
+              ],
+              "filled": 2
+            }
+          },
+          "previewText": {
+            "en": "For six groups of seven, start with five groups.",
+            "sv": "Du har sex grupper med sju i varje. Börja med fem grupper."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "For six groups of seven, start with five groups.",
+                "sv": "Du har sex grupper med sju i varje. Börja med fem grupper."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    35,
+                    7
+                  ],
+                  "filled": 2
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Five groups make 35. Add the remaining group of seven.",
+                "sv": "Fem grupper ger 35. Lägg till de sju som finns i den sista gruppen."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    35,
+                    7
+                  ],
+                  "filled": 2
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "group-products-work-check",
+          "type": "check",
+          "skill": "operations.multiplication.groups",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 35 + 7?",
+              "sv": "Vad är 35 + 7?"
+            },
+            "answer": 42
+          },
+          "why": "group-products-work",
+          "feedback": {
+            "en": "Keep the groups equal. Split one factor into two easier parts.",
+            "sv": "Låt grupperna vara lika stora. Dela upp en faktor i två delar som är lättare att räkna med."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                35,
+                7
+              ],
+              "filled": 2
+            }
+          },
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "group-products-check",
+          "type": "check",
+          "skill": "operations.multiplication.groups",
+          "why": "group-products-work",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 9 × 6?",
+              "sv": "Vad är 9 × 6?"
+            },
+            "answer": 54
+          },
+          "feedback": {
+            "en": "Keep the groups equal. Split one factor into two easier parts.",
+            "sv": "Låt grupperna vara lika stora. Dela upp en faktor i två delar som är lättare att räkna med."
+          },
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "group-products-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How could ten groups help you find nine groups?",
+            "sv": "Hur kan summan för tio grupper hjälpa dig att hitta summan för nio?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.equal-groups.shared-totals",
+      "subject": "maths",
+      "unit": "maths.operations.equal-groups",
+      "skills": [
+        "operations.division.share"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Number"
+      },
+      "level": 6,
+      "prerequisites": [
+        "maths.operations.equal-groups.group-products"
+      ],
+      "title": {
+        "en": "Sharing into equal groups",
+        "sv": "Dela lika"
+      },
+      "summary": {
+        "en": "Use a multiplication fact to check a share.",
+        "sv": "Kontrollera en division med multiplikation."
+      },
+      "beats": [
+        {
+          "id": "shared-totals-model",
+          "type": "explainer",
+          "skill": "operations.division.share",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "stickers",
+              "parts": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "filled": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Share 24 stickers equally among four riders.",
+                "sv": "Fördela 24 klistermärken så att fyra åkare får lika många var."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Each block represents one rider’s share.",
+                "sv": "Varje ruta visar hur många klistermärken en åkare får."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Four groups of six make 24.",
+                "sv": "Fyra grupper med sex i varje ger 24."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Sharing into equal groups",
+                "sv": "Dela lika"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal groups help you find a total quickly or share it fairly.",
+                "sv": "Med lika stora grupper kan du räkna ut summan eller dela rättvist."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 × 6 = 24",
+                      "sv": "4 × 6 = 24"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.division.share"
+          ]
+        },
+        {
+          "id": "shared-totals-model-check",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many stickers does one rider get?",
+              "sv": "Hur många klistermärken får en åkare?"
+            },
+            "options": [
+              {
+                "en": "6",
+                "sv": "6"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              },
+              {
+                "en": "24",
+                "sv": "24"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "shared-totals-model",
+          "feedback": {
+            "en": "Share equally. Multiply the number of groups by the share to check.",
+            "sv": "Dela lika. Kontrollera genom att multiplicera antalet grupper med antalet i varje grupp."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "stickers",
+              "parts": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "filled": 4
+            }
+          },
+          "uses": [
+            "operations.division.share"
+          ]
+        },
+        {
+          "id": "shared-totals-interact",
+          "skill": "operations.division.share",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "20 ÷ 4",
+                "sv": "20 ÷ 4"
+              },
+              {
+                "en": "4 × 5 = 20",
+                "sv": "4 × 5 = 20"
+              }
+            ],
+            [
+              {
+                "en": "21 ÷ 3",
+                "sv": "21 ÷ 3"
+              },
+              {
+                "en": "3 × 7 = 21",
+                "sv": "3 × 7 = 21"
+              }
+            ],
+            [
+              {
+                "en": "18 ÷ 6",
+                "sv": "18 ÷ 6"
+              },
+              {
+                "en": "6 × 3 = 18",
+                "sv": "6 × 3 = 18"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.division.share"
+          ]
+        },
+        {
+          "id": "shared-totals-work",
+          "type": "worked",
+          "skill": "operations.division.share",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "stickers",
+              "parts": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "filled": 4
+            }
+          },
+          "previewText": {
+            "en": "Share 30 counters between five cups. Each cup gets six.",
+            "sv": "Fördela 30 marker lika mellan fem muggar. Lägg sex i varje mugg."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Share 30 counters between five cups. Each cup gets six.",
+                "sv": "Fördela 30 marker lika mellan fem muggar. Lägg sex i varje mugg."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    6,
+                    6,
+                    6,
+                    6,
+                    6
+                  ],
+                  "filled": 5
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Now share 28 among four cups. Look for four equal groups.",
+                "sv": "Fördela nu 28 marker lika mellan fyra muggar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "28",
+                      "sv": "28"
+                    },
+                    {
+                      "en": "÷",
+                      "sv": "÷"
+                    },
+                    {
+                      "en": "4",
+                      "sv": "4"
+                    },
+                    {
+                      "en": "= ?",
+                      "sv": "= ?"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "shared-totals-work-check",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many in each cup?",
+              "sv": "Hur många i varje mugg?"
+            },
+            "answer": 7
+          },
+          "why": "shared-totals-work",
+          "feedback": {
+            "en": "Share equally. Multiply the number of groups by the share to check.",
+            "sv": "Dela lika. Kontrollera genom att multiplicera antalet grupper med antalet i varje grupp."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "28",
+                  "sv": "28"
+                },
+                {
+                  "en": "÷",
+                  "sv": "÷"
+                },
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "= ?",
+                  "sv": "= ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.division.share"
+          ]
+        },
+        {
+          "id": "shared-totals-check",
+          "type": "check",
+          "skill": "operations.division.share",
+          "why": "shared-totals-work",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 48 ÷ 8?",
+              "sv": "Vad är 48 ÷ 8?"
+            },
+            "answer": 6
+          },
+          "feedback": {
+            "en": "Share equally. Multiply the number of groups by the share to check.",
+            "sv": "Dela lika. Kontrollera genom att multiplicera antalet grupper med antalet i varje grupp."
+          },
+          "uses": [
+            "operations.division.share"
+          ]
+        },
+        {
+          "id": "shared-totals-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How could you use the eight times table to check 48 ÷ 8? (e.g. find what times eight makes 48)",
+            "sv": "Hur kan du använda åttans tabell för att kontrollera 48 ÷ 8? (t.ex. leta efter talet som gånger åtta blir 48)"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.division.share"
+          ]
+        },
+        {
+          "id": "shared-totals-home",
+          "type": "realWorld",
+          "adult": false,
+          "evidence": "none",
+          "place": {
+            "en": "At home",
+            "sv": "Hemma"
+          },
+          "kit": [
+            {
+              "en": "12 small objects",
+              "sv": "12 små föremål"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Share 12 objects equally among three piles.",
+              "sv": "Dela upp 12 föremål i tre lika stora högar."
+            },
+            {
+              "en": "Say the multiplication fact that checks your share.",
+              "sv": "Säg vilken multiplikation du kan använda för att kontrollera att du delade rätt."
+            }
+          ],
+          "uses": [
+            "operations.division.share"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "2-11",
+      "lessons": [
+        "maths.operations.equal-groups.group-products",
+        "maths.operations.equal-groups.shared-totals"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "2-11",
+      "q": 0,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 1,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 2,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 3,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 4,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 5,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 6,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 7,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 8,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 9,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 10,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 11,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 12,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 13,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 14,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 15,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 16,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 17,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 18,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 19,
+      "beat": "group-products-work",
+      "skill": "operations.multiplication.groups"
+    },
+    {
+      "mission": "2-11",
+      "q": 20,
+      "beat": "shared-totals-work",
+      "skill": "operations.division.share"
+    },
+    {
+      "mission": "2-11",
+      "q": 21,
+      "beat": "shared-totals-work",
+      "skill": "operations.division.share"
+    },
+    {
+      "mission": "2-11",
+      "q": 22,
+      "beat": "shared-totals-work",
+      "skill": "operations.division.share"
+    },
+    {
+      "mission": "2-11",
+      "q": 23,
+      "beat": "shared-totals-work",
+      "skill": "operations.division.share"
+    }
+  ]
+}

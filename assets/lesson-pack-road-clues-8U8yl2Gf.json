@@ -1,0 +1,1374 @@
+{
+  "unit": "reading.read-comp.road-clues",
+  "lessons": [
+    {
+      "id": "reading.read-comp.road-clues.claims-and-clues",
+      "subject": "reading",
+      "unit": "reading.read-comp.road-clues",
+      "skills": [
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Clues on the hillside",
+        "sv": "Ledtrådar i backen"
+      },
+      "summary": {
+        "en": "Separate a claim from the evidence that supports it.",
+        "sv": "Skilj på vad någon påstår och vilka ledtrådar som talar för att det stämmer."
+      },
+      "beats": [
+        {
+          "id": "claims-and-clues-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Claim",
+                  "sv": "Påstående"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Test"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A rider says a path slopes towards the sea.",
+                "sv": "En åkare säger att en stig lutar mot havet."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "That is a claim. A test can help us check it.",
+                "sv": "Det är ett påstående. Ett test kan hjälpa oss att kontrollera det."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A ball left on the path rolls towards the sea.",
+                "sv": "När någon lägger en boll på stigen rullar den mot havet."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Clues on the hillside",
+                "sv": "Ledtrådar i backen"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A reader may ask how you know. Match each point you make to a detail someone can check.",
+                "sv": "Den som läser kan undra hur du vet det. Koppla varje påstående till en detalj som går att kontrollera."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Claim and evidence",
+                "sv": "Påstående och belägg"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "“The new wheel rolls farther” is a claim. A record showing 8 metres instead of 5 in the same test is evidence that supports it.",
+                "sv": "”Det nya hjulet rullar längre” är ett påstående. Ett resultat på 8 meter i stället för 5 i samma test är ett belägg som stöder det."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Old wheel · 5 m",
+                      "sv": "Gammalt hjul · 5 m"
+                    },
+                    {
+                      "en": "New wheel · 8 m",
+                      "sv": "Nytt hjul · 8 m"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.evidence.support",
+            "evidence",
+            "claim",
+            "clue"
+          ]
+        },
+        {
+          "id": "claims-and-clues-model-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which detail supports the claim?",
+              "sv": "Vilken detalj stöder påståendet?"
+            },
+            "options": [
+              {
+                "en": "A rider said it.",
+                "sv": "En åkare sa det."
+              },
+              {
+                "en": "The ball rolled seaward.",
+                "sv": "Bollen rullade mot havet."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.road-clues.claims-and-clues.text"
+          },
+          "why": "claims-and-clues-model",
+          "feedback": {
+            "en": "Look for what someone observed. Their claim tells you what to check.",
+            "sv": "Leta efter vad någon faktiskt såg. Påståendet talar om vad du ska kontrollera."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Claim",
+                  "sv": "Påstående"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Test"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "evidence",
+            "claim"
+          ],
+          "passageId": "reading.read-comp.road-clues.claims-and-clues.text"
+        },
+        {
+          "id": "claims-and-clues-interact",
+          "skill": "read-comp.evidence.support",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Claim",
+                "sv": "Påstående"
+              },
+              {
+                "en": "The ramp slopes.",
+                "sv": "Rampen lutar."
+              }
+            ],
+            [
+              {
+                "en": "Test",
+                "sv": "Test"
+              },
+              {
+                "en": "Set down a ball.",
+                "sv": "Lägg ner en boll."
+              }
+            ],
+            [
+              {
+                "en": "Result",
+                "sv": "Resultat"
+              },
+              {
+                "en": "The ball rolls.",
+                "sv": "Bollen rullar."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "claim"
+          ],
+          "passageId": "reading.read-comp.road-clues.claims-and-clues.text"
+        },
+        {
+          "id": "claims-and-clues-work",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Claim",
+                  "sv": "Påstående"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Test"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A puddle under a pipe suggests a leak. The puddle is a clue.",
+            "sv": "En pöl under ett rör tyder på en läcka. Pölen är en ledtråd."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "A puddle under a pipe suggests a leak. The puddle is a clue.",
+                "sv": "En pöl under ett rör tyder på en läcka. Pölen är en ledtråd."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Puddle",
+                      "sv": "Pöl"
+                    },
+                    {
+                      "en": "Possible leak",
+                      "sv": "Möjlig läcka"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "A second clue can make your explanation stronger.",
+                "sv": "Med en ledtråd till kan du ge bättre stöd för din förklaring."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Puddle under pipe",
+                      "sv": "Pöl under röret"
+                    },
+                    {
+                      "en": "Possible leak",
+                      "sv": "Möjlig läcka"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "claims-and-clues-work-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A puddle suggests a pipe is leaking. Which detail is stronger evidence?",
+              "sv": "En pöl tyder på att ett rör läcker. Vilken detalj är ett starkare belägg?"
+            },
+            "options": [
+              {
+                "en": "Water drips from a crack.",
+                "sv": "Vatten droppar från en spricka."
+              },
+              {
+                "en": "The pipe looks old.",
+                "sv": "Röret ser gammalt ut."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.road-clues.claims-and-clues.text"
+          },
+          "why": "claims-and-clues-work",
+          "feedback": {
+            "en": "Dripping water directly shows where the pipe leaks. An old pipe can still be intact.",
+            "sv": "Droppande vatten visar var röret läcker. Ett gammalt rör kan fortfarande vara helt."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Puddle under pipe",
+                  "sv": "Pöl under röret"
+                },
+                {
+                  "en": "Possible leak",
+                  "sv": "Möjlig läcka"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "evidence"
+          ],
+          "passageId": "reading.read-comp.road-clues.claims-and-clues.text"
+        },
+        {
+          "id": "claims-and-clues-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "claims-and-clues-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which clue best supports that the court was just swept?",
+              "sv": "Vilken ledtråd visar tydligast att någon nyss sopade banan?"
+            },
+            "options": [
+              {
+                "en": "The court has painted lines.",
+                "sv": "Banan har målade linjer."
+              },
+              {
+                "en": "Someone pushed the last leaves off the court.",
+                "sv": "Någon sopade bort de sista löven från banan."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.road-clues.claims-and-clues.text"
+          },
+          "feedback": {
+            "en": "Look for what someone observed. Their claim tells you what to check.",
+            "sv": "Leta efter vad någon faktiskt såg. Påståendet talar om vad du ska kontrollera."
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "clue",
+            "evidence"
+          ],
+          "passageId": "reading.read-comp.road-clues.claims-and-clues.text"
+        },
+        {
+          "id": "claims-and-clues-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which detail tells you someone had just swept the court? (e.g. the last leaves were pushed away)",
+            "sv": "Vilken detalj visar att någon just hade sopat planen? (t.ex. de sista löven sopades bort)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.evidence.support"
+          ],
+          "passageId": "reading.read-comp.road-clues.claims-and-clues.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.road-clues.claims-and-clues.text",
+        "en": "A rider says a path slopes towards the sea. That is a claim. A test can help us check it. A ball left on the path rolls towards the sea.\n\nA puddle under a pipe suggests a leak. The puddle is a clue.\n\nA second clue can make your explanation stronger.\n\nWater dripped from the pipe. Fresh broom marks crossed the court.",
+        "sv": "En åkare säger att en stig lutar mot havet. Det är ett påstående. Ett test kan hjälpa oss att kontrollera det. När någon lägger en boll på stigen rullar den mot havet.\n\nEn pöl under ett rör tyder på en läcka. Pölen är en ledtråd.\n\nMed en ledtråd till kan du ge bättre stöd för din förklaring.\n\nVatten droppade från röret. Färska sopspår syntes över planen."
+      }
+    },
+    {
+      "id": "reading.read-comp.road-clues.connect-events",
+      "subject": "reading",
+      "unit": "reading.read-comp.road-clues",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "How events connect",
+        "sv": "Händelser som hänger ihop"
+      },
+      "summary": {
+        "en": "Link an action to its reason and result.",
+        "sv": "Koppla ihop vad personen gjorde, varför och vad som hände sedan."
+      },
+      "beats": [
+        {
+          "id": "connect-events-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Reason",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A rider wants to see whether a path is sloped.",
+                "sv": "En åkare vill se om en stig lutar."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "She puts down a marble to find out which way it rolls.",
+                "sv": "Hon lägger ner en kula för att se åt vilket håll den rullar."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The marble rolls towards the gate. That is the result.",
+                "sv": "Kulan rullar mot grinden. Det är resultatet."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "How events connect",
+                "sv": "Händelser som hänger ihop"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Put the events in order. Then you can tell what happened first and what changed next.",
+                "sv": "Ordna händelserna i tur och ordning. Då ser du vad som hände först och vad som ändrades sedan."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Cause and effect",
+                "sv": "Orsak och följd"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "“The path flooded because it rained.” Rain is the cause, and water on the path is the effect.",
+                "sv": "”Stigen svämmade över för att det regnade.” Regnet är orsaken och vattnet på stigen är följden."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Rain",
+                      "sv": "Regn"
+                    },
+                    {
+                      "en": "Flooded path",
+                      "sv": "Översvämmad stig"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect"
+          ]
+        },
+        {
+          "id": "connect-events-model-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why did she put the marble down?",
+              "sv": "Varför lade hon ner kulan?"
+            },
+            "options": [
+              {
+                "en": "To check the slope.",
+                "sv": "För att undersöka lutningen."
+              },
+              {
+                "en": "To find the gate.",
+                "sv": "För att hitta grinden."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.road-clues.connect-events.text"
+          },
+          "why": "connect-events-model",
+          "feedback": {
+            "en": "Use what happened before and after to test your explanation.",
+            "sv": "Kolla om din förklaring stämmer med det som hände före och efter."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Reason",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.road-clues.connect-events.text"
+        },
+        {
+          "id": "connect-events-interact",
+          "skill": "read-comp.causes.connect",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "The puddle drains.",
+              "sv": "Pölen rinner undan."
+            },
+            {
+              "en": "Rain leaves a puddle.",
+              "sv": "Det blir en pöl efter regnet."
+            },
+            {
+              "en": "Someone clears the drain.",
+              "sv": "Någon rensar brunnen."
+            }
+          ],
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "feedback": {
+            "en": "Use what happened before and after to test your explanation.",
+            "sv": "Kolla om din förklaring stämmer med det som hände före och efter."
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.road-clues.connect-events.text"
+        },
+        {
+          "id": "connect-events-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Reason",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A rider brakes because a dog crosses the path. The dog explains why.",
+            "sv": "En åkare bromsar för att en hund korsar stigen. Det är hunden som får åkaren att bromsa."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "A rider brakes because a dog crosses the path. The dog explains why.",
+                "sv": "En åkare bromsar för att en hund korsar stigen. Det är hunden som får åkaren att bromsa."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Dog crosses",
+                      "sv": "Hunden korsar stigen"
+                    },
+                    {
+                      "en": "Rider brakes",
+                      "sv": "Åkaren bromsar"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "The rider stops before the dog. Find what made that possible.",
+                "sv": "Åkaren stannar innan hon når hunden. Läs vad som gjorde att hon kunde stanna."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Dog crosses",
+                      "sv": "Hunden springer över"
+                    },
+                    {
+                      "en": "Rider brakes",
+                      "sv": "Åkaren bromsar"
+                    },
+                    {
+                      "en": "Rider stops",
+                      "sv": "Åkaren stannar"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "connect-events-work-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A dog crosses the path and the rider brakes. What caused the rider to stop?",
+              "sv": "En hund springer över vägen och åkaren bromsar. Vad fick åkaren att stanna?"
+            },
+            "options": [
+              {
+                "en": "The dog stopped.",
+                "sv": "Hunden stannade."
+              },
+              {
+                "en": "The rider braked.",
+                "sv": "Åkaren bromsade."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.road-clues.connect-events.text"
+          },
+          "why": "connect-events-work",
+          "feedback": {
+            "en": "The dog explains why the rider braked. Braking made the rider stop.",
+            "sv": "Hunden förklarar varför åkaren bromsade. Inbromsningen fick åkaren att stanna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Dog crosses",
+                  "sv": "Hunden springer över"
+                },
+                {
+                  "en": "Rider brakes",
+                  "sv": "Åkaren bromsar"
+                },
+                {
+                  "en": "Rider stops",
+                  "sv": "Åkaren stannar"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.road-clues.connect-events.text"
+        },
+        {
+          "id": "connect-events-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "connect-events-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Wind blows a gate shut. What explains the bang?",
+              "sv": "Vinden blåser igen en grind. Vad förklarar smällen?"
+            },
+            "options": [
+              {
+                "en": "The moving gate hits its frame.",
+                "sv": "Grinden slår i karmen."
+              },
+              {
+                "en": "The gate is painted green.",
+                "sv": "Grinden är grönmålad."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.road-clues.connect-events.text"
+          },
+          "feedback": {
+            "en": "Use what happened before and after to test your explanation.",
+            "sv": "Kolla om din förklaring stämmer med det som hände före och efter."
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.road-clues.connect-events.text"
+        },
+        {
+          "id": "connect-events-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What did the gate hit to make the bang? (e.g. its frame)",
+            "sv": "Vad slog grinden emot så att det small? (t.ex. sin karm)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.road-clues.connect-events.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.road-clues.connect-events.text",
+        "en": "A rider wants to see whether a path is sloped. She puts down a marble to find out which way it rolls. The marble rolls towards the gate. That is the result.\n\nA rider brakes because a dog crosses the path. The dog explains why.\n\nThe rider stops before the dog. Find what made that possible.\n\nThe wind slammed a gate against its post with a bang.\n\nWind blows a gate shut.",
+        "sv": "En åkare vill se om en stig lutar. Hon lägger ner en kula för att se åt vilket håll den rullar. Kulan rullar mot grinden. Det är resultatet.\n\nEn åkare bromsar för att en hund korsar stigen. Det är hunden som får åkaren att bromsa.\n\nÅkaren stannar innan hon når hunden. Läs vad som gjorde att hon kunde stanna.\n\nVinden slog grinden mot stolpen med en smäll.\n\nVinden blåser igen en grind."
+      }
+    },
+    {
+      "id": "reading.read-comp.road-clues.between-the-lines",
+      "subject": "reading",
+      "unit": "reading.read-comp.road-clues",
+      "skills": [
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Reading between the lines",
+        "sv": "Läsa mellan raderna"
+      },
+      "summary": {
+        "en": "Use details to infer what a writer leaves unstated.",
+        "sv": "Använd detaljer i texten för att förstå det som författaren lämnar osagt."
+      },
+      "beats": [
+        {
+          "id": "between-the-lines-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Text clue",
+                  "sv": "Ledtråd"
+                },
+                {
+                  "en": "What I know",
+                  "sv": "Det jag vet"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A rider goes back for her jacket before leaving.",
+                "sv": "Åkaren går tillbaka och hämtar sin jacka innan hon ger sig av."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The story says she saw grey clouds gathering.",
+                "sv": "Hon hade sett att det drog ihop sig till grå moln."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Grey clouds can bring rain. That helps explain her choice.",
+                "sv": "Grå moln kan betyda regn. Det kan förklara varför hon hämtar jackan."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Reading between the lines",
+                "sv": "Läsa mellan raderna"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A character can show a feeling without naming it. Look at what the person does and ask what could explain it.",
+                "sv": "En person kan visa en känsla utan att säga vad den heter. Se vad personen gör och fundera på varför."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "The main idea",
+                "sv": "Huvudtanken"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Three pages might describe one team trying again after mistakes. A good summary keeps that big idea even when it leaves out the scores.",
+                "sv": "Tre sidor kan handla om ett lag som försöker igen efter misstag. En bra sammanfattning tar med den tanken även om poängen inte är med."
+              }
+            },
+            {
+              "heading": {
+                "en": "Draw an inference",
+                "sv": "Dra en slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "A clue is a useful detail. If a rider looks at a broken wheel and starts walking, you can infer why the ride ended.",
+                "sv": "En ledtråd är en detalj som hjälper dig. Om en åkare tittar på ett trasigt hjul och börjar gå kan du förstå varför åkturen tog slut."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Wet footprints → rain?",
+                      "sv": "Våta spår → regn?"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.clues.infer",
+            "clue",
+            "inference"
+          ]
+        },
+        {
+          "id": "between-the-lines-model-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does the rider probably expect?",
+              "sv": "Vad tror åkaren att det blir för väder?"
+            },
+            "options": [
+              {
+                "en": "A hot wind",
+                "sv": "En varm vind"
+              },
+              {
+                "en": "Rain",
+                "sv": "Regn"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.road-clues.between-the-lines.text"
+          },
+          "why": "between-the-lines-model",
+          "feedback": {
+            "en": "Join a detail from the text with what you already know.",
+            "sv": "Koppla en detalj i texten till något du redan vet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Text clue",
+                  "sv": "Ledtråd"
+                },
+                {
+                  "en": "What I know",
+                  "sv": "Det jag vet"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer",
+            "inference"
+          ],
+          "passageId": "reading.read-comp.road-clues.between-the-lines.text"
+        },
+        {
+          "id": "between-the-lines-interact",
+          "skill": "read-comp.clues.infer",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Apparently",
+                  "sv": "Tydligen"
+                },
+                {
+                  "en": "Clue",
+                  "sv": "Ledtråd"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Apparently",
+                "sv": "Tydligen"
+              },
+              "reveal": {
+                "en": "The writer says how things seem from one point of view.",
+                "sv": "Författaren visar hur något verkar ur en persons perspektiv."
+              }
+            },
+            {
+              "label": {
+                "en": "Check the rest",
+                "sv": "Läs vidare"
+              },
+              "reveal": {
+                "en": "Later details may change what you think happened.",
+                "sv": "Nya detaljer längre fram kan få dig att tänka om."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.clues.infer",
+            "clue"
+          ],
+          "passageId": "reading.read-comp.road-clues.between-the-lines.text"
+        },
+        {
+          "id": "between-the-lines-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Text clue",
+                  "sv": "Ledtråd"
+                },
+                {
+                  "en": "What I know",
+                  "sv": "Det jag vet"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A rider checks the ramp twice. That suggests she is careful.",
+            "sv": "En åkare kontrollerar rampen två gånger. Det tyder på att hon är noggrann."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "A rider checks the ramp twice. That suggests she is careful.",
+                "sv": "En åkare kontrollerar rampen två gånger. Det tyder på att hon är noggrann."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Checks twice",
+                      "sv": "Kollar två gånger"
+                    },
+                    {
+                      "en": "Careful",
+                      "sv": "Noggrann"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "A friend grips the rail and takes a deep breath before dropping in.",
+                "sv": "En kompis håller hårt i räcket. Hen tar ett djupt andetag innan åket."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Grips the rail",
+                      "sv": "Håller hårt i räcket"
+                    },
+                    {
+                      "en": "Takes a deep breath",
+                      "sv": "Tar ett djupt andetag"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "between-the-lines-work-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Before dropping in, the friend grips the rail and takes a deep breath. How might the friend feel?",
+              "sv": "Innan kompisen åker ner håller kompisen hårt i räcket och tar ett djupt andetag. Hur kan kompisen känna sig?"
+            },
+            "options": [
+              {
+                "en": "Nervous",
+                "sv": "Nervös"
+              },
+              {
+                "en": "Bored",
+                "sv": "Uttråkad"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.road-clues.between-the-lines.text"
+          },
+          "why": "between-the-lines-work",
+          "feedback": {
+            "en": "Gripping the rail and taking a deep breath suggest the friend is nervous.",
+            "sv": "Greppet om räcket och det djupa andetaget tyder på nervositet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Grips the rail",
+                  "sv": "Håller hårt i räcket"
+                },
+                {
+                  "en": "Takes a deep breath",
+                  "sv": "Tar ett djupt andetag"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.road-clues.between-the-lines.text"
+        },
+        {
+          "id": "between-the-lines-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "between-the-lines-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A story shows two riders checking a rumour. What could its message be?",
+              "sv": "I en berättelse kollar två åkare om ett rykte stämmer. Vad kan berättelsen ha för budskap?"
+            },
+            "options": [
+              {
+                "en": "Rumours always get things right.",
+                "sv": "Rykten stämmer alltid."
+              },
+              {
+                "en": "It helps to check what you hear.",
+                "sv": "Det är bra att undersöka om det du hör stämmer."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.road-clues.between-the-lines.text"
+          },
+          "feedback": {
+            "en": "Join a detail from the text with what you already know.",
+            "sv": "Koppla en detalj i texten till något du redan vet."
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.road-clues.between-the-lines.text"
+        },
+        {
+          "id": "between-the-lines-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What did the two riders do before they believed the rumour? (e.g. they checked it)",
+            "sv": "Vad gjorde de två åkarna innan de trodde på ryktet? (t.ex. de kollade upp det)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.road-clues.between-the-lines.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.road-clues.between-the-lines.text",
+        "en": "A rider goes back for her jacket before leaving. The story says she saw grey clouds gathering. Grey clouds can bring rain. That helps explain her choice.\n\nA rider checks the ramp twice. That suggests she is careful.\n\nA friend grips the rail and takes a deep breath before dropping in.\n\nTwo riders checked a rumour before passing it on. The rumour was wrong.\n\nA story shows two riders checking a rumour.",
+        "sv": "Åkaren går tillbaka och hämtar sin jacka innan hon ger sig av. Hon hade sett att det drog ihop sig till grå moln. Grå moln kan betyda regn. Det kan förklara varför hon hämtar jackan.\n\nEn åkare kontrollerar rampen två gånger. Det tyder på att hon är noggrann.\n\nEn kompis håller hårt i räcket. Hen tar ett djupt andetag innan åket.\n\nTvå åkare kollade ett rykte innan de spred det. Ryktet var fel.\n\nI en berättelse kollar två åkare om ett rykte stämmer."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "7-3",
+      "lessons": [
+        "reading.read-comp.road-clues.claims-and-clues",
+        "reading.read-comp.road-clues.connect-events",
+        "reading.read-comp.road-clues.between-the-lines"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "7-3",
+      "q": 0,
+      "beat": "claims-and-clues-work",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "7-3",
+      "q": 1,
+      "beat": "connect-events-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-3",
+      "q": 2,
+      "beat": "between-the-lines-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "7-3",
+      "q": 3,
+      "beat": "between-the-lines-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "7-3",
+      "q": 4,
+      "beat": "claims-and-clues-work",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "7-3",
+      "q": 5,
+      "beat": "connect-events-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-3",
+      "q": 6,
+      "beat": "between-the-lines-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "7-3",
+      "q": 7,
+      "beat": "claims-and-clues-work",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "7-3",
+      "q": 8,
+      "beat": "connect-events-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-3",
+      "q": 9,
+      "beat": "between-the-lines-work",
+      "skill": "read-comp.clues.infer"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "unit": "maths.operations.join-and-undo",
+  "lessons": [
+    {
+      "id": "maths.operations.join-and-undo.lesson",
+      "subject": "maths",
+      "unit": "maths.operations.join-and-undo",
+      "skills": [
+        "operations.addition.join"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "operations"
+      },
+      "level": 1,
+      "prerequisites": [],
+      "title": {
+        "en": "Join two groups",
+        "sv": "Lägg ihop två grupper"
+      },
+      "summary": {
+        "en": "Join small groups and use subtraction to check the total.",
+        "sv": "Lägg ihop små grupper och kontrollera summan med subtraktion."
+      },
+      "beats": [
+        {
+          "id": "join-and-undo-model",
+          "type": "explainer",
+          "skill": "operations.addition.join",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "shells",
+              "parts": [
+                3,
+                2
+              ],
+              "filled": 2
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Three shells and two shells together make five shells.",
+                "sv": "Tre snäckor plus två snäckor blir fem snäckor."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Join two groups",
+                "sv": "Lägg ihop två grupper"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Count in groups when a row gets long. A full group of ten helps you see how many are left.",
+                "sv": "Räkna i grupper när raden blir lång. Med en hel tiogrupp ser du lättare hur många som blir över."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Check the total",
+                "sv": "Kolla summan"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Join two groups of five to get ten. Take away one group of five and you have five left.",
+                "sv": "Lägg ihop två grupper med fem i varje så får du tio. Ta bort en grupp med fem så har du fem kvar."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    5,
+                    5
+                  ],
+                  "objects": "blocks"
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Number partners",
+                "sv": "Talkompisar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Six and four make ten. That also tells you what is left when you take four from ten.",
+                "sv": "Sex och fyra är tiokompisar. Då vet du också vad som blir kvar när du tar bort fyra från tio."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    6,
+                    4
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "operations.addition.join"
+          ]
+        },
+        {
+          "id": "join-and-undo-model-check",
+          "type": "check",
+          "skill": "operations.addition.join",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many shells are in both groups together?",
+              "sv": "Hur många snäckor finns det sammanlagt i de två grupperna?"
+            },
+            "options": [
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "5",
+                "sv": "5"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "join-and-undo-model",
+          "feedback": {
+            "en": "Count the shells from both groups.",
+            "sv": "Räkna snäckorna i båda grupperna."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "shells",
+              "parts": [
+                3,
+                2
+              ],
+              "filled": 2
+            }
+          },
+          "uses": [
+            "operations.addition.join"
+          ]
+        },
+        {
+          "id": "join-and-undo-try",
+          "type": "guidedTry",
+          "skill": "operations.addition.join",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 10,
+              "value": 3
+            }
+          },
+          "task": {
+            "en": "Start at 3. Move two places to the right.",
+            "sv": "Börja på 3. Flytta två steg åt höger."
+          },
+          "controls": [
+            {
+              "prop": "value",
+              "label": {
+                "en": "Number",
+                "sv": "Tal"
+              },
+              "min": 0,
+              "max": 10
+            }
+          ],
+          "checks": [
+            {
+              "prop": "value",
+              "value": 5,
+              "feedback": {
+                "en": "The marker is at 5. Two steps to the right from 3 take you to 5.",
+                "sv": "Markören står på 5. Två steg åt höger från 3 tar dig till 5."
+              }
+            }
+          ],
+          "uses": [
+            "operations.addition.join"
+          ]
+        },
+        {
+          "id": "join-and-undo-worked",
+          "type": "worked",
+          "skill": "operations.addition.join",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "shells",
+              "parts": [
+                4,
+                3
+              ],
+              "filled": 1
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Put four counters and three counters together.",
+                "sv": "Lägg ihop fyra brickor och tre brickor."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    4,
+                    3
+                  ],
+                  "filled": 2
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "join-and-undo-worked-check",
+          "type": "check",
+          "skill": "operations.addition.join",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 4 + 3?",
+              "sv": "Vad är 4 + 3?"
+            },
+            "answer": 7
+          },
+          "why": "join-and-undo-worked",
+          "feedback": {
+            "en": "Count three more from four.",
+            "sv": "Räkna tre steg vidare från fyra."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                4,
+                3
+              ],
+              "filled": 2
+            }
+          },
+          "uses": [
+            "operations.addition.join"
+          ]
+        },
+        {
+          "id": "join-and-undo-worked-2",
+          "type": "worked",
+          "skill": "operations.addition.join",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                4,
+                3
+              ],
+              "filled": 1
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Take away the group of three. Four are left, so 7 − 3 = 4.",
+                "sv": "Ta bort gruppen med tre. Fyra är kvar, så 7 − 3 = 4."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    4,
+                    3
+                  ],
+                  "filled": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "join-and-undo-check",
+          "type": "check",
+          "skill": "operations.addition.join",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A box has five blue tiles and three yellow tiles. How many tiles are in the box?",
+              "sv": "I en låda finns fem blå och tre gula plattor. Hur många plattor finns det sammanlagt?"
+            },
+            "answer": 8
+          },
+          "why": "join-and-undo-worked-2",
+          "feedback": {
+            "en": "Start at five and count on three more.",
+            "sv": "Börja vid fem och räkna tre steg till."
+          },
+          "uses": [
+            "operations.addition.join"
+          ]
+        },
+        {
+          "id": "join-and-undo-reflect",
+          "type": "reflect",
+          "skill": "operations.addition.join",
+          "prompt": {
+            "en": "Which subtraction could check 5 + 3 = 8?",
+            "sv": "Vilken subtraktion kan du använda för att kontrollera 5 + 3 = 8?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.addition.join"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-2",
+      "lessons": [
+        "maths.operations.join-and-undo.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

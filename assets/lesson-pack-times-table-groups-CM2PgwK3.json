@@ -1,0 +1,428 @@
+{
+  "unit": "maths.operations.times-table-groups",
+  "lessons": [
+    {
+      "id": "maths.operations.times-table-groups.lesson",
+      "subject": "maths",
+      "unit": "maths.operations.times-table-groups",
+      "skills": [
+        "operations.multiplication.groups"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "operations"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Times tables with equal groups",
+        "sv": "Lika stora grupper"
+      },
+      "summary": {
+        "en": "Use multiplication to find the total in equal groups.",
+        "sv": "Multiplicera för att få det totala antalet saker i de lika stora grupperna."
+      },
+      "beats": [
+        {
+          "id": "times-table-groups-model",
+          "type": "explainer",
+          "skill": "operations.multiplication.groups",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "boards",
+              "parts": [
+                3,
+                3,
+                3,
+                3
+              ],
+              "filled": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Four racks each hold three boards.",
+                "sv": "Fyra ställ rymmer tre brädor var."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Times tables with equal groups",
+                "sv": "Lika stora grupper"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal groups help you find a total quickly or share it fairly.",
+                "sv": "Med lika stora grupper kan du räkna ut summan eller dela rättvist."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Equal groups",
+                "sv": "Lika stora grupper"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Three bags with two balls each give 2 + 2 + 2. Write 3 × 2 for the same total of 6.",
+                "sv": "Tre påsar med två bollar i varje ger 2 + 2 + 2. Skriv 3 × 2 för samma summa, alltså 6."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "objects": "blocks"
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Check the total",
+                "sv": "Kolla summan"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Join two groups of five to get ten. Take away one group of five and you have five left.",
+                "sv": "Lägg ihop två grupper med fem i varje så får du tio. Ta bort en grupp med fem så har du fem kvar."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    5,
+                    5
+                  ],
+                  "objects": "blocks"
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "times-table-groups-model-check",
+          "type": "check",
+          "skill": "operations.multiplication.groups",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which expression gives the total number of boards?",
+              "sv": "Vilket uttryck ger det totala antalet brädor?"
+            },
+            "options": [
+              {
+                "en": "4 + 3",
+                "sv": "4 + 3"
+              },
+              {
+                "en": "4 × 3",
+                "sv": "4 × 3"
+              },
+              {
+                "en": "4 − 3",
+                "sv": "4 − 3"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "times-table-groups-model",
+          "feedback": {
+            "en": "There are four groups of three.",
+            "sv": "Det finns fyra grupper med tre i varje."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "boards",
+              "parts": [
+                3,
+                3,
+                3,
+                3
+              ],
+              "filled": 4
+            }
+          },
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "times-table-groups-try",
+          "type": "match",
+          "skill": "operations.multiplication.groups",
+          "pairs": [
+            [
+              {
+                "en": "2 groups of 5",
+                "sv": "2 grupper med 5 i varje"
+              },
+              {
+                "en": "2 × 5",
+                "sv": "2 × 5"
+              }
+            ],
+            [
+              {
+                "en": "3 groups of 4",
+                "sv": "3 grupper med 4 i varje"
+              },
+              {
+                "en": "3 × 4",
+                "sv": "3 × 4"
+              }
+            ],
+            [
+              {
+                "en": "4 groups of 2",
+                "sv": "4 grupper med 2 i varje"
+              },
+              {
+                "en": "4 × 2",
+                "sv": "4 × 2"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "times-table-groups-worked",
+          "type": "worked",
+          "skill": "operations.multiplication.groups",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "boards",
+              "parts": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "filled": 5
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Five trays each hold four bolts. Write 5 × 4.",
+                "sv": "Fem brickor har fyra bultar var. Skriv 5 × 4."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    4,
+                    4,
+                    4,
+                    4,
+                    4
+                  ],
+                  "filled": 5
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Count four more for each tray.",
+                "sv": "Räkna fyra till för varje bricka."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4",
+                      "sv": "4"
+                    },
+                    {
+                      "en": "8",
+                      "sv": "8"
+                    },
+                    {
+                      "en": "12",
+                      "sv": "12"
+                    },
+                    {
+                      "en": "16",
+                      "sv": "16"
+                    },
+                    {
+                      "en": "?",
+                      "sv": "?"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "times-table-groups-worked-check",
+          "type": "check",
+          "skill": "operations.multiplication.groups",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What total goes in the last tile?",
+              "sv": "Vilket tal ska stå i den sista rutan?"
+            },
+            "answer": 20
+          },
+          "why": "times-table-groups-worked",
+          "feedback": {
+            "en": "Add four to 16.",
+            "sv": "Addera fyra till 16."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "8",
+                  "sv": "8"
+                },
+                {
+                  "en": "12",
+                  "sv": "12"
+                },
+                {
+                  "en": "16",
+                  "sv": "16"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "times-table-groups-worked-2",
+          "type": "worked",
+          "skill": "operations.multiplication.groups",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              "filled": 5
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Five groups of four give 20 bolts.",
+                "sv": "Med fem grupper och fyra bultar i varje blir det 20 bultar."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    4,
+                    4,
+                    4,
+                    4,
+                    4
+                  ],
+                  "filled": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "times-table-groups-check",
+          "type": "check",
+          "skill": "operations.multiplication.groups",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Six trays hold three bolts each. How many bolts are there?",
+              "sv": "Sex brickor har tre bultar var. Hur många bultar finns det?"
+            },
+            "answer": 18
+          },
+          "why": "times-table-groups-worked-2",
+          "feedback": {
+            "en": "Add three for each of the six groups.",
+            "sv": "Lägg till tre för varje grupp tills du har räknat alla sex grupper."
+          },
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        },
+        {
+          "id": "times-table-groups-reflect",
+          "type": "reflect",
+          "skill": "operations.multiplication.groups",
+          "prompt": {
+            "en": "What do the two numbers in 6 × 3 tell you about the trays?",
+            "sv": "Vad säger talen i 6 × 3 om brickorna?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.multiplication.groups"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-3",
+      "lessons": [
+        "maths.operations.times-table-groups.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

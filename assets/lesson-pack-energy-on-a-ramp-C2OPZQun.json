@@ -1,0 +1,1149 @@
+{
+  "unit": "physics.world.energy-on-a-ramp",
+  "lessons": [
+    {
+      "id": "physics.world.energy-on-a-ramp.height-and-motion",
+      "subject": "physics",
+      "unit": "physics.world.energy-on-a-ramp",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Energy"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "From height to motion",
+        "sv": "Från höjd till rörelse"
+      },
+      "summary": {
+        "en": "Height gives a ball gravitational potential energy. As it rolls downhill, it gains kinetic energy.",
+        "sv": "En boll högt upp har lägesenergi. När den rullar utför får den rörelseenergi."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Top: height",
+                  "sv": "Toppen: höjd"
+                },
+                {
+                  "en": "Downhill: change",
+                  "sv": "Nedför: ändring"
+                },
+                {
+                  "en": "Bottom: motion",
+                  "sv": "Botten: rörelse"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A ball at the top has gravitational potential energy.",
+                "sv": "En boll högst upp har lägesenergi."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "As it rolls downhill, it gains kinetic energy.",
+                "sv": "När den rullar utför får den rörelseenergi."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The same ball has more energy at a higher start. It can roll farther on the same floor.",
+                "sv": "Samma boll har mer lägesenergi om den startar högre upp. Då kan den rulla längre på samma golv."
+              }
+            }
+          ],
+          "id": "energy-on-a-ramp-height-and-motion-explainer",
+          "skill": "read-comp.causes.connect",
+          "cards": [
+            {
+              "heading": {
+                "en": "From height to motion",
+                "sv": "Från höjd till rörelse"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Follow a moving object from a high point to a low one. Where does its energy go?",
+                "sv": "Följ ett föremål från en hög punkt till en låg. Vart tar energin vägen?"
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Two identical marbles rest on different shelves. The higher one can fall farther, so it has more stored energy.",
+                "sv": "Två likadana kulor ligger på olika hyllor. Den övre kan falla längre och har därför mer lägesenergi."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Higher → more energy",
+                      "sv": "Högre → mer energi"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "from-height-to-motion",
+            "energy"
+          ]
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Ball at rest up high",
+                "sv": "Boll i vila högt upp"
+              },
+              {
+                "en": "Energy stored by height",
+                "sv": "Energi tack vare höjden"
+              }
+            ],
+            [
+              {
+                "en": "Ball rolling downhill",
+                "sv": "Boll som rullar utför"
+              },
+              {
+                "en": "Gains energy of motion",
+                "sv": "Får rörelseenergi"
+              }
+            ],
+            [
+              {
+                "en": "Skater climbs the other side",
+                "sv": "Åkaren åker upp på andra sidan"
+              },
+              {
+                "en": "Gains energy from height",
+                "sv": "Får lägesenergi"
+              }
+            ]
+          ],
+          "id": "energy-on-a-ramp-height-and-motion-match",
+          "uses": [
+            "read-comp.causes.connect",
+            "from-height-to-motion",
+            "energy"
+          ]
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Half-pipe rim",
+                  "sv": "Halfpipens kant"
+                },
+                {
+                  "en": "Bottom",
+                  "sv": "Botten"
+                },
+                {
+                  "en": "Opposite side",
+                  "sv": "Andra sidan"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A skater starts at the rim. Going down transfers energy from height into motion.",
+            "sv": "En åkare börjar vid kanten. På vägen ner omvandlas lägesenergi till rörelseenergi."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A skater starts at the rim. Going down transfers energy from height into motion.",
+                "sv": "En åkare börjar vid kanten. På vägen ner omvandlas lägesenergi till rörelseenergi."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The skater rolls up the other side without another push.",
+                "sv": "Åkaren rullar upp på andra sidan utan att skjuta på igen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Bottom → uphill",
+                      "sv": "Botten → uppför"
+                    },
+                    {
+                      "en": "Skater coasts",
+                      "sv": "Åkaren rullar"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What form of energy increases on the way up?",
+                  "sv": "Vilken energiform ökar på vägen upp?"
+                },
+                "options": [
+                  {
+                    "en": "Kinetic energy",
+                    "sv": "Rörelseenergi"
+                  },
+                  {
+                    "en": "Gravitational potential energy",
+                    "sv": "Lägesenergi"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Climbing brings the skater higher. Some kinetic energy becomes gravitational potential energy.",
+                "sv": "Åkaren kommer högre upp. En del rörelseenergi omvandlas till lägesenergi."
+              }
+            }
+          ],
+          "id": "energy-on-a-ramp-height-and-motion-worked",
+          "skill": "read-comp.causes.connect",
+          "uses": [
+            "read-comp.causes.connect",
+            "from-height-to-motion",
+            "energy"
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Where is kinetic energy greatest on an ideal half-pipe ride with no push?",
+              "sv": "Var är rörelseenergin störst i en ideal halfpipe utan knuffar?"
+            },
+            "options": [
+              {
+                "en": "At the bottom",
+                "sv": "Längst ner"
+              },
+              {
+                "en": "At the highest point",
+                "sv": "Högst upp"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "energy-on-a-ramp-height-and-motion-worked",
+          "feedback": {
+            "en": "The drop to the bottom transfers the most energy from height into motion.",
+            "sv": "På vägen till botten omvandlas som mest lägesenergi till rörelseenergi."
+          },
+          "id": "energy-on-a-ramp-height-and-motion-check",
+          "skill": "read-comp.causes.connect",
+          "uses": [
+            "read-comp.causes.connect",
+            "from-height-to-motion",
+            "energy"
+          ]
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "Why could the same ball roll farther from a higher start?",
+            "sv": "Varför kan samma boll rulla längre om du släpper den högre upp?"
+          },
+          "mode": "text",
+          "id": "energy-on-a-ramp-height-and-motion-reflect",
+          "uses": [
+            "read-comp.causes.connect",
+            "from-height-to-motion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.world.energy-on-a-ramp.energy-spreads",
+      "subject": "physics",
+      "unit": "physics.world.energy-on-a-ramp",
+      "skills": [
+        "read-comp.causes.connect",
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Energy"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Energy spreads out",
+        "sv": "Energi sprids"
+      },
+      "summary": {
+        "en": "Energy changes form and can spread out. The total is conserved.",
+        "sv": "Energi byter form och kan spridas. Den totala mängden energi bevaras."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Food → muscle",
+                  "sv": "Mat → muskler"
+                },
+                {
+                  "en": "Push → motion",
+                  "sv": "Knuff → rörelse"
+                },
+                {
+                  "en": "Friction → heat",
+                  "sv": "Friktion → värme"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Read how energy transfers from food to motion and then to the surroundings.",
+                "sv": "Följ energin från maten till rörelsen och vidare ut i omgivningen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The total energy is conserved.",
+                "sv": "Den totala energin bevaras."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Friction transfers energy into warming the surfaces. Some goes into sound and spreads through the air.",
+                "sv": "Friktion gör att ytorna blir varmare. En del energi blir ljud och sprids i luften."
+              }
+            }
+          ],
+          "id": "energy-on-a-ramp-energy-spreads-explainer",
+          "skill": "read-comp.causes.connect",
+          "cards": [
+            {
+              "heading": {
+                "en": "Energy spreads out",
+                "sv": "Energi sprids"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Follow a moving object from a high point to a low one. Where does its energy go?",
+                "sv": "Följ ett föremål från en hög punkt till en låg. Vart tar energin vägen?"
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Motion → heat",
+                      "sv": "Rörelse → värme"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "energy-spreads-out",
+            "friction",
+            "energy",
+            "sequence"
+          ]
+        },
+        {
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Food",
+                  "sv": "Mat"
+                },
+                {
+                  "en": "Leg pushes",
+                  "sv": "Benet skjuter på"
+                },
+                {
+                  "en": "Surfaces warm",
+                  "sv": "Ytor värms"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Food",
+                "sv": "Mat"
+              },
+              "reveal": {
+                "en": "Chemical energy that muscles can use",
+                "sv": "Kemisk energi som musklerna kan använda"
+              }
+            },
+            {
+              "label": {
+                "en": "Leg pushes",
+                "sv": "Benet skjuter på"
+              },
+              "reveal": {
+                "en": "Energy transfers to the moving scooter",
+                "sv": "Sparkcykeln får rörelseenergi."
+              }
+            },
+            {
+              "label": {
+                "en": "Wheels and floor warm",
+                "sv": "Hjul och golv värms"
+              },
+              "reveal": {
+                "en": "Energy dissipates into the surroundings",
+                "sv": "Energi sprids till omgivningen"
+              }
+            }
+          ],
+          "id": "energy-on-a-ramp-energy-spreads-tapReveal",
+          "text": {
+            "en": "Tap each card to explore the clues. Muscles use chemical energy from food to push. Friction spreads energy from motion into the surroundings.",
+            "sv": "Öppna varje kort. Musklerna använder energi från maten för att skjuta på. Friktionen gör att rörelseenergin sprids till omgivningen."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "energy-spreads-out",
+            "friction",
+            "energy"
+          ]
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Skater rolls down",
+                  "sv": "Åkaren rullar ner"
+                },
+                {
+                  "en": "Friction and sound",
+                  "sv": "Friktion och ljud"
+                },
+                {
+                  "en": "Lower climb",
+                  "sv": "Åkaren når lägre"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Some energy spreads to the surroundings. Less remains for climbing the opposite wall.",
+            "sv": "En del energi sprids till omgivningen. Då finns det mindre energi kvar för färden upp på andra sidan."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Some energy spreads to the surroundings. Less remains for climbing the opposite wall.",
+                "sv": "En del energi sprids till omgivningen. Då finns det mindre energi kvar för färden upp på andra sidan."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The toy stops rolling. Track where the kinetic energy went.",
+                "sv": "Leksaken slutar rulla. Följ vart rörelseenergin tar vägen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Toy rolls across carpet",
+                      "sv": "Leksak rullar på matta"
+                    },
+                    {
+                      "en": "Toy stops",
+                      "sv": "Leksaken stannar"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Where did most of the energy go?",
+                  "sv": "Vart tog det mesta av energin vägen?"
+                },
+                "options": [
+                  {
+                    "en": "Into warming the toy and carpet",
+                    "sv": "Till att värma leksaken och mattan"
+                  },
+                  {
+                    "en": "It vanished.",
+                    "sv": "Den försvann."
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "The energy spreads as the toy and carpet rub against each other.",
+                "sv": "Energin sprids när leksaken och mattan gnids mot varandra."
+              }
+            }
+          ],
+          "id": "energy-on-a-ramp-energy-spreads-worked",
+          "skill": "read-comp.causes.connect",
+          "uses": [
+            "read-comp.causes.connect",
+            "energy-spreads-out",
+            "energy"
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sequence follows energy during a scooter push and stop?",
+              "sv": "Vilken kedja visar hur energin omvandlas när du tar fart och stannar med sparkcykeln?"
+            },
+            "options": [
+              {
+                "en": "Warmth → food → motion",
+                "sv": "Värme → mat → rörelse"
+              },
+              {
+                "en": "Food → motion → warmth",
+                "sv": "Mat → rörelse → värme"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "energy-on-a-ramp-energy-spreads-worked",
+          "feedback": {
+            "en": "Muscles use chemical energy from food. Friction then spreads energy to surfaces.",
+            "sv": "Musklerna använder kemisk energi från maten. Friktionen sprider sedan energi till ytorna."
+          },
+          "id": "energy-on-a-ramp-energy-spreads-check",
+          "skill": "read-comp.causes.connect",
+          "uses": [
+            "read-comp.causes.connect",
+            "energy-spreads-out",
+            "sequence",
+            "energy"
+          ]
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "What might you hear or feel when energy spreads out?",
+            "sv": "Vad kan du höra eller känna när energi sprids?"
+          },
+          "mode": "text",
+          "id": "energy-on-a-ramp-energy-spreads-reflect",
+          "uses": [
+            "read-comp.causes.connect",
+            "energy-spreads-out",
+            "energy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.world.energy-on-a-ramp.energy-in-joules",
+      "subject": "physics",
+      "unit": "physics.world.energy-on-a-ramp",
+      "skills": [
+        "operations.multiplication.multi"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Energy"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Measure energy in joules",
+        "sv": "Energi i joule"
+      },
+      "summary": {
+        "en": "Estimate gravitational potential energy near Earth. Multiply mass in kilograms by 10 and height in metres.",
+        "sv": "Nära jorden kan du uppskatta lägesenergin i joule. Multiplicera massan i kilo med 10 och höjden i meter."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mass in kg",
+                  "sv": "Massa i kg"
+                },
+                {
+                  "en": "≈ 10 N/kg",
+                  "sv": "≈ 10 N/kg"
+                },
+                {
+                  "en": "Height in m",
+                  "sv": "Höjd i m"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Estimate gravitational potential energy near Earth.",
+                "sv": "Nära jorden kan du uppskatta lägesenergin i joule."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiply mass in kilograms by 10 and height in metres.",
+                "sv": "Multiplicera massan i kilo med 10 och höjden i meter."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use the height above your chosen reference level. Double that height and the estimate doubles.",
+                "sv": "Mät höjden från den nivå du valt som noll. Om höjden fördubblas blir den uppskattade lägesenergin också dubbelt så stor."
+              }
+            }
+          ],
+          "id": "energy-on-a-ramp-energy-in-joules-explainer",
+          "skill": "operations.multiplication.multi",
+          "cards": [
+            {
+              "heading": {
+                "en": "Measure energy in joules",
+                "sv": "Energi i joule"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Follow a moving object from a high point to a low one. Where does its energy go?",
+                "sv": "Följ ett föremål från en hög punkt till en låg. Vart tar energin vägen?"
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Lift a 3 kg bag 2 m. Using about 10 N per kg, its stored energy increases by 3 × 10 × 2 = 60 joules.",
+                "sv": "Lyft en väska på 3 kg två meter. Med ungefär 10 N per kg ökar lägesenergin med 3 × 10 × 2 = 60 joule."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "3 × 10 × 2 = 60 J",
+                      "sv": "3 × 10 × 2 = 60 J"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "operations.multiplication.multi",
+            "measure-energy-in-joules",
+            "mass",
+            "energy"
+          ]
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "kg",
+                "sv": "kg"
+              },
+              {
+                "en": "Mass",
+                "sv": "Massa"
+              }
+            ],
+            [
+              {
+                "en": "m",
+                "sv": "m"
+              },
+              {
+                "en": "Height above the chosen level",
+                "sv": "Höjd över den valda nivån"
+              }
+            ],
+            [
+              {
+                "en": "J",
+                "sv": "J"
+              },
+              {
+                "en": "Energy",
+                "sv": "Energi"
+              }
+            ]
+          ],
+          "id": "energy-on-a-ramp-energy-in-joules-match",
+          "uses": [
+            "operations.multiplication.multi",
+            "measure-energy-in-joules",
+            "mass",
+            "energy"
+          ]
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3 kg",
+                  "sv": "3 kg"
+                },
+                {
+                  "en": "2 m",
+                  "sv": "2 m"
+                },
+                {
+                  "en": "3 × 10 × 2 = 60 J",
+                  "sv": "3 × 10 × 2 = 60 J"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Hold a 3 kg bag 2 m above the floor. Multiply to get 60 J.",
+            "sv": "En väska på 3 kg hålls 2 m över golvet. Multiplicera för att få 60 J."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Hold a 3 kg bag 2 m above the floor. Multiply to get 60 J.",
+                "sv": "En väska på 3 kg hålls 2 m över golvet. Multiplicera för att få 60 J."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The weight is about 40 N. Use the height to finish the energy estimate.",
+                "sv": "Tyngdkraften är ungefär 40 N. Använd höjden för att räkna klart."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 kg",
+                      "sv": "4 kg"
+                    },
+                    {
+                      "en": "0.5 m",
+                      "sv": "0,5 m"
+                    },
+                    {
+                      "en": "4 × 10 = 40 N",
+                      "sv": "4 × 10 = 40 N"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "How much energy is stored above floor level?",
+                  "sv": "Hur stor är lägesenergin räknat från golvet?"
+                },
+                "options": [
+                  {
+                    "en": "80 J",
+                    "sv": "80 J"
+                  },
+                  {
+                    "en": "20 J",
+                    "sv": "20 J"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Multiply 40 by one half. That gives 20 joules.",
+                "sv": "Multiplicera 40 med en halv. Det ger 20 joule."
+              }
+            }
+          ],
+          "id": "energy-on-a-ramp-energy-in-joules-worked",
+          "skill": "operations.multiplication.multi",
+          "uses": [
+            "operations.multiplication.multi",
+            "measure-energy-in-joules",
+            "energy"
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A 5 kg box sits 3 m above the floor. Estimate its gravitational potential energy.",
+              "sv": "En låda på 5 kg står 3 m över golvet. Uppskatta lägesenergin."
+            },
+            "options": [
+              {
+                "en": "150 J",
+                "sv": "150 J"
+              },
+              {
+                "en": "15 J",
+                "sv": "15 J"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "energy-on-a-ramp-energy-in-joules-worked",
+          "feedback": {
+            "en": "Multiply 5 by 10 and then by 3. Use joules for the result.",
+            "sv": "Multiplicera 5 med 10 och sedan med 3. Svara i joule."
+          },
+          "id": "energy-on-a-ramp-energy-in-joules-check",
+          "skill": "operations.multiplication.multi",
+          "uses": [
+            "operations.multiplication.multi",
+            "measure-energy-in-joules",
+            "energy"
+          ]
+        },
+        {
+          "type": "realWorld",
+          "place": {
+            "en": "Clear floor",
+            "sv": "Fri golvyta"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "Toy car",
+              "sv": "Leksaksbil"
+            },
+            {
+              "en": "Tray and two books",
+              "sv": "Bricka och två böcker"
+            },
+            {
+              "en": "Paper",
+              "sv": "Papper"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Ask an adult to help brace the tray on one book.",
+              "sv": "Ta hjälp av en vuxen. Se till att brickan ligger stadigt med en bok som stöd."
+            },
+            {
+              "en": "Release the car from the top. Repeat using both books.",
+              "sv": "Släpp bilen från toppen. Gör om försöket med båda böckerna."
+            },
+            {
+              "en": "Sketch where the car starts and stops in both setups. Label where it has most height.",
+              "sv": "Rita var bilen startar och stannar i båda försöken. Markera var bilen är högst upp."
+            }
+          ],
+          "evidence": "note",
+          "id": "energy-on-a-ramp-energy-in-joules-realWorld",
+          "notePrompt": {
+            "en": "Where was the car highest in your ramp test? (e.g. at the top of the taller ramp)",
+            "sv": "Var var bilen som högst i ramptestet? (t.ex. högst upp på den högre rampen)"
+          },
+          "uses": [
+            "operations.multiplication.multi",
+            "measure-energy-in-joules"
+          ]
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "What happens to the estimate if you double the mass at the same height?",
+            "sv": "Vad händer med uppskattningen om du dubblar massan på samma höjd?"
+          },
+          "mode": "text",
+          "id": "energy-on-a-ramp-energy-in-joules-reflect",
+          "uses": [
+            "operations.multiplication.multi",
+            "measure-energy-in-joules",
+            "mass"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "7-5",
+      "lessons": [
+        "physics.world.energy-on-a-ramp.height-and-motion",
+        "physics.world.energy-on-a-ramp.energy-spreads",
+        "physics.world.energy-on-a-ramp.energy-in-joules"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "7-5",
+      "q": 0,
+      "beat": "energy-on-a-ramp-height-and-motion-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 1,
+      "beat": "energy-on-a-ramp-height-and-motion-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 2,
+      "beat": "energy-on-a-ramp-height-and-motion-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 3,
+      "beat": "energy-on-a-ramp-height-and-motion-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 4,
+      "beat": "energy-on-a-ramp-energy-spreads-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 5,
+      "beat": "energy-on-a-ramp-energy-spreads-worked",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 6,
+      "beat": "energy-on-a-ramp-energy-spreads-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 7,
+      "beat": "energy-on-a-ramp-energy-spreads-worked",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 8,
+      "beat": "energy-on-a-ramp-height-and-motion-worked",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 9,
+      "beat": "energy-on-a-ramp-energy-spreads-tapReveal",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 10,
+      "beat": "energy-on-a-ramp-energy-spreads-tapReveal",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "7-5",
+      "q": 11,
+      "beat": "energy-on-a-ramp-energy-in-joules-worked",
+      "skill": "operations.multiplication.multi"
+    },
+    {
+      "mission": "7-5",
+      "q": 12,
+      "beat": "energy-on-a-ramp-energy-in-joules-worked",
+      "skill": "operations.multiplication.multi"
+    },
+    {
+      "mission": "7-5",
+      "q": 13,
+      "beat": "energy-on-a-ramp-energy-in-joules-worked",
+      "skill": "operations.multiplication.multi"
+    }
+  ]
+}

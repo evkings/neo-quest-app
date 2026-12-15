@@ -1,0 +1,427 @@
+{
+  "unit": "maths.number.bundles-of-ten",
+  "lessons": [
+    {
+      "id": "maths.number.bundles-of-ten.lesson",
+      "subject": "maths",
+      "unit": "maths.number.bundles-of-ten",
+      "skills": [
+        "number.place.tens"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "number"
+      },
+      "level": 3,
+      "prerequisites": [],
+      "title": {
+        "en": "Tens and ones",
+        "sv": "Tiotal och ental"
+      },
+      "summary": {
+        "en": "Build two-digit numbers from bundles of ten and loose pieces.",
+        "sv": "Bygg tvåsiffriga tal med tiobuntar och lösa pinnar."
+      },
+      "beats": [
+        {
+          "id": "bundles-of-ten-model",
+          "type": "explainer",
+          "skill": "number.place.tens",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "sticks",
+              "parts": [
+                10,
+                10,
+                1,
+                1,
+                1
+              ],
+              "filled": 5
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Two bundles of ten and three loose sticks make 23.",
+                "sv": "Två tiobuntar och tre lösa pinnar blir tillsammans 23 pinnar."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Tens and ones",
+                "sv": "Tiotal och ental"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Count in groups when a row gets long. A full group of ten helps you see how many are left.",
+                "sv": "Räkna i grupper när raden blir lång. Med en hel tiogrupp ser du lättare hur många som blir över."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Tens and ones",
+                "sv": "Tiotal och ental"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "In 15 the first digit means one ten. The last digit means five ones, so 15 is 10 + 5.",
+                "sv": "I 15 betyder den första siffran ett tiotal. Den sista betyder fem ental, så 15 är 10 + 5."
+              }
+            },
+            {
+              "heading": {
+                "en": "A zero holds a place",
+                "sv": "Nollan har en plats"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Four full bundles of ten make 40. The zero shows there are no loose ones.",
+                "sv": "Fyra hela buntar med tio i varje blir 40. Nollan visar att det inte finns några lösa ental."
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "There are 3 tens and 12 ones. Trade 10 ones for a ten to get 4 tens and 2 ones, or 42.",
+                "sv": "Du har 3 tiotal och 12 ental. Byt 10 ental mot ett tiotal så får du 4 tiotal och 2 ental, alltså 42."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "30 + 12 = 40 + 2",
+                      "sv": "30 + 12 = 40 + 2"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "number.place.tens"
+          ]
+        },
+        {
+          "id": "bundles-of-ten-model-check",
+          "type": "check",
+          "skill": "number.place.tens",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many tens are in 23?",
+              "sv": "Hur många tiotal finns i 23?"
+            },
+            "options": [
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "5",
+                "sv": "5"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "bundles-of-ten-model",
+          "feedback": {
+            "en": "Count the bundles. Each bundle is one ten.",
+            "sv": "Räkna buntarna. Varje bunt är ett tiotal."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "sticks",
+              "parts": [
+                10,
+                10,
+                1,
+                1,
+                1
+              ],
+              "filled": 5
+            }
+          },
+          "uses": [
+            "number.place.tens"
+          ]
+        },
+        {
+          "id": "bundles-of-ten-try",
+          "type": "match",
+          "skill": "number.place.tens",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "sticks",
+              "parts": [
+                10,
+                10,
+                1,
+                1,
+                1
+              ],
+              "filled": 5
+            }
+          },
+          "pairs": [
+            [
+              {
+                "en": "4 tens, 1 one",
+                "sv": "4 tiotal, 1 ental"
+              },
+              {
+                "en": "41",
+                "sv": "41"
+              }
+            ],
+            [
+              {
+                "en": "1 ten, 4 ones",
+                "sv": "1 tiotal, 4 ental"
+              },
+              {
+                "en": "14",
+                "sv": "14"
+              }
+            ],
+            [
+              {
+                "en": "2 tens, 0 ones",
+                "sv": "2 tiotal, 0 ental"
+              },
+              {
+                "en": "20",
+                "sv": "20"
+              }
+            ]
+          ],
+          "uses": [
+            "number.place.tens"
+          ]
+        },
+        {
+          "id": "bundles-of-ten-worked",
+          "type": "worked",
+          "skill": "number.place.tens",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "30 + 5",
+                  "sv": "30 + 5"
+                },
+                {
+                  "en": "= 35",
+                  "sv": "= 35"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Three bundles have 30 sticks.",
+                "sv": "Tre buntar innehåller 30 pinnar."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    10,
+                    10,
+                    10
+                  ],
+                  "filled": 3
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "There are also five loose sticks.",
+                "sv": "Det finns också fem lösa pinnar."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    10,
+                    10,
+                    10,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "filled": 8
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "bundles-of-ten-worked-check",
+          "type": "check",
+          "skill": "number.place.tens",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 30 + 5?",
+              "sv": "Vad blir 30 + 5?"
+            },
+            "answer": 35
+          },
+          "why": "bundles-of-ten-worked",
+          "feedback": {
+            "en": "Add the loose sticks to the three tens.",
+            "sv": "Börja med de tre tiotalen och lägg till de lösa pinnarna."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                10,
+                10,
+                10,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "filled": 8
+            }
+          },
+          "uses": [
+            "number.place.tens"
+          ]
+        },
+        {
+          "id": "bundles-of-ten-worked-2",
+          "type": "worked",
+          "skill": "number.place.tens",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "30 + 5",
+                  "sv": "30 + 5"
+                },
+                {
+                  "en": "= 35",
+                  "sv": "= 35"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Write 3 in the tens place and 5 in the ones place.",
+                "sv": "Skriv 3 på tiotalsplatsen och 5 på entalsplatsen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "30 + 5",
+                      "sv": "30 + 5"
+                    },
+                    {
+                      "en": "= 35",
+                      "sv": "= 35"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "bundles-of-ten-check",
+          "type": "check",
+          "skill": "number.place.tens",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "There are six bundles of ten and two loose sticks. How many sticks are there?",
+              "sv": "Det finns sex tiobuntar och två lösa pinnar. Hur många pinnar är det?"
+            },
+            "answer": 62
+          },
+          "why": "bundles-of-ten-worked-2",
+          "feedback": {
+            "en": "Six tens are 60. Add the two ones.",
+            "sv": "Sex tiotal är 60. Lägg till de två entalen."
+          },
+          "uses": [
+            "number.place.tens"
+          ]
+        },
+        {
+          "id": "bundles-of-ten-reflect",
+          "type": "reflect",
+          "skill": "number.place.tens",
+          "prompt": {
+            "en": "How can you tell the value of the 6 in 62?",
+            "sv": "Hur ser du vilket värde siffran 6 har i 62?"
+          },
+          "mode": "text",
+          "uses": [
+            "number.place.tens"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-1",
+      "lessons": [
+        "maths.number.bundles-of-ten.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

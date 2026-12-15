@@ -1,0 +1,469 @@
+{
+  "unit": "writing.writing.ramp-conclusion",
+  "lessons": [
+    {
+      "id": "writing.writing.ramp-conclusion.cer",
+      "subject": "writing",
+      "unit": "writing.writing.ramp-conclusion",
+      "skills": [
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Explaining results"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Writing a claim, evidence and reasoning",
+        "sv": "Från mätning till slutsats"
+      },
+      "summary": {
+        "en": "State what you found, cite measurements, and explain how they support your claim.",
+        "sv": "Skriv vad du kom fram till, ange mätvärden och förklara hur de stöder påståendet."
+      },
+      "beats": [
+        {
+          "id": "ramp-conclusion-cer-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Claim: farther from higher start",
+                  "sv": "Påstående: bilen rullar längre från en högre startpunkt"
+                },
+                {
+                  "en": "Evidence: 2 m and 3 m",
+                  "sv": "Belägg: 2 m och 3 m"
+                },
+                {
+                  "en": "Reasoning: more stored energy",
+                  "sv": "Förklaring: mer lägesenergi"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "State what you found, cite measurements, and explain how they support your claim.",
+                "sv": "Skriv vad du kom fram till, ange mätvärden och förklara hur de stöder påståendet."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The car rolled 2 m from the lower start. From the higher start, it rolled 3 m.",
+                "sv": "Från den lägre startpunkten rullade bilen 2 m. Från den högre rullade den 3 m."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which detail is evidence from the test?",
+                "sv": "Vilken mening ger ett belägg från försöket?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which detail is evidence from the test?",
+                    "sv": "Vilken mening ger ett belägg från försöket?"
+                  },
+                  "options": [
+                    {
+                      "en": "The car travelled 2 m and 3 m.",
+                      "sv": "Bilen rullade 2 m och 3 m."
+                    },
+                    {
+                      "en": "Higher starts have more stored energy.",
+                      "sv": "Bilen har mer lägesenergi om den startar högre upp."
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Keep the claim within what you tested. Use both measurements and connect them with a scientific idea.",
+                  "sv": "Håll dig till det som försöket visar. Använd båda mätvärdena och förklara resultatet med det du vet från NO."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Writing a claim, evidence and reasoning",
+                "sv": "Från mätning till slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A reader may ask how you know. Match each point you make to a detail someone can check.",
+                "sv": "Den som läser kan undra hur du vet det. Koppla varje påstående till en detalj som går att kontrollera."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Claim and evidence",
+                "sv": "Påstående och belägg"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The new wheel rolls farther” is a claim. A record showing 8 metres instead of 5 in the same test is evidence that supports it.",
+                "sv": "”Det nya hjulet rullar längre” är ett påstående. Ett resultat på 8 meter i stället för 5 i samma test är ett belägg som stöder det."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Old wheel · 5 m",
+                      "sv": "Gammalt hjul · 5 m"
+                    },
+                    {
+                      "en": "New wheel · 8 m",
+                      "sv": "Nytt hjul · 8 m"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "From prediction to conclusion",
+                "sv": "Från gissning till slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A prediction says what you expect before a test. A conclusion tells what the results show afterwards.",
+                "sv": "En förutsägelse berättar vad du tror före ett test. En slutsats berättar vad resultaten visar efteråt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Before · prediction",
+                      "sv": "Före · förutsägelse"
+                    },
+                    {
+                      "en": "After · conclusion",
+                      "sv": "Efter · slutsats"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Friction",
+                "sv": "Friktion"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Friction is a force that resists sliding. A rough surface can make a moving toy slow down sooner.",
+                "sv": "Friktion är en kraft som bromsar när ytor glider mot varandra. En leksak kan stanna tidigare på ett strävt underlag."
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "The car rolled 2 m from the low start and 3 m from the high one. Those measurements support the claim that it rolled farther from higher up in this test.",
+                "sv": "Bilen rullade 2 m från den låga starten och 3 m från den höga. Måtten stöder påståendet att bilen rullade längre från den högre starten i försöket."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 m < 3 m",
+                      "sv": "2 m < 3 m"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "writing-a-claim-evidence-and-reasoning",
+            "evidence",
+            "energy"
+          ],
+          "teaches": [
+            "read-comp.evidence.support",
+            "writing-a-claim-evidence-and-reasoning",
+            "evidence",
+            "energy",
+            "conclusion",
+            "claim",
+            "friction"
+          ]
+        },
+        {
+          "id": "ramp-conclusion-cer-connect",
+          "skill": "read-comp.evidence.support",
+          "type": "dragSort",
+          "text": {
+            "en": "Put the conclusion in claim, evidence, reasoning order.",
+            "sv": "Ordna slutsatsen: påstående, belägg, förklaring."
+          },
+          "items": [
+            {
+              "en": "The car rolled farther on wood.",
+              "sv": "Bilen rullade längre på trä."
+            },
+            {
+              "en": "It went 2 m on wood and 1 m on felt.",
+              "sv": "Den rullade 2 m på trä och 1 m på filt."
+            },
+            {
+              "en": "Friction on the felt resisted the car’s motion more.",
+              "sv": "Friktionen mot filten bromsade bilen mer."
+            }
+          ],
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "State the finding, give numbers, then explain why the result fits.",
+            "sv": "Skriv vad du kom fram till, ange mätvärden och förklara sedan resultatet."
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "writing-a-claim-evidence-and-reasoning",
+            "conclusion",
+            "evidence",
+            "claim",
+            "friction"
+          ]
+        },
+        {
+          "id": "ramp-conclusion-cer-work",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Claim: farther from higher start",
+                  "sv": "Påstående: bilen rullar längre från en högre startpunkt"
+                },
+                {
+                  "en": "Evidence: 2 m and 3 m",
+                  "sv": "Belägg: 2 m och 3 m"
+                },
+                {
+                  "en": "Reasoning: more stored energy",
+                  "sv": "Förklaring: mer lägesenergi"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The car rolled 2 m from the lower start. From the higher start, it rolled 3 m.",
+            "sv": "Från den lägre startpunkten rullade bilen 2 m. Från den högre rullade den 3 m."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The car rolled 2 m from the lower start. From the higher start, it rolled 3 m.",
+                "sv": "Från den lägre startpunkten rullade bilen 2 m. Från den högre rullade den 3 m."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The higher start gave the car more stored gravitational energy. Connect that to the distance.",
+                "sv": "Bilen hade mer lägesenergi när den startade högre upp. Förklara hur det påverkade sträckan."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which sentence best explains why the car could roll farther?",
+                  "sv": "Vilken mening förklarar bäst varför bilen kunde rulla längre?"
+                },
+                "options": [
+                  {
+                    "en": "The car travelled 3 m.",
+                    "sv": "Bilen rullade 3 m."
+                  },
+                  {
+                    "en": "More energy from the higher start could become kinetic energy.",
+                    "sv": "När bilen startade högre upp kunde mer lägesenergi omvandlas till rörelseenergi."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Keep the claim within what you tested. Use both measurements and connect them with a scientific idea.",
+                "sv": "Håll dig till det som försöket visar. Använd båda mätvärdena och förklara resultatet med det du vet från NO."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "writing-a-claim-evidence-and-reasoning",
+            "energy"
+          ]
+        },
+        {
+          "id": "ramp-conclusion-cer-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "ramp-conclusion-cer-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A car rolled 1 m on felt and 2 m on smooth wood. What claim fits?",
+              "sv": "En bil rullade 1 m på filt och 2 m på slätt trä. Vilket påstående passar?"
+            },
+            "options": [
+              {
+                "en": "It rolled farther on smooth wood in this test.",
+                "sv": "Den rullade längre på slätt trä i det här testet."
+              },
+              {
+                "en": "Felt made the car travel farther.",
+                "sv": "På filten rullade bilen längre."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Keep the claim within what you tested. Use both measurements and connect them with a scientific idea.",
+            "sv": "Håll dig till det som försöket visar. Använd båda mätvärdena och förklara resultatet med det du vet från NO."
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "writing-a-claim-evidence-and-reasoning",
+            "claim"
+          ]
+        },
+        {
+          "id": "ramp-conclusion-cer-apply",
+          "notePrompt": {
+            "en": "What could explain why the car rolled farther in one test? (e.g. less friction on smooth wood)",
+            "sv": "Vad kan förklara att bilen rullade längre i ett försök? (t.ex. mindre friktion på slätt trä)"
+          },
+          "type": "realWorld",
+          "place": {
+            "en": "At a table",
+            "sv": "Vid ett bord"
+          },
+          "adult": false,
+          "kit": [
+            {
+              "en": "Lab notes and a pencil",
+              "sv": "Labbanteckningar och penna"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Write one sentence stating what your test showed.",
+              "sv": "Skriv en mening om vad ditt test visade."
+            },
+            {
+              "en": "Copy two measurements with their units and conditions.",
+              "sv": "Skriv av två mätvärden. Ta med enheterna och skriv under vilka förhållanden du mätte."
+            },
+            {
+              "en": "Use one science idea to connect your measurements to the claim.",
+              "sv": "Använd det du vet från NO för att förklara hur mätvärdena stöder påståendet."
+            }
+          ],
+          "evidence": "note",
+          "uses": [
+            "read-comp.evidence.support",
+            "writing-a-claim-evidence-and-reasoning",
+            "friction"
+          ]
+        },
+        {
+          "id": "ramp-conclusion-cer-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which part of your conclusion explains why the measurements support your claim?",
+            "sv": "Vilken del av slutsatsen förklarar varför mätvärdena stöder påståendet?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.evidence.support",
+            "writing-a-claim-evidence-and-reasoning",
+            "conclusion",
+            "evidence",
+            "claim"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "8-9",
+      "lessons": [
+        "writing.writing.ramp-conclusion.cer"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "8-9",
+      "q": 0,
+      "beat": "ramp-conclusion-cer-work",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "8-9",
+      "q": 1,
+      "beat": "ramp-conclusion-cer-work",
+      "skill": "read-comp.evidence.support"
+    }
+  ]
+}

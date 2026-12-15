@@ -1,0 +1,1157 @@
+{
+  "unit": "maths.fractions.percentage-deals",
+  "lessons": [
+    {
+      "id": "maths.fractions.percentage-deals.forms",
+      "subject": "maths",
+      "unit": "maths.fractions.percentage-deals",
+      "skills": [
+        "fractions.convert.forms"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Fractions and percentages"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Fractions, decimals and percents",
+        "sv": "Bråk, decimaltal och procent"
+      },
+      "summary": {
+        "en": "Percent means out of 100. One quarter is 25 out of 100, or 0.25.",
+        "sv": "Procent betyder ”av 100”. En fjärdedel är 25 av 100, alltså 0,25."
+      },
+      "beats": [
+        {
+          "id": "percentage-deals-forms-model",
+          "type": "explainer",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine four equal spaces on a deck. One is painted.",
+                "sv": "Tänk dig fyra lika stora fält på en bräda. Ett är målat."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Percent means out of 100. One quarter is 25 out of 100, or 0.25.",
+                "sv": "Procent betyder ”av 100”. En fjärdedel är 25 av 100, alltså 0,25."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Fractions, decimals and percents",
+                "sv": "Bråk, decimaltal och procent"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal pieces let you describe a share exactly. First decide what counts as one whole.",
+                "sv": "Med lika stora delar kan du beskriva en andel exakt. Börja med att bestämma vad som är en hel."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Equal shares",
+                "sv": "Lika stora delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Cut a strip into four equal pieces. Two quarters cover the same length as one half.",
+                "sv": "Dela en remsa i fyra lika stora delar. Två fjärdedelar är lika långa tillsammans som en halv remsa."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 4,
+                  "filled": 2
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A quarter of 100 is 25. That makes a quarter 25 hundredths, or 25%.",
+                "sv": "En fjärdedel av 100 är 25. En fjärdedel är alltså 25 hundradelar eller 25 %."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1/4 = 0.25 = 25%",
+                      "sv": "1/4 = 0,25 = 25 %"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "fractions.convert.forms",
+            "percent",
+            "fraction",
+            "denominator"
+          ]
+        },
+        {
+          "id": "percentage-deals-forms-model-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which percentage is one half?",
+              "sv": "Hur många procent är en halv?"
+            },
+            "options": [
+              {
+                "en": "25%",
+                "sv": "25 %"
+              },
+              {
+                "en": "50%",
+                "sv": "50 %"
+              },
+              {
+                "en": "75%",
+                "sv": "75 %"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "percentage-deals-forms-model",
+          "feedback": {
+            "en": "Percent means out of 100. One quarter is 25 out of 100, or 0.25.",
+            "sv": "Procent betyder ”av 100”. En fjärdedel är 25 av 100, alltså 0,25."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 4
+            }
+          },
+          "uses": [
+            "fractions.convert.forms",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-forms-try",
+          "type": "match",
+          "skill": "fractions.convert.forms",
+          "pairs": [
+            [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "0.25",
+                "sv": "0,25"
+              }
+            ],
+            [
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "0.50",
+                "sv": "0,50"
+              }
+            ],
+            [
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              },
+              {
+                "en": "0.75",
+                "sv": "0,75"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.convert.forms"
+          ]
+        },
+        {
+          "id": "percentage-deals-forms-worked",
+          "type": "worked",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "16/20",
+                  "sv": "16/20"
+                },
+                {
+                  "en": "80/100",
+                  "sv": "80/100"
+                },
+                {
+                  "en": "80%",
+                  "sv": "80 %"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Sixteen of twenty marks are filled. Multiply the numerator and denominator by five.",
+            "sv": "Sexton av tjugo rutor är fyllda. Multiplicera både täljaren och nämnaren med fem."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Sixteen of twenty marks are filled. Multiply the numerator and denominator by five.",
+                "sv": "Sexton av tjugo rutor är fyllda. Multiplicera både täljaren och nämnaren med fem."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "percentage-deals-forms-worked-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What percentage is 16 out of 20?",
+              "sv": "Hur många procent är 16 av 20?"
+            },
+            "answer": 80
+          },
+          "why": "percentage-deals-forms-worked",
+          "feedback": {
+            "en": "Sixteen of twenty marks are filled. Multiply the numerator and denominator by five.",
+            "sv": "Sexton av tjugo rutor är fyllda. Multiplicera både täljaren och nämnaren med fem."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "16/20",
+                  "sv": "16/20"
+                },
+                {
+                  "en": "80/100",
+                  "sv": "80/100"
+                },
+                {
+                  "en": "80%",
+                  "sv": "80 %"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.convert.forms",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-forms-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What percentage is 21 out of 30?",
+              "sv": "Hur många procent är 21 av 30?"
+            },
+            "answer": 70
+          },
+          "why": "percentage-deals-forms-worked",
+          "feedback": {
+            "en": "Divide 21 by 30 to get 0.7. Then multiply by 100 to get the percentage.",
+            "sv": "Dela 21 med 30 för att få 0,7. Multiplicera sedan med 100 för att få procent."
+          },
+          "uses": [
+            "fractions.convert.forms",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-forms-reflect",
+          "type": "reflect",
+          "skill": "fractions.convert.forms",
+          "prompt": {
+            "en": "How can a fraction with denominator 100 help you read a percentage?",
+            "sv": "Hur kan du läsa av procenten när nämnaren är 100?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.convert.forms",
+            "fraction",
+            "percent",
+            "denominator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.percentage-deals.shares",
+      "subject": "maths",
+      "unit": "maths.fractions.percentage-deals",
+      "skills": [
+        "fractions.amount.find"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Fractions and percentages"
+      },
+      "level": 6,
+      "prerequisites": [
+        "maths.fractions.percentage-deals.forms"
+      ],
+      "title": {
+        "en": "Find a percentage of an amount",
+        "sv": "Procent av ett belopp"
+      },
+      "summary": {
+        "en": "Divide by ten for 10%. Group tenths for 20% or 30%. Halve one tenth for 5%.",
+        "sv": "Dela med tio för att få 10 %. Ta två eller tre tiondelar för att få 20 % eller 30 %. Halvera en tiondel för att få 5 %."
+      },
+      "beats": [
+        {
+          "id": "percentage-deals-shares-model",
+          "type": "explainer",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 10
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine a skate park map split into ten equal zones. Three zones are shaded.",
+                "sv": "Tänk dig en karta där skateparken är uppdelad i tio lika stora områden. Tre är färgade."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Divide by ten for 10%. Group tenths for 20% or 30%. Halve one tenth for 5%.",
+                "sv": "Dela med tio för att få 10 %. Ta två eller tre tiondelar för att få 20 % eller 30 %. Halvera en tiondel för att få 5 %."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Halve the amount for 50%. Divide it by four for 25%.",
+                "sv": "För att få 50 % halverar du beloppet. För att få 25 % delar du beloppet med fyra."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find a percentage of an amount",
+                "sv": "Procent av ett belopp"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A percentage compares a part with a whole. Find the starting amount so you know what counts as 100%.",
+                "sv": "Procent jämför en del med en helhet. Hitta startvärdet så att du vet vad som är 100 %."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A quarter of 100 is 25. That makes a quarter 25 hundredths, or 25%.",
+                "sv": "En fjärdedel av 100 är 25. En fjärdedel är alltså 25 hundradelar eller 25 %."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1/4 = 0.25 = 25%",
+                      "sv": "1/4 = 0,25 = 25 %"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "fractions.amount.find",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-shares-model-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What percentage do three tenths show?",
+              "sv": "Hur många procent är tre tiondelar?"
+            },
+            "options": [
+              {
+                "en": "30%",
+                "sv": "30 %"
+              },
+              {
+                "en": "3%",
+                "sv": "3 %"
+              },
+              {
+                "en": "13%",
+                "sv": "13 %"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "percentage-deals-shares-model",
+          "feedback": {
+            "en": "Divide by ten for 10%. Group tenths for 20% or 30%. Halve one tenth for 5%.",
+            "sv": "Dela med tio för att få 10 %. Ta två eller tre tiondelar för att få 20 % eller 30 %. Halvera en tiondel för att få 5 %."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 10
+            }
+          },
+          "uses": [
+            "fractions.amount.find",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-shares-try",
+          "type": "match",
+          "skill": "fractions.amount.find",
+          "pairs": [
+            [
+              {
+                "en": "50% of 60",
+                "sv": "50 % av 60"
+              },
+              {
+                "en": "30",
+                "sv": "30"
+              }
+            ],
+            [
+              {
+                "en": "25% of 60",
+                "sv": "25 % av 60"
+              },
+              {
+                "en": "15",
+                "sv": "15"
+              }
+            ],
+            [
+              {
+                "en": "10% of 60",
+                "sv": "10 % av 60"
+              },
+              {
+                "en": "6",
+                "sv": "6"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.amount.find",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-shares-worked",
+          "type": "worked",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "90 riders",
+                  "sv": "90 åkare"
+                },
+                {
+                  "en": "1/10 of 90 = 9",
+                  "sv": "1/10 av 90 = 9"
+                },
+                {
+                  "en": "3/10 of 90 = ?",
+                  "sv": "3/10 av 90 = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "At the park there are 90 riders. Each tenth is nine riders. Take three tenths for 30%.",
+            "sv": "Det finns 90 åkare i parken. En tiondel är nio åkare. Ta tre tiondelar för att få 30 %."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "At the park there are 90 riders. Each tenth is nine riders. Take three tenths for 30%.",
+                "sv": "Det finns 90 åkare i parken. En tiondel är nio åkare. Ta tre tiondelar för att få 30 %."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "percentage-deals-shares-worked-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many riders make up 30%?",
+              "sv": "Hur många åkare motsvarar 30 %?"
+            },
+            "answer": 27
+          },
+          "why": "percentage-deals-shares-worked",
+          "feedback": {
+            "en": "At the park there are 90 riders. Each tenth is nine riders. Take three tenths for 30%.",
+            "sv": "Det finns 90 åkare i parken. En tiondel är nio åkare. Ta tre tiondelar för att få 30 %."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "90 riders",
+                  "sv": "90 åkare"
+                },
+                {
+                  "en": "1/10 of 90 = 9",
+                  "sv": "1/10 av 90 = 9"
+                },
+                {
+                  "en": "3/10 of 90 = ?",
+                  "sv": "3/10 av 90 = ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.amount.find",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-shares-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 5% of 160?",
+              "sv": "Vad är 5 % av 160?"
+            },
+            "answer": 8
+          },
+          "why": "percentage-deals-shares-worked",
+          "feedback": {
+            "en": "Divide by ten for 10%. Group tenths for 20% or 30%. Halve one tenth for 5%.",
+            "sv": "Dela med tio för att få 10 %. Ta två eller tre tiondelar för att få 20 % eller 30 %. Halvera en tiondel för att få 5 %."
+          },
+          "uses": [
+            "fractions.amount.find",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-shares-reflect",
+          "type": "reflect",
+          "skill": "fractions.amount.find",
+          "prompt": {
+            "en": "Which share would you find first to work out 20%?",
+            "sv": "Vilken andel räknar du ut först när du vill få fram 20 %?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.amount.find",
+            "percent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.percentage-deals.sale-price",
+      "subject": "maths",
+      "unit": "maths.fractions.percentage-deals",
+      "skills": [
+        "fractions.percent.change"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Fractions and percentages"
+      },
+      "level": 10,
+      "prerequisites": [
+        "maths.fractions.percentage-deals.shares"
+      ],
+      "title": {
+        "en": "Changes to shop prices",
+        "sv": "Prisändringar i butiken"
+      },
+      "summary": {
+        "en": "Find the change from the current price. Subtract a discount or add an increase.",
+        "sv": "Utgå från det aktuella priset. Räkna ut rabatten och dra av den, eller räkna ut höjningen och lägg till den."
+      },
+      "beats": [
+        {
+          "id": "percentage-deals-sale-price-model",
+          "type": "explainer",
+          "skill": "fractions.percent.change",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 5
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine splitting the price of a deck into five equal parts. The shaded part shows the 20% discount.",
+                "sv": "Tänk dig att brädans pris är uppdelat i fem lika stora delar. Den färgade delen visar rabatten på 20 %."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Find the change from the current price. Subtract a discount or add an increase.",
+                "sv": "Utgå från det aktuella priset. Räkna ut rabatten och dra av den, eller räkna ut höjningen och lägg till den."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Convert both discounts to euros to compare deals. For a rise, add the change to the original.",
+                "sv": "Räkna ut båda rabatterna i euro så att du kan jämföra dem. Vid en prishöjning lägger du höjningen till det gamla priset."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Changes to shop prices",
+                "sv": "Prisändringar i butiken"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work out what you will pay so you can check a price or the change you get back.",
+                "sv": "Räkna ut vad du ska betala så att du kan kontrollera priset eller växeln."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Percentage change",
+                "sv": "Förändring i procent"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Use the starting amount as your whole. A change of 2 from a start of 10 is 2/10, or 20%.",
+                "sv": "Utgå från det du hade från början. En ändring med 2 från startvärdet 10 är 2/10, alltså 20 %."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 ÷ 10 = 20%",
+                      "sv": "2 ÷ 10 = 20 %"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "fractions.percent.change",
+            "percent",
+            "discount"
+          ]
+        },
+        {
+          "id": "percentage-deals-sale-price-model-check",
+          "type": "check",
+          "skill": "fractions.percent.change",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A €30 deck has €6 off. What do you pay?",
+              "sv": "En bräda kostar 30 € före rabatten. Du får 6 € rabatt. Vad betalar du?"
+            },
+            "options": [
+              {
+                "en": "€6",
+                "sv": "6 €"
+              },
+              {
+                "en": "€36",
+                "sv": "36 €"
+              },
+              {
+                "en": "€24",
+                "sv": "24 €"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "percentage-deals-sale-price-model",
+          "feedback": {
+            "en": "Find the change from the current price. Subtract a discount or add an increase.",
+            "sv": "Utgå från det aktuella priset. Räkna ut rabatten och dra av den, eller räkna ut höjningen och lägg till den."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 5
+            }
+          },
+          "uses": [
+            "fractions.percent.change"
+          ]
+        },
+        {
+          "id": "percentage-deals-sale-price-try",
+          "type": "match",
+          "skill": "fractions.percent.change",
+          "pairs": [
+            [
+              {
+                "en": "20% off €50",
+                "sv": "20 % rabatt på 50 €"
+              },
+              {
+                "en": "€40",
+                "sv": "40 €"
+              }
+            ],
+            [
+              {
+                "en": "10% off €50",
+                "sv": "10 % rabatt på 50 €"
+              },
+              {
+                "en": "€45",
+                "sv": "45 €"
+              }
+            ],
+            [
+              {
+                "en": "A 20% rise from €50",
+                "sv": "50 € höjs med 20 %"
+              },
+              {
+                "en": "€60",
+                "sv": "60 €"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.percent.change",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-sale-price-worked",
+          "type": "worked",
+          "skill": "fractions.percent.change",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€36",
+                  "sv": "36 €"
+                },
+                {
+                  "en": "Half price",
+                  "sv": "Halva priset"
+                },
+                {
+                  "en": "Half again",
+                  "sv": "Halvera igen"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Half of €36 is €18. For another 50% off, halve the new price of €18.",
+            "sv": "Hälften av 36 € är 18 €. Får du 50 % rabatt en gång till, halverar du det nya priset på 18 €."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Half of €36 is €18. For another 50% off, halve the new price of €18.",
+                "sv": "Hälften av 36 € är 18 €. Får du 50 % rabatt en gång till, halverar du det nya priset på 18 €."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "percentage-deals-sale-price-worked-check",
+          "type": "check",
+          "skill": "fractions.percent.change",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the final price in euros?",
+              "sv": "Vad blir slutpriset i euro?"
+            },
+            "answer": 9
+          },
+          "why": "percentage-deals-sale-price-worked",
+          "feedback": {
+            "en": "Half of €36 is €18. For another 50% off, halve the new price of €18.",
+            "sv": "Hälften av 36 € är 18 €. Får du 50 % rabatt en gång till, halverar du det nya priset på 18 €."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€36",
+                  "sv": "36 €"
+                },
+                {
+                  "en": "Half price",
+                  "sv": "Halva priset"
+                },
+                {
+                  "en": "Half again",
+                  "sv": "Halvera igen"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.percent.change"
+          ]
+        },
+        {
+          "id": "percentage-deals-sale-price-check",
+          "type": "check",
+          "skill": "fractions.percent.change",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two shops start with the same €60 price for a deck. One takes 20% off. The other takes €10 off. Which final price is lower?",
+              "sv": "I två butiker kostar samma bräda 60 € före rabatt. Den ena ger 20 % rabatt. Den andra drar av 10 €. Vilket slutpris är lägst?"
+            },
+            "options": [
+              {
+                "en": "€48",
+                "sv": "48 €"
+              },
+              {
+                "en": "€50",
+                "sv": "50 €"
+              },
+              {
+                "en": "€60",
+                "sv": "60 €"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "percentage-deals-sale-price-worked",
+          "feedback": {
+            "en": "Find the change from the current price. Subtract a discount or add an increase.",
+            "sv": "Utgå från det aktuella priset. Räkna ut rabatten och dra av den, eller räkna ut höjningen och lägg till den."
+          },
+          "uses": [
+            "fractions.percent.change",
+            "percent"
+          ]
+        },
+        {
+          "id": "percentage-deals-sale-price-reflect",
+          "type": "reflect",
+          "skill": "fractions.percent.change",
+          "prompt": {
+            "en": "How would you compare a euro discount with a percentage discount?",
+            "sv": "Hur skulle du jämföra en rabatt i euro med en rabatt i procent?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.percent.change",
+            "percent",
+            "discount"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "3-1",
+      "lessons": [
+        "maths.fractions.percentage-deals.forms",
+        "maths.fractions.percentage-deals.shares",
+        "maths.fractions.percentage-deals.sale-price"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "3-1",
+      "q": 3,
+      "beat": "percentage-deals-forms-model",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "3-1",
+      "q": 4,
+      "beat": "percentage-deals-forms-model",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "3-1",
+      "q": 11,
+      "beat": "percentage-deals-forms-worked",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "3-1",
+      "q": 17,
+      "beat": "percentage-deals-forms-worked",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "3-1",
+      "q": 0,
+      "beat": "percentage-deals-shares-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "3-1",
+      "q": 1,
+      "beat": "percentage-deals-shares-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "3-1",
+      "q": 2,
+      "beat": "percentage-deals-shares-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "3-1",
+      "q": 5,
+      "beat": "percentage-deals-shares-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "3-1",
+      "q": 8,
+      "beat": "percentage-deals-shares-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "3-1",
+      "q": 12,
+      "beat": "percentage-deals-shares-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "3-1",
+      "q": 14,
+      "beat": "percentage-deals-shares-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "3-1",
+      "q": 6,
+      "beat": "percentage-deals-sale-price-worked",
+      "skill": "fractions.percent.change"
+    },
+    {
+      "mission": "3-1",
+      "q": 7,
+      "beat": "percentage-deals-sale-price-worked",
+      "skill": "fractions.percent.change"
+    },
+    {
+      "mission": "3-1",
+      "q": 9,
+      "beat": "percentage-deals-sale-price-worked",
+      "skill": "fractions.percent.change"
+    },
+    {
+      "mission": "3-1",
+      "q": 10,
+      "beat": "percentage-deals-sale-price-worked",
+      "skill": "fractions.percent.change"
+    },
+    {
+      "mission": "3-1",
+      "q": 13,
+      "beat": "percentage-deals-sale-price-worked",
+      "skill": "fractions.percent.change"
+    },
+    {
+      "mission": "3-1",
+      "q": 15,
+      "beat": "percentage-deals-sale-price-model",
+      "skill": "fractions.percent.change"
+    },
+    {
+      "mission": "3-1",
+      "q": 16,
+      "beat": "percentage-deals-sale-price-worked",
+      "skill": "fractions.percent.change"
+    }
+  ]
+}

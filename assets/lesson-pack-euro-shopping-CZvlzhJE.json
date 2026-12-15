@@ -1,0 +1,1560 @@
+{
+  "unit": "maths.operations.euro-shopping",
+  "lessons": [
+    {
+      "id": "maths.operations.euro-shopping.prices",
+      "subject": "maths",
+      "unit": "maths.operations.euro-shopping",
+      "skills": [
+        "operations.decimal.calculate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Read and add euro prices",
+        "sv": "Priser i euro"
+      },
+      "summary": {
+        "en": "Compare whole euros first. Then compare cents. When adding, trade 100 cents for one euro.",
+        "sv": "Jämför först hela euro och sedan cent. När du adderar kan du växla 100 cent till en euro."
+      },
+      "beats": [
+        {
+          "id": "euro-shopping-prices-model",
+          "type": "explainer",
+          "skill": "operations.decimal.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€2.05",
+                  "sv": "2,05 €"
+                },
+                {
+                  "en": "€2.50",
+                  "sv": "2,50 €"
+                },
+                {
+                  "en": "5 cents",
+                  "sv": "5 cent"
+                },
+                {
+                  "en": "50 cents",
+                  "sv": "50 cent"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Two tags at a kiosk in Cyprus start with two euros.",
+                "sv": "På en kiosk på Cypern visar två prislappar samma antal hela euro: två."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare whole euros first. Then compare cents. When adding, trade 100 cents for one euro.",
+                "sv": "Jämför först hela euro och sedan cent. När du adderar kan du växla 100 cent till en euro."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "For the nearest euro, round up from 50 cents. Below 50 cents, keep the whole euros.",
+                "sv": "När du avrundar till närmaste hela euro avrundar du uppåt från 50 cent. Är det mindre än 50 cent behåller du antalet hela euro."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read and add euro prices",
+                "sv": "Priser i euro"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work out what you will pay so you can check a price or the change you get back.",
+                "sv": "Räkna ut vad du ska betala så att du kan kontrollera priset eller växeln."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A price of €2.65 includes 65 cents. That is more than half a euro, so round up to €3.",
+                "sv": "Priset 2,65 euro innehåller 65 cent. Det är mer än en halv euro, så avrunda uppåt till 3 euro."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "€2.65 → €3",
+                      "sv": "2,65 € → 3 €"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-prices-model-check",
+          "visual": {
+            "type": "money",
+            "params": {
+              "values": [
+                2.05,
+                2.5
+              ]
+            }
+          },
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which tag has more cents?",
+              "sv": "På vilken prislapp står det flest cent?"
+            },
+            "options": [
+              {
+                "en": "€2.05",
+                "sv": "2,05 €"
+              },
+              {
+                "en": "€2.50",
+                "sv": "2,50 €"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "euro-shopping-prices-model",
+          "feedback": {
+            "en": "Compare whole euros first. Then compare cents. When adding, trade 100 cents for one euro.",
+            "sv": "Jämför först hela euro och sedan cent. När du adderar kan du växla 100 cent till en euro."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€2.05",
+                  "sv": "2,05 €"
+                },
+                {
+                  "en": "€2.50",
+                  "sv": "2,50 €"
+                },
+                {
+                  "en": "5 cents",
+                  "sv": "5 cent"
+                },
+                {
+                  "en": "50 cents",
+                  "sv": "50 cent"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-prices-try",
+          "type": "dragSort",
+          "skill": "operations.decimal.calculate",
+          "items": [
+            {
+              "en": "€1.95",
+              "sv": "1,95 €"
+            },
+            {
+              "en": "€2.05",
+              "sv": "2,05 €"
+            },
+            {
+              "en": "€2.50",
+              "sv": "2,50 €"
+            },
+            {
+              "en": "€2.99",
+              "sv": "2,99 €"
+            }
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "feedback": {
+            "en": "Compare whole euros first. If they match, compare the cents.",
+            "sv": "Jämför hela euro först. Om de är lika, jämför centen."
+          },
+          "text": {
+            "en": "Put the prices in order from lowest to highest. Use the up and down buttons, then check.",
+            "sv": "Ordna priserna från lägst till högst. Använd pilarna upp och ner och kontrollera sedan ordningen."
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-prices-worked",
+          "type": "worked",
+          "skill": "operations.decimal.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€3.65",
+                  "sv": "3,65 €"
+                },
+                {
+                  "en": "€1.35",
+                  "sv": "1,35 €"
+                },
+                {
+                  "en": "65 + 35 = 100",
+                  "sv": "65 + 35 = 100"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A snack costs €3.65 and a juice costs €1.35. Add the euros and cents separately.",
+            "sv": "Ett mellanmål och en juice kostar 3,65 € och 1,35 €. Lägg ihop euro för sig och cent för sig."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A snack costs €3.65 and a juice costs €1.35. Add the euros and cents separately.",
+                "sv": "Ett mellanmål och en juice kostar 3,65 € och 1,35 €. Lägg ihop euro för sig och cent för sig."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "euro-shopping-prices-worked-check",
+          "visual": {
+            "type": "money",
+            "params": {
+              "values": [
+                3.65,
+                1.35
+              ]
+            }
+          },
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the total in euros?",
+              "sv": "Vad blir summan i euro?"
+            },
+            "answer": 5
+          },
+          "why": "euro-shopping-prices-worked",
+          "feedback": {
+            "en": "A snack costs €3.65 and a juice costs €1.35. Add the euros and cents separately.",
+            "sv": "Ett mellanmål och en juice kostar 3,65 € och 1,35 €. Lägg ihop euro för sig och cent för sig."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€3.65",
+                  "sv": "3,65 €"
+                },
+                {
+                  "en": "€1.35",
+                  "sv": "1,35 €"
+                },
+                {
+                  "en": "65 + 35 = 100",
+                  "sv": "65 + 35 = 100"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-prices-check",
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Round €8.79 to the nearest euro.",
+              "sv": "Avrunda 8,79 € till närmaste hela euro."
+            },
+            "answer": 9
+          },
+          "why": "euro-shopping-prices-worked",
+          "feedback": {
+            "en": "Compare whole euros first. Then compare cents. When adding, trade 100 cents for one euro.",
+            "sv": "Jämför först hela euro och sedan cent. När du adderar kan du växla 100 cent till en euro."
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-prices-reflect",
+          "type": "reflect",
+          "skill": "operations.decimal.calculate",
+          "prompt": {
+            "en": "How do you decide which of two prices is greater?",
+            "sv": "Hur avgör du vilket av två priser som är högst?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.euro-shopping.change",
+      "subject": "maths",
+      "unit": "maths.operations.euro-shopping",
+      "skills": [
+        "operations.decimal.calculate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 8,
+      "prerequisites": [
+        "maths.operations.euro-shopping.prices"
+      ],
+      "title": {
+        "en": "Find change and discounts",
+        "sv": "Växel och rabatter"
+      },
+      "summary": {
+        "en": "Subtract the price from what you pay. To find a shortfall, subtract what you have from the price.",
+        "sv": "Växeln är beloppet du betalar minus priset. För att få fram hur mycket som saknas tar du priset minus det du har."
+      },
+      "beats": [
+        {
+          "id": "euro-shopping-change-model",
+          "type": "explainer",
+          "skill": "operations.decimal.calculate",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "coins",
+              "parts": [
+                6,
+                4
+              ],
+              "filled": 1
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Picture a €10 note split into the price and the change.",
+                "sv": "Tänk dig att du betalar med en sedel på 10 €. Dela upp beloppet i vad varan kostar och vad du får tillbaka."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Subtract the price from what you pay. To find a shortfall, subtract what you have from the price.",
+                "sv": "Växeln är beloppet du betalar minus priset. För att få fram hur mycket som saknas tar du priset minus det du har."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Find the full cost when you buy several items. Subtract that cost once.",
+                "sv": "Lägg ihop priserna när du köper flera saker. Dra sedan av hela summan på en gång."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find change and discounts",
+                "sv": "Växel och rabatter"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work out what you will pay so you can check a price or the change you get back.",
+                "sv": "Räkna ut vad du ska betala så att du kan kontrollera priset eller växeln."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Percentage change",
+                "sv": "Förändring i procent"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Use the starting amount as your whole. A change of 2 from a start of 10 is 2/10, or 20%.",
+                "sv": "Utgå från det du hade från början. En ändring med 2 från startvärdet 10 är 2/10, alltså 20 %."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 ÷ 10 = 20%",
+                      "sv": "2 ÷ 10 = 20 %"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-change-model-check",
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You pay €10 for a €6 item. What is the change?",
+              "sv": "Du betalar 10 € för något som kostar 6 €. Hur mycket får du tillbaka?"
+            },
+            "options": [
+              {
+                "en": "€6",
+                "sv": "6 €"
+              },
+              {
+                "en": "€4",
+                "sv": "4 €"
+              },
+              {
+                "en": "€16",
+                "sv": "16 €"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "euro-shopping-change-model",
+          "feedback": {
+            "en": "Subtract the price from what you pay. To find a shortfall, subtract what you have from the price.",
+            "sv": "Växeln är beloppet du betalar minus priset. För att få fram hur mycket som saknas tar du priset minus det du har."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "coins",
+              "parts": [
+                6,
+                4
+              ],
+              "filled": 1
+            }
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-change-try",
+          "type": "match",
+          "skill": "operations.decimal.calculate",
+          "pairs": [
+            [
+              {
+                "en": "€2.50 from €10",
+                "sv": "2,50 € från 10 €"
+              },
+              {
+                "en": "€7.50",
+                "sv": "7,50 €"
+              }
+            ],
+            [
+              {
+                "en": "€8.20 from €10",
+                "sv": "8,20 € från 10 €"
+              },
+              {
+                "en": "€1.80",
+                "sv": "1,80 €"
+              }
+            ],
+            [
+              {
+                "en": "€5.60 from €10",
+                "sv": "5,60 € från 10 €"
+              },
+              {
+                "en": "€4.40",
+                "sv": "4,40 €"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-change-worked",
+          "type": "worked",
+          "skill": "operations.decimal.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€20",
+                  "sv": "20 €"
+                },
+                {
+                  "en": "2 × €6.25",
+                  "sv": "2 × 6,25 €"
+                },
+                {
+                  "en": "€12.50",
+                  "sv": "12,50 €"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Two grips cost €6.25 each. Double that to get €12.50, then subtract from €20.",
+            "sv": "Två handtag kostar 6,25 € styck. Dubbla priset så får du 12,50 €. Dra sedan av 12,50 € från 20 €."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Two grips cost €6.25 each. Double that to get €12.50, then subtract from €20.",
+                "sv": "Två handtag kostar 6,25 € styck. Dubbla priset så får du 12,50 €. Dra sedan av 12,50 € från 20 €."
+              },
+              "highlight": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "euro-shopping-change-worked-check",
+          "visual": {
+            "type": "money",
+            "params": {
+              "values": [
+                20,
+                6.25,
+                6.25
+              ]
+            }
+          },
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How much is left, in euros?",
+              "sv": "Hur många euro är kvar?"
+            },
+            "answer": 7.5
+          },
+          "why": "euro-shopping-change-worked",
+          "feedback": {
+            "en": "Two grips cost €6.25 each. Double that to get €12.50, then subtract from €20.",
+            "sv": "Två handtag kostar 6,25 € styck. Dubbla priset så får du 12,50 €. Dra sedan av 12,50 € från 20 €."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€20",
+                  "sv": "20 €"
+                },
+                {
+                  "en": "2 × €6.25",
+                  "sv": "2 × 6,25 €"
+                },
+                {
+                  "en": "€12.50",
+                  "sv": "12,50 €"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-change-check",
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "You have €9. Pads cost €13.25. How many more euros do you need?",
+              "sv": "Du har 9 €. Skydden kostar 13,25 €. Hur många euro saknas?"
+            },
+            "answer": 4.25
+          },
+          "why": "euro-shopping-change-worked",
+          "feedback": {
+            "en": "Subtract the price from what you pay. To find a shortfall, subtract what you have from the price.",
+            "sv": "Växeln är beloppet du betalar minus priset. För att få fram hur mycket som saknas tar du priset minus det du har."
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-change-reflect",
+          "type": "reflect",
+          "skill": "operations.decimal.calculate",
+          "prompt": {
+            "en": "How could counting up help you check change?",
+            "sv": "Hur kan du kontrollera växeln genom att räkna upp från priset?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.euro-shopping.groups",
+      "subject": "maths",
+      "unit": "maths.operations.euro-shopping",
+      "skills": [
+        "operations.decimal.calculate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 8,
+      "prerequisites": [
+        "maths.operations.euro-shopping.change"
+      ],
+      "title": {
+        "en": "Buy groups or share the bill",
+        "sv": "Paketpris och nota"
+      },
+      "summary": {
+        "en": "Multiply the price by the number of packs. Divide the total to share or find how many fit.",
+        "sv": "Multiplicera paketpriset med antalet paket. Använd division för att dela kostnaden eller för att räkna ut hur många paket pengarna räcker till."
+      },
+      "beats": [
+        {
+          "id": "euro-shopping-groups-model",
+          "type": "explainer",
+          "skill": "operations.decimal.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€3",
+                  "sv": "3 €"
+                },
+                {
+                  "en": "€3",
+                  "sv": "3 €"
+                },
+                {
+                  "en": "€3",
+                  "sv": "3 €"
+                },
+                {
+                  "en": "€3",
+                  "sv": "3 €"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The four tiles show four packs at the same price.",
+                "sv": "De fyra brickorna visar fyra paket med samma pris."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiply the price by the number of packs. Divide the total to share or find how many fit.",
+                "sv": "Multiplicera paketpriset med antalet paket. Använd division för att dela kostnaden eller för att räkna ut hur många paket pengarna räcker till."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Buy groups or share the bill",
+                "sv": "Paketpris och nota"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal groups help you find a total quickly or share it fairly.",
+                "sv": "Med lika stora grupper kan du räkna ut summan eller dela rättvist."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Equal groups",
+                "sv": "Lika stora grupper"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Three bags with two balls each give 2 + 2 + 2. Write 3 × 2 for the same total of 6.",
+                "sv": "Tre påsar med två bollar i varje ger 2 + 2 + 2. Skriv 3 × 2 för samma summa, alltså 6."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "objects": "blocks"
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-groups-model-check",
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You have €12. How many packs can you buy at €3 each?",
+              "sv": "Du har 12 €. Hur många paket kan du köpa om de kostar 3 € styck?"
+            },
+            "options": [
+              {
+                "en": "4",
+                "sv": "4"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "9",
+                "sv": "9"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "euro-shopping-groups-model",
+          "feedback": {
+            "en": "Multiply the price by the number of packs. Divide the total to share or find how many fit.",
+            "sv": "Multiplicera paketpriset med antalet paket. Använd division för att dela kostnaden eller för att räkna ut hur många paket pengarna räcker till."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€3",
+                  "sv": "3 €"
+                },
+                {
+                  "en": "€3",
+                  "sv": "3 €"
+                },
+                {
+                  "en": "€3",
+                  "sv": "3 €"
+                },
+                {
+                  "en": "€3",
+                  "sv": "3 €"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-groups-try",
+          "type": "match",
+          "skill": "operations.decimal.calculate",
+          "pairs": [
+            [
+              {
+                "en": "3 × €1.20",
+                "sv": "3 × 1,20 €"
+              },
+              {
+                "en": "€3.60",
+                "sv": "3,60 €"
+              }
+            ],
+            [
+              {
+                "en": "€12 ÷ 2",
+                "sv": "12 € ÷ 2"
+              },
+              {
+                "en": "€6",
+                "sv": "6 €"
+              }
+            ],
+            [
+              {
+                "en": "€12 ÷ 3",
+                "sv": "12 € ÷ 3"
+              },
+              {
+                "en": "€4",
+                "sv": "4 €"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-groups-worked",
+          "type": "worked",
+          "skill": "operations.decimal.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€2.35",
+                  "sv": "2,35 €"
+                },
+                {
+                  "en": "€2.35",
+                  "sv": "2,35 €"
+                },
+                {
+                  "en": "€2.35",
+                  "sv": "2,35 €"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Each patch costs €2.35. Three patches cost three lots of 235 cents.",
+            "sv": "Varje märke kostar 2,35 €. Tre märken kostar tre gånger 235 cent."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Each patch costs €2.35. Three patches cost three lots of 235 cents.",
+                "sv": "Varje märke kostar 2,35 €. Tre märken kostar tre gånger 235 cent."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "euro-shopping-groups-worked-check",
+          "visual": {
+            "type": "money",
+            "params": {
+              "values": [
+                2.35,
+                2.35,
+                2.35
+              ]
+            }
+          },
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What do three patches cost in euros?",
+              "sv": "Vad kostar tre märken i euro?"
+            },
+            "answer": 7.05
+          },
+          "why": "euro-shopping-groups-worked",
+          "feedback": {
+            "en": "Each patch costs €2.35. Three patches cost three lots of 235 cents.",
+            "sv": "Varje märke kostar 2,35 €. Tre märken kostar tre gånger 235 cent."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€2.35",
+                  "sv": "2,35 €"
+                },
+                {
+                  "en": "€2.35",
+                  "sv": "2,35 €"
+                },
+                {
+                  "en": "€2.35",
+                  "sv": "2,35 €"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-groups-check",
+          "type": "check",
+          "skill": "operations.decimal.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Four riders share a €26 bill equally. What is one share in euros?",
+              "sv": "Fyra åkare delar lika på en nota på 26 €. Hur många euro betalar var och en?"
+            },
+            "answer": 6.5
+          },
+          "why": "euro-shopping-groups-worked",
+          "feedback": {
+            "en": "Multiply the price by the number of packs. Divide the total to share or find how many fit.",
+            "sv": "Multiplicera paketpriset med antalet paket. Använd division för att dela kostnaden eller för att räkna ut hur många paket pengarna räcker till."
+          },
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        },
+        {
+          "id": "euro-shopping-groups-reflect",
+          "type": "reflect",
+          "skill": "operations.decimal.calculate",
+          "prompt": {
+            "en": "How can multiplication check your share of a bill?",
+            "sv": "Hur kan du kontrollera din del av notan med multiplikation?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.decimal.calculate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.euro-shopping.quarter-off",
+      "subject": "maths",
+      "unit": "maths.operations.euro-shopping",
+      "skills": [
+        "fractions.convert.forms"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 8,
+      "prerequisites": [
+        "maths.operations.euro-shopping.groups"
+      ],
+      "title": {
+        "en": "Take a quarter off",
+        "sv": "En fjärdedels rabatt"
+      },
+      "summary": {
+        "en": "25% means one quarter. Divide the price by four to find the saving, then subtract it.",
+        "sv": "25 % betyder en fjärdedel. Dela priset med fyra för att få rabatten. Dra sedan av den."
+      },
+      "beats": [
+        {
+          "id": "euro-shopping-quarter-off-model",
+          "type": "explainer",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "One shaded part is the discount. The unshaded parts show what you pay.",
+                "sv": "Den färgade delen är rabatten. De ofärgade delarna visar vad du betalar."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "25% means one quarter. Divide the price by four to find the saving, then subtract it.",
+                "sv": "25 % betyder en fjärdedel. Dela priset med fyra för att få rabatten. Dra sedan av den."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Take a quarter off",
+                "sv": "En fjärdedels rabatt"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work out what you will pay so you can check a price or the change you get back.",
+                "sv": "Räkna ut vad du ska betala så att du kan kontrollera priset eller växeln."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Percentage change",
+                "sv": "Förändring i procent"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Use the starting amount as your whole. A change of 2 from a start of 10 is 2/10, or 20%.",
+                "sv": "Utgå från det du hade från början. En ändring med 2 från startvärdet 10 är 2/10, alltså 20 %."
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A loaf costs €8. Four equal pieces cost €2 each, so taking a quarter off leaves €6.",
+                "sv": "En limpa kostar 8 euro. Fyra lika stora bitar kostar 2 euro styck, så en fjärdedel i rabatt ger priset 6 euro."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "8 − 2 = 6",
+                      "sv": "8 − 2 = 6"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "fractions.convert.forms",
+            "percent"
+          ]
+        },
+        {
+          "id": "euro-shopping-quarter-off-model-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many quarters of the original price do you pay?",
+              "sv": "Hur många fjärdedelar av priset betalar du?"
+            },
+            "options": [
+              {
+                "en": "1",
+                "sv": "1"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "euro-shopping-quarter-off-model",
+          "feedback": {
+            "en": "25% means one quarter. Divide the price by four to find the saving, then subtract it.",
+            "sv": "25 % betyder en fjärdedel. Dela priset med fyra för att få rabatten. Dra sedan av den."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 4
+            }
+          },
+          "uses": [
+            "fractions.convert.forms"
+          ]
+        },
+        {
+          "id": "euro-shopping-quarter-off-try",
+          "type": "match",
+          "skill": "fractions.convert.forms",
+          "pairs": [
+            [
+              {
+                "en": "25%",
+                "sv": "25 %"
+              },
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              }
+            ],
+            [
+              {
+                "en": "50%",
+                "sv": "50 %"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              }
+            ],
+            [
+              {
+                "en": "75%",
+                "sv": "75 %"
+              },
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.convert.forms",
+            "percent"
+          ]
+        },
+        {
+          "id": "euro-shopping-quarter-off-worked",
+          "type": "worked",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€32",
+                  "sv": "32 €"
+                },
+                {
+                  "en": "4 equal shares",
+                  "sv": "4 lika stora delar"
+                },
+                {
+                  "en": "€8 saved",
+                  "sv": "8 € i rabatt"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A €32 deck has 25% off. Split €32 into four €8 parts and remove one.",
+            "sv": "En bräda för 32 € har 25 % rabatt. Dela upp 32 € i fyra delar på 8 € var och dra av en del."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A €32 deck has 25% off. Split €32 into four €8 parts and remove one.",
+                "sv": "En bräda för 32 € har 25 % rabatt. Dela upp 32 € i fyra delar på 8 € var och dra av en del."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "euro-shopping-quarter-off-worked-check",
+          "visual": {
+            "type": "money",
+            "params": {
+              "values": [
+                32
+              ],
+              "c": 25
+            }
+          },
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the sale price in euros?",
+              "sv": "Vad blir reapriset i euro?"
+            },
+            "answer": 24
+          },
+          "why": "euro-shopping-quarter-off-worked",
+          "feedback": {
+            "en": "A €32 deck has 25% off. Split €32 into four €8 parts and remove one.",
+            "sv": "En bräda för 32 € har 25 % rabatt. Dela upp 32 € i fyra delar på 8 € var och dra av en del."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€32",
+                  "sv": "32 €"
+                },
+                {
+                  "en": "4 equal shares",
+                  "sv": "4 lika stora delar"
+                },
+                {
+                  "en": "€8 saved",
+                  "sv": "8 € i rabatt"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.convert.forms"
+          ]
+        },
+        {
+          "id": "euro-shopping-quarter-off-check",
+          "visual": {
+            "type": "money",
+            "params": {
+              "values": [
+                48
+              ],
+              "c": 25
+            }
+          },
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A €48 scooter has 25% off. What is the sale price in euros?",
+              "sv": "En sparkcykel för 48 € har 25 % rabatt. Vad blir reapriset i euro?"
+            },
+            "answer": 36
+          },
+          "why": "euro-shopping-quarter-off-worked",
+          "feedback": {
+            "en": "25% means one quarter. Divide the price by four to find the saving, then subtract it.",
+            "sv": "25 % betyder en fjärdedel. Dela priset med fyra för att få rabatten. Dra sedan av den."
+          },
+          "uses": [
+            "fractions.convert.forms",
+            "percent"
+          ]
+        },
+        {
+          "id": "euro-shopping-quarter-off-reflect",
+          "type": "reflect",
+          "skill": "fractions.convert.forms",
+          "prompt": {
+            "en": "How can the four parts show both the saving and the price?",
+            "sv": "Hur kan de fyra delarna visa både rabatten och vad du betalar?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.convert.forms"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "1-1",
+      "lessons": [
+        "maths.operations.euro-shopping.prices",
+        "maths.operations.euro-shopping.change",
+        "maths.operations.euro-shopping.groups",
+        "maths.operations.euro-shopping.quarter-off"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "1-1",
+      "q": 0,
+      "beat": "euro-shopping-prices-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 3,
+      "beat": "euro-shopping-prices-model",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 7,
+      "beat": "euro-shopping-prices-model",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 9,
+      "beat": "euro-shopping-prices-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 11,
+      "beat": "euro-shopping-prices-model",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 1,
+      "beat": "euro-shopping-change-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 4,
+      "beat": "euro-shopping-change-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 10,
+      "beat": "euro-shopping-change-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 15,
+      "beat": "euro-shopping-change-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 16,
+      "beat": "euro-shopping-change-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 2,
+      "beat": "euro-shopping-groups-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 5,
+      "beat": "euro-shopping-groups-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 6,
+      "beat": "euro-shopping-groups-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 8,
+      "beat": "euro-shopping-groups-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 12,
+      "beat": "euro-shopping-groups-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 17,
+      "beat": "euro-shopping-groups-worked",
+      "skill": "operations.decimal.calculate"
+    },
+    {
+      "mission": "1-1",
+      "q": 13,
+      "beat": "euro-shopping-quarter-off-model",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "1-1",
+      "q": 14,
+      "beat": "euro-shopping-quarter-off-model",
+      "skill": "fractions.convert.forms"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "unit": "maths.operations.linear-balance-bounds",
+  "lessons": [
+    {
+      "id": "maths.operations.linear-balance-bounds.lesson",
+      "subject": "maths",
+      "unit": "maths.operations.linear-balance-bounds",
+      "skills": [
+        "operations.linear.solve"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Linear equations and bounds",
+        "sv": "Ekvationer och olikheter"
+      },
+      "summary": {
+        "en": "Isolate the variable by changing both sides. Track the direction of an inequality.",
+        "sv": "Gör samma sak i båda leden för att få variabeln ensam. Håll reda på åt vilket håll olikhetstecknet pekar."
+      },
+      "beats": [
+        {
+          "id": "linear-balance-bounds-model",
+          "type": "explainer",
+          "skill": "operations.linear.solve",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4x + 6",
+                  "sv": "4x + 6"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "2x + 18",
+                  "sv": "2x + 18"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Two print shops charge the same amount for x boards. Subtract 2x from both prices.",
+                "sv": "Två tryckerier tar samma pris för x brädor. Subtrahera 2x från båda priserna."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Linear equations and bounds",
+                "sv": "Ekvationer och olikheter"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Keep the balance",
+                "sv": "Behåll balansen"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "An equation says both sides have the same value. In 2x = 10, dividing both sides by 2 leaves x = 5.",
+                "sv": "En ekvation säger att båda sidor är lika mycket värda. I 2x = 10 delar du båda sidor med 2 och får x = 5."
+              }
+            },
+            {
+              "heading": {
+                "en": "Inequality",
+                "sv": "Olikhet"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "The sign ≥ means at least. When you multiply or divide both sides by a negative number, flip the sign, as in −x ≥ 3 becoming x ≤ −3.",
+                "sv": "Tecknet ≥ betyder minst. När du multiplicerar eller delar båda sidor med ett negativt tal vänder du tecknet, så −x ≥ 3 blir x ≤ −3."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "−x ≥ 3 → x ≤ −3",
+                      "sv": "−x ≥ 3 → x ≤ −3"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.linear.solve"
+          ]
+        },
+        {
+          "id": "linear-balance-bounds-model-check",
+          "type": "check",
+          "skill": "operations.linear.solve",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What remains after subtracting 2x from both sides?",
+              "sv": "Vad står kvar när du subtraherar 2x i båda leden?"
+            },
+            "options": [
+              {
+                "en": "2x + 6 = 2x + 18",
+                "sv": "2x + 6 = 2x + 18"
+              },
+              {
+                "en": "2x + 6 = 18",
+                "sv": "2x + 6 = 18"
+              },
+              {
+                "en": "4x + 6 = 18",
+                "sv": "4x + 6 = 18"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "linear-balance-bounds-model",
+          "feedback": {
+            "en": "Removing 2x on both sides preserves equality.",
+            "sv": "När du subtraherar 2x i båda leden är de fortfarande lika stora."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4x + 6",
+                  "sv": "4x + 6"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "2x + 18",
+                  "sv": "2x + 18"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.linear.solve"
+          ]
+        },
+        {
+          "id": "linear-balance-bounds-try",
+          "type": "match",
+          "skill": "operations.linear.solve",
+          "pairs": [
+            [
+              {
+                "en": "2x + 6 = 18",
+                "sv": "2x + 6 = 18"
+              },
+              {
+                "en": "2x = 12",
+                "sv": "2x = 12"
+              }
+            ],
+            [
+              {
+                "en": "2x + 6 < 18",
+                "sv": "2x + 6 < 18"
+              },
+              {
+                "en": "2x < 12",
+                "sv": "2x < 12"
+              }
+            ],
+            [
+              {
+                "en": "2x + 6 > 18",
+                "sv": "2x + 6 > 18"
+              },
+              {
+                "en": "2x > 12",
+                "sv": "2x > 12"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.linear.solve"
+          ]
+        },
+        {
+          "id": "linear-balance-bounds-worked",
+          "type": "worked",
+          "skill": "operations.linear.solve",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "18 − 3 × 6 = 0",
+                  "sv": "18 − 3 × 6 = 0"
+                },
+                {
+                  "en": "18 − 3 × 7 = −3",
+                  "sv": "18 − 3 × 7 = −3"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The credit balance stays at or above zero while 18 − 3x ≥ 0.",
+                "sv": "Saldot är minst noll så länge 18 − 3x ≥ 0."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "18 − 3x",
+                      "sv": "18 − 3x"
+                    },
+                    {
+                      "en": "≥",
+                      "sv": "≥"
+                    },
+                    {
+                      "en": "0",
+                      "sv": "0"
+                    }
+                  ]
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Subtract 18 on both sides. Divide by −3 and reverse the inequality.",
+                "sv": "Subtrahera 18 i båda leden. Dela sedan båda leden med −3 och vänd olikhetstecknet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "−3x",
+                      "sv": "−3x"
+                    },
+                    {
+                      "en": "≥",
+                      "sv": "≥"
+                    },
+                    {
+                      "en": "−18",
+                      "sv": "−18"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "linear-balance-bounds-worked-check",
+          "type": "check",
+          "skill": "operations.linear.solve",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which inequality do you get?",
+              "sv": "Vilken olikhet får du?"
+            },
+            "options": [
+              {
+                "en": "x ≥ −6",
+                "sv": "x ≥ −6"
+              },
+              {
+                "en": "x ≥ 6",
+                "sv": "x ≥ 6"
+              },
+              {
+                "en": "x ≤ 6",
+                "sv": "x ≤ 6"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "linear-balance-bounds-worked",
+          "feedback": {
+            "en": "When you divide both sides by a negative number, flip the inequality sign.",
+            "sv": "När du delar båda leden med ett negativt tal vänder du på olikhetstecknet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "−3x",
+                  "sv": "−3x"
+                },
+                {
+                  "en": "≥",
+                  "sv": "≥"
+                },
+                {
+                  "en": "−18",
+                  "sv": "−18"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.linear.solve"
+          ]
+        },
+        {
+          "id": "linear-balance-bounds-worked-2",
+          "type": "worked",
+          "skill": "operations.linear.solve",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "18 − 3 × 6 = 0",
+                  "sv": "18 − 3 × 6 = 0"
+                },
+                {
+                  "en": "18 − 3 × 7 = −3",
+                  "sv": "18 − 3 × 7 = −3"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Six uses leave zero credits. Seven uses would make the balance negative.",
+                "sv": "Efter sex användningar är saldot noll. Sju användningar skulle ge ett negativt saldo."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "18 − 3 × 6 = 0",
+                      "sv": "18 − 3 × 6 = 0"
+                    },
+                    {
+                      "en": "18 − 3 × 7 = −3",
+                      "sv": "18 − 3 × 7 = −3"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "linear-balance-bounds-check",
+          "type": "check",
+          "skill": "operations.linear.solve",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Solve −4x + 9 > 21.",
+              "sv": "Lös −4x + 9 > 21."
+            },
+            "options": [
+              {
+                "en": "x > −3",
+                "sv": "x > −3"
+              },
+              {
+                "en": "x < −3",
+                "sv": "x < −3"
+              },
+              {
+                "en": "x < 3",
+                "sv": "x < 3"
+              },
+              {
+                "en": "x > 3",
+                "sv": "x > 3"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "linear-balance-bounds-worked-2",
+          "feedback": {
+            "en": "Subtract 9, then divide by −4. The greater-than sign becomes a less-than sign.",
+            "sv": "Subtrahera 9 och dela sedan med −4. Tecknet > blir <."
+          },
+          "uses": [
+            "operations.linear.solve"
+          ]
+        },
+        {
+          "id": "linear-balance-bounds-reflect",
+          "type": "reflect",
+          "skill": "operations.linear.solve",
+          "prompt": {
+            "en": "How could a number line show why division by a negative reverses order?",
+            "sv": "Hur kan en tallinje förklara att division med ett negativt tal vänder ordningen?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.linear.solve"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-8",
+      "lessons": [
+        "maths.operations.linear-balance-bounds.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

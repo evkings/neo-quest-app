@@ -1,0 +1,1914 @@
+{
+  "unit": "maths.operations.mental-maths-trail",
+  "lessons": [
+    {
+      "id": "maths.operations.mental-maths-trail.read-expression",
+      "subject": "maths",
+      "unit": "maths.operations.mental-maths-trail",
+      "skills": [
+        "operations.expressions.substitute"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Recognise and use a rule",
+        "sv": "Hitta och använd regeln"
+      },
+      "summary": {
+        "en": "Combine like groups first. Replace the letter with the given value. For a sequence, check the change between neighbours.",
+        "sv": "Samla först likartade termer. Sätt in talet som bokstaven står för. I en talföljd tittar du på skillnaden mellan två tal i rad."
+      },
+      "beats": [
+        {
+          "id": "mental-maths-trail-read-expression-model",
+          "type": "explainer",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Bolt groups",
+                  "sv": "Grupper med bultar"
+                },
+                {
+                  "en": "a",
+                  "sv": "a"
+                },
+                {
+                  "en": "a",
+                  "sv": "a"
+                },
+                {
+                  "en": "a",
+                  "sv": "a"
+                },
+                {
+                  "en": "Extra",
+                  "sv": "Extra"
+                },
+                {
+                  "en": "2",
+                  "sv": "2"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Three equal groups and two spare bolts form a rule you can reuse.",
+                "sv": "Tänk dig tre lika stora grupper med bultar och två extra bultar. Det ger en regel som du kan använda igen."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Combine like groups first. Replace the letter with the given value. For a sequence, check the change between neighbours.",
+                "sv": "Samla först likartade termer. Sätt in talet som bokstaven står för. I en talföljd tittar du på skillnaden mellan två tal i rad."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Recognise and use a rule",
+                "sv": "Hitta och använd regeln"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A short rule can describe many numbers. Try it on numbers you know before using it to predict a new one.",
+                "sv": "En kort regel kan beskriva många tal. Prova den på tal du känner till innan du räknar ut ett nytt."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "A letter for a number",
+                "sv": "En bokstav för ett tal"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "The expression 3x means three lots of x. When x is 4, replace the letter with 4 to get 3 × 4 = 12.",
+                "sv": "Uttrycket 3x betyder tre gånger x. När x är 4 byter du ut bokstaven mot 4 och får 3 × 4 = 12."
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "The rule is 2n + 3. At position 4, replace n with 4 to get 2 × 4 + 3 = 11.",
+                "sv": "Regeln är 2n + 3. På plats 4 byter du ut n mot 4 och får 2 × 4 + 3 = 11."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 → 8 → 11",
+                      "sv": "4 → 8 → 11"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "operations.expressions.substitute"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-read-expression-model-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What expression fits the picture?",
+              "sv": "Vilket uttryck passar bilden?"
+            },
+            "options": [
+              {
+                "en": "3a + 2",
+                "sv": "3a + 2"
+              },
+              {
+                "en": "3(a + 2)",
+                "sv": "3(a + 2)"
+              },
+              {
+                "en": "2a + 3",
+                "sv": "2a + 3"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "mental-maths-trail-read-expression-model",
+          "feedback": {
+            "en": "Combine like groups first. Replace the letter with the given value. For a sequence, check the change between neighbours.",
+            "sv": "Samla först likartade termer. Sätt in talet som bokstaven står för. I en talföljd tittar du på skillnaden mellan två tal i rad."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Bolt groups",
+                  "sv": "Grupper med bultar"
+                },
+                {
+                  "en": "a",
+                  "sv": "a"
+                },
+                {
+                  "en": "a",
+                  "sv": "a"
+                },
+                {
+                  "en": "a",
+                  "sv": "a"
+                },
+                {
+                  "en": "Extra",
+                  "sv": "Extra"
+                },
+                {
+                  "en": "2",
+                  "sv": "2"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.expressions.substitute"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-read-expression-try",
+          "type": "match",
+          "skill": "operations.expressions.substitute",
+          "pairs": [
+            [
+              {
+                "en": "3a + 2a",
+                "sv": "3a + 2a"
+              },
+              {
+                "en": "5a",
+                "sv": "5a"
+              }
+            ],
+            [
+              {
+                "en": "7a − 4a",
+                "sv": "7a − 4a"
+              },
+              {
+                "en": "3a",
+                "sv": "3a"
+              }
+            ],
+            [
+              {
+                "en": "4, 10, 16",
+                "sv": "4, 10, 16"
+              },
+              {
+                "en": "Add 6",
+                "sv": "Addera 6"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.expressions.substitute"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-read-expression-worked",
+          "type": "worked",
+          "skill": "operations.expressions.substitute",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6n − 2",
+                  "sv": "6n − 2"
+                },
+                {
+                  "en": "n = 4",
+                  "sv": "n = 4"
+                },
+                {
+                  "en": "24 − 2",
+                  "sv": "24 − 2"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Find term four by putting 4 in place of n. Multiply before subtracting.",
+            "sv": "Sätt in 4 i stället för n för att få det fjärde talet. Multiplicera först och subtrahera sedan."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Find term four by putting 4 in place of n. Multiply before subtracting.",
+                "sv": "Sätt in 4 i stället för n för att få det fjärde talet. Multiplicera först och subtrahera sedan."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mental-maths-trail-read-expression-worked-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is term four?",
+              "sv": "Vilket är det fjärde talet?"
+            },
+            "answer": 22
+          },
+          "why": "mental-maths-trail-read-expression-worked",
+          "feedback": {
+            "en": "Find term four by putting 4 in place of n. Multiply before subtracting.",
+            "sv": "Sätt in 4 i stället för n för att få det fjärde talet. Multiplicera först och subtrahera sedan."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6n − 2",
+                  "sv": "6n − 2"
+                },
+                {
+                  "en": "n = 4",
+                  "sv": "n = 4"
+                },
+                {
+                  "en": "24 − 2",
+                  "sv": "24 − 2"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.expressions.substitute"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-read-expression-check",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "If y = 8, what is 4y − 3?",
+              "sv": "Vad är 4y − 3 när y = 8?"
+            },
+            "answer": 29
+          },
+          "why": "mental-maths-trail-read-expression-worked",
+          "feedback": {
+            "en": "Combine like groups first. Replace the letter with the given value. For a sequence, check the change between neighbours.",
+            "sv": "Samla först likartade termer. Sätt in talet som bokstaven står för. I en talföljd tittar du på skillnaden mellan två tal i rad."
+          },
+          "uses": [
+            "operations.expressions.substitute"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-read-expression-reflect",
+          "type": "reflect",
+          "skill": "operations.expressions.substitute",
+          "prompt": {
+            "en": "In 4y − 3, which part changes when y is 8? (e.g. the y becomes eight)",
+            "sv": "Vilken del av 4y − 3 ändras när y är 8? (t.ex. y blir åtta)"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.expressions.substitute"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.mental-maths-trail.undo-operations",
+      "subject": "maths",
+      "unit": "maths.operations.mental-maths-trail",
+      "skills": [
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.operations.mental-maths-trail.read-expression"
+      ],
+      "title": {
+        "en": "Undo operations in order",
+        "sv": "Lös i omvänd ordning"
+      },
+      "summary": {
+        "en": "First undo the addition or subtraction. Then undo the multiplication or division. Do the same thing on both sides.",
+        "sv": "Börja med motsatsen till additionen eller subtraktionen. Gör sedan tvärtom med multiplikationen eller divisionen. Gör samma sak i båda leden."
+      },
+      "beats": [
+        {
+          "id": "mental-maths-trail-undo-operations-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2x",
+                  "sv": "2x"
+                },
+                {
+                  "en": "+ 6",
+                  "sv": "+ 6"
+                },
+                {
+                  "en": "= 20",
+                  "sv": "= 20"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Picture a lock with two equal groups and six extra tiles.",
+                "sv": "Tänk dig ett lås med två lika stora grupper och sex extra brickor."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "First undo the addition or subtraction. Then undo the multiplication or division. Do the same thing on both sides.",
+                "sv": "Börja med motsatsen till additionen eller subtraktionen. Gör sedan tvärtom med multiplikationen eller divisionen. Gör samma sak i båda leden."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Undo operations in order",
+                "sv": "Lös i omvänd ordning"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Keep the balance",
+                "sv": "Behåll balansen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An equation says both sides have the same value. In 2x = 10, dividing both sides by 2 leaves x = 5.",
+                "sv": "En ekvation säger att båda sidor är lika mycket värda. I 2x = 10 delar du båda sidor med 2 och får x = 5."
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "For 2x + 5 = 19, subtract 5 from both sides. That leaves 2x = 14, so dividing both sides by 2 gives x = 7.",
+                "sv": "I 2x + 5 = 19 drar du bort 5 från båda leden. Då får du 2x = 14 och delar båda leden med 2 för att få x = 7."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "19 → 14 → 7",
+                      "sv": "19 → 14 → 7"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-undo-operations-model-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What equation remains after subtracting six?",
+              "sv": "Vilken ekvation återstår när du drar av sex?"
+            },
+            "options": [
+              {
+                "en": "2x = 20",
+                "sv": "2x = 20"
+              },
+              {
+                "en": "2x = 14",
+                "sv": "2x = 14"
+              },
+              {
+                "en": "x = 14",
+                "sv": "x = 14"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "mental-maths-trail-undo-operations-model",
+          "feedback": {
+            "en": "First undo the addition or subtraction. Then undo the multiplication or division. Do the same thing on both sides.",
+            "sv": "Börja med motsatsen till additionen eller subtraktionen. Gör sedan tvärtom med multiplikationen eller divisionen. Gör samma sak i båda leden."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2x",
+                  "sv": "2x"
+                },
+                {
+                  "en": "+ 6",
+                  "sv": "+ 6"
+                },
+                {
+                  "en": "= 20",
+                  "sv": "= 20"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-undo-operations-try",
+          "type": "match",
+          "skill": "operations.inverse.twoStep",
+          "pairs": [
+            [
+              {
+                "en": "x + 8 = 18",
+                "sv": "x + 8 = 18"
+              },
+              {
+                "en": "x = 10",
+                "sv": "x = 10"
+              }
+            ],
+            [
+              {
+                "en": "7x = 35",
+                "sv": "7x = 35"
+              },
+              {
+                "en": "x = 5",
+                "sv": "x = 5"
+              }
+            ],
+            [
+              {
+                "en": "3x + 7 = 25",
+                "sv": "3x + 7 = 25"
+              },
+              {
+                "en": "x = 6",
+                "sv": "x = 6"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-undo-operations-worked",
+          "type": "worked",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x/5 + 3 = 8",
+                  "sv": "x/5 + 3 = 8"
+                },
+                {
+                  "en": "x/5 = 5",
+                  "sv": "x/5 = 5"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Subtract three from both sides. One fifth of x is five.",
+            "sv": "Dra av tre i båda leden. En femtedel av x är fem."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Subtract three from both sides. One fifth of x is five.",
+                "sv": "Dra av tre i båda leden. En femtedel av x är fem."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mental-maths-trail-undo-operations-worked-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is x?",
+              "sv": "Vad är x?"
+            },
+            "answer": 25
+          },
+          "why": "mental-maths-trail-undo-operations-worked",
+          "feedback": {
+            "en": "Subtract three from both sides. One fifth of x is five.",
+            "sv": "Dra av tre i båda leden. En femtedel av x är fem."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x/5 + 3 = 8",
+                  "sv": "x/5 + 3 = 8"
+                },
+                {
+                  "en": "x/5 = 5",
+                  "sv": "x/5 = 5"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-undo-operations-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Solve 2x + 7 = 25.",
+              "sv": "Lös 2x + 7 = 25."
+            },
+            "answer": 9
+          },
+          "why": "mental-maths-trail-undo-operations-worked",
+          "feedback": {
+            "en": "First undo the addition or subtraction. Then undo the multiplication or division. Do the same thing on both sides.",
+            "sv": "Börja med motsatsen till additionen eller subtraktionen. Gör sedan tvärtom med multiplikationen eller divisionen. Gör samma sak i båda leden."
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-undo-operations-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.twoStep",
+          "prompt": {
+            "en": "In 2x + 7 = 25, what do you undo before dividing by two? (e.g. take away seven on both sides)",
+            "sv": "Vad tar du bort i 2x + 7 = 25 innan du delar med två? (t.ex. dra av sju på båda sidor)"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.mental-maths-trail.join-fractions",
+      "subject": "maths",
+      "unit": "maths.operations.mental-maths-trail",
+      "skills": [
+        "fractions.operations.add"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 7,
+      "prerequisites": [
+        "maths.operations.mental-maths-trail.undo-operations"
+      ],
+      "title": {
+        "en": "Join and subtract equal pieces",
+        "sv": "Räkna med bråk"
+      },
+      "summary": {
+        "en": "Rewrite the fractions with the same denominator. Add or subtract the numerators. The denominator stays the same.",
+        "sv": "Skriv om bråken med samma nämnare. Addera eller subtrahera täljarna. Behåll nämnaren så att delarna är lika stora."
+      },
+      "beats": [
+        {
+          "id": "mental-maths-trail-join-fractions-model",
+          "type": "explainer",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 5,
+              "total": 10
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine a ramp deck divided into tenths. A half covers five of those pieces.",
+                "sv": "Tänk dig att rampens yta är delad i tiondelar. Halva ytan täcker fem av delarna."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Rewrite the fractions with the same denominator. Add or subtract the numerators. The denominator stays the same.",
+                "sv": "Skriv om bråken med samma nämnare. Addera eller subtrahera täljarna. Behåll nämnaren så att delarna är lika stora."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Join and subtract equal pieces",
+                "sv": "Räkna med bråk"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal pieces let you describe a share exactly. First decide what counts as one whole.",
+                "sv": "Med lika stora delar kan du beskriva en andel exakt. Börja med att bestämma vad som är en hel."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Fraction parts",
+                "sv": "Bråkets delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In 3/4 the denominator, 4, counts equal parts in the whole. The numerator, 3, counts the parts you take.",
+                "sv": "I 3/4 visar nämnaren 4 hur många lika stora delar det finns totalt. Täljaren 3 visar hur många du tar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 4,
+                  "filled": 3
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Add a half and an eighth. A half is four eighths, so the total is five eighths.",
+                "sv": "Lägg ihop en halv och en åttondel. En halv är fyra åttondelar, så summan blir fem åttondelar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4/8 + 1/8 = 5/8",
+                      "sv": "4/8 + 1/8 = 5/8"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "fractions.operations.add",
+            "fraction",
+            "denominator"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-join-fractions-model-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many tenths are in one fifth?",
+              "sv": "Hur många tiondelar finns i en femtedel?"
+            },
+            "options": [
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "1",
+                "sv": "1"
+              },
+              {
+                "en": "5",
+                "sv": "5"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "mental-maths-trail-join-fractions-model",
+          "feedback": {
+            "en": "Rewrite the fractions with the same denominator. Add or subtract the numerators. The denominator stays the same.",
+            "sv": "Skriv om bråken med samma nämnare. Addera eller subtrahera täljarna. Behåll nämnaren så att delarna är lika stora."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 5,
+              "total": 10
+            }
+          },
+          "uses": [
+            "fractions.operations.add"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-join-fractions-try",
+          "type": "match",
+          "skill": "fractions.operations.add",
+          "pairs": [
+            [
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "5/10",
+                "sv": "5/10"
+              }
+            ],
+            [
+              {
+                "en": "1/5",
+                "sv": "1/5"
+              },
+              {
+                "en": "2/10",
+                "sv": "2/10"
+              }
+            ],
+            [
+              {
+                "en": "1/3",
+                "sv": "1/3"
+              },
+              {
+                "en": "2/6",
+                "sv": "2/6"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.operations.add"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-join-fractions-worked",
+          "type": "worked",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 5,
+              "total": 6
+            }
+          },
+          "previewText": {
+            "en": "Five sixths are shaded. One third equals two sixths, so take away two sixths.",
+            "sv": "Fem sjättedelar är färgade. En tredjedel är två sjättedelar, så ta bort två sjättedelar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Five sixths are shaded. One third equals two sixths, so take away two sixths.",
+                "sv": "Fem sjättedelar är färgade. En tredjedel är två sjättedelar, så ta bort två sjättedelar."
+              },
+              "highlight": "bar",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mental-maths-trail-join-fractions-worked-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which fraction is left after simplifying?",
+              "sv": "Vilket bråk får du när du förkortar svaret så långt det går?"
+            },
+            "options": [
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "2/3",
+                "sv": "2/3"
+              },
+              {
+                "en": "1/3",
+                "sv": "1/3"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "mental-maths-trail-join-fractions-worked",
+          "feedback": {
+            "en": "Five sixths are shaded. One third equals two sixths, so take away two sixths.",
+            "sv": "Fem sjättedelar är färgade. En tredjedel är två sjättedelar, så ta bort två sjättedelar."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 5,
+              "total": 6
+            }
+          },
+          "uses": [
+            "fractions.operations.add",
+            "fraction"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-join-fractions-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is 1/2 + 1/10?",
+              "sv": "Vad är 1/2 + 1/10?"
+            },
+            "options": [
+              {
+                "en": "3/5",
+                "sv": "3/5"
+              },
+              {
+                "en": "2/12",
+                "sv": "2/12"
+              },
+              {
+                "en": "1/5",
+                "sv": "1/5"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "mental-maths-trail-join-fractions-worked",
+          "feedback": {
+            "en": "Rewrite the fractions with the same denominator. Add or subtract the numerators. The denominator stays the same.",
+            "sv": "Skriv om bråken med samma nämnare. Addera eller subtrahera täljarna. Behåll nämnaren så att delarna är lika stora."
+          },
+          "uses": [
+            "fractions.operations.add"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-join-fractions-reflect",
+          "type": "reflect",
+          "skill": "fractions.operations.add",
+          "prompt": {
+            "en": "How does a shared denominator help you count pieces?",
+            "sv": "Hur hjälper en gemensam nämnare dig att räkna delarna?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.operations.add",
+            "denominator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.mental-maths-trail.amount-and-chance",
+      "subject": "maths",
+      "unit": "maths.operations.mental-maths-trail",
+      "skills": [
+        "fractions.amount.find"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 6,
+      "prerequisites": [
+        "maths.operations.mental-maths-trail.join-fractions"
+      ],
+      "title": {
+        "en": "Find a fraction of a total",
+        "sv": "Andel av ett antal"
+      },
+      "summary": {
+        "en": "Divide the total by four to find one quarter. Multiply by three for three quarters.",
+        "sv": "Dela antalet med fyra för att få en fjärdedel. Multiplicera den delen med tre för att få tre fjärdedelar."
+      },
+      "beats": [
+        {
+          "id": "mental-maths-trail-amount-and-chance-model",
+          "type": "explainer",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Picture four equal rows of beads on a ramp model. Three rows will be painted.",
+                "sv": "Tänk dig fyra lika långa pärlrader på en modellramp. Tre av raderna ska målas."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Divide the total by four to find one quarter. Multiply by three for three quarters.",
+                "sv": "Dela antalet med fyra för att få en fjärdedel. Multiplicera den delen med tre för att få tre fjärdedelar."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find a fraction of a total",
+                "sv": "Andel av ett antal"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal pieces let you describe a share exactly. First decide what counts as one whole.",
+                "sv": "Med lika stora delar kan du beskriva en andel exakt. Börja med att bestämma vad som är en hel."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Equal shares",
+                "sv": "Lika stora delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Cut a strip into four equal pieces. Two quarters cover the same length as one half.",
+                "sv": "Dela en remsa i fyra lika stora delar. Två fjärdedelar är lika långa tillsammans som en halv remsa."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 4,
+                  "filled": 2
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Fraction names",
+                "sv": "Bråkets delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "The denominator below the line counts equal parts. The numerator above it tells how many to take.",
+                "sv": "Nämnaren under bråkstrecket anger antalet lika stora delar. Täljaren ovanför visar hur många du tar."
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "To find two thirds of 18, share 18 into three groups of six. Take two groups to get 12.",
+                "sv": "För att hitta två tredjedelar av 18 delar du 18 i tre grupper med sex i varje. Ta två grupper så får du 12."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "18 ÷ 3 × 2 = 12",
+                      "sv": "18 ÷ 3 × 2 = 12"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "fractions.amount.find",
+            "denominator",
+            "numerator"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-amount-and-chance-model-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What do you find by dividing by the denominator?",
+              "sv": "Vad får du reda på när du delar med nämnaren?"
+            },
+            "options": [
+              {
+                "en": "The size of one share",
+                "sv": "Storleken på en del"
+              },
+              {
+                "en": "All selected shares",
+                "sv": "Alla valda delar"
+              },
+              {
+                "en": "The numerator",
+                "sv": "Täljaren"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "mental-maths-trail-amount-and-chance-model",
+          "feedback": {
+            "en": "Divide the total by four to find one quarter. Multiply by three for three quarters.",
+            "sv": "Dela antalet med fyra för att få en fjärdedel. Multiplicera den delen med tre för att få tre fjärdedelar."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 4
+            }
+          },
+          "uses": [
+            "fractions.amount.find",
+            "denominator",
+            "numerator"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-amount-and-chance-try",
+          "type": "match",
+          "skill": "fractions.amount.find",
+          "pairs": [
+            [
+              {
+                "en": "1/4 of 24",
+                "sv": "1/4 av 24"
+              },
+              {
+                "en": "6",
+                "sv": "6"
+              }
+            ],
+            [
+              {
+                "en": "2/4 of 24",
+                "sv": "2/4 av 24"
+              },
+              {
+                "en": "12",
+                "sv": "12"
+              }
+            ],
+            [
+              {
+                "en": "3/4 of 24",
+                "sv": "3/4 av 24"
+              },
+              {
+                "en": "18",
+                "sv": "18"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.amount.find"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-amount-and-chance-worked",
+          "type": "worked",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "objects": "beads",
+              "parts": [
+                12,
+                12,
+                12,
+                12
+              ],
+              "filled": 3
+            }
+          },
+          "previewText": {
+            "en": "Each of the four rows holds 12 beads. Three rows will be painted.",
+            "sv": "Det finns 12 pärlor i varje rad. Tre av de fyra raderna ska målas."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Each of the four rows holds 12 beads. Three rows will be painted.",
+                "sv": "Det finns 12 pärlor i varje rad. Tre av de fyra raderna ska målas."
+              },
+              "highlight": "bar",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mental-maths-trail-amount-and-chance-worked-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many beads will be painted?",
+              "sv": "Hur många pärlor ska målas?"
+            },
+            "answer": 36
+          },
+          "why": "mental-maths-trail-amount-and-chance-worked",
+          "feedback": {
+            "en": "Each of the four rows holds 12 beads. Three rows will be painted.",
+            "sv": "Det finns 12 pärlor i varje rad. Tre av de fyra raderna ska målas."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                12,
+                12,
+                12,
+                12
+              ],
+              "filled": 3
+            }
+          },
+          "uses": [
+            "fractions.amount.find"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-amount-and-chance-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 3/4 of 28?",
+              "sv": "Vad är 3/4 av 28?"
+            },
+            "answer": 21
+          },
+          "why": "mental-maths-trail-amount-and-chance-worked",
+          "feedback": {
+            "en": "Divide the total by four to find one quarter. Multiply by three for three quarters.",
+            "sv": "Dela antalet med fyra för att få en fjärdedel. Multiplicera den delen med tre för att få tre fjärdedelar."
+          },
+          "uses": [
+            "fractions.amount.find"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-amount-and-chance-reflect",
+          "type": "reflect",
+          "skill": "fractions.amount.find",
+          "prompt": {
+            "en": "How could you split 28 into equal parts to find one quarter? (e.g. divide by four)",
+            "sv": "Hur kan du dela 28 i lika stora delar för att hitta en fjärdedel? (t.ex. dela med fyra)"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.amount.find"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.mental-maths-trail.die-chances",
+      "subject": "maths",
+      "unit": "maths.operations.mental-maths-trail",
+      "skills": [
+        "data.chance.simple"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 7,
+      "prerequisites": [
+        "maths.operations.mental-maths-trail.amount-and-chance"
+      ],
+      "title": {
+        "en": "Read one die outcome as a fraction",
+        "sv": "Sannolikhet med tärning"
+      },
+      "summary": {
+        "en": "Count how many faces fit the result you want. Put that count over six.",
+        "sv": "Räkna sidorna som visar tal som passar. Skriv antalet som täljare och sex som nämnare."
+      },
+      "beats": [
+        {
+          "id": "mental-maths-trail-die-chances-model",
+          "type": "explainer",
+          "skill": "data.chance.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1",
+                  "sv": "1"
+                },
+                {
+                  "en": "2",
+                  "sv": "2"
+                },
+                {
+                  "en": "3",
+                  "sv": "3"
+                },
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "5",
+                  "sv": "5"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Imagine one card for each face of the die. Each of the six cards is equally likely to be drawn.",
+                "sv": "Tänk dig ett kort för varje sida på tärningen. Alla sex kort har samma chans att dras."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Count how many faces fit the result you want. Put that count over six.",
+                "sv": "Räkna sidorna som visar tal som passar. Skriv antalet som täljare och sex som nämnare."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read one die outcome as a fraction",
+                "sv": "Sannolikhet med tärning"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "You cannot know the next random result for sure. Count the possible results to judge how likely each one is.",
+                "sv": "Du kan inte veta säkert hur nästa slumpförsök går. Räkna de möjliga resultaten för att bedöma hur troliga de är."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Equal chances",
+                "sv": "Lika stor chans"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "On a fair die each face is equally likely. Two of six faces show less than three, so the chance is 2/6.",
+                "sv": "På en vanlig rättvis tärning har varje sida samma chans. Två av sex sidor visar mindre än tre, så sannolikheten är 2/6."
+              }
+            },
+            {
+              "heading": {
+                "en": "Chance as a fraction",
+                "sv": "Chans som bråk"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Probability tells how likely something is. With equally likely outcomes, count the ones you want on top and all outcomes below.",
+                "sv": "Sannolikhet anger hur troligt något är. Vid lika sannolika utfall skriver du de gynnsamma överst och alla möjliga nederst."
+              }
+            },
+            {
+              "heading": {
+                "en": "Even and odd",
+                "sv": "Jämnt och udda"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Even numbers split into pairs with none left over. On a die, 2, 4 and 6 are even while 1, 3 and 5 are odd.",
+                "sv": "Jämna tal går att dela upp i par utan att någon blir över. På en tärning är 2, 4 och 6 jämna och 1, 3 och 5 udda."
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A fair die has six faces. Three show even numbers, so the chance of an even number is 3/6, or one half.",
+                "sv": "En vanlig tärning har sex sidor. Tre visar jämna tal, så chansen att få ett jämnt tal är 3/6, alltså hälften."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2, 4, 6 → 3/6",
+                      "sv": "2, 4, 6 → 3/6"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "data.chance.simple",
+            "odd",
+            "probability",
+            "fraction"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-die-chances-model-check",
+          "type": "check",
+          "skill": "data.chance.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many faces show a four?",
+              "sv": "Hur många sidor visar en fyra?"
+            },
+            "options": [
+              {
+                "en": "1",
+                "sv": "1"
+              },
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "mental-maths-trail-die-chances-model",
+          "feedback": {
+            "en": "Count how many faces fit the result you want. Put that count over six.",
+            "sv": "Räkna sidorna som visar tal som passar. Skriv antalet som täljare och sex som nämnare."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1",
+                  "sv": "1"
+                },
+                {
+                  "en": "2",
+                  "sv": "2"
+                },
+                {
+                  "en": "3",
+                  "sv": "3"
+                },
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "5",
+                  "sv": "5"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "data.chance.simple"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-die-chances-try",
+          "type": "match",
+          "skill": "data.chance.simple",
+          "pairs": [
+            [
+              {
+                "en": "Roll a two",
+                "sv": "Slå en tvåa"
+              },
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              }
+            ],
+            [
+              {
+                "en": "Roll above four",
+                "sv": "Slå ett tal större än fyra"
+              },
+              {
+                "en": "2/6",
+                "sv": "2/6"
+              }
+            ],
+            [
+              {
+                "en": "Roll an odd number",
+                "sv": "Slå ett udda tal"
+              },
+              {
+                "en": "3/6",
+                "sv": "3/6"
+              }
+            ]
+          ],
+          "uses": [
+            "data.chance.simple",
+            "odd"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-die-chances-worked",
+          "type": "worked",
+          "skill": "data.chance.simple",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 6
+            }
+          },
+          "previewText": {
+            "en": "Two faces are below three: one and two. Compare them with all six faces.",
+            "sv": "Två sidor visar ett tal som är mindre än tre. Det är ettan och tvåan. Jämför två sidor med tärningens alla sex sidor."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Two faces are below three: one and two. Compare them with all six faces.",
+                "sv": "Två sidor visar ett tal som är mindre än tre. Det är ettan och tvåan. Jämför två sidor med tärningens alla sex sidor."
+              },
+              "highlight": "bar",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mental-maths-trail-die-chances-worked-check",
+          "type": "check",
+          "skill": "data.chance.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the chance of rolling below three?",
+              "sv": "Vad är sannolikheten för att slå ett tal mindre än tre?"
+            },
+            "options": [
+              {
+                "en": "1/3",
+                "sv": "1/3"
+              },
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "mental-maths-trail-die-chances-worked",
+          "feedback": {
+            "en": "Two faces are below three: one and two. Compare them with all six faces.",
+            "sv": "Två sidor visar ett tal som är mindre än tre. Det är ettan och tvåan. Jämför två sidor med tärningens alla sex sidor."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 6
+            }
+          },
+          "uses": [
+            "data.chance.simple",
+            "probability"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-die-chances-check",
+          "type": "check",
+          "skill": "data.chance.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the chance of rolling a five?",
+              "sv": "Vad är sannolikheten för att slå en femma?"
+            },
+            "options": [
+              {
+                "en": "1/5",
+                "sv": "1/5"
+              },
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              },
+              {
+                "en": "5/6",
+                "sv": "5/6"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "mental-maths-trail-die-chances-worked",
+          "feedback": {
+            "en": "Count how many faces fit the result you want. Put that count over six.",
+            "sv": "Räkna sidorna som visar tal som passar. Skriv antalet som täljare och sex som nämnare."
+          },
+          "uses": [
+            "data.chance.simple",
+            "probability"
+          ]
+        },
+        {
+          "id": "mental-maths-trail-die-chances-reflect",
+          "type": "reflect",
+          "skill": "data.chance.simple",
+          "prompt": {
+            "en": "How would the fraction change if two faces counted as a success?",
+            "sv": "Hur skulle bråket ändras om två sidor visade tal som passade?"
+          },
+          "mode": "text",
+          "uses": [
+            "data.chance.simple",
+            "fraction"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "9-1",
+      "lessons": [
+        "maths.operations.mental-maths-trail.read-expression",
+        "maths.operations.mental-maths-trail.undo-operations",
+        "maths.operations.mental-maths-trail.join-fractions",
+        "maths.operations.mental-maths-trail.amount-and-chance",
+        "maths.operations.mental-maths-trail.die-chances"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "9-1",
+      "q": 0,
+      "beat": "mental-maths-trail-read-expression-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "9-1",
+      "q": 5,
+      "beat": "mental-maths-trail-read-expression-model",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "9-1",
+      "q": 8,
+      "beat": "mental-maths-trail-read-expression-model",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "9-1",
+      "q": 10,
+      "beat": "mental-maths-trail-read-expression-worked",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "9-1",
+      "q": 1,
+      "beat": "mental-maths-trail-undo-operations-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "9-1",
+      "q": 3,
+      "beat": "mental-maths-trail-undo-operations-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "9-1",
+      "q": 6,
+      "beat": "mental-maths-trail-undo-operations-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "9-1",
+      "q": 11,
+      "beat": "mental-maths-trail-undo-operations-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "9-1",
+      "q": 2,
+      "beat": "mental-maths-trail-join-fractions-worked",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "9-1",
+      "q": 9,
+      "beat": "mental-maths-trail-join-fractions-worked",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "9-1",
+      "q": 4,
+      "beat": "mental-maths-trail-amount-and-chance-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "9-1",
+      "q": 7,
+      "beat": "mental-maths-trail-die-chances-model",
+      "skill": "data.chance.simple"
+    }
+  ]
+}

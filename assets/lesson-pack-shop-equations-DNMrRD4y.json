@@ -1,0 +1,2241 @@
+{
+  "unit": "maths.operations.shop-equations",
+  "lessons": [
+    {
+      "id": "maths.operations.shop-equations.undo-add",
+      "subject": "maths",
+      "unit": "maths.operations.shop-equations",
+      "skills": [
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Remove the fixed cost",
+        "sv": "Dra av startavgiften"
+      },
+      "summary": {
+        "en": "Subtract the fixed fee from both sides. Divide the remaining cost by the number of items.",
+        "sv": "Subtrahera startavgiften från båda leden. Dela sedan kostnaden som är kvar med antalet varor."
+      },
+      "beats": [
+        {
+          "id": "shop-equations-undo-add-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                5,
+                4,
+                4,
+                4
+              ],
+              "filled": 1
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Picture a Roblox receipt with a fixed fee and three identical purchases.",
+                "sv": "Tänk dig ett Roblox-kvitto med en startavgift och tre likadana köp."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Subtract the fixed fee from both sides. Divide the remaining cost by the number of items.",
+                "sv": "Subtrahera startavgiften från båda leden. Dela sedan kostnaden som är kvar med antalet varor."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Multiply the item count by its price, then add the fixed fee once.",
+                "sv": "Multiplicera antalet varor med priset per vara. Lägg sedan till startavgiften en gång."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Remove the fixed cost",
+                "sv": "Dra av startavgiften"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "For 2x + 5 = 19, subtract 5 from both sides. That leaves 2x = 14, so dividing both sides by 2 gives x = 7.",
+                "sv": "I 2x + 5 = 19 drar du bort 5 från båda leden. Då får du 2x = 14 och delar båda leden med 2 för att få x = 7."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "19 → 14 → 7",
+                      "sv": "19 → 14 → 7"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-add-model-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What should you do first to solve 3x + 5 = 17?",
+              "sv": "Vad gör du först i 3x + 5 = 17?"
+            },
+            "options": [
+              {
+                "en": "Divide by 3",
+                "sv": "Dela med 3"
+              },
+              {
+                "en": "Subtract 5",
+                "sv": "Subtrahera 5"
+              },
+              {
+                "en": "Add 5",
+                "sv": "Addera 5"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "shop-equations-undo-add-model",
+          "feedback": {
+            "en": "Subtract the fixed fee from both sides. Divide the remaining cost by the number of items.",
+            "sv": "Subtrahera startavgiften från båda leden. Dela sedan kostnaden som är kvar med antalet varor."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                5,
+                4,
+                4,
+                4
+              ],
+              "filled": 1
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-add-try",
+          "type": "dragSort",
+          "skill": "operations.inverse.twoStep",
+          "items": [
+            {
+              "en": "4x + 6 = 26",
+              "sv": "4x + 6 = 26"
+            },
+            {
+              "en": "4x = 20",
+              "sv": "4x = 20"
+            },
+            {
+              "en": "x = 5",
+              "sv": "x = 5"
+            }
+          ],
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "Subtract 6 from both sides. Then divide both sides by 4.",
+            "sv": "Subtrahera 6 från båda leden. Dela sedan båda leden med 4."
+          },
+          "text": {
+            "en": "Order the equations from the original equation to the solution. Use the up and down buttons.",
+            "sv": "Använd upp- och nedknapparna för att sätta ekvationerna i ordning. Börja med den första ekvationen och avsluta med lösningen."
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-add-worked",
+          "type": "worked",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5x + 8 = 38",
+                  "sv": "5x + 8 = 38"
+                },
+                {
+                  "en": "5x = 30",
+                  "sv": "5x = 30"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A booth charges 8 Robux plus 5 per badge. Subtract eight from the total of 38.",
+            "sv": "I ett försäljningsstånd betalar du 8 Robux i startavgift och 5 per märke. Dra av åtta från totalsumman 38."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A booth charges 8 Robux plus 5 per badge. Subtract eight from the total of 38.",
+                "sv": "I ett försäljningsstånd betalar du 8 Robux i startavgift och 5 per märke. Dra av åtta från totalsumman 38."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-equations-undo-add-worked-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many badges did the buyer get?",
+              "sv": "Hur många märken köpte kunden?"
+            },
+            "answer": 6
+          },
+          "why": "shop-equations-undo-add-worked",
+          "feedback": {
+            "en": "A booth charges 8 Robux plus 5 per badge. Subtract eight from the total of 38.",
+            "sv": "I ett försäljningsstånd betalar du 8 Robux i startavgift och 5 per märke. Dra av åtta från totalsumman 38."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5x + 8 = 38",
+                  "sv": "5x + 8 = 38"
+                },
+                {
+                  "en": "5x = 30",
+                  "sv": "5x = 30"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-add-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Three boards and €9 delivery cost €51. What is one board's price in euros?",
+              "sv": "Tre brädor och frakt på 9 € kostar 51 €. Vad kostar en bräda i euro?"
+            },
+            "answer": 14
+          },
+          "why": "shop-equations-undo-add-worked",
+          "feedback": {
+            "en": "Subtract the €9 delivery charge from €51. Then divide the remainder by the number of boards.",
+            "sv": "Dra av frakten på 9 euro från 51 euro. Dela sedan resten med antalet brädor."
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-add-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.twoStep",
+          "prompt": {
+            "en": "Which part of a receipt belongs outside the repeated cost?",
+            "sv": "Vilken kostnad på kvittot betalar du bara en gång, oavsett antalet varor?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.shop-equations.undo-subtract",
+      "subject": "maths",
+      "unit": "maths.operations.shop-equations",
+      "skills": [
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.operations.shop-equations.undo-add"
+      ],
+      "title": {
+        "en": "Reverse a subtraction or division",
+        "sv": "Omvända räknesätt"
+      },
+      "summary": {
+        "en": "Undo subtraction by adding to both sides. Undo division by multiplying both sides.",
+        "sv": "Om ett tal har dragits bort lägger du till det i båda leden. Vid division multiplicerar du båda leden med talet du delade med."
+      },
+      "beats": [
+        {
+          "id": "shop-equations-undo-subtract-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3x",
+                  "sv": "3x"
+                },
+                {
+                  "en": "− 4",
+                  "sv": "− 4"
+                },
+                {
+                  "en": "= 17",
+                  "sv": "= 17"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Picture three equal stacks with four blocks taken away. Seventeen blocks remain.",
+                "sv": "Tänk dig tre lika stora högar med klossar. När du har tagit bort fyra klossar finns sjutton kvar."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Undo subtraction by adding to both sides. Undo division by multiplying both sides.",
+                "sv": "Om ett tal har dragits bort lägger du till det i båda leden. Vid division multiplicerar du båda leden med talet du delade med."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Reverse a subtraction or division",
+                "sv": "Omvända räknesätt"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Keep the balance",
+                "sv": "Behåll balansen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An equation says both sides have the same value. In 2x = 10, dividing both sides by 2 leaves x = 5.",
+                "sv": "En ekvation säger att båda sidor är lika mycket värda. I 2x = 10 delar du båda sidor med 2 och får x = 5."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2x = 10 → x = 5",
+                      "sv": "2x = 10 → x = 5"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-subtract-model-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What makes 3x stand alone?",
+              "sv": "Hur får du 3x ensamt?"
+            },
+            "options": [
+              {
+                "en": "Add 4 to both sides",
+                "sv": "Addera 4 i båda leden"
+              },
+              {
+                "en": "Divide by 3",
+                "sv": "Dela med 3"
+              },
+              {
+                "en": "Subtract 4",
+                "sv": "Subtrahera 4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "shop-equations-undo-subtract-model",
+          "feedback": {
+            "en": "Undo subtraction by adding to both sides. Undo division by multiplying both sides.",
+            "sv": "Om ett tal har dragits bort lägger du till det i båda leden. Vid division multiplicerar du båda leden med talet du delade med."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3x",
+                  "sv": "3x"
+                },
+                {
+                  "en": "− 4",
+                  "sv": "− 4"
+                },
+                {
+                  "en": "= 17",
+                  "sv": "= 17"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-subtract-try",
+          "type": "match",
+          "skill": "operations.inverse.twoStep",
+          "pairs": [
+            [
+              {
+                "en": "Undo − 5",
+                "sv": "Motsatsen till − 5"
+              },
+              {
+                "en": "Add 5",
+                "sv": "Addera 5"
+              }
+            ],
+            [
+              {
+                "en": "Undo ÷ 4",
+                "sv": "Motsatsen till ÷ 4"
+              },
+              {
+                "en": "Multiply by 4",
+                "sv": "Multiplicera med 4"
+              }
+            ],
+            [
+              {
+                "en": "Undo × 3",
+                "sv": "Motsatsen till × 3"
+              },
+              {
+                "en": "Divide by 3",
+                "sv": "Dela med 3"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-subtract-worked",
+          "type": "worked",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x/4 + 2 = 9",
+                  "sv": "x/4 + 2 = 9"
+                },
+                {
+                  "en": "x/4 = 7",
+                  "sv": "x/4 = 7"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The quarter of the stack costs 7 after removing the extra 2. Multiply by four to recover the whole.",
+            "sv": "När du drar bort extrakostnaden på 2 kostar en fjärdedel av högen 7. Multiplicera med fyra för att få priset för hela högen."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The quarter of the stack costs 7 after removing the extra 2. Multiply by four to recover the whole.",
+                "sv": "När du drar bort extrakostnaden på 2 kostar en fjärdedel av högen 7. Multiplicera med fyra för att få priset för hela högen."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-equations-undo-subtract-worked-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is x?",
+              "sv": "Vad är x?"
+            },
+            "answer": 28
+          },
+          "why": "shop-equations-undo-subtract-worked",
+          "feedback": {
+            "en": "The quarter of the stack costs 7 after removing the extra 2. Multiply by four to recover the whole.",
+            "sv": "När du drar bort extrakostnaden på 2 kostar en fjärdedel av högen 7. Multiplicera med fyra för att få priset för hela högen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x/4 + 2 = 9",
+                  "sv": "x/4 + 2 = 9"
+                },
+                {
+                  "en": "x/4 = 7",
+                  "sv": "x/4 = 7"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-subtract-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Solve 4x − 5 = 23.",
+              "sv": "Lös 4x − 5 = 23."
+            },
+            "answer": 7
+          },
+          "why": "shop-equations-undo-subtract-worked",
+          "feedback": {
+            "en": "Undo subtraction by adding to both sides. Undo division by multiplying both sides.",
+            "sv": "Om ett tal har dragits bort lägger du till det i båda leden. Vid division multiplicerar du båda leden med talet du delade med."
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-undo-subtract-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.twoStep",
+          "prompt": {
+            "en": "Why does adding the same amount to both sides keep them equal?",
+            "sv": "Varför är leden fortfarande lika när du adderar samma tal i båda?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.shop-equations.check-brackets",
+      "subject": "maths",
+      "unit": "maths.operations.shop-equations",
+      "skills": [
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.operations.shop-equations.undo-subtract"
+      ],
+      "title": {
+        "en": "Open a grouped equation",
+        "sv": "Ekvationer med parenteser"
+      },
+      "summary": {
+        "en": "Divide to find how many blocks are in one bundle. Then subtract the extra blocks. Check by substituting your answer into the original equation.",
+        "sv": "Dividera för att få antalet klossar i ett paket. Dra sedan bort de extra klossarna. Kontrollera genom att sätta in svaret i den ursprungliga ekvationen."
+      },
+      "beats": [
+        {
+          "id": "shop-equations-check-brackets-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x + 3",
+                  "sv": "x + 3"
+                },
+                {
+                  "en": "x + 3",
+                  "sv": "x + 3"
+                },
+                {
+                  "en": "18 altogether",
+                  "sv": "18 totalt"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Both Roblox bundles have the same hidden stack. Each bundle also has three blocks.",
+                "sv": "I varje Roblox-paket finns en lika stor hög med ett okänt antal klossar. Varje paket har också tre extra klossar."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide to find how many blocks are in one bundle. Then subtract the extra blocks. Check by substituting your answer into the original equation.",
+                "sv": "Dividera för att få antalet klossar i ett paket. Dra sedan bort de extra klossarna. Kontrollera genom att sätta in svaret i den ursprungliga ekvationen."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Open a grouped equation",
+                "sv": "Ekvationer med parenteser"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Keep the balance",
+                "sv": "Behåll balansen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An equation says both sides have the same value. In 2x = 10, dividing both sides by 2 leaves x = 5.",
+                "sv": "En ekvation säger att båda sidor är lika mycket värda. I 2x = 10 delar du båda sidor med 2 och får x = 5."
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "For 2x + 5 = 19, subtract 5 from both sides. That leaves 2x = 14, so dividing both sides by 2 gives x = 7.",
+                "sv": "I 2x + 5 = 19 drar du bort 5 från båda leden. Då får du 2x = 14 och delar båda leden med 2 för att få x = 7."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "19 → 14 → 7",
+                      "sv": "19 → 14 → 7"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-check-brackets-model-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The two bundles contain 18 blocks in total. How many blocks are in one bundle?",
+              "sv": "De två paketen innehåller sammanlagt 18 klossar. Hur många klossar finns i ett paket?"
+            },
+            "options": [
+              {
+                "en": "6",
+                "sv": "6"
+              },
+              {
+                "en": "9",
+                "sv": "9"
+              },
+              {
+                "en": "15",
+                "sv": "15"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "shop-equations-check-brackets-model",
+          "feedback": {
+            "en": "Divide to find how many blocks are in one bundle. Then subtract the extra blocks. Check by substituting your answer into the original equation.",
+            "sv": "Dividera för att få antalet klossar i ett paket. Dra sedan bort de extra klossarna. Kontrollera genom att sätta in svaret i den ursprungliga ekvationen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x + 3",
+                  "sv": "x + 3"
+                },
+                {
+                  "en": "x + 3",
+                  "sv": "x + 3"
+                },
+                {
+                  "en": "18 altogether",
+                  "sv": "18 totalt"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-check-brackets-try",
+          "type": "match",
+          "skill": "operations.inverse.twoStep",
+          "pairs": [
+            [
+              {
+                "en": "2(x + 1) = 10",
+                "sv": "2(x + 1) = 10"
+              },
+              {
+                "en": "x = 4",
+                "sv": "x = 4"
+              }
+            ],
+            [
+              {
+                "en": "3(x + 2) = 21",
+                "sv": "3(x + 2) = 21"
+              },
+              {
+                "en": "x = 5",
+                "sv": "x = 5"
+              }
+            ],
+            [
+              {
+                "en": "4(x + 1) = 28",
+                "sv": "4(x + 1) = 28"
+              },
+              {
+                "en": "x = 6",
+                "sv": "x = 6"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-check-brackets-worked",
+          "type": "worked",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3(x + 4) = 27",
+                  "sv": "3(x + 4) = 27"
+                },
+                {
+                  "en": "x + 4 = 9",
+                  "sv": "x + 4 = 9"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Divide both sides by three. One bundle contains nine blocks. Take away the four extra blocks.",
+            "sv": "Dela båda leden med tre. Då ser du att ett paket innehåller nio klossar. Ta sedan bort de fyra extra klossarna."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Divide both sides by three. One bundle contains nine blocks. Take away the four extra blocks.",
+                "sv": "Dela båda leden med tre. Då ser du att ett paket innehåller nio klossar. Ta sedan bort de fyra extra klossarna."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-equations-check-brackets-worked-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What value gives 3 × (x + 4) = 27?",
+              "sv": "För vilket värde på x gäller 3 × (x + 4) = 27?"
+            },
+            "answer": 5
+          },
+          "why": "shop-equations-check-brackets-worked",
+          "feedback": {
+            "en": "Divide both sides by three. One bundle contains nine blocks. Take away the four extra blocks.",
+            "sv": "Dela båda leden med tre. Då ser du att ett paket innehåller nio klossar. Ta sedan bort de fyra extra klossarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3(x + 4) = 27",
+                  "sv": "3(x + 4) = 27"
+                },
+                {
+                  "en": "x + 4 = 9",
+                  "sv": "x + 4 = 9"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-check-brackets-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Which x makes 2(x + 5) = 24?",
+              "sv": "Vilket x gör att 2(x + 5) = 24?"
+            },
+            "answer": 7
+          },
+          "why": "shop-equations-check-brackets-worked",
+          "feedback": {
+            "en": "Divide to find how many blocks are in one bundle. Then subtract the extra blocks. Check by substituting your answer into the original equation.",
+            "sv": "Dividera för att få antalet klossar i ett paket. Dra sedan bort de extra klossarna. Kontrollera genom att sätta in svaret i den ursprungliga ekvationen."
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-check-brackets-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.twoStep",
+          "prompt": {
+            "en": "What could you do with x in 2(x + 5) = 24 to check your answer? (e.g. put your number in place of x)",
+            "sv": "Vad kan du göra med x i 2(x + 5) = 24 för att kontrollera svaret? (t.ex. sätt in ditt tal i stället för x)"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.shop-equations.escape-added",
+      "subject": "maths",
+      "unit": "maths.operations.shop-equations",
+      "skills": [
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Clear a lock with an added number",
+        "sv": "Lås med addition"
+      },
+      "summary": {
+        "en": "Subtract the added number from both sides. Divide to find one stack, which can have a negative value.",
+        "sv": "Subtrahera det tillagda talet från båda leden. Dividera sedan för att få värdet på en hög. Värdet kan vara negativt."
+      },
+      "beats": [
+        {
+          "id": "shop-equations-escape-added-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3x + 4",
+                  "sv": "3x + 4"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "19",
+                  "sv": "19"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A Roblox lock has three equal stacks and four loose tokens on one side.",
+                "sv": "Ett Roblox-lås har tre lika stora högar och fyra lösa brickor på ena sidan."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Subtract the added number from both sides. Divide to find one stack, which can have a negative value.",
+                "sv": "Subtrahera det tillagda talet från båda leden. Dividera sedan för att få värdet på en hög. Värdet kan vara negativt."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Clear a lock with an added number",
+                "sv": "Lås med addition"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Keep the balance",
+                "sv": "Behåll balansen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An equation says both sides have the same value. In 2x = 10, dividing both sides by 2 leaves x = 5.",
+                "sv": "En ekvation säger att båda sidor är lika mycket värda. I 2x = 10 delar du båda sidor med 2 och får x = 5."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2x = 10 → x = 5",
+                      "sv": "2x = 10 → x = 5"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-added-model-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How do you isolate 3x?",
+              "sv": "Hur får du 3x ensamt?"
+            },
+            "options": [
+              {
+                "en": "Subtract 4",
+                "sv": "Subtrahera 4"
+              },
+              {
+                "en": "Divide by 3",
+                "sv": "Dela med 3"
+              },
+              {
+                "en": "Add 4",
+                "sv": "Addera 4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "shop-equations-escape-added-model",
+          "feedback": {
+            "en": "Subtract the added number from both sides. Divide to find one stack, which can have a negative value.",
+            "sv": "Subtrahera det tillagda talet från båda leden. Dividera sedan för att få värdet på en hög. Värdet kan vara negativt."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3x + 4",
+                  "sv": "3x + 4"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "19",
+                  "sv": "19"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-added-try",
+          "type": "dragSort",
+          "skill": "operations.inverse.twoStep",
+          "items": [
+            {
+              "en": "5x + 7 = 27",
+              "sv": "5x + 7 = 27"
+            },
+            {
+              "en": "5x = 20",
+              "sv": "5x = 20"
+            },
+            {
+              "en": "x = 4",
+              "sv": "x = 4"
+            }
+          ],
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "Subtract the added number from both sides. Divide to find one stack, which can have a negative value.",
+            "sv": "Subtrahera det tillagda talet från båda leden. Dividera sedan för att få värdet på en hög. Värdet kan vara negativt."
+          },
+          "text": {
+            "en": "Order the equations from the original equation to the solution. Use the up and down buttons.",
+            "sv": "Använd upp- och nedknapparna för att sätta ekvationerna i ordning. Börja med den första ekvationen och avsluta med lösningen."
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-added-worked",
+          "type": "worked",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2x + 11 = 3",
+                  "sv": "2x + 11 = 3"
+                },
+                {
+                  "en": "2x = −8",
+                  "sv": "2x = −8"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Subtract 11 from both sides. On the right, 3 minus 11 is negative eight.",
+            "sv": "Subtrahera 11 i båda leden. I högerledet blir 3 minus 11 lika med minus åtta."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Subtract 11 from both sides. On the right, 3 minus 11 is negative eight.",
+                "sv": "Subtrahera 11 i båda leden. I högerledet blir 3 minus 11 lika med minus åtta."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-equations-escape-added-worked-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is x?",
+              "sv": "Vad är x?"
+            },
+            "answer": -4
+          },
+          "why": "shop-equations-escape-added-worked",
+          "feedback": {
+            "en": "Subtract 11 from both sides. On the right, 3 minus 11 is negative eight.",
+            "sv": "Subtrahera 11 i båda leden. I högerledet blir 3 minus 11 lika med minus åtta."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2x + 11 = 3",
+                  "sv": "2x + 11 = 3"
+                },
+                {
+                  "en": "2x = −8",
+                  "sv": "2x = −8"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-added-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Solve 7x + 6 = 48.",
+              "sv": "Lös 7x + 6 = 48."
+            },
+            "answer": 6
+          },
+          "why": "shop-equations-escape-added-worked",
+          "feedback": {
+            "en": "Subtract the added number from both sides. Divide to find one stack, which can have a negative value.",
+            "sv": "Subtrahera det tillagda talet från båda leden. Dividera sedan för att få värdet på en hög. Värdet kan vara negativt."
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-added-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.twoStep",
+          "prompt": {
+            "en": "In 7x + 6 = 48, what happens to the 6 when you undo the addition? (e.g. subtract six from both sides)",
+            "sv": "Vad händer med 6 i 7x + 6 = 48 när du gör tvärtom mot att lägga till? (t.ex. dra av sex på båda sidor)"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.shop-equations.escape-subtracted",
+      "subject": "maths",
+      "unit": "maths.operations.shop-equations",
+      "skills": [
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.operations.shop-equations.escape-added"
+      ],
+      "title": {
+        "en": "Restore a missing amount",
+        "sv": "Lås med subtraktion"
+      },
+      "summary": {
+        "en": "Add back the same amount to both sides. Then divide both sides by the number of groups.",
+        "sv": "Lägg tillbaka samma tal i båda leden. Dela sedan båda leden med antalet grupper."
+      },
+      "beats": [
+        {
+          "id": "shop-equations-escape-subtracted-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4x",
+                  "sv": "4x"
+                },
+                {
+                  "en": "− 3",
+                  "sv": "− 3"
+                },
+                {
+                  "en": "= 21",
+                  "sv": "= 21"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The lock shows four equal groups after three tokens have been taken away.",
+                "sv": "Låset visar fyra lika stora grupper efter att tre brickor har tagits bort."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Add back the same amount to both sides. Then divide both sides by the number of groups.",
+                "sv": "Lägg tillbaka samma tal i båda leden. Dela sedan båda leden med antalet grupper."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Restore a missing amount",
+                "sv": "Lås med subtraktion"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Keep the balance",
+                "sv": "Behåll balansen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An equation says both sides have the same value. In 2x = 10, dividing both sides by 2 leaves x = 5.",
+                "sv": "En ekvation säger att båda sidor är lika mycket värda. I 2x = 10 delar du båda sidor med 2 och får x = 5."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2x = 10 → x = 5",
+                      "sv": "2x = 10 → x = 5"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-subtracted-model-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which equation keeps the balance after adding 3?",
+              "sv": "Vilken ekvation får du när du lägger till 3 i båda leden?"
+            },
+            "options": [
+              {
+                "en": "4x = 18",
+                "sv": "4x = 18"
+              },
+              {
+                "en": "4x = 24",
+                "sv": "4x = 24"
+              },
+              {
+                "en": "4x = 21",
+                "sv": "4x = 21"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "shop-equations-escape-subtracted-model",
+          "feedback": {
+            "en": "Add back the same amount to both sides. Then divide both sides by the number of groups.",
+            "sv": "Lägg tillbaka samma tal i båda leden. Dela sedan båda leden med antalet grupper."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4x",
+                  "sv": "4x"
+                },
+                {
+                  "en": "− 3",
+                  "sv": "− 3"
+                },
+                {
+                  "en": "= 21",
+                  "sv": "= 21"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-subtracted-try",
+          "type": "match",
+          "skill": "operations.inverse.twoStep",
+          "pairs": [
+            [
+              {
+                "en": "3x − 2 = 10",
+                "sv": "3x − 2 = 10"
+              },
+              {
+                "en": "x = 4",
+                "sv": "x = 4"
+              }
+            ],
+            [
+              {
+                "en": "5x − 6 = 19",
+                "sv": "5x − 6 = 19"
+              },
+              {
+                "en": "x = 5",
+                "sv": "x = 5"
+              }
+            ],
+            [
+              {
+                "en": "6x − 7 = 29",
+                "sv": "6x − 7 = 29"
+              },
+              {
+                "en": "x = 6",
+                "sv": "x = 6"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-subtracted-worked",
+          "type": "worked",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "8x − 9 = 31",
+                  "sv": "8x − 9 = 31"
+                },
+                {
+                  "en": "8x = 40",
+                  "sv": "8x = 40"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Add nine to both sides so the eight equal groups total 40.",
+            "sv": "Addera nio i båda leden. Då har de åtta lika stora grupperna värdet 40 sammanlagt."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Add nine to both sides so the eight equal groups total 40.",
+                "sv": "Addera nio i båda leden. Då har de åtta lika stora grupperna värdet 40 sammanlagt."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-equations-escape-subtracted-worked-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is one group's value?",
+              "sv": "Vilket värde har en grupp?"
+            },
+            "answer": 5
+          },
+          "why": "shop-equations-escape-subtracted-worked",
+          "feedback": {
+            "en": "Add nine to both sides so the eight equal groups total 40.",
+            "sv": "Addera nio i båda leden. Då har de åtta lika stora grupperna värdet 40 sammanlagt."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "8x − 9 = 31",
+                  "sv": "8x − 9 = 31"
+                },
+                {
+                  "en": "8x = 40",
+                  "sv": "8x = 40"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-subtracted-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Solve 9x − 7 = 47.",
+              "sv": "Lös 9x − 7 = 47."
+            },
+            "answer": 6
+          },
+          "why": "shop-equations-escape-subtracted-worked",
+          "feedback": {
+            "en": "Add back the same amount to both sides. Then divide both sides by the number of groups.",
+            "sv": "Lägg tillbaka samma tal i båda leden. Dela sedan båda leden med antalet grupper."
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-subtracted-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.twoStep",
+          "prompt": {
+            "en": "What would you do with your number for x to check 9x − 7 = 47? (e.g. put it where x stands)",
+            "sv": "Vad gör du med ditt tal för x för att kontrollera 9x − 7 = 47? (t.ex. sätt in det där x står)"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.operations.shop-equations.escape-divided",
+      "subject": "maths",
+      "unit": "maths.operations.shop-equations",
+      "skills": [
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Operations and algebra"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.operations.shop-equations.escape-subtracted"
+      ],
+      "title": {
+        "en": "Recover the whole from a share",
+        "sv": "Från del till helhet"
+      },
+      "summary": {
+        "en": "Undo the extra operation to find one share. Multiply both sides by the denominator to recover the whole.",
+        "sv": "Använd motsatt räknesätt för att få fram värdet på en del. Multiplicera sedan båda leden med nämnaren för att få fram helheten."
+      },
+      "beats": [
+        {
+          "id": "shop-equations-escape-divided-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x/3",
+                  "sv": "x/3"
+                },
+                {
+                  "en": "+ 2",
+                  "sv": "+ 2"
+                },
+                {
+                  "en": "= 7",
+                  "sv": "= 7"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Picture one third of a stack beside two extra tokens.",
+                "sv": "Tänk dig en tredjedel av en hög bredvid två extra brickor."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Undo the extra operation to find one share. Multiply both sides by the denominator to recover the whole.",
+                "sv": "Använd motsatt räknesätt för att få fram värdet på en del. Multiplicera sedan båda leden med nämnaren för att få fram helheten."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Recover the whole from a share",
+                "sv": "Från del till helhet"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Keep the balance",
+                "sv": "Behåll balansen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An equation says both sides have the same value. In 2x = 10, dividing both sides by 2 leaves x = 5.",
+                "sv": "En ekvation säger att båda sidor är lika mycket värda. I 2x = 10 delar du båda sidor med 2 och får x = 5."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2x = 10 → x = 5",
+                      "sv": "2x = 10 → x = 5"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-divided-model-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is x/3 after subtracting 2?",
+              "sv": "Vad är x/3 efter att du dragit av 2?"
+            },
+            "options": [
+              {
+                "en": "5",
+                "sv": "5"
+              },
+              {
+                "en": "7",
+                "sv": "7"
+              },
+              {
+                "en": "9",
+                "sv": "9"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "shop-equations-escape-divided-model",
+          "feedback": {
+            "en": "Undo the extra operation to find one share. Multiply both sides by the denominator to recover the whole.",
+            "sv": "Använd motsatt räknesätt för att få fram värdet på en del. Multiplicera sedan båda leden med nämnaren för att få fram helheten."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x/3",
+                  "sv": "x/3"
+                },
+                {
+                  "en": "+ 2",
+                  "sv": "+ 2"
+                },
+                {
+                  "en": "= 7",
+                  "sv": "= 7"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-divided-try",
+          "type": "match",
+          "skill": "operations.inverse.twoStep",
+          "pairs": [
+            [
+              {
+                "en": "x/2 = 6",
+                "sv": "x/2 = 6"
+              },
+              {
+                "en": "x = 12",
+                "sv": "x = 12"
+              }
+            ],
+            [
+              {
+                "en": "x/3 = 6",
+                "sv": "x/3 = 6"
+              },
+              {
+                "en": "x = 18",
+                "sv": "x = 18"
+              }
+            ],
+            [
+              {
+                "en": "x/4 = 6",
+                "sv": "x/4 = 6"
+              },
+              {
+                "en": "x = 24",
+                "sv": "x = 24"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-divided-worked",
+          "type": "worked",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x/5 − 3 = 4",
+                  "sv": "x/5 − 3 = 4"
+                },
+                {
+                  "en": "x/5 = 7",
+                  "sv": "x/5 = 7"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Add three to both sides. One fifth of the stack is seven.",
+            "sv": "Addera tre i båda leden. Då ser du att en femtedel av högen består av sju brickor."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Add three to both sides. One fifth of the stack is seven.",
+                "sv": "Addera tre i båda leden. Då ser du att en femtedel av högen består av sju brickor."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-equations-escape-divided-worked-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many tokens are in the whole stack?",
+              "sv": "Hur många brickor finns i hela högen?"
+            },
+            "answer": 35
+          },
+          "why": "shop-equations-escape-divided-worked",
+          "feedback": {
+            "en": "Add three to both sides. One fifth of the stack is seven.",
+            "sv": "Addera tre i båda leden. Då ser du att en femtedel av högen består av sju brickor."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "x/5 − 3 = 4",
+                  "sv": "x/5 − 3 = 4"
+                },
+                {
+                  "en": "x/5 = 7",
+                  "sv": "x/5 = 7"
+                },
+                {
+                  "en": "x = ?",
+                  "sv": "x = ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-divided-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Solve x/4 + 2 = 9.",
+              "sv": "Lös x/4 + 2 = 9."
+            },
+            "answer": 28
+          },
+          "why": "shop-equations-escape-divided-worked",
+          "feedback": {
+            "en": "Undo the extra operation to find one share. Multiply both sides by the denominator to recover the whole.",
+            "sv": "Använd motsatt räknesätt för att få fram värdet på en del. Multiplicera sedan båda leden med nämnaren för att få fram helheten."
+          },
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "shop-equations-escape-divided-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.twoStep",
+          "prompt": {
+            "en": "How would you explain why the last step is multiplication?",
+            "sv": "Hur skulle du förklara varför det sista steget är en multiplikation?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.twoStep"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-2",
+      "lessons": [
+        "maths.operations.shop-equations.undo-add",
+        "maths.operations.shop-equations.undo-subtract",
+        "maths.operations.shop-equations.check-brackets"
+      ]
+    },
+    {
+      "mission": "8-1",
+      "lessons": [
+        "maths.operations.shop-equations.escape-added",
+        "maths.operations.shop-equations.escape-subtracted",
+        "maths.operations.shop-equations.escape-divided"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-2",
+      "q": 0,
+      "beat": "shop-equations-undo-add-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 2,
+      "beat": "shop-equations-undo-add-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 3,
+      "beat": "shop-equations-undo-add-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 6,
+      "beat": "shop-equations-undo-add-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 7,
+      "beat": "shop-equations-undo-add-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 8,
+      "beat": "shop-equations-undo-add-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 9,
+      "beat": "shop-equations-undo-add-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 10,
+      "beat": "shop-equations-undo-add-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 14,
+      "beat": "shop-equations-undo-add-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 1,
+      "beat": "shop-equations-undo-subtract-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 4,
+      "beat": "shop-equations-undo-subtract-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 5,
+      "beat": "shop-equations-undo-subtract-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 13,
+      "beat": "shop-equations-undo-subtract-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 11,
+      "beat": "shop-equations-check-brackets-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 12,
+      "beat": "shop-equations-check-brackets-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-2",
+      "q": 15,
+      "beat": "shop-equations-check-brackets-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 0,
+      "beat": "shop-equations-escape-added-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 2,
+      "beat": "shop-equations-escape-added-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 4,
+      "beat": "shop-equations-escape-added-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 5,
+      "beat": "shop-equations-escape-added-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 7,
+      "beat": "shop-equations-escape-added-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 9,
+      "beat": "shop-equations-escape-added-model",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 1,
+      "beat": "shop-equations-escape-subtracted-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 3,
+      "beat": "shop-equations-escape-subtracted-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 6,
+      "beat": "shop-equations-escape-subtracted-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 8,
+      "beat": "shop-equations-escape-subtracted-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 10,
+      "beat": "shop-equations-escape-divided-worked",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-1",
+      "q": 11,
+      "beat": "shop-equations-escape-divided-worked",
+      "skill": "operations.inverse.twoStep"
+    }
+  ]
+}

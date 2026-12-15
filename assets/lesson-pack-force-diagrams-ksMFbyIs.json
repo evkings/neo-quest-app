@@ -1,0 +1,1103 @@
+{
+  "unit": "physics.world.force-diagrams",
+  "lessons": [
+    {
+      "id": "physics.world.force-diagrams.arrows",
+      "subject": "physics",
+      "unit": "physics.world.force-diagrams",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Forces"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Reading a force diagram",
+        "sv": "Läs kraftdiagram"
+      },
+      "summary": {
+        "en": "Arrows show direction. A longer arrow means a larger force on the same diagram.",
+        "sv": "Pilar visar riktning. En längre pil betyder större kraft i samma diagram."
+      },
+      "beats": [
+        {
+          "id": "force-diagrams-arrows-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "→ 10 N",
+                  "sv": "→ 10 N"
+                },
+                {
+                  "en": "⟶ 30 N",
+                  "sv": "⟶ 30 N"
+                },
+                {
+                  "en": "← 10 N",
+                  "sv": "← 10 N"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The arrow symbols give direction. The labels give the force in newtons.",
+                "sv": "Pilsymbolerna visar riktningen. Etiketterna anger kraften i newton."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The 30 N arrow points right. The left-pointing arrow is labelled 10 N.",
+                "sv": "Pilen märkt 30 N pekar åt höger. Pilen åt vänster är märkt 10 N."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "One kilonewton is 1,000 newtons. Compare forces using the same unit.",
+                "sv": "En kilonewton är 1 000 newton. Använd samma enhet när du jämför krafter."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Reading a force diagram",
+                "sv": "Läs kraftdiagram"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at which way each push or pull acts. That helps you predict how an object will move.",
+                "sv": "Se åt vilket håll varje kraft verkar. Då kan du förutse hur ett föremål kommer att röra sig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "One arrow shows 2 kN and another shows 900 N. Convert 2 kN to 2,000 N to see that the first force is larger.",
+                "sv": "En pil visar 2 kN och en annan 900 N. Skriv om 2 kN till 2 000 N så ser du att den första kraften är större."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 kN > 900 N",
+                      "sv": "2 kN > 900 N"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate",
+            "reading-a-force-diagram",
+            "force"
+          ]
+        },
+        {
+          "id": "force-diagrams-arrows-connect",
+          "skill": "read-comp.detail.locate",
+          "type": "dragSort",
+          "text": {
+            "en": "Order the forces from smallest to largest.",
+            "sv": "Ordna krafterna från minst till störst."
+          },
+          "items": [
+            {
+              "en": "8 N",
+              "sv": "8 N"
+            },
+            {
+              "en": "25 N",
+              "sv": "25 N"
+            },
+            {
+              "en": "0.1 kN",
+              "sv": "0,1 kN"
+            }
+          ],
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "0.1 kN is 100 N, which is larger than 25 N.",
+            "sv": "0,1 kN är 100 N, vilket är större än 25 N."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "reading-a-force-diagram",
+            "force"
+          ]
+        },
+        {
+          "id": "force-diagrams-arrows-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "→ 10 N",
+                  "sv": "→ 10 N"
+                },
+                {
+                  "en": "⟶ 30 N",
+                  "sv": "⟶ 30 N"
+                },
+                {
+                  "en": "← 10 N",
+                  "sv": "← 10 N"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The 30 N arrow points right. The left-pointing arrow is labelled 10 N.",
+            "sv": "Pilen märkt 30 N pekar åt höger. Pilen åt vänster är märkt 10 N."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The 30 N arrow points right. The left-pointing arrow is labelled 10 N.",
+                "sv": "Pilen märkt 30 N pekar åt höger. Pilen åt vänster är märkt 10 N."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "One kilonewton is 1,000 newtons. Compare forces using the same unit.",
+                "sv": "En kilonewton är 1 000 newton. Använd samma enhet när du jämför krafter."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1 kN",
+                      "sv": "1 kN"
+                    },
+                    {
+                      "en": "=",
+                      "sv": "="
+                    },
+                    {
+                      "en": "1,000 N",
+                      "sv": "1 000 N"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Compare the two arrows pointing right. Read their force labels.",
+                "sv": "Jämför pilarna åt höger. Läs hur stora krafterna är."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which rightward force is greater?",
+                  "sv": "Vilken kraft åt höger är störst?"
+                },
+                "options": [
+                  {
+                    "en": "10 N",
+                    "sv": "10 N"
+                  },
+                  {
+                    "en": "30 N",
+                    "sv": "30 N"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Read the number for magnitude and the arrowhead for direction.",
+                "sv": "Talet visar hur stor kraften är. Pilspetsen visar riktningen."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "reading-a-force-diagram",
+            "force"
+          ]
+        },
+        {
+          "id": "force-diagrams-arrows-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "force-diagrams-arrows-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Imagine arrows drawn to scale: 12 N left and 9 N right. Which arrow is shorter?",
+              "sv": "Tänk dig pilar ritade i skala: 12 N åt vänster och 9 N åt höger. Vilken pil är kortast?"
+            },
+            "options": [
+              {
+                "en": "The rightward arrow",
+                "sv": "Pilen åt höger"
+              },
+              {
+                "en": "The leftward arrow",
+                "sv": "Pilen åt vänster"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Read the number for magnitude and the arrowhead for direction.",
+            "sv": "Talet visar hur stor kraften är. Pilspetsen visar riktningen."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "reading-a-force-diagram"
+          ]
+        },
+        {
+          "id": "force-diagrams-arrows-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can two arrows of equal length show forces in different directions?",
+            "sv": "Hur kan två lika långa pilar visa krafter i olika riktningar?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate",
+            "reading-a-force-diagram",
+            "force"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.world.force-diagrams.net",
+      "subject": "physics",
+      "unit": "physics.world.force-diagrams",
+      "skills": [
+        "operations.signed.calculate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Forces"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Adding forces with direction",
+        "sv": "Addera krafter"
+      },
+      "summary": {
+        "en": "Add forces in the same direction. Subtract opposing forces to find the difference.",
+        "sv": "Lägg ihop krafter som verkar åt samma håll. När de verkar åt motsatta håll drar du den mindre från den större."
+      },
+      "beats": [
+        {
+          "id": "force-diagrams-net-model",
+          "type": "explainer",
+          "skill": "operations.signed.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "→ 35 N",
+                  "sv": "→ 35 N"
+                },
+                {
+                  "en": "← 20 N",
+                  "sv": "← 20 N"
+                },
+                {
+                  "en": "Net: → 15 N",
+                  "sv": "Resulterande kraft: → 15 N"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Add forces in the same direction.",
+                "sv": "Addera krafter åt samma håll."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Subtract opposing forces to find the difference.",
+                "sv": "När krafterna verkar åt motsatta håll drar du den mindre från den större."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Take right as positive. Then 35 − 20 = 15, so the net force points right.",
+                "sv": "Räkna åt höger som positiv riktning. Då blir 35 − 20 = 15, så den resulterande kraften verkar åt höger."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Adding forces with direction",
+                "sv": "Addera krafter"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at which way each push or pull acts. That helps you predict how an object will move.",
+                "sv": "Se åt vilket håll varje kraft verkar. Då kan du förutse hur ett föremål kommer att röra sig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "35 − 20 = 15 N →",
+                      "sv": "35 − 20 = 15 N →"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.signed.calculate",
+            "adding-forces-with-direction",
+            "force"
+          ]
+        },
+        {
+          "id": "force-diagrams-net-connect",
+          "type": "match",
+          "skill": "operations.signed.calculate",
+          "pairs": [
+            [
+              {
+                "en": "12 N right, 4 N left",
+                "sv": "12 N åt höger, 4 N åt vänster"
+              },
+              {
+                "en": "8 N right",
+                "sv": "8 N åt höger"
+              }
+            ],
+            [
+              {
+                "en": "12 N left, 4 N right",
+                "sv": "12 N åt vänster, 4 N åt höger"
+              },
+              {
+                "en": "8 N left",
+                "sv": "8 N åt vänster"
+              }
+            ],
+            [
+              {
+                "en": "12 N both ways",
+                "sv": "12 N åt vardera hållet"
+              },
+              {
+                "en": "0 N net",
+                "sv": "Resulterande kraft: 0 N"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.signed.calculate",
+            "adding-forces-with-direction"
+          ]
+        },
+        {
+          "id": "force-diagrams-net-work",
+          "type": "worked",
+          "skill": "operations.signed.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "→ 35 N",
+                  "sv": "→ 35 N"
+                },
+                {
+                  "en": "← 20 N",
+                  "sv": "← 20 N"
+                },
+                {
+                  "en": "Net: → 15 N",
+                  "sv": "Resulterande kraft: → 15 N"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Take right as positive. Then 35 − 20 = 15, so the net force points right.",
+            "sv": "Räkna åt höger som positiv riktning. Då blir 35 − 20 = 15, så den resulterande kraften verkar åt höger."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Take right as positive. Then 35 − 20 = 15, so the net force points right.",
+                "sv": "Räkna åt höger som positiv riktning. Då blir 35 − 20 = 15, så den resulterande kraften verkar åt höger."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "One push adds 10 N right. Friction still acts left at 20 N.",
+                "sv": "En knuff till ger 10 N åt höger. Friktionen verkar fortfarande åt vänster med 20 N."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the new net force?",
+                  "sv": "Hur stor blir den resulterande kraften nu?"
+                },
+                "options": [
+                  {
+                    "en": "45 N right",
+                    "sv": "45 N åt höger"
+                  },
+                  {
+                    "en": "25 N left",
+                    "sv": "25 N åt vänster"
+                  },
+                  {
+                    "en": "25 N right",
+                    "sv": "25 N åt höger"
+                  }
+                ],
+                "answer": 2
+              },
+              "feedback": {
+                "en": "Choose a positive direction. The sign of the total tells you the result's direction.",
+                "sv": "Välj en positiv riktning. Summans tecken visar åt vilket håll den resulterande kraften verkar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "→ 35 N",
+                      "sv": "→ 35 N"
+                    },
+                    {
+                      "en": "→ 10 N",
+                      "sv": "→ 10 N"
+                    },
+                    {
+                      "en": "← 20 N",
+                      "sv": "← 20 N"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "operations.signed.calculate",
+            "adding-forces-with-direction",
+            "force"
+          ]
+        },
+        {
+          "id": "force-diagrams-net-check",
+          "type": "check",
+          "skill": "operations.signed.calculate",
+          "why": "force-diagrams-net-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two people pull with 40 N in opposite directions. What is the net force?",
+              "sv": "Två personer drar med 40 N åt motsatta håll. Hur stor är den resulterande kraften?"
+            },
+            "options": [
+              {
+                "en": "0 N",
+                "sv": "0 N"
+              },
+              {
+                "en": "40 N",
+                "sv": "40 N"
+              },
+              {
+                "en": "80 N",
+                "sv": "80 N"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Choose a positive direction. The sign of the total tells you the result's direction.",
+            "sv": "Välj en positiv riktning. Summans tecken visar åt vilket håll den resulterande kraften verkar."
+          },
+          "uses": [
+            "operations.signed.calculate",
+            "adding-forces-with-direction",
+            "force"
+          ]
+        },
+        {
+          "id": "force-diagrams-net-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What changes if you take left as positive instead?",
+            "sv": "Vad ändras om du i stället räknar vänster som positivt?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.signed.calculate",
+            "adding-forces-with-direction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.world.force-diagrams.motion",
+      "subject": "physics",
+      "unit": "physics.world.force-diagrams",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Forces"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "What forces do to motion",
+        "sv": "Krafter och rörelse"
+      },
+      "summary": {
+        "en": "A net force changes motion. With zero net force, motion stays the same.",
+        "sv": "En resulterande kraft ändrar rörelsen. Om den resulterande kraften är noll fortsätter föremålet som förut."
+      },
+      "beats": [
+        {
+          "id": "force-diagrams-motion-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Down: weight",
+                  "sv": "Nedåt: tyngdkraft"
+                },
+                {
+                  "en": "Up: support",
+                  "sv": "Uppåt: stöd från golvet"
+                },
+                {
+                  "en": "Along the floor: friction",
+                  "sv": "Längs golvet: friktion"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A net force changes motion. With zero net force, motion stays the same.",
+                "sv": "En resulterande kraft ändrar rörelsen. Om den resulterande kraften är noll fortsätter föremålet som förut."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A parked scooter has weight down and support up. These forces balance.",
+                "sv": "När sparkcykeln står stilla verkar tyngdkraften nedåt och kraften från golvet uppåt. Krafterna tar ut varandra."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "On a slope, gravity pulls partly along the slope. Friction opposes the motion.",
+                "sv": "I en backe verkar en del av tyngdkraften längs backen. Friktionen motverkar rörelsen."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "What forces do to motion",
+                "sv": "Krafter och rörelse"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at which way each push or pull acts. That helps you predict how an object will move.",
+                "sv": "Se åt vilket håll varje kraft verkar. Då kan du förutse hur ett föremål kommer att röra sig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Two hands pull the same box in opposite directions with 12 N each. The pulls cancel, so the box at rest stays still.",
+                "sv": "Två händer drar i samma låda åt var sitt håll med 12 N var. Krafterna tar ut varandra, så lådan står kvar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "← 12 N   12 N →",
+                      "sv": "← 12 N   12 N →"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "what-forces-do-to-motion",
+            "friction",
+            "gravity",
+            "force"
+          ]
+        },
+        {
+          "id": "force-diagrams-motion-connect",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "pairs": [
+            [
+              {
+                "en": "Supported at rest",
+                "sv": "Står still på marken"
+              },
+              {
+                "en": "Upward support balances weight.",
+                "sv": "Kraften uppåt från underlaget balanserar tyngdkraften."
+              }
+            ],
+            [
+              {
+                "en": "Rolls down a slope",
+                "sv": "Rullar nedför en backe"
+              },
+              {
+                "en": "Part of gravity acts along the slope.",
+                "sv": "En del av tyngdkraften verkar längs backen."
+              }
+            ],
+            [
+              {
+                "en": "Slows on flat ground",
+                "sv": "Saktar in på plan mark"
+              },
+              {
+                "en": "Friction opposes motion.",
+                "sv": "Friktionen motverkar rörelsen."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "what-forces-do-to-motion",
+            "friction",
+            "gravity"
+          ]
+        },
+        {
+          "id": "force-diagrams-motion-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Down: weight",
+                  "sv": "Nedåt: tyngdkraft"
+                },
+                {
+                  "en": "Up: support",
+                  "sv": "Uppåt: stöd från golvet"
+                },
+                {
+                  "en": "Along the floor: friction",
+                  "sv": "Längs golvet: friktion"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A parked scooter has weight down and support up. These forces balance.",
+            "sv": "När sparkcykeln står stilla verkar tyngdkraften nedåt och kraften från golvet uppåt. Krafterna tar ut varandra."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A parked scooter has weight down and support up. These forces balance.",
+                "sv": "När sparkcykeln står stilla verkar tyngdkraften nedåt och kraften från golvet uppåt. Krafterna tar ut varandra."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "A scooter glides across level ground. Friction acts against its motion.",
+                "sv": "En sparkcykel rullar över plan mark. Friktionen verkar mot rörelsen."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What happens as the scooter glides without another push?",
+                  "sv": "Vad händer om sparkcykeln får rulla vidare av sig själv?"
+                },
+                "options": [
+                  {
+                    "en": "It gains motion in the same direction.",
+                    "sv": "Den rullar fortare i samma riktning."
+                  },
+                  {
+                    "en": "It slows down.",
+                    "sv": "Den saktar in."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Check for a change in direction as well as a change in pace.",
+                "sv": "Titta efter om farten eller riktningen ändras."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "what-forces-do-to-motion"
+          ]
+        },
+        {
+          "id": "force-diagrams-motion-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "force-diagrams-motion-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A cart turns a corner while its pace stays steady. What does that show?",
+              "sv": "En vagn svänger men rullar lika fort. Vad visar det?"
+            },
+            "options": [
+              {
+                "en": "A net force acts because direction changes.",
+                "sv": "En resulterande kraft verkar eftersom riktningen ändras."
+              },
+              {
+                "en": "The forces balance because the pace stays steady.",
+                "sv": "Krafterna är i balans eftersom vagnen rullar lika fort."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Check for a change in direction as well as a change in pace.",
+            "sv": "Titta efter om farten eller riktningen ändras."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "what-forces-do-to-motion",
+            "force"
+          ]
+        },
+        {
+          "id": "force-diagrams-motion-apply",
+          "notePrompt": {
+            "en": "Which force arrow did you draw longer, and where does it point? (e.g. the arrow to the right)",
+            "sv": "Vilken kraftpil ritade du längst, och vart pekar den? (t.ex. pilen åt höger)"
+          },
+          "type": "realWorld",
+          "place": {
+            "en": "At a table",
+            "sv": "Vid ett bord"
+          },
+          "adult": false,
+          "kit": [
+            {
+              "en": "Paper and a pencil",
+              "sv": "Papper och penna"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Sketch a book resting on a table.",
+              "sv": "Rita en bok som ligger på ett bord."
+            },
+            {
+              "en": "Draw arrows for weight and support.",
+              "sv": "Rita pilar för tyngdkraften och kraften från bordet."
+            },
+            {
+              "en": "Label their directions and compare their lengths.",
+              "sv": "Skriv ut riktningarna och jämför pilarnas längder."
+            }
+          ],
+          "evidence": "note",
+          "uses": [
+            "read-comp.causes.connect",
+            "what-forces-do-to-motion",
+            "force"
+          ]
+        },
+        {
+          "id": "force-diagrams-motion-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Why does a scooter roll down a slope without a push?",
+            "sv": "Varför kan en sparkcykel rulla nerför en backe utan en knuff?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect",
+            "what-forces-do-to-motion"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "5-5",
+      "lessons": [
+        "physics.world.force-diagrams.arrows",
+        "physics.world.force-diagrams.net",
+        "physics.world.force-diagrams.motion"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "5-5",
+      "q": 0,
+      "beat": "force-diagrams-arrows-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "5-5",
+      "q": 1,
+      "beat": "force-diagrams-motion-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "5-5",
+      "q": 2,
+      "beat": "force-diagrams-net-work",
+      "skill": "operations.signed.calculate"
+    },
+    {
+      "mission": "5-5",
+      "q": 3,
+      "beat": "force-diagrams-net-work",
+      "skill": "operations.signed.calculate"
+    },
+    {
+      "mission": "5-5",
+      "q": 4,
+      "beat": "force-diagrams-net-work",
+      "skill": "operations.signed.calculate"
+    },
+    {
+      "mission": "5-5",
+      "q": 5,
+      "beat": "force-diagrams-motion-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "5-5",
+      "q": 6,
+      "beat": "force-diagrams-motion-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "5-5",
+      "q": 7,
+      "beat": "force-diagrams-net-work",
+      "skill": "operations.signed.calculate"
+    },
+    {
+      "mission": "5-5",
+      "q": 8,
+      "beat": "force-diagrams-motion-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "5-5",
+      "q": 9,
+      "beat": "force-diagrams-arrows-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "5-5",
+      "q": 10,
+      "beat": "force-diagrams-arrows-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "5-5",
+      "q": 11,
+      "beat": "force-diagrams-motion-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "5-5",
+      "q": 12,
+      "beat": "force-diagrams-motion-work",
+      "skill": "read-comp.causes.connect"
+    }
+  ]
+}
