@@ -1,0 +1,1907 @@
+{
+  "unit": "review.boss.8-12",
+  "lessons": [
+    {
+      "id": "review.boss.8-12.boss-8-12-ph",
+      "subject": "chemistry",
+      "unit": "review.boss.8-12",
+      "skills": [
+        "read-vocab.context.simple",
+        "read-comp.causes.connect",
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "read-vocab"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Read pH and indicators",
+        "sv": "Tolka pH och indikatorer"
+      },
+      "summary": {
+        "en": "At room conditions, pH 7 is neutral. Lower readings are acidic, and higher readings are alkaline.",
+        "sv": "Vid rumstemperatur är pH 7 neutralt. Lägre värden är sura och högre värden är basiska."
+      },
+      "beats": [
+        {
+          "id": "boss-8-12-ph-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read the pH scale",
+                  "sv": "Läs pH-skalan"
+                },
+                {
+                  "en": "Acid meets alkali",
+                  "sv": "Syra möter bas"
+                },
+                {
+                  "en": "Read an indicator colour",
+                  "sv": "Tolka en indikatorfärg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "At room conditions, pH 7 is neutral. Lower readings are acidic, and higher readings are alkaline.",
+                "sv": "Vid rumstemperatur är pH 7 neutralt. Lägre värden är sura och högre värden är basiska."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "When an acid reacts with an alkali, they can form a salt and water.",
+                "sv": "När en syra reagerar med en basisk lösning kan det bildas salt och vatten."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Red cabbage indicator changes colour with pH. Compare the sample with colours from known solutions.",
+                "sv": "Rödkålsindikatorn ändrar färg beroende på pH. Jämför provets färg med färgerna för lösningar där du vet pH-värdet."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-vocab.context.simple",
+            "read-ph-and-indicators",
+            "ph",
+            "acid",
+            "read-comp.causes.connect",
+            "read-comp.evidence.support"
+          ]
+        },
+        {
+          "id": "boss-8-12-ph-worked-ph",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read the pH scale",
+                  "sv": "Läs pH-skalan"
+                }
+              ]
+            }
+          },
+          "skill": "read-vocab.context.simple",
+          "previewText": {
+            "en": "At room conditions, pH 7 is neutral. Lower readings are acidic, and higher readings are alkaline.",
+            "sv": "Vid rumstemperatur är pH 7 neutralt. Lägre värden är sura och högre värden är basiska."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Compare pH 5 and pH 9 with the neutral mark. They sit on opposite sides.",
+                "sv": "Jämför pH 5 och pH 9 med det neutrala värdet. De ligger på varsin sida om det."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Read the pH scale",
+                "sv": "Läs pH-skalan"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which reading is acidic?",
+                  "sv": "Vilket värde är surt?"
+                },
+                "options": [
+                  {
+                    "en": "pH 9",
+                    "sv": "pH 9"
+                  },
+                  {
+                    "en": "pH 5",
+                    "sv": "pH 5"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "At room conditions, pH 7 is neutral. Lower readings are acidic, and higher readings are alkaline.",
+                "sv": "Vid rumstemperatur är pH 7 neutralt. Lägre värden är sura och högre värden är basiska."
+              }
+            }
+          ],
+          "uses": [
+            "read-vocab.context.simple",
+            "read-ph-and-indicators",
+            "ph",
+            "acid"
+          ]
+        },
+        {
+          "id": "boss-8-12-ph-worked-neutralise",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Acid meets alkali",
+                  "sv": "Syra möter bas"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.causes.connect",
+          "previewText": {
+            "en": "When an acid reacts with an alkali, they can form a salt and water.",
+            "sv": "När en syra reagerar med en basisk lösning kan det bildas salt och vatten."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "In the model, the acid and alkali react completely. Water and dissolved salt remain.",
+                "sv": "I modellen reagerar syran och basen helt med varandra. Vatten och löst salt blir kvar."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Acid meets alkali",
+                "sv": "Syra möter bas"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What does the word salt mean here?",
+                  "sv": "Vad betyder salt här?"
+                },
+                "options": [
+                  {
+                    "en": "Always table salt",
+                    "sv": "Alltid bordssalt"
+                  },
+                  {
+                    "en": "A type of compound formed in the reaction",
+                    "sv": "En typ av förening som bildas i reaktionen"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "When an acid reacts with an alkali, they can form a salt and water.",
+                "sv": "När en syra reagerar med en basisk lösning kan det bildas salt och vatten."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "read-ph-and-indicators"
+          ]
+        },
+        {
+          "id": "boss-8-12-ph-worked-cabbage",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read an indicator colour",
+                  "sv": "Tolka en indikatorfärg"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.evidence.support",
+          "previewText": {
+            "en": "Red cabbage indicator changes colour with pH. Compare the sample with colours from known solutions.",
+            "sv": "Rödkålsindikatorn ändrar färg beroende på pH. Jämför provets färg med färgerna för lösningar där du vet pH-värdet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A colour key shows pink for acidic, purple near neutral, and blue-green for alkaline.",
+                "sv": "En färgnyckel visar rosa för surt, lila nära neutralt och blågrönt för basiskt."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Read an indicator colour",
+                "sv": "Tolka en indikatorfärg"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What does a blue-green reading suggest on that key?",
+                  "sv": "Vad tyder blågrönt på enligt färgnyckeln?"
+                },
+                "options": [
+                  {
+                    "en": "An acidic solution",
+                    "sv": "En sur lösning"
+                  },
+                  {
+                    "en": "An alkaline solution",
+                    "sv": "En basisk lösning"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Red cabbage indicator changes colour with pH. Compare the sample with colours from known solutions.",
+                "sv": "Rödkålsindikatorn ändrar färg beroende på pH. Jämför provets färg med färgerna för lösningar där du vet pH-värdet."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "read-ph-and-indicators",
+            "acid"
+          ]
+        },
+        {
+          "id": "boss-8-12-ph-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "boss-8-12-ph-worked-ph",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which reading is on the alkaline side?",
+              "sv": "Vilket värde ligger på den basiska sidan?"
+            },
+            "options": [
+              {
+                "en": "pH 10",
+                "sv": "pH 10"
+              },
+              {
+                "en": "pH 6",
+                "sv": "pH 6"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "At room conditions, pH 7 is neutral. Lower readings are acidic, and higher readings are alkaline.",
+            "sv": "Vid rumstemperatur är pH 7 neutralt. Lägre värden är sura och högre värden är basiska."
+          },
+          "uses": [
+            "read-vocab.context.simple",
+            "read-ph-and-indicators",
+            "ph"
+          ]
+        },
+        {
+          "id": "boss-8-12-ph-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "Where is pH 10 compared with neutral on the pH scale? (e.g. above seven)",
+            "sv": "Var ligger pH 10 jämfört med neutralt på pH-skalan? (t.ex. över sju)"
+          },
+          "uses": [
+            "read-vocab.context.simple",
+            "read-ph-and-indicators",
+            "ph"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.8-12.boss-8-12-share",
+      "subject": "maths",
+      "unit": "review.boss.8-12",
+      "skills": [
+        "fractions.amount.find",
+        "fractions.operations.multiply",
+        "fractions.ratios.scale"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "fractions"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Share, multiply and divide",
+        "sv": "Bråk i beräkningar"
+      },
+      "summary": {
+        "en": "Divide by the bottom number. Then multiply by the top number.",
+        "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+      },
+      "beats": [
+        {
+          "id": "boss-8-12-share-model",
+          "type": "explainer",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find a share",
+                  "sv": "Räkna ut en andel"
+                },
+                {
+                  "en": "Take a fraction of a fraction",
+                  "sv": "Ta en bråkdel av en bråkdel"
+                },
+                {
+                  "en": "Count fractional lengths",
+                  "sv": "Räkna längder i bråkdelar"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide by the bottom number. Then multiply by the top number.",
+                "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiplying by a fraction takes that share. Multiply tops and bottoms, then simplify if possible.",
+                "sv": "När du multiplicerar med ett bråk räknar du ut en andel. Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta om det går."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Ask how many pieces fit in each whole unit. Multiply that count by the number of wholes.",
+                "sv": "Räkna hur många delar som ryms i en hel enhet. Multiplicera sedan med antalet hela enheter."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "fractions.amount.find",
+            "share-multiply-and-divide",
+            "fractions.operations.multiply",
+            "fractions.ratios.scale"
+          ]
+        },
+        {
+          "id": "boss-8-12-share-worked-share",
+          "type": "worked",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 4,
+              "filled": 3
+            }
+          },
+          "skill": "fractions.amount.find",
+          "previewText": {
+            "en": "Divide by the bottom number. Then multiply by the top number.",
+            "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 3/4 of 28, split 28 into four sevens. Take three sevens.",
+                "sv": "Dela 28 i fyra grupper med sju i varje. Tre av grupperna är 3/4 av 28."
+              },
+              "highlight": "bar",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Find a share",
+                "sv": "Räkna ut en andel"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is 3/4 of 16?",
+                  "sv": "Vad är 3/4 av 16?"
+                },
+                "options": [
+                  {
+                    "en": "4",
+                    "sv": "4"
+                  },
+                  {
+                    "en": "12",
+                    "sv": "12"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Divide by the bottom number. Then multiply by the top number.",
+                "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Whole: 16",
+                      "sv": "Helhet: 16"
+                    },
+                    {
+                      "en": "Share: 3/4",
+                      "sv": "Andel: 3/4"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "fractions.amount.find",
+            "share-multiply-and-divide"
+          ]
+        },
+        {
+          "id": "boss-8-12-share-worked-multFrac",
+          "type": "worked",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 8,
+              "filled": 3
+            }
+          },
+          "skill": "fractions.operations.multiply",
+          "previewText": {
+            "en": "Multiplying by a fraction takes that share. Multiply tops and bottoms, then simplify if possible.",
+            "sv": "När du multiplicerar med ett bråk räknar du ut en andel. Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta om det går."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Half of 3/4 is three of eight equal pieces. Write 1/2 × 3/4 = 3/8.",
+                "sv": "Hälften av 3/4 är tre av åtta lika stora delar. Skriv 1/2 × 3/4 = 3/8."
+              },
+              "highlight": "bar"
+            },
+            {
+              "show": {
+                "en": "Take a fraction of a fraction",
+                "sv": "Ta en bråkdel av en bråkdel"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is 1/2 × 3/5?",
+                  "sv": "Vad är 1/2 × 3/5?"
+                },
+                "options": [
+                  {
+                    "en": "4/7",
+                    "sv": "4/7"
+                  },
+                  {
+                    "en": "3/10",
+                    "sv": "3/10"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Multiplying by a fraction takes that share. Multiply tops and bottoms, then simplify if possible.",
+                "sv": "När du multiplicerar med ett bråk räknar du ut en andel. Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta om det går."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1/2 × 3/5",
+                      "sv": "1/2 × 3/5"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "fractions.operations.multiply",
+            "share-multiply-and-divide"
+          ]
+        },
+        {
+          "id": "boss-8-12-share-worked-divFrac",
+          "type": "worked",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 4,
+              "filled": 1
+            }
+          },
+          "skill": "fractions.ratios.scale",
+          "previewText": {
+            "en": "Ask how many pieces fit in each whole unit. Multiply that count by the number of wholes.",
+            "sv": "Räkna hur många delar som ryms i en hel enhet. Multiplicera sedan med antalet hela enheter."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "One metre fits four quarter-metre pieces. Two metres fit eight pieces.",
+                "sv": "På en meter får fyra bitar plats om varje bit är en kvarts meter. På två meter får åtta sådana bitar plats."
+              },
+              "highlight": "bar"
+            },
+            {
+              "show": {
+                "en": "Count fractional lengths",
+                "sv": "Räkna längder i bråkdelar"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "How many quarter-metre pieces fit in 3 m?",
+                  "sv": "Hur många bitar på en kvarts meter ryms på 3 m?"
+                },
+                "options": [
+                  {
+                    "en": "7",
+                    "sv": "7"
+                  },
+                  {
+                    "en": "12",
+                    "sv": "12"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Ask how many pieces fit in each whole unit. Multiply that count by the number of wholes.",
+                "sv": "Räkna hur många delar som ryms i en hel enhet. Multiplicera sedan med antalet hela enheter."
+              }
+            }
+          ],
+          "uses": [
+            "fractions.ratios.scale",
+            "share-multiply-and-divide"
+          ]
+        },
+        {
+          "id": "boss-8-12-share-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "why": "boss-8-12-share-worked-share",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is 2/5 of 30?",
+              "sv": "Vad är 2/5 av 30?"
+            },
+            "options": [
+              {
+                "en": "12",
+                "sv": "12"
+              },
+              {
+                "en": "6",
+                "sv": "6"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Divide by the bottom number. Then multiply by the top number.",
+            "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+          },
+          "uses": [
+            "fractions.amount.find",
+            "share-multiply-and-divide"
+          ]
+        },
+        {
+          "id": "boss-8-12-share-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What would you do first to find two fifths of 30? (e.g. divide 30 by five)",
+            "sv": "Vad gör du först för att hitta två femtedelar av 30? (t.ex. dela 30 med fem)"
+          },
+          "uses": [
+            "fractions.amount.find",
+            "share-multiply-and-divide"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.8-12.boss-8-12-median",
+      "subject": "maths",
+      "unit": "review.boss.8-12",
+      "skills": [
+        "data.summary.centre",
+        "operations.inverse.twoStep"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "data"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Summarise data and solve",
+        "sv": "Data och ekvationer"
+      },
+      "summary": {
+        "en": "Order the values from smallest to largest. For an odd number of values, take the middle one.",
+        "sv": "Ordna värdena från minst till störst. Om antalet värden är udda, välj värdet i mitten."
+      },
+      "beats": [
+        {
+          "id": "boss-8-12-median-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find the middle value",
+                  "sv": "Hitta värdet i mitten"
+                },
+                {
+                  "en": "Find the mean",
+                  "sv": "Räkna ut medelvärdet"
+                },
+                {
+                  "en": "Undo two steps",
+                  "sv": "Lös i två steg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Order the values from smallest to largest. For an odd number of values, take the middle one.",
+                "sv": "Ordna värdena från minst till störst. Om antalet värden är udda, välj värdet i mitten."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Add the values, then divide by how many values there are.",
+                "sv": "Lägg ihop värdena och dela summan med antalet värden."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+                "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "The mean shares a total equally. For 3 and 7 the mean is (3 + 7) ÷ 2 = 5.",
+                "sv": "Medelvärdet fördelar summan jämnt. För 3 och 7 är medelvärdet (3 + 7) ÷ 2 = 5."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    3,
+                    7
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Median",
+                "sv": "Medianen"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "The median is the middle value after sorting. With two middle numbers, take their mean.",
+                "sv": "Medianen är talet i mitten när du har sorterat talen. Finns det två i mitten tar du deras medelvärde."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": 2,
+                  "max": 8,
+                  "value": 5
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "data.summary.centre",
+            "summarise-data-and-solve",
+            "median",
+            "mean",
+            "operations.inverse.twoStep"
+          ]
+        },
+        {
+          "id": "boss-8-12-median-worked-median",
+          "type": "worked",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 10,
+              "value": 5
+            }
+          },
+          "skill": "data.summary.centre",
+          "previewText": {
+            "en": "Order the values from smallest to largest. For an odd number of values, take the middle one.",
+            "sv": "Ordna värdena från minst till störst. Om antalet värden är udda, välj värdet i mitten."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Sort 8, 2, 5 as 2, 5, 8. There is one value on each side of five.",
+                "sv": "Skriv 8, 2, 5 i storleksordning så får du 2, 5, 8. Ett tal står före fem och ett står efter."
+              },
+              "highlight": "marker",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Find the middle value",
+                "sv": "Hitta värdet i mitten"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the median of 9, 2 and 6?",
+                  "sv": "Vad är medianen av 9, 2 och 6?"
+                },
+                "options": [
+                  {
+                    "en": "2",
+                    "sv": "2"
+                  },
+                  {
+                    "en": "6",
+                    "sv": "6"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Order the values from smallest to largest. For an odd number of values, take the middle one.",
+                "sv": "Ordna värdena från minst till störst. Om antalet värden är udda, välj värdet i mitten."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Readings: 9, 2, 6",
+                      "sv": "Mätvärden: 9, 2, 6"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "data.summary.centre",
+            "summarise-data-and-solve",
+            "median"
+          ]
+        },
+        {
+          "id": "boss-8-12-median-worked-mean",
+          "type": "worked",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                5,
+                6,
+                10
+              ],
+              "filled": 3
+            }
+          },
+          "skill": "data.summary.centre",
+          "previewText": {
+            "en": "Add the values, then divide by how many values there are.",
+            "sv": "Lägg ihop värdena och dela summan med antalet värden."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Imagine levelling stacks of 5, 6 and 10 blocks. Share 21 blocks among three stacks.",
+                "sv": "Tänk dig tre staplar med 5, 6 och 10 klossar. Jämna ut dem genom att dela de 21 klossarna lika."
+              },
+              "highlight": "bar"
+            },
+            {
+              "show": {
+                "en": "Find the mean",
+                "sv": "Räkna ut medelvärdet"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the mean of 3, 5 and 10?",
+                  "sv": "Vad är medelvärdet av 3, 5 och 10?"
+                },
+                "options": [
+                  {
+                    "en": "5",
+                    "sv": "5"
+                  },
+                  {
+                    "en": "6",
+                    "sv": "6"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Add the values, then divide by how many values there are.",
+                "sv": "Lägg ihop värdena och dela summan med antalet värden."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    3,
+                    5,
+                    10
+                  ],
+                  "filled": 3
+                }
+              }
+            }
+          ],
+          "uses": [
+            "data.summary.centre",
+            "summarise-data-and-solve",
+            "mean"
+          ]
+        },
+        {
+          "id": "boss-8-12-median-worked-solve",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Undo two steps",
+                  "sv": "Lös i två steg"
+                }
+              ]
+            }
+          },
+          "skill": "operations.inverse.twoStep",
+          "previewText": {
+            "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+            "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 2x + 5 = 19, subtract five from both sides. Then divide both sides by two.",
+                "sv": "För att lösa 2x + 5 = 19, dra bort fem från båda leden. Dela sedan båda leden med två."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Undo two steps",
+                "sv": "Lös i två steg"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Solve 2x + 5 = 19.",
+                  "sv": "Lös 2x + 5 = 19."
+                },
+                "options": [
+                  {
+                    "en": "x = 12",
+                    "sv": "x = 12"
+                  },
+                  {
+                    "en": "x = 7",
+                    "sv": "x = 7"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+                "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+              }
+            }
+          ],
+          "uses": [
+            "operations.inverse.twoStep",
+            "summarise-data-and-solve"
+          ]
+        },
+        {
+          "id": "boss-8-12-median-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "why": "boss-8-12-median-worked-median",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the median of 1, 8, 4, 7 and 2?",
+              "sv": "Vad är medianen av 1, 8, 4, 7 och 2?"
+            },
+            "options": [
+              {
+                "en": "4",
+                "sv": "4"
+              },
+              {
+                "en": "7",
+                "sv": "7"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Order the values from smallest to largest. For an odd number of values, take the middle one.",
+            "sv": "Ordna värdena från minst till störst. Om antalet värden är udda, välj värdet i mitten."
+          },
+          "uses": [
+            "data.summary.centre",
+            "summarise-data-and-solve",
+            "median"
+          ]
+        },
+        {
+          "id": "boss-8-12-median-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What should you do with 1, 8, 4, 7 and 2 before finding the middle value? (e.g. sort them from smallest to largest)",
+            "sv": "Hur ordnar du 1, 8, 4, 7 och 2 för att hitta talet i mitten? (t.ex. från minst till störst)"
+          },
+          "uses": [
+            "data.summary.centre",
+            "summarise-data-and-solve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.8-12.boss-8-12-galileo",
+      "subject": "history",
+      "unit": "review.boss.8-12",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "read-comp"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Galileo’s ramp",
+        "sv": "Galileis ramp"
+      },
+      "summary": {
+        "en": "Galileo used inclined planes to study motion. Rolling down a shallow slope makes the motion easier to measure.",
+        "sv": "Galilei använde lutande plan för att studera rörelse. När något rullar nerför en flack ramp blir rörelsen lättare att mäta."
+      },
+      "beats": [
+        {
+          "id": "boss-8-12-galileo-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Compare rolling and falling",
+                  "sv": "Jämför rullning och fall"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Galileo used inclined planes to study motion.",
+                "sv": "Galilei använde lutande plan för att studera rörelse."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Rolling down a shallow slope makes the motion easier to measure.",
+                "sv": "När något rullar nerför en flack ramp blir rörelsen lättare att mäta."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A shallow ramp lets you compare positions along the roll.",
+                "sv": "På en flack ramp är det lättare att jämföra lägen längs banan."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Gravity",
+                "sv": "Tyngdkraft"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Gravity pulls objects towards Earth. On a slope, part of that pull makes a toy roll downhill.",
+                "sv": "Tyngdkraften drar saker mot jorden. I en backe gör en del av den kraften att en leksak rullar nedåt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Earth pulls down",
+                      "sv": "Jorden drar nedåt"
+                    },
+                    {
+                      "en": "The toy rolls downhill",
+                      "sv": "Leksaken rullar nedför"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "galileo-s-ramp"
+          ]
+        },
+        {
+          "id": "boss-8-12-galileo-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Compare rolling and falling",
+                  "sv": "Jämför rullning och fall"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 50,
+              "y": 75,
+              "label": {
+                "en": "Compare rolling and falling",
+                "sv": "Jämför rullning och fall"
+              },
+              "reveal": {
+                "en": "A model ball can roll down a sloping track instead of dropping straight down.",
+                "sv": "I en modell rullar en kula nedför en lutande bana. Den faller inte rakt ner."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Compare rolling and falling",
+                      "sv": "Jämför rullning och fall"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "galileo-s-ramp"
+          ]
+        },
+        {
+          "id": "boss-8-12-galileo-worked-galileo",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Compare rolling and falling",
+                  "sv": "Jämför rullning och fall"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.causes.connect",
+          "previewText": {
+            "en": "Galileo used inclined planes to study motion. Rolling down a shallow slope makes the motion easier to measure.",
+            "sv": "Galilei använde lutande plan för att studera rörelse. När något rullar nerför en flack ramp blir rörelsen lättare att mäta."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A model ball can roll down a sloping track instead of dropping straight down.",
+                "sv": "I en modell rullar en kula nedför en lutande bana. Den faller inte rakt ner."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Compare rolling and falling",
+                "sv": "Jämför rullning och fall"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which setup makes it easier to follow the ball's path?",
+                  "sv": "I vilket försök är det lättare att följa kulans bana?"
+                },
+                "options": [
+                  {
+                    "en": "A straight drop",
+                    "sv": "Ett lodrätt fall"
+                  },
+                  {
+                    "en": "A shallow track",
+                    "sv": "En flack bana"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Galileo used inclined planes to study motion. Rolling down a shallow slope makes the motion easier to measure.",
+                "sv": "Galilei använde lutande plan för att studera rörelse. När något rullar nerför en flack ramp blir rörelsen lättare att mäta."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "galileo-s-ramp"
+          ]
+        },
+        {
+          "id": "boss-8-12-galileo-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "boss-8-12-galileo-worked-galileo",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why use the inclined plane when studying motion?",
+              "sv": "Varför använda ett lutande plan för att studera rörelse?"
+            },
+            "options": [
+              {
+                "en": "The ball's movement is easier to measure.",
+                "sv": "Kulans rörelse blir lättare att mäta."
+              },
+              {
+                "en": "Gravity stops acting on the ball.",
+                "sv": "Tyngdkraften slutar verka på kulan."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Galileo used inclined planes to study motion. Rolling down a shallow slope makes the motion easier to measure.",
+            "sv": "Galilei använde lutande plan för att studera rörelse. När något rullar nerför en flack ramp blir rörelsen lättare att mäta."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "galileo-s-ramp"
+          ]
+        },
+        {
+          "id": "boss-8-12-galileo-paper",
+          "type": "realWorld",
+          "adult": true,
+          "place": {
+            "en": "At home",
+            "sv": "Hemma"
+          },
+          "kit": [
+            {
+              "en": "Paper",
+              "sv": "Papper"
+            },
+            {
+              "en": "Pencil",
+              "sv": "Penna"
+            }
+          ],
+          "evidence": "none",
+          "steps": [
+            {
+              "en": "Work with an adult.",
+              "sv": "Gör uppgiften med en vuxen."
+            },
+            {
+              "en": "Draw a sloped path and a straight drop for a model ball.",
+              "sv": "Rita en lutande bana för en kula. Rita också hur kulan faller rakt ner."
+            },
+            {
+              "en": "Underline the path that makes the movement easier to measure.",
+              "sv": "Stryk under banan som gör rörelsen lättare att mäta."
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "galileo-s-ramp"
+          ]
+        },
+        {
+          "id": "boss-8-12-galileo-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "How did Galileo's sloping board make the ball easier to measure? (e.g. it moved more slowly)",
+            "sv": "Hur gjorde Galileos lutande bräda det lättare att mäta hur bollen rörde sig? (t.ex. den rullade långsammare)"
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "galileo-s-ramp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.8-12.boss-8-12-peel",
+      "subject": "english",
+      "unit": "review.boss.8-12",
+      "skills": [
+        "english-lang.discourse.support",
+        "english-lang.sentences.compare"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "english-lang"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Evidence and comparisons",
+        "sv": "Belägg och jämförelser"
+      },
+      "summary": {
+        "en": "A PEEL paragraph makes a Point, gives Evidence, Explains it, and Links it back.",
+        "sv": "Först kommer huvudpoängen i ett PEEL-stycke (Point). Ge sedan belägg (Evidence), förklara dem (Explain) och knyt tillbaka till frågan (Link)."
+      },
+      "beats": [
+        {
+          "id": "boss-8-12-peel-model",
+          "type": "explainer",
+          "skill": "english-lang.discourse.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Build a PEEL paragraph",
+                  "sv": "Bygg ett stycke med PEEL"
+                },
+                {
+                  "en": "Compare with further than",
+                  "sv": "Jämför med further than"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A PEEL paragraph makes a Point, gives Evidence, Explains it, and Links it back.",
+                "sv": "Först kommer huvudpoängen i ett PEEL-stycke (Point). Ge sedan belägg (Evidence), förklara dem (Explain) och knyt tillbaka till frågan (Link)."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Further and farther can describe greater distance.",
+                "sv": "Further och farther kan beskriva en längre sträcka."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use than to introduce what you compare against.",
+                "sv": "Använd than före det du jämför med."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "english-lang.discourse.support",
+            "evidence-and-comparisons",
+            "observation",
+            "evidence",
+            "claim",
+            "english-lang.sentences.compare"
+          ]
+        },
+        {
+          "id": "boss-8-12-peel-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Build a PEEL paragraph",
+                  "sv": "Bygg ett stycke med PEEL"
+                },
+                {
+                  "en": "Compare with further than",
+                  "sv": "Jämför med further than"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Build a PEEL paragraph",
+                "sv": "Bygg ett stycke med PEEL"
+              },
+              "reveal": {
+                "en": "Claim the floor grips well. Give a recorded observation next, then explain how it supports the claim.",
+                "sv": "Börja med att säga att golvet ger bra grepp. Berätta sedan vad du såg och antecknade och förklara hur det stöder påståendet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Build a PEEL paragraph",
+                      "sv": "Bygg ett stycke med PEEL"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "Compare with further than",
+                "sv": "Jämför med further than"
+              },
+              "reveal": {
+                "en": "“The blue ball rolled further than the red ball” compares two distances.",
+                "sv": "”The blue ball rolled further than the red ball” jämför två rullsträckor."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Compare with further than",
+                      "sv": "Jämför med further than"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.discourse.support",
+            "evidence-and-comparisons",
+            "observation",
+            "evidence",
+            "claim"
+          ]
+        },
+        {
+          "id": "boss-8-12-peel-worked-peel",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Build a PEEL paragraph",
+                  "sv": "Bygg ett stycke med PEEL"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.discourse.support",
+          "previewText": {
+            "en": "A PEEL paragraph makes a Point, gives Evidence, Explains it, and Links it back.",
+            "sv": "Först kommer huvudpoängen i ett PEEL-stycke (Point). Ge sedan belägg (Evidence), förklara dem (Explain) och knyt tillbaka till frågan (Link)."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Claim the floor grips well. Give a recorded observation next, then explain how it supports the claim.",
+                "sv": "Börja med att säga att golvet ger bra grepp. Berätta sedan vad du såg och antecknade och förklara hur det stöder påståendet."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Build a PEEL paragraph",
+                "sv": "Bygg ett stycke med PEEL"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What goes after the point?",
+                  "sv": "Vad kommer efter huvudpoängen?"
+                },
+                "options": [
+                  {
+                    "en": "Link",
+                    "sv": "Koppling till frågan"
+                  },
+                  {
+                    "en": "Evidence",
+                    "sv": "Belägg"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "A PEEL paragraph makes a Point, gives Evidence, Explains it, and Links it back.",
+                "sv": "Först kommer huvudpoängen i ett PEEL-stycke (Point). Ge sedan belägg (Evidence), förklara dem (Explain) och knyt tillbaka till frågan (Link)."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.discourse.support",
+            "evidence-and-comparisons",
+            "evidence"
+          ]
+        },
+        {
+          "id": "boss-8-12-peel-worked-further",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Compare with further than",
+                  "sv": "Jämför med further than"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.sentences.compare",
+          "previewText": {
+            "en": "Further and farther can describe greater distance. Use than to introduce what you compare against.",
+            "sv": "Further och farther kan beskriva en längre sträcka. Använd than före det du jämför med."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“The blue ball rolled further than the red ball” compares two distances.",
+                "sv": "”The blue ball rolled further than the red ball” jämför två rullsträckor."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Compare with further than",
+                "sv": "Jämför med further than"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which word links the two balls in the comparison?",
+                  "sv": "Vilket ord knyter ihop kulorna i jämförelsen?"
+                },
+                "options": [
+                  {
+                    "en": "then",
+                    "sv": "then"
+                  },
+                  {
+                    "en": "than",
+                    "sv": "than"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Further and farther can describe greater distance. Use than to introduce what you compare against.",
+                "sv": "Further och farther kan beskriva en längre sträcka. Använd than före det du jämför med."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.sentences.compare",
+            "evidence-and-comparisons"
+          ]
+        },
+        {
+          "id": "boss-8-12-peel-check",
+          "type": "check",
+          "skill": "english-lang.discourse.support",
+          "why": "boss-8-12-peel-worked-peel",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is evidence for “felt reduces roll distance”?",
+              "sv": "Vad är ett belägg för ”filt minskar rullsträckan”?"
+            },
+            "options": [
+              {
+                "en": "The toy rolled 18 cm on felt and 32 cm on wood.",
+                "sv": "Leksaken rullade 18 cm på filt och 32 cm på trä."
+              },
+              {
+                "en": "Felt is obviously better.",
+                "sv": "Filt är självklart bättre."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A PEEL paragraph makes a Point, gives Evidence, Explains it, and Links it back.",
+            "sv": "Först kommer huvudpoängen i ett PEEL-stycke (Point). Ge sedan belägg (Evidence), förklara dem (Explain) och knyt tillbaka till frågan (Link)."
+          },
+          "uses": [
+            "english-lang.discourse.support",
+            "evidence-and-comparisons",
+            "evidence"
+          ]
+        },
+        {
+          "id": "boss-8-12-peel-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "Which two distances would you compare to see whether felt slowed the toy down? (e.g. 18 cm on felt and 32 cm on wood)",
+            "sv": "Vilka två sträckor jämför du för att se om filten bromsade leksaken? (t.ex. 18 cm på filt och 32 cm på trä)"
+          },
+          "uses": [
+            "english-lang.discourse.support",
+            "evidence-and-comparisons"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "8-12",
+      "lessons": [
+        "review.boss.8-12.boss-8-12-ph",
+        "review.boss.8-12.boss-8-12-share",
+        "review.boss.8-12.boss-8-12-median",
+        "review.boss.8-12.boss-8-12-galileo",
+        "review.boss.8-12.boss-8-12-peel"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "8-12",
+      "q": 0,
+      "beat": "boss-8-12-ph-worked-ph",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "8-12",
+      "q": 1,
+      "beat": "boss-8-12-ph-worked-neutralise",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "8-12",
+      "q": 2,
+      "beat": "boss-8-12-ph-worked-cabbage",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "8-12",
+      "q": 3,
+      "beat": "boss-8-12-share-worked-share",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "8-12",
+      "q": 4,
+      "beat": "boss-8-12-share-worked-multFrac",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-12",
+      "q": 5,
+      "beat": "boss-8-12-share-worked-divFrac",
+      "skill": "fractions.ratios.scale"
+    },
+    {
+      "mission": "8-12",
+      "q": 6,
+      "beat": "boss-8-12-median-worked-median",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-12",
+      "q": 7,
+      "beat": "boss-8-12-median-worked-mean",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "8-12",
+      "q": 10,
+      "beat": "boss-8-12-median-worked-solve",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "8-12",
+      "q": 8,
+      "beat": "boss-8-12-galileo-worked-galileo",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "8-12",
+      "q": 9,
+      "beat": "boss-8-12-peel-worked-peel",
+      "skill": "english-lang.discourse.support"
+    },
+    {
+      "mission": "8-12",
+      "q": 11,
+      "beat": "boss-8-12-peel-worked-further",
+      "skill": "english-lang.sentences.compare"
+    }
+  ]
+}

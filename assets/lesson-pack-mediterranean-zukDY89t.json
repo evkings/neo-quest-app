@@ -1,0 +1,2001 @@
+{
+  "unit": "day5.mediterranean",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day5.geography.mediterranean",
+      "subject": "geography",
+      "unit": "day5.mediterranean",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "measurement.scale.apply",
+        "geometry.coordinates.plot"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "geography"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Mediterranean Map Race",
+        "sv": "Kartjakten runt Medelhavet"
+      },
+      "summary": {
+        "en": "Plot a Mediterranean route and compare voyage legs at your own pace.",
+        "sv": "Rita ut en rutt i Medelhavet och jämför etapperna i din egen takt."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day5.geography.mediterranean.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day5.geography.mediterranean.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day5.geography.mediterranean.practice-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day5.geography.mediterranean.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day5.geography.mediterranean.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "coordinates": "both",
+              "points": [
+                {
+                  "x": 1,
+                  "y": 2,
+                  "label": {
+                    "en": "Spain",
+                    "sv": "Spanien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 3,
+                  "y": 3,
+                  "label": {
+                    "en": "Italy",
+                    "sv": "Italien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 4,
+                  "y": 2,
+                  "label": {
+                    "en": "Greece",
+                    "sv": "Grekland"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 5,
+                  "y": 1,
+                  "label": {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 2,
+                  "y": 0,
+                  "label": {
+                    "en": "Tunisia",
+                    "sv": "Tunisien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "label": {
+                    "en": "Gibraltar",
+                    "sv": "Gibraltar"
+                  },
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "The Mediterranean lies between southern Europe and northern Africa.",
+                "sv": "Medelhavet ligger mellan Sydeuropa och Nordafrika."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "This schematic shows rough directions. It does not show real distances.",
+                "sv": "Skissen visar ungefär åt vilket håll platserna ligger. Avstånden stämmer inte med verkligheten."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Navigate the Mediterranean",
+                "sv": "Hitta runt Medelhavet"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A ferry planner needs to know which way to sail and how far. Use a sketch for directions and a map with a scale for distances.",
+                "sv": "När du planerar en färjeresa behöver du veta åt vilket håll och hur långt du ska åka. Använd en skiss för riktningen och en karta med skala för avståndet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Direction",
+                      "sv": "Riktning"
+                    },
+                    {
+                      "en": "Distance",
+                      "sv": "Avstånd"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "timeline",
+                    "params": {
+                      "motif": "⛴️"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "The Mediterranean",
+                "sv": "Medelhavet"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "The Mediterranean lies between southern Europe and northern Africa. This schematic shows rough directions. It does not show real distances.",
+                "sv": "Medelhavet ligger mellan Sydeuropa och Nordafrika. Skissen visar ungefär åt vilket håll platserna ligger. Avstånden stämmer inte med verkligheten."
+              }
+            },
+            {
+              "heading": {
+                "en": "From sea to ocean",
+                "sv": "Från hav till ocean"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A strait is a narrow stretch of water linking two larger waters. The Strait of Gibraltar leads to the Atlantic. Tunisia lies on the African shore, south of Italy in Europe.",
+                "sv": "Ett sund är en smal vattenväg mellan två större vatten. Gibraltar sund leder till Atlanten. Tunisien ligger på den afrikanska kusten söder om Italien i Europa."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Atlantic",
+                      "sv": "Atlanten"
+                    },
+                    {
+                      "en": "Gibraltar",
+                      "sv": "Gibraltar sund"
+                    },
+                    {
+                      "en": "Mediterranean",
+                      "sv": "Medelhavet"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "mediterranean",
+            "strait"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "coordinates": "both",
+              "points": [
+                {
+                  "x": 1,
+                  "y": 2,
+                  "label": {
+                    "en": "Spain",
+                    "sv": "Spanien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 3,
+                  "y": 3,
+                  "label": {
+                    "en": "Italy",
+                    "sv": "Italien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 4,
+                  "y": 2,
+                  "label": {
+                    "en": "Greece",
+                    "sv": "Grekland"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 5,
+                  "y": 1,
+                  "label": {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 2,
+                  "y": 0,
+                  "label": {
+                    "en": "Tunisia",
+                    "sv": "Tunisien"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 0,
+                  "y": 1,
+                  "label": {
+                    "en": "Gibraltar",
+                    "sv": "Gibraltar"
+                  },
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "Cyprus is in the eastern Mediterranean. Gibraltar is at its western entrance.",
+                "sv": "Cypern ligger i östra Medelhavet. Gibraltar ligger vid den västra infarten."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "Look at the starting place first when naming a direction.",
+                "sv": "Titta först på startplatsen när du anger väderstreck."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "East and west",
+                "sv": "Öster och väster"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Cyprus is in the eastern Mediterranean. Gibraltar is at its western entrance. Look at the starting place first when naming a direction.",
+                "sv": "Cypern ligger i östra Medelhavet. Gibraltar ligger vid den västra infarten. Titta först på startplatsen när du anger väderstreck."
+              }
+            }
+          ],
+          "teaches": [
+            "direction"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A scale map",
+                  "sv": "En karta med skala"
+                },
+                {
+                  "en": "1 cm → 100 km",
+                  "sv": "1 cm → 100 km"
+                },
+                {
+                  "en": "3 cm → 300 km",
+                  "sv": "3 cm → 300 km"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A scale tells how map length converts to ground distance.",
+                "sv": "Skalan visar vilket avstånd i verkligheten en sträcka på kartan motsvarar."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiply the measured map length by the distance for one centimetre.",
+                "sv": "Mät sträckan i centimeter. Multiplicera med det avstånd som en centimeter på kartan motsvarar."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Map scale",
+                "sv": "Kartans skala"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A scale tells how map length converts to ground distance. Multiply the measured map length by the distance for one centimetre.",
+                "sv": "Skalan visar vilket avstånd i verkligheten en sträcka på kartan motsvarar. Mät sträckan i centimeter. Multiplicera med det avstånd som en centimeter på kartan motsvarar."
+              }
+            },
+            {
+              "heading": {
+                "en": "Compass directions",
+                "sv": "Väderstreck"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "With north at the top, east is right and west is left. South is down, so a trip down and right heads southeast.",
+                "sv": "När norr är uppåt ligger öster åt höger och väster åt vänster. Söder är nedåt, så en resa snett nedåt åt höger går mot sydost."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "↑ N",
+                      "sv": "↑ N"
+                    },
+                    {
+                      "en": "→ E",
+                      "sv": "→ Ö"
+                    },
+                    {
+                      "en": "↘ SE",
+                      "sv": "↘ SO"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Back to the map",
+                "sv": "Tillbaka till kartan"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "For a scale of 3 km per centimetre, divide the real distance by 3. A 12 km trip covers 4 cm on the map.",
+                "sv": "Om varje centimeter motsvarar 3 km delar du den verkliga sträckan i kilometer med 3. En resa på 12 km blir 4 cm på kartan."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "12 km in real life",
+                      "sv": "12 km i verkligheten"
+                    },
+                    {
+                      "en": "4 cm on paper",
+                      "sv": "4 cm på kartan"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "scale",
+            "inverse-scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3 + 4 = 7 cm",
+                  "sv": "3 + 4 = 7 cm"
+                },
+                {
+                  "en": "1 cm → 2 km",
+                  "sv": "1 cm → 2 km"
+                },
+                {
+                  "en": "7 × 2 = 14 km",
+                  "sv": "7 × 2 = 14 km"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Add the two legs to get 7 cm. Each centimetre means 2 km, so the journey is 14 km.",
+                "sv": "Lägg ihop delsträckorna så får du 7 cm. Varje centimeter motsvarar 2 km, så resan blir 14 km."
+              },
+              "card": {
+                "heading": {
+                  "en": "Plan two legs",
+                  "sv": "Planera två delsträckor"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each card to inspect the clues.",
+            "sv": "Öppna varje kort och granska ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Western entrance",
+                  "sv": "Västra infarten"
+                },
+                {
+                  "en": "Island stop",
+                  "sv": "Stopp på en ö"
+                },
+                {
+                  "en": "North shore",
+                  "sv": "Norra kusten"
+                },
+                {
+                  "en": "South shore",
+                  "sv": "Södra kusten"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Western entrance",
+                "sv": "Västra infarten"
+              },
+              "reveal": {
+                "en": "The Strait of Gibraltar connects the Mediterranean and Atlantic.",
+                "sv": "Gibraltarsundet förbinder Medelhavet med Atlanten."
+              },
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 5,
+                  "coordinates": "both",
+                  "points": [
+                    {
+                      "x": 1,
+                      "y": 2,
+                      "label": {
+                        "en": "Spain",
+                        "sv": "Spanien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 3,
+                      "y": 3,
+                      "label": {
+                        "en": "Italy",
+                        "sv": "Italien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 4,
+                      "y": 2,
+                      "label": {
+                        "en": "Greece",
+                        "sv": "Grekland"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 5,
+                      "y": 1,
+                      "label": {
+                        "en": "Cyprus",
+                        "sv": "Cypern"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 2,
+                      "y": 0,
+                      "label": {
+                        "en": "Tunisia",
+                        "sv": "Tunisien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 0,
+                      "y": 1,
+                      "label": {
+                        "en": "Gibraltar",
+                        "sv": "Gibraltar"
+                      },
+                      "highlight": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Island stop",
+                "sv": "Stopp på en ö"
+              },
+              "reveal": {
+                "en": "Cyprus is an island in the eastern Mediterranean.",
+                "sv": "Cypern är en ö i östra Medelhavet."
+              },
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 5,
+                  "coordinates": "both",
+                  "points": [
+                    {
+                      "x": 1,
+                      "y": 2,
+                      "label": {
+                        "en": "Spain",
+                        "sv": "Spanien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 3,
+                      "y": 3,
+                      "label": {
+                        "en": "Italy",
+                        "sv": "Italien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 4,
+                      "y": 2,
+                      "label": {
+                        "en": "Greece",
+                        "sv": "Grekland"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 5,
+                      "y": 1,
+                      "label": {
+                        "en": "Cyprus",
+                        "sv": "Cypern"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 2,
+                      "y": 0,
+                      "label": {
+                        "en": "Tunisia",
+                        "sv": "Tunisien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 0,
+                      "y": 1,
+                      "label": {
+                        "en": "Gibraltar",
+                        "sv": "Gibraltar"
+                      },
+                      "highlight": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "North shore",
+                "sv": "Norra kusten"
+              },
+              "reveal": {
+                "en": "Italy extends south into the sea from Europe.",
+                "sv": "Italien sträcker sig från Europa söderut i havet."
+              },
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 5,
+                  "coordinates": "both",
+                  "points": [
+                    {
+                      "x": 1,
+                      "y": 2,
+                      "label": {
+                        "en": "Spain",
+                        "sv": "Spanien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 3,
+                      "y": 3,
+                      "label": {
+                        "en": "Italy",
+                        "sv": "Italien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 4,
+                      "y": 2,
+                      "label": {
+                        "en": "Greece",
+                        "sv": "Grekland"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 5,
+                      "y": 1,
+                      "label": {
+                        "en": "Cyprus",
+                        "sv": "Cypern"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 2,
+                      "y": 0,
+                      "label": {
+                        "en": "Tunisia",
+                        "sv": "Tunisien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 0,
+                      "y": 1,
+                      "label": {
+                        "en": "Gibraltar",
+                        "sv": "Gibraltar"
+                      },
+                      "highlight": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "South shore",
+                "sv": "Södra kusten"
+              },
+              "reveal": {
+                "en": "Tunisia sits on the North African shore.",
+                "sv": "Tunisien ligger vid den nordafrikanska kusten."
+              },
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 5,
+                  "coordinates": "both",
+                  "points": [
+                    {
+                      "x": 1,
+                      "y": 2,
+                      "label": {
+                        "en": "Spain",
+                        "sv": "Spanien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 3,
+                      "y": 3,
+                      "label": {
+                        "en": "Italy",
+                        "sv": "Italien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 4,
+                      "y": 2,
+                      "label": {
+                        "en": "Greece",
+                        "sv": "Grekland"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 5,
+                      "y": 1,
+                      "label": {
+                        "en": "Cyprus",
+                        "sv": "Cypern"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 2,
+                      "y": 0,
+                      "label": {
+                        "en": "Tunisia",
+                        "sv": "Tunisien"
+                      },
+                      "highlight": true
+                    },
+                    {
+                      "x": 0,
+                      "y": 1,
+                      "label": {
+                        "en": "Gibraltar",
+                        "sv": "Gibraltar"
+                      },
+                      "highlight": true
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "mediterranean",
+            "direction"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Spain",
+                    "sv": "Spanien"
+                  },
+                  {
+                    "en": "Italy",
+                    "sv": "Italien"
+                  },
+                  {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "Which stop is furthest east on the schematic?",
+                  "sv": "Vilket stopp ligger längst österut på skissen?"
+                },
+                "feedback": {
+                  "en": "Cyprus is on the eastern side of the schematic.",
+                  "sv": "Cypern ligger på den östra sidan av skissen."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Africa",
+                    "sv": "Afrika"
+                  },
+                  {
+                    "en": "Europe",
+                    "sv": "Europa"
+                  },
+                  {
+                    "en": "Antarctica",
+                    "sv": "Antarktis"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "Which continent borders the sea from the south?",
+                  "sv": "Vilken världsdel gränsar till havet från söder?"
+                },
+                "feedback": {
+                  "en": "North Africa forms much of the southern shore.",
+                  "sv": "Nordafrika utgör en stor del av den södra kusten."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  },
+                  {
+                    "en": "Strait of Gibraltar",
+                    "sv": "Gibraltarsundet"
+                  },
+                  {
+                    "en": "Tunisia",
+                    "sv": "Tunisien"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "Which gateway leads to the Atlantic?",
+                  "sv": "Vilket sund leder ut till Atlanten?"
+                },
+                "feedback": {
+                  "en": "Gibraltar is the western connection to the Atlantic.",
+                  "sv": "Gibraltar är den västra förbindelsen med Atlanten."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Cyprus",
+                    "sv": "Cypern"
+                  },
+                  {
+                    "en": "Italy",
+                    "sv": "Italien"
+                  },
+                  {
+                    "en": "Greece",
+                    "sv": "Grekland"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "An itinerary goes Cyprus → Greece → Italy. Which stop is in the middle?",
+                  "sv": "Rutten går Cypern → Grekland → Italien. Vilket stopp ligger i mitten?"
+                },
+                "feedback": {
+                  "en": "Greece sits between the other stops in the itinerary.",
+                  "sv": "Grekland står mellan de andra stoppen på rutten."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "mediterranean",
+            "direction",
+            "strait"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-1",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "On a harbour map, 1 cm represents 2 km. How many kilometres does 2 cm represent?",
+              "sv": "På en hamnkarta motsvarar 1 cm 2 km. Hur många kilometer motsvarar 2 cm?"
+            },
+            "answer": 4
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Multiply the map length by kilometres per centimetre.",
+              "sv": "Multiplicera antalet centimeter med antalet kilometer per centimeter."
+            },
+            {
+              "en": "2 × 2 = 4 km",
+              "sv": "2 × 2 = 4 km"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-2",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "On a harbour map, 1 cm represents 3 km. How many kilometres does 3 cm represent?",
+              "sv": "På en hamnkarta motsvarar 1 cm 3 km. Hur många kilometer motsvarar 3 cm?"
+            },
+            "answer": 9
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Multiply the map length by kilometres per centimetre.",
+              "sv": "Multiplicera antalet centimeter med antalet kilometer per centimeter."
+            },
+            {
+              "en": "3 × 3 = 9 km",
+              "sv": "3 × 3 = 9 km"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "gridTap",
+            "prompt": {
+              "en": "Tap Cyprus on the schematic.",
+              "sv": "Tryck på Cypern på skissen."
+            },
+            "scene": {
+              "kit": "coordGrid",
+              "props": {
+                "max": 5,
+                "coordinates": "both",
+                "points": [
+                  {
+                    "x": 1,
+                    "y": 2,
+                    "label": {
+                      "en": "Spain",
+                      "sv": "Spanien"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 3,
+                    "y": 3,
+                    "label": {
+                      "en": "Italy",
+                      "sv": "Italien"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 4,
+                    "y": 2,
+                    "label": {
+                      "en": "Greece",
+                      "sv": "Grekland"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 5,
+                    "y": 1,
+                    "label": {
+                      "en": "Cyprus",
+                      "sv": "Cypern"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 2,
+                    "y": 0,
+                    "label": {
+                      "en": "Tunisia",
+                      "sv": "Tunisien"
+                    },
+                    "highlight": true
+                  },
+                  {
+                    "x": 0,
+                    "y": 1,
+                    "label": {
+                      "en": "Gibraltar",
+                      "sv": "Gibraltar"
+                    },
+                    "highlight": true
+                  }
+                ]
+              }
+            },
+            "answer": {
+              "x": 5,
+              "y": 1
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "Cyprus is the eastern island shown here.",
+              "sv": "Cypern är ön i öster på skissen."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "mediterranean"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Greece",
+                "sv": "Grekland"
+              },
+              {
+                "en": "Spain",
+                "sv": "Spanien"
+              },
+              {
+                "en": "Tunisia",
+                "sv": "Tunisien"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which stop is in North Africa?",
+              "sv": "Vilket stopp ligger i Nordafrika?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "Tunisia is on the African shore.",
+              "sv": "Tunisien ligger vid den afrikanska kusten."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "mediterranean",
+            "direction"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-3",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "On a harbour map, 1 cm represents 4 km. How many kilometres does 4 cm represent?",
+              "sv": "På en hamnkarta motsvarar 1 cm 4 km. Hur många kilometer motsvarar 4 cm?"
+            },
+            "answer": 16
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Multiply the map length by kilometres per centimetre.",
+              "sv": "Multiplicera antalet centimeter med antalet kilometer per centimeter."
+            },
+            {
+              "en": "4 × 4 = 16 km",
+              "sv": "4 × 4 = 16 km"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-4",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "On a harbour map, 1 cm represents 2 km. How many kilometres does 5 cm represent?",
+              "sv": "På en hamnkarta motsvarar 1 cm 2 km. Hur många kilometer motsvarar 5 cm?"
+            },
+            "answer": 10
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Multiply the map length by kilometres per centimetre.",
+              "sv": "Multiplicera antalet centimeter med antalet kilometer per centimeter."
+            },
+            {
+              "en": "5 × 2 = 10 km",
+              "sv": "5 × 2 = 10 km"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-5",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "On a harbour map, 1 cm represents 3 km. How many kilometres does 6 cm represent?",
+              "sv": "På en hamnkarta motsvarar 1 cm 3 km. Hur många kilometer motsvarar 6 cm?"
+            },
+            "answer": 18
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Multiply the map length by kilometres per centimetre.",
+              "sv": "Multiplicera antalet centimeter med antalet kilometer per centimeter."
+            },
+            {
+              "en": "6 × 3 = 18 km",
+              "sv": "6 × 3 = 18 km"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-6",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "On a harbour map, 1 cm represents 4 km. How many kilometres does 7 cm represent?",
+              "sv": "På en hamnkarta motsvarar 1 cm 4 km. Hur många kilometer motsvarar 7 cm?"
+            },
+            "answer": 28
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Multiply the map length by kilometres per centimetre.",
+              "sv": "Multiplicera antalet centimeter med antalet kilometer per centimeter."
+            },
+            {
+              "en": "7 × 4 = 28 km",
+              "sv": "7 × 4 = 28 km"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.core-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "East",
+                "sv": "Öster"
+              },
+              {
+                "en": "South",
+                "sv": "Söder"
+              },
+              {
+                "en": "West",
+                "sv": "Väster"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "What is the overall direction from Cyprus to Gibraltar?",
+              "sv": "Åt vilket väderstreck går färden från Cypern till Gibraltar?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "Gibraltar lies at the western entrance.",
+              "sv": "Gibraltar ligger vid den västra infarten."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "mediterranean",
+            "direction"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.core-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 500,
+            "prompt": {
+              "en": "On a scale map, 1 cm represents 100 km. How many kilometres are 5 cm?",
+              "sv": "På en karta motsvarar 1 cm 100 km. Hur många kilometer motsvarar 5 cm?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "5 × 100 = 500 km.",
+              "sv": "5 × 100 = 500 km."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-7",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "On a harbour map, 1 cm represents 2 km. How many kilometres does 8 cm represent?",
+              "sv": "På en hamnkarta motsvarar 1 cm 2 km. Hur många kilometer motsvarar 8 cm?"
+            },
+            "answer": 16
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Multiply the map length by kilometres per centimetre.",
+              "sv": "Multiplicera antalet centimeter med antalet kilometer per centimeter."
+            },
+            {
+              "en": "8 × 2 = 16 km",
+              "sv": "8 × 2 = 16 km"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-8",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A ferry route is 12 km long. On a map, 1 cm represents 6 km. How many centimetres long is the route on the map?",
+              "sv": "En färjelinje är 12 km lång. På kartan motsvarar 1 cm 6 km. Hur många centimeter är linjen på kartan?"
+            },
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Divide the real distance by kilometres per centimetre.",
+              "sv": "Dela den verkliga sträckan med antalet kilometer per centimeter."
+            },
+            {
+              "en": "12 ÷ 6 = 2 cm",
+              "sv": "12 ÷ 6 = 2 cm"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale",
+            "inverse-scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-9",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A ferry route is 21 km long. On a map, 1 cm represents 7 km. How many centimetres long is the route on the map?",
+              "sv": "En färjelinje är 21 km lång. På kartan motsvarar 1 cm 7 km. Hur många centimeter är linjen på kartan?"
+            },
+            "answer": 3
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Divide the real distance by kilometres per centimetre.",
+              "sv": "Dela den verkliga sträckan med antalet kilometer per centimeter."
+            },
+            {
+              "en": "21 ÷ 7 = 3 cm",
+              "sv": "21 ÷ 7 = 3 cm"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale",
+            "inverse-scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-10",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A ferry route is 20 km long. On a map, 1 cm represents 5 km. How many centimetres long is the route on the map?",
+              "sv": "En färjelinje är 20 km lång. På kartan motsvarar 1 cm 5 km. Hur många centimeter är linjen på kartan?"
+            },
+            "answer": 4
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Divide the real distance by kilometres per centimetre.",
+              "sv": "Dela den verkliga sträckan med antalet kilometer per centimeter."
+            },
+            {
+              "en": "20 ÷ 5 = 4 cm",
+              "sv": "20 ÷ 5 = 4 cm"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "mediterranean",
+            "scale",
+            "inverse-scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-11",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A ferry route is 30 km long. On a map, 1 cm represents 6 km. How many centimetres long is the route on the map?",
+              "sv": "En färjelinje är 30 km lång. På kartan motsvarar 1 cm 6 km. Hur många centimeter är linjen på kartan?"
+            },
+            "answer": 5
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Divide the real distance by kilometres per centimetre.",
+              "sv": "Dela den verkliga sträckan med antalet kilometer per centimeter."
+            },
+            {
+              "en": "30 ÷ 6 = 5 cm",
+              "sv": "30 ÷ 6 = 5 cm"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "scale",
+            "inverse-scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "An unscaled route sketch",
+                "sv": "En ruttskiss utan skala"
+              },
+              {
+                "en": "A list of harbours",
+                "sv": "En lista med hamnar"
+              },
+              {
+                "en": "A map with a distance scale",
+                "sv": "En karta med avståndsskala"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which map can help estimate real voyage length?",
+              "sv": "Vilken karta kan hjälpa dig att uppskatta längden på en verklig resa?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "A distance scale connects map length to real distance.",
+              "sv": "En avståndsskala kopplar kartlängd till verkligt avstånd."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 7,
+            "prompt": {
+              "en": "On the same map, legs measure 3 cm and 4 cm. What is their combined map length?",
+              "sv": "På samma karta är etapperna 3 cm och 4 cm. Hur lång är rutten på kartan sammanlagt?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "3 + 4 = 7 cm.",
+              "sv": "3 + 4 = 7 cm."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-12",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A ferry route is 42 km long. On a map, 1 cm represents 7 km. How many centimetres long is the route on the map?",
+              "sv": "En färjelinje är 42 km lång. På kartan motsvarar 1 cm 7 km. Hur många centimeter är linjen på kartan?"
+            },
+            "answer": 6
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Divide the real distance by kilometres per centimetre.",
+              "sv": "Dela den verkliga sträckan med antalet kilometer per centimeter."
+            },
+            {
+              "en": "42 ÷ 7 = 6 cm",
+              "sv": "42 ÷ 7 = 6 cm"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "scale",
+            "inverse-scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-13",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A ferry route is 35 km long. On a map, 1 cm represents 5 km. How many centimetres long is the route on the map?",
+              "sv": "En färjelinje är 35 km lång. På kartan motsvarar 1 cm 5 km. Hur många centimeter är linjen på kartan?"
+            },
+            "answer": 7
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Divide the real distance by kilometres per centimetre.",
+              "sv": "Dela den verkliga sträckan med antalet kilometer per centimeter."
+            },
+            {
+              "en": "35 ÷ 5 = 7 cm",
+              "sv": "35 ÷ 5 = 7 cm"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "scale",
+            "inverse-scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.practice-14",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A ferry route is 48 km long. On a map, 1 cm represents 6 km. How many centimetres long is the route on the map?",
+              "sv": "En färjelinje är 48 km lång. På kartan motsvarar 1 cm 6 km. Hur många centimeter är linjen på kartan?"
+            },
+            "answer": 8
+          },
+          "hints": [
+            {
+              "en": "Start with the map scale.",
+              "sv": "Börja med kartans skala."
+            },
+            {
+              "en": "Divide the real distance by kilometres per centimetre.",
+              "sv": "Dela den verkliga sträckan med antalet kilometer per centimeter."
+            },
+            {
+              "en": "48 ÷ 6 = 8 cm",
+              "sv": "48 ÷ 6 = 8 cm"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "map",
+            "params": {}
+          },
+          "uses": [
+            "scale",
+            "inverse-scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Iceland",
+                "sv": "Island"
+              },
+              {
+                "en": "Ireland",
+                "sv": "Irland"
+              },
+              {
+                "en": "Cyprus",
+                "sv": "Cypern"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which island lies in the eastern Mediterranean?",
+              "sv": "Vilken ö ligger i östra Medelhavet?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "Cyprus lies in the Mediterranean near its eastern end.",
+              "sv": "Cypern ligger nära Medelhavets östra ände."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "mediterranean",
+            "direction"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "English Channel",
+                "sv": "Engelska kanalen"
+              },
+              {
+                "en": "Bering Strait",
+                "sv": "Berings sund"
+              },
+              {
+                "en": "Strait of Gibraltar",
+                "sv": "Gibraltarsundet"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which waterway links the Mediterranean to the Atlantic?",
+              "sv": "Vilket sund förbinder Medelhavet med Atlanten?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "The link is through Gibraltar in the west.",
+              "sv": "Förbindelsen går via Gibraltar i väster."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "mediterranean",
+            "strait"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "South and west",
+                "sv": "Söderut och västerut"
+              },
+              {
+                "en": "Directly south",
+                "sv": "Rakt söderut"
+              },
+              {
+                "en": "North and east",
+                "sv": "Norrut och österut"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Where is Italy compared with Tunisia on the schematic?",
+              "sv": "Var ligger Italien i förhållande till Tunisien på skissen?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "The Italy marker sits above and right of Tunisia.",
+              "sv": "Markören för Italien ligger ovanför och till höger om Tunisien."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "mediterranean",
+            "direction"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 600,
+            "prompt": {
+              "en": "On a scale map, 1 cm represents 200 km. How many kilometres are 3 cm?",
+              "sv": "På en karta motsvarar 1 cm 200 km. Hur många kilometer motsvarar 3 cm?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "3 × 200 = 600 km.",
+              "sv": "3 × 200 = 600 km."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        },
+        {
+          "id": "day5.geography.mediterranean.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The 3 cm leg",
+                "sv": "Etappen på 3 cm"
+              },
+              {
+                "en": "They are equal",
+                "sv": "De är lika långa"
+              },
+              {
+                "en": "The 5 cm leg",
+                "sv": "Etappen på 5 cm"
+              }
+            ],
+            "answer": 2,
+            "prompt": {
+              "en": "Which leg is longer on the same scale map?",
+              "sv": "Vilken etapp är längst om du jämför dem på samma karta?"
+            }
+          },
+          "why": "day5.geography.mediterranean.example",
+          "hints": [
+            {
+              "en": "Find the relevant places or the stated scale.",
+              "sv": "Hitta platserna eller den angivna skalan."
+            },
+            {
+              "en": "Compare the positions from your starting point, or multiply by the scale.",
+              "sv": "Jämför positionerna från startplatsen eller multiplicera enligt skalan."
+            },
+            {
+              "en": "With the same scale, the longer map line represents a longer leg.",
+              "sv": "Med samma skala visar den längre kartlinjen en längre etapp."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "mediterranean",
+            "scale"
+          ]
+        }
+      ]
+    }
+  ]
+}

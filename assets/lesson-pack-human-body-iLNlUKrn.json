@@ -1,0 +1,1177 @@
+{
+  "unit": "science.world.human-body",
+  "lessons": [
+    {
+      "id": "science.world.human-body.protect",
+      "subject": "science",
+      "unit": "science.world.human-body",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Body systems"
+      },
+      "level": 1,
+      "prerequisites": [],
+      "title": {
+        "en": "Bones that protect",
+        "sv": "Skelettet skyddar"
+      },
+      "summary": {
+        "en": "Bones give your body support and protect delicate organs.",
+        "sv": "Skelettet ger kroppen stöd och skyddar känsliga organ."
+      },
+      "beats": [
+        {
+          "id": "human-body-protect-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Usually 206 bones",
+                  "sv": "Oftast 206 ben"
+                },
+                {
+                  "en": "Skull → brain",
+                  "sv": "Skalle → hjärna"
+                },
+                {
+                  "en": "Ribs → heart, lungs",
+                  "sv": "Revben → hjärta och lungor"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Bones give your body support and protect delicate organs.",
+                "sv": "Skelettet ger kroppen stöd och skyddar känsliga organ."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "An adult skeleton usually has 206 bones. Some bones form protective cases.",
+                "sv": "En vuxens skelett har oftast 206 ben. Vissa ben sitter runt organen och skyddar dem."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The skull surrounds the brain. The rib cage surrounds the heart and lungs.",
+                "sv": "Skallen omger hjärnan. Bröstkorgen omger hjärtat och lungorna."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate",
+            "bones-that-protect"
+          ]
+        },
+        {
+          "id": "human-body-protect-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which bony structure surrounds your lungs?",
+              "sv": "Vilken del av skelettet omger lungorna?"
+            },
+            "options": [
+              {
+                "en": "Rib cage",
+                "sv": "Bröstkorgen"
+              },
+              {
+                "en": "Skull",
+                "sv": "Skallen"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "human-body-protect-model",
+          "feedback": {
+            "en": "Bones give your body support and protect delicate organs.",
+            "sv": "Skelettet ger kroppen stöd och skyddar känsliga organ."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Usually 206 bones",
+                  "sv": "Oftast 206 ben"
+                },
+                {
+                  "en": "Skull → brain",
+                  "sv": "Skalle → hjärna"
+                },
+                {
+                  "en": "Ribs → heart, lungs",
+                  "sv": "Revben → hjärta och lungor"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "bones-that-protect"
+          ]
+        },
+        {
+          "id": "human-body-protect-try",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "text": {
+            "en": "Link each protective structure to what it shields.",
+            "sv": "Para ihop varje skydd med den kroppsdel det skyddar."
+          },
+          "pairs": [
+            [
+              {
+                "en": "Skull",
+                "sv": "Skalle"
+              },
+              {
+                "en": "Brain",
+                "sv": "Hjärna"
+              }
+            ],
+            [
+              {
+                "en": "Rib cage",
+                "sv": "Bröstkorg"
+              },
+              {
+                "en": "Heart and lungs",
+                "sv": "Hjärta och lungor"
+              }
+            ],
+            [
+              {
+                "en": "Scooter helmet",
+                "sv": "Hjälm för sparkcykel"
+              },
+              {
+                "en": "Head during a fall",
+                "sv": "Huvudet vid ett fall"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "bones-that-protect"
+          ]
+        },
+        {
+          "id": "human-body-protect-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Helmet",
+                  "sv": "Hjälm"
+                },
+                {
+                  "en": "Skull",
+                  "sv": "Skalle"
+                },
+                {
+                  "en": "Brain",
+                  "sv": "Hjärna"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A helmet sits outside the skull. Its lining can absorb some energy from a hit.",
+            "sv": "En hjälm sitter utanpå skallen. Fodret kan ta upp en del av energin vid ett slag."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A helmet sits outside the skull. Its lining can absorb some energy from a hit.",
+                "sv": "En hjälm sitter utanpå skallen. Fodret kan ta upp en del av energin vid ett slag."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Follow the layers from the helmet through the skull towards the centre.",
+                "sv": "Följ lagren från hjälmen och vidare genom skallen mot mitten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "human-body-protect-work-check",
+          "type": "miniGame",
+          "skill": "read-comp.detail.locate",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What does the skull surround here?",
+                  "sv": "Vad omger skallen här?"
+                },
+                "options": [
+                  {
+                    "en": "The lungs",
+                    "sv": "Lungorna"
+                  },
+                  {
+                    "en": "The brain",
+                    "sv": "Hjärnan"
+                  }
+                ],
+                "answer": 1,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Helmet",
+                        "sv": "Hjälm"
+                      },
+                      {
+                        "en": "Skull",
+                        "sv": "Skalle"
+                      },
+                      {
+                        "en": "Brain",
+                        "sv": "Hjärna"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "The skull surrounds the brain. A helmet adds protection outside the skull.",
+                  "sv": "Skallen omger hjärnan. En hjälm ger extra skydd utanpå skallen."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "bones-that-protect"
+          ]
+        },
+        {
+          "id": "human-body-protect-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "human-body-protect-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which bones shield the heart inside your chest?",
+              "sv": "Vilka ben skyddar hjärtat inne i bröstet?"
+            },
+            "options": [
+              {
+                "en": "Ribs",
+                "sv": "Revbenen"
+              },
+              {
+                "en": "Hip bones",
+                "sv": "Höftbenen"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The ribs form a cage around the organs inside your chest.",
+            "sv": "Revbenen bildar en korg som skyddar organen i bröstet."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "bones-that-protect"
+          ]
+        },
+        {
+          "id": "human-body-protect-reflect",
+          "type": "reflect",
+          "skill": "read-comp.detail.locate",
+          "prompt": {
+            "en": "How do a helmet and skull work together to protect the brain?",
+            "sv": "Hur hjälper hjälmen och skallen till att skydda hjärnan?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate",
+            "bones-that-protect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science.world.human-body.move",
+      "subject": "science",
+      "unit": "science.world.human-body",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Body systems"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Joints and muscles",
+        "sv": "Leder och muskler"
+      },
+      "summary": {
+        "en": "At a joint, bones meet. The shape helps determine how they move.",
+        "sv": "I en led möts ben. Ledens form påverkar hur benen kan röra sig."
+      },
+      "beats": [
+        {
+          "id": "human-body-move-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Joint",
+                  "sv": "Led"
+                },
+                {
+                  "en": "Hinge",
+                  "sv": "Gångjärnsled"
+                },
+                {
+                  "en": "Ball joint",
+                  "sv": "Kulled"
+                },
+                {
+                  "en": "Biceps",
+                  "sv": "Biceps"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "At a joint, bones meet. The shape helps determine how they move.",
+                "sv": "I en led möts ben. Ledens form påverkar hur benen kan röra sig."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The elbow and knee mostly bend like hinges. The shoulder and hip allow movement in more directions.",
+                "sv": "Armbågen och knät böjs ungefär som gångjärn. Axeln och höften kan röra sig åt fler håll."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Muscles pull on bones through tendons. Your biceps shortens as it helps bend your elbow.",
+                "sv": "Muskler drar i skelettet med hjälp av senor. Biceps blir kortare när den hjälper till att böja armbågen."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "joints-and-muscles"
+          ]
+        },
+        {
+          "id": "human-body-move-model-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which joint works most like a hinge?",
+              "sv": "Vilken led fungerar mest som ett gångjärn?"
+            },
+            "options": [
+              {
+                "en": "Elbow",
+                "sv": "Armbågen"
+              },
+              {
+                "en": "Hip",
+                "sv": "Höften"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "human-body-move-model",
+          "feedback": {
+            "en": "At a joint, bones meet. The shape helps determine how they move.",
+            "sv": "I en led möts ben. Ledens form påverkar hur benen kan röra sig."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Joint",
+                  "sv": "Led"
+                },
+                {
+                  "en": "Hinge",
+                  "sv": "Gångjärnsled"
+                },
+                {
+                  "en": "Ball joint",
+                  "sv": "Kulled"
+                },
+                {
+                  "en": "Biceps",
+                  "sv": "Biceps"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "joints-and-muscles"
+          ]
+        },
+        {
+          "id": "human-body-move-try",
+          "type": "dragSort",
+          "skill": "read-comp.causes.connect",
+          "text": {
+            "en": "Group the joints by how they move.",
+            "sv": "Sortera lederna efter hur de rör sig."
+          },
+          "buckets": [
+            {
+              "en": "Hinge-like joint",
+              "sv": "Gångjärnsled"
+            },
+            {
+              "en": "Ball-and-socket joint",
+              "sv": "Kulled"
+            }
+          ],
+          "assignments": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "items": [
+            {
+              "en": "Shoulder",
+              "sv": "Axel"
+            },
+            {
+              "en": "Knee",
+              "sv": "Knä"
+            },
+            {
+              "en": "Elbow",
+              "sv": "Armbåge"
+            },
+            {
+              "en": "Hip",
+              "sv": "Höft"
+            }
+          ],
+          "feedback": {
+            "en": "A hinge mainly bends one way. A ball and socket allows movement in several directions.",
+            "sv": "En gångjärnsled böjs främst åt ett håll. En kulled kan röra sig åt flera håll."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "joints-and-muscles"
+          ]
+        },
+        {
+          "id": "human-body-move-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Biceps pulls",
+                  "sv": "Biceps drar"
+                },
+                {
+                  "en": "Tendon tugs",
+                  "sv": "Senan drar"
+                },
+                {
+                  "en": "Arm lifts",
+                  "sv": "Armen lyfts"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Picture lifting a spoon towards your mouth. The elbow is the pivot.",
+            "sv": "Tänk dig att du lyfter en sked mot munnen. Armbågen är vridpunkten."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Picture lifting a spoon towards your mouth. The elbow is the pivot.",
+                "sv": "Tänk dig att du lyfter en sked mot munnen. Armbågen är vridpunkten."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The biceps pulls on a bone in your forearm through a tendon.",
+                "sv": "Biceps drar i ett ben i underarmen med hjälp av en sena."
+              }
+            }
+          ]
+        },
+        {
+          "id": "human-body-move-work-check",
+          "type": "miniGame",
+          "skill": "read-comp.causes.connect",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What happens to your biceps when it pulls?",
+                  "sv": "Vad händer med biceps när den drar?"
+                },
+                "options": [
+                  {
+                    "en": "It pushes the bone.",
+                    "sv": "Den trycker benet ifrån sig."
+                  },
+                  {
+                    "en": "It contracts.",
+                    "sv": "Den drar ihop sig."
+                  }
+                ],
+                "answer": 1,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Biceps pulls",
+                        "sv": "Biceps drar"
+                      },
+                      {
+                        "en": "Tendon tugs",
+                        "sv": "Senan drar"
+                      },
+                      {
+                        "en": "Arm lifts",
+                        "sv": "Armen lyfts"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "The biceps contracts and becomes shorter as it pulls.",
+                  "sv": "När biceps drar ihop sig blir muskeln kortare."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "joints-and-muscles"
+          ]
+        },
+        {
+          "id": "human-body-move-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "human-body-move-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why does your shoulder move in more directions than your elbow?",
+              "sv": "Varför kan axeln röra sig åt fler håll än armbågen?"
+            },
+            "options": [
+              {
+                "en": "The shoulder is like a hinge.",
+                "sv": "Axeln fungerar som ett gångjärn."
+              },
+              {
+                "en": "The shoulder is a ball-and-socket joint.",
+                "sv": "Axeln är en kulled."
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "A ball-and-socket joint can turn in several directions.",
+            "sv": "En kulled kan röra sig åt flera håll."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "joints-and-muscles"
+          ]
+        },
+        {
+          "id": "human-body-move-apply",
+          "notePrompt": {
+            "en": "Which way does your arrow point when the muscle lifts your forearm? (e.g. up toward the shoulder)",
+            "sv": "Åt vilket håll pekar pilen när muskeln lyfter underarmen? (t.ex. upp mot axeln)"
+          },
+          "type": "realWorld",
+          "skill": "read-comp.causes.connect",
+          "place": {
+            "en": "At a table",
+            "sv": "Vid ett bord"
+          },
+          "kit": [
+            {
+              "en": "Paper and pencil",
+              "sv": "Papper och penna"
+            }
+          ],
+          "steps": [
+            {
+              "en": "With an adult beside you, gently bend one elbow and straighten it again.",
+              "sv": "Ha en vuxen bredvid dig. Böj ena armen försiktigt i armbågen och räta sedan ut armen igen."
+            },
+            {
+              "en": "Sketch your upper arm and forearm. Mark the joint with a dot.",
+              "sv": "Rita överarmen och underarmen som två streck med en prick för leden."
+            },
+            {
+              "en": "Draw an arrow for the pull that raises your forearm.",
+              "sv": "Rita en pil som visar hur muskeln drar upp underarmen."
+            }
+          ],
+          "adult": true,
+          "evidence": "note",
+          "uses": [
+            "read-comp.causes.connect",
+            "joints-and-muscles"
+          ]
+        },
+        {
+          "id": "human-body-move-reflect",
+          "type": "reflect",
+          "skill": "read-comp.causes.connect",
+          "prompt": {
+            "en": "Why is a hinge a useful model for an elbow?",
+            "sv": "Varför fungerar ett gångjärn som modell för en armbåge?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect",
+            "joints-and-muscles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science.world.human-body.oxygen",
+      "subject": "science",
+      "unit": "science.world.human-body",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Body systems"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Oxygen on the move",
+        "sv": "Syrets väg"
+      },
+      "summary": {
+        "en": "Your heart is a muscle that pumps blood around your body.",
+        "sv": "Hjärtat är en muskel som pumpar runt blodet i kroppen."
+      },
+      "beats": [
+        {
+          "id": "human-body-oxygen-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Lungs → blood",
+                  "sv": "Lungor → blod"
+                },
+                {
+                  "en": "Heart pumps",
+                  "sv": "Hjärtat pumpar"
+                },
+                {
+                  "en": "Muscles use O₂",
+                  "sv": "Muskler använder O₂"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Your heart is a muscle that pumps blood around your body.",
+                "sv": "Hjärtat är en muskel som pumpar runt blodet i kroppen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Oxygen enters your blood in the lungs. Blood carries it to your organs and muscles.",
+                "sv": "I lungorna går syre över i blodet. Blodet tar med sig syret till organ och muskler."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "When muscles work harder, they need more oxygen. The heart pumps more blood to supply them.",
+                "sv": "När muskler arbetar hårdare behöver de mer syre. Hjärtat pumpar mer blod till dem."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "oxygen-on-the-move"
+          ]
+        },
+        {
+          "id": "human-body-oxygen-model-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Where does oxygen enter the blood?",
+              "sv": "Var går syret över i blodet?"
+            },
+            "options": [
+              {
+                "en": "In the elbow",
+                "sv": "I armbågen"
+              },
+              {
+                "en": "In the lungs",
+                "sv": "I lungorna"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "human-body-oxygen-model",
+          "feedback": {
+            "en": "Your heart is a muscle that pumps blood around your body.",
+            "sv": "Hjärtat är en muskel som pumpar runt blodet i kroppen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Lungs → blood",
+                  "sv": "Lungor → blod"
+                },
+                {
+                  "en": "Heart pumps",
+                  "sv": "Hjärtat pumpar"
+                },
+                {
+                  "en": "Muscles use O₂",
+                  "sv": "Muskler använder O₂"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "oxygen-on-the-move"
+          ]
+        },
+        {
+          "id": "human-body-oxygen-try",
+          "type": "dragSort",
+          "skill": "read-comp.causes.connect",
+          "text": {
+            "en": "Follow oxygen from the air to working muscles.",
+            "sv": "Följ syret från luften till muskler som arbetar."
+          },
+          "items": [
+            {
+              "en": "Muscles use oxygen.",
+              "sv": "Musklerna använder syret."
+            },
+            {
+              "en": "Air goes into the lungs.",
+              "sv": "Luft kommer in i lungorna."
+            },
+            {
+              "en": "Blood takes up oxygen.",
+              "sv": "Blodet tar upp syre."
+            }
+          ],
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "feedback": {
+            "en": "Oxygen enters blood at the lungs. The heart pumps that blood to muscles.",
+            "sv": "I lungorna går syre över i blodet. Hjärtat pumpar blodet till musklerna."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "oxygen-on-the-move"
+          ]
+        },
+        {
+          "id": "human-body-oxygen-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 4,
+              "filled": 1
+            }
+          },
+          "previewText": {
+            "en": "Your pulse is steady and you count 96 beats over the whole measurement.",
+            "sv": "Pulsen är jämn och du räknar 96 hjärtslag under hela mätningen."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Your pulse is steady and you count 96 beats over the whole measurement.",
+                "sv": "Pulsen är jämn och du räknar 96 hjärtslag under hela mätningen."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The bar marks one of four equal parts. At a steady pulse, each part has the same share of beats.",
+                "sv": "Stapeln markerar en av fyra lika stora delar av mättiden. När pulsen är jämn slår hjärtat lika många gånger under varje del."
+              }
+            }
+          ]
+        },
+        {
+          "id": "human-body-oxygen-work-check",
+          "type": "miniGame",
+          "skill": "read-comp.causes.connect",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "A steady pulse gives 96 beats in the whole interval. How many beats fit in the shaded quarter?",
+                  "sv": "Pulsen är jämn och du räknar 96 slag under hela mätningen. Hur många slag motsvarar den färgade fjärdedelen?"
+                },
+                "options": [
+                  {
+                    "en": "48",
+                    "sv": "48"
+                  },
+                  {
+                    "en": "24",
+                    "sv": "24"
+                  }
+                ],
+                "answer": 1,
+                "scene": {
+                  "kit": "fractionBar",
+                  "props": {
+                    "total": 4,
+                    "filled": 1
+                  }
+                },
+                "feedback": {
+                  "en": "Divide the whole count by four to find the count for a quarter.",
+                  "sv": "Dela antalet slag med fyra. Då ser du hur många slag som ryms i en fjärdedel av mättiden."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "oxygen-on-the-move"
+          ]
+        },
+        {
+          "id": "human-body-oxygen-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "human-body-oxygen-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Your leg muscles work harder on an uphill walk. What does the blood supply them with?",
+              "sv": "När du går uppför en backe jobbar benmusklerna hårdare. Vad får musklerna från blodet?"
+            },
+            "options": [
+              {
+                "en": "More oxygen",
+                "sv": "Mer syre"
+              },
+              {
+                "en": "More bone",
+                "sv": "Mer skelett"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Working muscles need extra oxygen. Blood delivers it from the lungs.",
+            "sv": "Muskler som arbetar behöver mer syre. Blodet tar med sig syret från lungorna till musklerna."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "oxygen-on-the-move"
+          ]
+        },
+        {
+          "id": "human-body-oxygen-reflect",
+          "type": "reflect",
+          "skill": "read-comp.causes.connect",
+          "prompt": {
+            "en": "How do the lungs, heart and blood help a working muscle?",
+            "sv": "Hur hjälper lungorna, hjärtat och blodet en muskel som arbetar?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect",
+            "oxygen-on-the-move"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "4-8",
+      "lessons": [
+        "science.world.human-body.protect",
+        "science.world.human-body.move",
+        "science.world.human-body.oxygen"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "4-8",
+      "q": 0,
+      "beat": "human-body-protect-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-8",
+      "q": 1,
+      "beat": "human-body-protect-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-8",
+      "q": 2,
+      "beat": "human-body-protect-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-8",
+      "q": 3,
+      "beat": "human-body-move-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-8",
+      "q": 4,
+      "beat": "human-body-move-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-8",
+      "q": 5,
+      "beat": "human-body-oxygen-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-8",
+      "q": 6,
+      "beat": "human-body-oxygen-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-8",
+      "q": 7,
+      "beat": "human-body-oxygen-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-8",
+      "q": 8,
+      "beat": "human-body-oxygen-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-8",
+      "q": 9,
+      "beat": "human-body-move-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-8",
+      "q": 10,
+      "beat": "human-body-move-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-8",
+      "q": 11,
+      "beat": "human-body-protect-work",
+      "skill": "read-comp.detail.locate"
+    }
+  ]
+}

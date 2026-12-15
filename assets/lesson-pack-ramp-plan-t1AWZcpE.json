@@ -1,0 +1,1288 @@
+{
+  "unit": "reading.read-comp.ramp-plan",
+  "lessons": [
+    {
+      "id": "reading.read-comp.ramp-plan.find-plan-specs",
+      "subject": "reading",
+      "unit": "reading.read-comp.ramp-plan",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Read measurements in a plan",
+        "sv": "Mått i ritningen"
+      },
+      "summary": {
+        "en": "Match each number to what it measures. For a drawing, find what one mark stands for.",
+        "sv": "Kolla vad varje mått gäller. Ta reda på vad en markering på ritningen motsvarar."
+      },
+      "beats": [
+        {
+          "id": "find-plan-specs-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Space",
+                  "sv": "Utrymme"
+                },
+                {
+                  "en": "Object",
+                  "sv": "Föremål"
+                },
+                {
+                  "en": "Scale",
+                  "sv": "Skala"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The wall was 3 m long. The shelf was 1 m long. On paper, each square meant 20 cm.",
+                "sv": "Väggen var 3 m lång. Hyllan var 1 m lång. På ritningen motsvarade varje ruta 20 cm."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Match each number to what it measures. For a drawing, find what one mark stands for.",
+                "sv": "Kolla vad varje mått gäller. Ta reda på vad en markering på ritningen motsvarar."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read measurements in a plan",
+                "sv": "Mått i ritningen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Look closely",
+                "sv": "Titta noga"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Find a detail",
+                "sv": "Hitta en detalj"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A detail is one small piece of information. In “Mia put three red cups on the shelf”, three tells how many and the shelf tells where.",
+                "sv": "En detalj är en liten bit information. I ”Mia ställde tre röda muggar på hyllan” visar tre hur många och hyllan var de står."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "How many? Three",
+                      "sv": "Hur många? Tre"
+                    },
+                    {
+                      "en": "Where? On the shelf",
+                      "sv": "Var? På hyllan"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "example": true,
+              "explanation": {
+                "en": "A shelf spans four squares on a plan. At 20 cm per square the shelf is 4 × 20 = 80 cm long.",
+                "sv": "En hylla täcker fyra rutor på en ritning. Med 20 cm per ruta blir hyllan 4 × 20 = 80 cm lång."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 × 20 cm",
+                      "sv": "4 × 20 cm"
+                    },
+                    {
+                      "en": "80 cm",
+                      "sv": "80 cm"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate"
+          ]
+        },
+        {
+          "id": "find-plan-specs-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which number describes one square on paper?",
+              "sv": "Vilket mått motsvarar en ruta på ritningen?"
+            },
+            "options": [
+              {
+                "en": "1 m",
+                "sv": "1 m"
+              },
+              {
+                "en": "20 cm",
+                "sv": "20 cm"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.ramp-plan.find-plan-specs.text"
+          },
+          "why": "find-plan-specs-model",
+          "feedback": {
+            "en": "Match each number to what it measures. For a drawing, find what one mark stands for.",
+            "sv": "Kolla vad varje mått gäller. Ta reda på vad en markering på ritningen motsvarar."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Space",
+                  "sv": "Utrymme"
+                },
+                {
+                  "en": "Object",
+                  "sv": "Föremål"
+                },
+                {
+                  "en": "Scale",
+                  "sv": "Skala"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.find-plan-specs.text"
+        },
+        {
+          "id": "find-plan-specs-interact",
+          "skill": "read-comp.detail.locate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Wall length",
+                "sv": "Väggens längd"
+              },
+              {
+                "en": "3 m",
+                "sv": "3 m"
+              }
+            ],
+            [
+              {
+                "en": "Shelf length",
+                "sv": "Hyllans längd"
+              },
+              {
+                "en": "1 m",
+                "sv": "1 m"
+              }
+            ],
+            [
+              {
+                "en": "One square",
+                "sv": "En ruta"
+              },
+              {
+                "en": "20 cm",
+                "sv": "20 cm"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.find-plan-specs.text"
+        },
+        {
+          "id": "find-plan-specs-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Space",
+                  "sv": "Utrymme"
+                },
+                {
+                  "en": "Object",
+                  "sv": "Föremål"
+                },
+                {
+                  "en": "Scale",
+                  "sv": "Skala"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Read the noun with the number. The seat is 90 cm, and the space is wider.",
+            "sv": "Kolla vad måttet gäller. Sitsen är 90 cm lång och utrymmet är bredare."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Ola sketched a bench. Its seat was 90 cm long. The space by the door was 2 m wide.",
+                "sv": "Ola ritade en bänk. Sitsen var 90 cm lång. Utrymmet vid dörren var 2 m brett."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Read the noun with the number. The seat is 90 cm, and the space is wider.",
+                "sv": "Kolla vad måttet gäller. Sitsen är 90 cm lång och utrymmet är bredare."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Ola sketched a bench. Its seat was 90 cm long. The space by the door was 2 m wide.",
+                "sv": "Ola ritade en bänk. Sitsen var 90 cm lång. Utrymmet vid dörren var 2 m brett."
+              }
+            }
+          ]
+        },
+        {
+          "id": "find-plan-specs-work-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How wide was the space by the door?",
+              "sv": "Hur brett var utrymmet vid dörren?"
+            },
+            "options": [
+              {
+                "en": "2 m",
+                "sv": "2 m"
+              },
+              {
+                "en": "90 cm",
+                "sv": "90 cm"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.ramp-plan.find-plan-specs.text"
+          },
+          "why": "find-plan-specs-work",
+          "feedback": {
+            "en": "Read the noun with the number. The seat is 90 cm, and the space is wider.",
+            "sv": "Kolla vad måttet gäller. Sitsen är 90 cm lång och utrymmet är bredare."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Space",
+                  "sv": "Utrymme"
+                },
+                {
+                  "en": "Object",
+                  "sv": "Föremål"
+                },
+                {
+                  "en": "Scale",
+                  "sv": "Skala"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.find-plan-specs.text"
+        },
+        {
+          "id": "find-plan-specs-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "find-plan-specs-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The deck was 4 m long. The launch mat was 2 m long. How long was the mat?",
+              "sv": "Däcket var 4 m långt. Sjösättningsmattan var 2 m lång. Hur lång var mattan?"
+            },
+            "options": [
+              {
+                "en": "4 m",
+                "sv": "4 m"
+              },
+              {
+                "en": "2 m",
+                "sv": "2 m"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.ramp-plan.find-plan-specs.text"
+          },
+          "feedback": {
+            "en": "Read the number beside “mat”. The 4 m measurement describes the deck.",
+            "sv": "Läs måttet som hör ihop med ”mattan”. Måttet 4 m gäller däcket."
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.find-plan-specs.text"
+        },
+        {
+          "id": "find-plan-specs-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which object in the plan was two metres long? (e.g. the launch mat)",
+            "sv": "Vilken sak på ritningen var två meter lång? (t.ex. startmattan)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.find-plan-specs.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.ramp-plan.find-plan-specs.text",
+        "en": "The wall was 3 m long. The shelf was 1 m long. On paper, each square meant 20 cm.\n\nOla sketched a bench. Its seat was 90 cm long. The space by the door was 2 m wide.\n\nThe deck was 4 m long. The launch mat was 2 m long.",
+        "sv": "Väggen var 3 m lång. Hyllan var 1 m lång. På ritningen motsvarade varje ruta 20 cm.\n\nOla ritade en bänk. Sitsen var 90 cm lång. Utrymmet vid dörren var 2 m brett.\n\nDäcket var 4 m långt. Sjösättningsmattan var 2 m lång."
+      }
+    },
+    {
+      "id": "reading.read-comp.ramp-plan.read-design-reasons",
+      "subject": "reading",
+      "unit": "reading.read-comp.ramp-plan",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Explain a design choice",
+        "sv": "Förklara konstruktionsvalet"
+      },
+      "summary": {
+        "en": "Pair a choice with the problem it solves. Look for words that explain why the choice helps.",
+        "sv": "Fundera på vilket problem valet löser. Leta efter ord som visar varför lösningen fungerar."
+      },
+      "beats": [
+        {
+          "id": "read-design-reasons-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Choice",
+                  "sv": "Val"
+                },
+                {
+                  "en": "Reason",
+                  "sv": "Varför?"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A box slid around on the shelf. Sal put a rubber pad underneath to keep it steady.",
+                "sv": "En låda gled omkring på hyllan. Sal lade en gummiplatta under lådan så att den stod stadigt."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Pair a choice with the problem it solves. Look for words that explain why the choice helps.",
+                "sv": "Fundera på vilket problem valet löser. Leta efter ord som visar varför lösningen fungerar."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Explain a design choice",
+                "sv": "Förklara konstruktionsvalet"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Look closely",
+                "sv": "Titta noga"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Cause and effect",
+                "sv": "Orsak och följd"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The path flooded because it rained.” Rain is the cause, and water on the path is the effect.",
+                "sv": "”Stigen svämmade över för att det regnade.” Regnet är orsaken och vattnet på stigen är följden."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Rain",
+                      "sv": "Regn"
+                    },
+                    {
+                      "en": "Flooded path",
+                      "sv": "Översvämmad stig"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Stop a slide",
+                "sv": "Hindra att något glider"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Grip keeps two surfaces from sliding past each other. Rubber grips a shelf, and a rough surface helps shoes grip a wet step.",
+                "sv": "Grepp hindrar två ytor från att glida mot varandra. Gummi ger grepp på en hylla och en sträv yta ger skorna fäste på ett vått trappsteg."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Smooth → slip",
+                      "sv": "Slätt → halt"
+                    },
+                    {
+                      "en": "Rough → grip",
+                      "sv": "Strävt → grepp"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "example": true,
+              "explanation": {
+                "en": "“We added a lip to stop pencils rolling off.” The pencils rolling away are the problem, so the raised edge is the solution.",
+                "sv": "”Vi satte dit en kant för att pennorna inte skulle rulla av.” Problemet är att pennorna rullar iväg, så kanten är lösningen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Rolling pencils",
+                      "sv": "Rullande pennor"
+                    },
+                    {
+                      "en": "Raised edge",
+                      "sv": "Upphöjd kant"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "grip"
+          ]
+        },
+        {
+          "id": "read-design-reasons-model-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why did Sal put a pad under the box?",
+              "sv": "Varför lade Sal en platta under lådan?"
+            },
+            "options": [
+              {
+                "en": "To keep the box from sliding.",
+                "sv": "För att lådan inte skulle glida."
+              },
+              {
+                "en": "To cover the top of the box.",
+                "sv": "För att täcka lådans ovansida."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.ramp-plan.read-design-reasons.text"
+          },
+          "why": "read-design-reasons-model",
+          "feedback": {
+            "en": "Pair a choice with the problem it solves. Look for words that explain why the choice helps.",
+            "sv": "Fundera på vilket problem valet löser. Leta efter ord som visar varför lösningen fungerar."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Choice",
+                  "sv": "Val"
+                },
+                {
+                  "en": "Reason",
+                  "sv": "Varför?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-design-reasons.text"
+        },
+        {
+          "id": "read-design-reasons-interact",
+          "skill": "read-comp.causes.connect",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Keep a crate from sliding.",
+                "sv": "Hindra en låda från att glida."
+              },
+              {
+                "en": "Put rubber under it.",
+                "sv": "Lägg gummi under den."
+              }
+            ],
+            [
+              {
+                "en": "Help a shoe grip a step.",
+                "sv": "Ge skon bättre grepp mot trappsteget."
+              },
+              {
+                "en": "Make the top surface rough.",
+                "sv": "Gör ovansidan sträv."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "grip"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-design-reasons.text"
+        },
+        {
+          "id": "read-design-reasons-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Choice",
+                  "sv": "Val"
+                },
+                {
+                  "en": "Reason",
+                  "sv": "Varför?"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The sand gives way under the wheels. The boards give them a firm surface.",
+            "sv": "Sanden ger vika under hjulen. På brädorna kan hjulen rulla på ett stadigt underlag."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The cart wheels sank into the sand. Jo planned a path of flat boards over it.",
+                "sv": "Kärrans hjul sjönk ner i sanden. Jo planerade att lägga ut platta brädor som en bana över sanden."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The sand gives way under the wheels. The boards give them a firm surface.",
+                "sv": "Sanden ger vika under hjulen. På brädorna kan hjulen rulla på ett stadigt underlag."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The cart wheels sank into the sand. Jo planned a path of flat boards over it.",
+                "sv": "Kärrans hjul sjönk ner i sanden. Jo planerade att lägga ut platta brädor som en bana över sanden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "read-design-reasons-work-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why does Jo want boards on the sand?",
+              "sv": "Varför vill Jo lägga brädor på sanden?"
+            },
+            "options": [
+              {
+                "en": "So the wheels make tracks in the sand.",
+                "sv": "För att hjulen ska lämna spår i sanden."
+              },
+              {
+                "en": "So the wheels stay above the sand.",
+                "sv": "För att hjulen inte ska sjunka ner i sanden."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.ramp-plan.read-design-reasons.text"
+          },
+          "why": "read-design-reasons-work",
+          "feedback": {
+            "en": "The sand gives way under the wheels. The boards give them a firm surface.",
+            "sv": "Sanden ger vika under hjulen. På brädorna kan hjulen rulla på ett stadigt underlag."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Choice",
+                  "sv": "Val"
+                },
+                {
+                  "en": "Reason",
+                  "sv": "Varför?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-design-reasons.text"
+        },
+        {
+          "id": "read-design-reasons-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "read-design-reasons-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Finn added ridges to a wet step. Shoes slipped less on it. Why did the ridges help?",
+              "sv": "Finn gjorde ett vått trappsteg räfflat. Skorna halkade mindre på steget. Varför hjälpte räfflorna?"
+            },
+            "options": [
+              {
+                "en": "They gave shoes more grip.",
+                "sv": "De gav skorna bättre grepp."
+              },
+              {
+                "en": "They raised the whole staircase.",
+                "sv": "De höjde hela trappan."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.ramp-plan.read-design-reasons.text"
+          },
+          "feedback": {
+            "en": "The clue is that shoes slipped less after Finn added ridges. The ridges improved their grip.",
+            "sv": "Skorna halkade mindre när Finn hade gjort steget räfflat. Det visar att räfflorna gav bättre grepp."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "grip"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-design-reasons.text"
+        },
+        {
+          "id": "read-design-reasons-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What question can you ask about any design choice?",
+            "sv": "Vilken fråga kan du ställa om varje val i en plan?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-design-reasons.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.ramp-plan.read-design-reasons.text",
+        "en": "A box slid around on the shelf. Sal put a rubber pad underneath to keep it steady.\n\nThe cart wheels sank into the sand. Jo planned a path of flat boards over it.\n\nFinn added ridges to a wet step. Shoes slipped less on it.",
+        "sv": "En låda gled omkring på hyllan. Sal lade en gummiplatta under lådan så att den stod stadigt.\n\nKärrans hjul sjönk ner i sanden. Jo planerade att lägga ut platta brädor som en bana över sanden.\n\nFinn gjorde ett vått trappsteg räfflat. Skorna halkade mindre på steget."
+      }
+    },
+    {
+      "id": "reading.read-comp.ramp-plan.read-what-is-implied",
+      "subject": "reading",
+      "unit": "reading.read-comp.ramp-plan",
+      "skills": [
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Infer approval and meaning",
+        "sv": "Gester och uttryck"
+      },
+      "summary": {
+        "en": "Read the action or phrase in context. Ask what it shows about the person or plan.",
+        "sv": "Läs meningarna runt gesten eller uttrycket. De kan ge ledtrådar om personen eller planen."
+      },
+      "beats": [
+        {
+          "id": "read-what-is-implied-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Gesture",
+                  "sv": "Gest"
+                },
+                {
+                  "en": "Words",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Meaning",
+                  "sv": "Betydelse"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Vera studied the drawing and smiled. She pulled the spare boards over to the workbench.",
+                "sv": "Vera tittade noga på ritningen och log. Hon drog de extra brädorna bort till arbetsbänken."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Read the action or phrase in context. Ask what it shows about the person or plan.",
+                "sv": "Läs meningarna runt gesten eller uttrycket. De kan ge ledtrådar om personen eller planen."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Infer approval and meaning",
+                "sv": "Gester och uttryck"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Look closely",
+                "sv": "Titta noga"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Clue and inference",
+                "sv": "Ledtråd och slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A clue is a detail that helps you work something out. Wet footprints lead inside, so you might infer that someone just came in from the rain.",
+                "sv": "En ledtråd är en detalj som hjälper dig att förstå något. Våta fotspår leder in, så du kan dra slutsatsen att någon just kom in från regnet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Wet footprints",
+                      "sv": "Våta fotspår"
+                    },
+                    {
+                      "en": "Rain outside",
+                      "sv": "Regn ute"
+                    },
+                    {
+                      "en": "Someone came in",
+                      "sv": "Någon kom in"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "example": true,
+              "explanation": {
+                "en": "“Jo measured the gap again before cutting.” Measuring twice suggests Jo wants to avoid cutting the board too short.",
+                "sv": "”Jo mätte mellanrummet igen innan hon sågade.” Att Jo mäter två gånger tyder på att hon vill undvika att såga brädan för kort."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Measure twice",
+                      "sv": "Mät två gånger"
+                    },
+                    {
+                      "en": "Cut once",
+                      "sv": "Såga en gång"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.clues.infer"
+          ]
+        },
+        {
+          "id": "read-what-is-implied-model-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does Vera's reaction suggest?",
+              "sv": "Vad visar Veras reaktion?"
+            },
+            "options": [
+              {
+                "en": "She wants to throw out the drawing.",
+                "sv": "Hon vill slänga ritningen."
+              },
+              {
+                "en": "She approves and is ready to build.",
+                "sv": "Hon gillar planen och är redo att bygga."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.ramp-plan.read-what-is-implied.text"
+          },
+          "why": "read-what-is-implied-model",
+          "feedback": {
+            "en": "Read the action or phrase in context. Ask what it shows about the person or plan.",
+            "sv": "Läs meningarna runt gesten eller uttrycket. De kan ge ledtrådar om personen eller planen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Gesture",
+                  "sv": "Gest"
+                },
+                {
+                  "en": "Words",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Meaning",
+                  "sv": "Betydelse"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-what-is-implied.text"
+        },
+        {
+          "id": "read-what-is-implied-interact",
+          "skill": "read-comp.clues.infer",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Smiles and gathers boards",
+                "sv": "Ler och hämtar brädor"
+              },
+              {
+                "en": "Seems ready to build",
+                "sv": "Verkar redo att bygga"
+              }
+            ],
+            [
+              {
+                "en": "Frowns and moves the ruler",
+                "sv": "Rynkar pannan och flyttar linjalen"
+              },
+              {
+                "en": "May want to measure again",
+                "sv": "Vill kanske mäta igen"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-what-is-implied.text"
+        },
+        {
+          "id": "read-what-is-implied-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Gesture",
+                  "sv": "Gest"
+                },
+                {
+                  "en": "Words",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Meaning",
+                  "sv": "Betydelse"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Liv means she can work out the design on paper. The drawing shows a problem before building.",
+            "sv": "Liv menar att hon kan pröva sin idé på papper. Ritningen visar ett problem innan bygget börjar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“Let's build it in pencil first,” said Liv. She drew the shape and spotted a gap.",
+                "sv": "”Vi bygger med blyerts först”, sa Liv. Hon ritade formen och fick syn på en glipa."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Liv means she can work out the design on paper. The drawing shows a problem before building.",
+                "sv": "Liv menar att hon kan pröva sin idé på papper. Ritningen visar ett problem innan bygget börjar."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "“Let's build it in pencil first,” said Liv. She drew the shape and spotted a gap.",
+                "sv": "”Vi bygger med blyerts först”, sa Liv. Hon ritade formen och fick syn på en glipa."
+              }
+            }
+          ]
+        },
+        {
+          "id": "read-what-is-implied-work-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did “build it in pencil” mean?",
+              "sv": "Vad betydde ”bygga med blyerts”?"
+            },
+            "options": [
+              {
+                "en": "Draw and test the design first.",
+                "sv": "Rita först och se om idén fungerar."
+              },
+              {
+                "en": "Use pencils to hold the pieces together.",
+                "sv": "Använd pennor för att hålla ihop delarna."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.ramp-plan.read-what-is-implied.text"
+          },
+          "why": "read-what-is-implied-work",
+          "feedback": {
+            "en": "Liv means she can work out the design on paper. The drawing shows a problem before building.",
+            "sv": "Liv menar att hon kan pröva sin idé på papper. Ritningen visar ett problem innan bygget börjar."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Gesture",
+                  "sv": "Gest"
+                },
+                {
+                  "en": "Words",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Meaning",
+                  "sv": "Betydelse"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-what-is-implied.text"
+        },
+        {
+          "id": "read-what-is-implied-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "read-what-is-implied-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Jan checked the sketch and nodded. “Let's use these measurements,” he said. What did his nod suggest?",
+              "sv": "Jan tittade noga på skissen och nickade. ”Vi använder de här måtten”, sa han. Vad visade det att han nickade?"
+            },
+            "options": [
+              {
+                "en": "He had decided to stop the project.",
+                "sv": "Han hade bestämt sig för att avbryta projektet."
+              },
+              {
+                "en": "He agreed with the plan.",
+                "sv": "Han höll med om planen."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.ramp-plan.read-what-is-implied.text"
+          },
+          "feedback": {
+            "en": "Jan chooses to use the measurements. His words make the meaning of the nod clearer.",
+            "sv": "Jan väljer att använda måtten. När du läser vad han säger blir det lättare att förstå varför han nickade."
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-what-is-implied.text"
+        },
+        {
+          "id": "read-what-is-implied-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which words or actions helped you understand an unspoken idea?",
+            "sv": "Vilka ord eller handlingar hjälpte dig att förstå något som inte sades rakt ut?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.ramp-plan.read-what-is-implied.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.ramp-plan.read-what-is-implied.text",
+        "en": "Vera studied the drawing and smiled. She pulled the spare boards over to the workbench.\n\n“Let's build it in pencil first,” said Liv. She drew the shape and spotted a gap.\n\nJan checked the sketch and nodded. “Let's use these measurements,” he said.",
+        "sv": "Vera tittade noga på ritningen och log. Hon drog de extra brädorna bort till arbetsbänken.\n\n”Vi bygger med blyerts först”, sa Liv. Hon ritade formen och fick syn på en glipa.\n\nJan tittade noga på skissen och nickade. ”Vi använder de här måtten”, sa han."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "4-2",
+      "lessons": [
+        "reading.read-comp.ramp-plan.find-plan-specs",
+        "reading.read-comp.ramp-plan.read-design-reasons",
+        "reading.read-comp.ramp-plan.read-what-is-implied"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "4-2",
+      "q": 0,
+      "beat": "find-plan-specs-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-2",
+      "q": 1,
+      "beat": "read-design-reasons-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-2",
+      "q": 2,
+      "beat": "find-plan-specs-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-2",
+      "q": 3,
+      "beat": "find-plan-specs-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-2",
+      "q": 4,
+      "beat": "read-design-reasons-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-2",
+      "q": 5,
+      "beat": "find-plan-specs-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-2",
+      "q": 6,
+      "beat": "read-design-reasons-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "4-2",
+      "q": 7,
+      "beat": "find-plan-specs-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "4-2",
+      "q": 8,
+      "beat": "read-what-is-implied-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "4-2",
+      "q": 9,
+      "beat": "read-what-is-implied-work",
+      "skill": "read-comp.clues.infer"
+    }
+  ]
+}

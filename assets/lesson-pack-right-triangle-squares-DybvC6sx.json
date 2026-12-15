@@ -1,0 +1,408 @@
+{
+  "unit": "maths.geometry.right-triangle-squares",
+  "lessons": [
+    {
+      "id": "maths.geometry.right-triangle-squares.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry.right-triangle-squares",
+      "skills": [
+        "geometry.rightTriangle.pythagoras"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and trigonometry"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Find a diagonal with Pythagoras",
+        "sv": "Hitta en diagonal med Pythagoras sats"
+      },
+      "summary": {
+        "en": "Use squares of side lengths to find a missing length in a right triangle.",
+        "sv": "Räkna ut en okänd sidlängd i en rätvinklig triangel med hjälp av sidlängdernas kvadrater."
+      },
+      "beats": [
+        {
+          "id": "right-triangle-squares-model",
+          "type": "explainer",
+          "skill": "geometry.rightTriangle.pythagoras",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 36.87,
+              "ramp": true,
+              "hideDegrees": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "base",
+              "caption": {
+                "en": "The horizontal and vertical sides meet at the right angle. The arc marks the smaller angle between the base and the diagonal brace.",
+                "sv": "Den vågräta och den lodräta sidan möts i den räta vinkeln. Bågen markerar den mindre vinkeln mellan basen och det diagonala staget."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find a diagonal with Pythagoras",
+                "sv": "Hitta en diagonal med Pythagoras sats"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Use squares of side lengths to find a missing length in a right triangle. The horizontal and vertical sides meet at the right angle. The arc marks the smaller angle between the base and the diagonal brace.",
+                "sv": "Räkna ut en okänd sidlängd i en rätvinklig triangel med hjälp av sidlängdernas kvadrater. Den vågräta och den lodräta sidan möts i den räta vinkeln. Bågen markerar den mindre vinkeln mellan basen och det diagonala staget."
+              }
+            },
+            {
+              "heading": {
+                "en": "The longest side",
+                "sv": "Den längsta sidan"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "In a right triangle, the side opposite the 90° corner is the hypotenuse. It is always the longest side.",
+                "sv": "I en rätvinklig triangel ligger hypotenusan mitt emot vinkeln på 90°. Den är alltid längst."
+              }
+            },
+            {
+              "heading": {
+                "en": "Pythagoras",
+                "sv": "Pythagoras sats"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Square the two shorter lengths and add them to get the square of the longest. For lengths 3 and 4, that gives 9 + 16 = 25, so the longest side is 5.",
+                "sv": "Kvadrera de två kortare sidornas längder och lägg ihop dem så får du den längsta sidans kvadrat. För 3 och 4 blir det 9 + 16 = 25, så den längsta sidan är 5."
+              }
+            },
+            {
+              "heading": {
+                "en": "Find a shorter side",
+                "sv": "Hitta en kortare sida"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "When the longest side is known, subtract the other leg’s square from its square. For 13 and 5 that gives 169 − 25 = 144. The missing leg is 12 because 12 × 12 = 144.",
+                "sv": "När hypotenusan är känd drar du bort den kända katetens kvadrat från hypotenusans kvadrat. För 13 och 5 blir det 169 − 25 = 144. Kateten som saknas är 12 eftersom 12 × 12 = 144."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "13² − 5² = 144",
+                      "sv": "13² − 5² = 144"
+                    },
+                    {
+                      "en": "12² = 144",
+                      "sv": "12² = 144"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "example": true,
+              "explanation": {
+                "en": "A brace crosses a right triangle with short sides 5 and 12. Their squares total 25 + 144 = 169, so the brace measures 13 because 13 × 13 = 169.",
+                "sv": "Ett stag går snett över en rätvinklig triangel med kateterna 5 och 12. Kvadraterna ger 25 + 144 = 169, så staget är 13 långt eftersom 13 × 13 = 169."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "5² + 12² = 169",
+                      "sv": "5² + 12² = 169"
+                    },
+                    {
+                      "en": "13² = 169",
+                      "sv": "13² = 169"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "geometry.rightTriangle.pythagoras",
+            "missing-leg"
+          ]
+        },
+        {
+          "id": "right-triangle-squares-model-check",
+          "type": "check",
+          "skill": "geometry.rightTriangle.pythagoras",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which side is the hypotenuse?",
+              "sv": "Vilken sida är hypotenusan?"
+            },
+            "options": [
+              {
+                "en": "The shorter wall",
+                "sv": "Den kortare väggen"
+              },
+              {
+                "en": "The longer wall",
+                "sv": "Den längre väggen"
+              },
+              {
+                "en": "The diagonal brace",
+                "sv": "Det diagonala staget"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "right-triangle-squares-model",
+          "feedback": {
+            "en": "The hypotenuse lies across from the right angle.",
+            "sv": "Hypotenusan ligger mitt emot den räta vinkeln."
+          },
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 36.87,
+              "ramp": true,
+              "hideDegrees": true
+            }
+          },
+          "uses": [
+            "geometry.rightTriangle.pythagoras"
+          ]
+        },
+        {
+          "id": "right-triangle-squares-try",
+          "type": "match",
+          "skill": "geometry.rightTriangle.pythagoras",
+          "pairs": [
+            [
+              {
+                "en": "3² + 4²",
+                "sv": "3² + 4²"
+              },
+              {
+                "en": "25",
+                "sv": "25"
+              }
+            ],
+            [
+              {
+                "en": "5² + 12²",
+                "sv": "5² + 12²"
+              },
+              {
+                "en": "169",
+                "sv": "169"
+              }
+            ],
+            [
+              {
+                "en": "8² + 15²",
+                "sv": "8² + 15²"
+              },
+              {
+                "en": "289",
+                "sv": "289"
+              }
+            ]
+          ],
+          "uses": [
+            "geometry.rightTriangle.pythagoras"
+          ]
+        },
+        {
+          "id": "right-triangle-squares-worked",
+          "type": "worked",
+          "skill": "geometry.rightTriangle.pythagoras",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "a² = c² − b²",
+                  "sv": "a² = c² − b²"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The perpendicular sides are 6 m and 8 m. Add their squares.",
+                "sv": "Kateterna är 6 m och 8 m. Kvadrera båda längderna och lägg ihop resultaten."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "c² = 6² + 8²",
+                      "sv": "c² = 6² + 8²"
+                    },
+                    {
+                      "en": "c² = 36 + 64",
+                      "sv": "c² = 36 + 64"
+                    }
+                  ]
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The sum gives the square of the diagonal length.",
+                "sv": "Summan är diagonalens längd i kvadrat."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "c² = 100",
+                      "sv": "c² = 100"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "right-triangle-squares-worked-check",
+          "type": "check",
+          "skill": "geometry.rightTriangle.pythagoras",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Find the positive length in metres.",
+              "sv": "Hur lång är diagonalen i meter? Ange det positiva värdet."
+            },
+            "answer": 10
+          },
+          "why": "right-triangle-squares-worked",
+          "feedback": {
+            "en": "The positive square root of 100 is 10.",
+            "sv": "Den positiva kvadratroten ur 100 är 10."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "c² = 100",
+                  "sv": "c² = 100"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "geometry.rightTriangle.pythagoras"
+          ]
+        },
+        {
+          "id": "right-triangle-squares-worked-2",
+          "type": "worked",
+          "skill": "geometry.rightTriangle.pythagoras",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "a² = c² − b²",
+                  "sv": "a² = c² − b²"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "To find a missing leg, subtract the square of the known leg from c².",
+                "sv": "Dra bort den kända katetens längd i kvadrat från c². Då får du den okända katetens längd i kvadrat."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "a² = c² − b²",
+                      "sv": "a² = c² − b²"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "right-triangle-squares-check",
+          "type": "check",
+          "skill": "geometry.rightTriangle.pythagoras",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A right triangle has a 10 m hypotenuse and a 6 m leg. Find the other leg in metres.",
+              "sv": "En rätvinklig triangel har en hypotenusa på 10 m och en katet på 6 m. Hur lång är den andra kateten i meter?"
+            },
+            "answer": 8
+          },
+          "why": "right-triangle-squares-worked-2",
+          "feedback": {
+            "en": "Subtract 36 from 100. Then take the positive square root of 64.",
+            "sv": "Subtrahera 36 från 100. Ta sedan den positiva kvadratroten ur 64."
+          },
+          "uses": [
+            "geometry.rightTriangle.pythagoras",
+            "missing-leg"
+          ]
+        },
+        {
+          "id": "right-triangle-squares-reflect",
+          "type": "reflect",
+          "skill": "geometry.rightTriangle.pythagoras",
+          "prompt": {
+            "en": "How can you tell which side to square before subtracting?",
+            "sv": "Hur vet du vilken sidlängd du ska kvadrera innan du subtraherar?"
+          },
+          "mode": "text",
+          "uses": [
+            "geometry.rightTriangle.pythagoras"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-11",
+      "lessons": [
+        "maths.geometry.right-triangle-squares.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

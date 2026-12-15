@@ -1,0 +1,1109 @@
+{
+  "unit": "reading.read-comp.compare-contest-reports",
+  "lessons": [
+    {
+      "id": "reading.read-comp.compare-contest-reports.compare",
+      "subject": "reading",
+      "unit": "reading.read-comp.compare-contest-reports",
+      "skills": [
+        "read-comp.views.compare",
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Compare reports detail by detail",
+        "sv": "Jämför rapporterna"
+      },
+      "summary": {
+        "en": "Mark where reports agree and differ. Keep each claim with its source.",
+        "sv": "Markera vilka uppgifter som stämmer överens och vilka som skiljer sig åt. Skriv vilken källa varje uppgift kommer från."
+      },
+      "beats": [
+        {
+          "id": "compare-contest-reports-compare-model",
+          "type": "explainer",
+          "skill": "read-comp.views.compare",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Club note: The winning tower measured 82 cm. Thirty builders entered.",
+                  "sv": "Klubbens notis: Vinnartornet var 82 cm högt. Trettio byggare deltog."
+                },
+                {
+                  "en": "Visitor’s post: The winner reached 82 cm. I counted eighteen builders.",
+                  "sv": "Besökarens inlägg: Vinnaren nådde 82 cm. Jag räknade till arton byggare."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Mark where reports agree and differ. Keep each claim with its source.",
+                "sv": "Markera vilka uppgifter som stämmer överens och vilka som skiljer sig åt. Skriv vilken källa varje uppgift kommer från."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The shared height goes in both columns. The counts stay in their own columns.",
+                "sv": "Skriv höjden i båda kolumnerna. Skriv sedan hur många som deltog enligt respektive källa i den källans kolumn."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Compare sources",
+                "sv": "Jämför källor"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Two reports agree that a race took place. If only one names the winner, say which report gave the name.",
+                "sv": "Två rapporter säger att ett lopp ägde rum. Om bara en anger vinnaren kan du berätta varifrån namnet kommer."
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.views.compare"
+          ]
+        },
+        {
+          "id": "compare-contest-reports-compare-model-check",
+          "type": "check",
+          "skill": "read-comp.views.compare",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What measurement appears in both reports?",
+              "sv": "Vilket mått finns i båda rapporterna?"
+            },
+            "options": [
+              {
+                "en": "82 cm",
+                "sv": "82 cm"
+              },
+              {
+                "en": "30 cm",
+                "sv": "30 cm"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.compare-contest-reports.compare.text"
+          },
+          "why": "compare-contest-reports-compare-model",
+          "feedback": {
+            "en": "Mark where reports agree and differ. Keep each claim with its source.",
+            "sv": "Markera vilka uppgifter som stämmer överens och vilka som skiljer sig åt. Skriv vilken källa varje uppgift kommer från."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Club note: The winning tower measured 82 cm. Thirty builders entered.",
+                  "sv": "Klubbens notis: Vinnartornet var 82 cm högt. Trettio byggare deltog."
+                },
+                {
+                  "en": "Visitor’s post: The winner reached 82 cm. I counted eighteen builders.",
+                  "sv": "Besökarens inlägg: Vinnaren nådde 82 cm. Jag räknade till arton byggare."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.views.compare"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.compare.text"
+        },
+        {
+          "id": "compare-contest-reports-compare-match",
+          "type": "match",
+          "skill": "read-comp.views.compare",
+          "pairs": [
+            [
+              {
+                "en": "Winning height",
+                "sv": "Vinnarhöjd"
+              },
+              {
+                "en": "Both sources say 82 cm.",
+                "sv": "Båda källorna anger 82 cm."
+              }
+            ],
+            [
+              {
+                "en": "Entry count",
+                "sv": "Antal deltagare"
+              },
+              {
+                "en": "The sources give different counts.",
+                "sv": "Källorna anger olika antal."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.views.compare"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.compare.text"
+        },
+        {
+          "id": "compare-contest-reports-compare-work",
+          "type": "worked",
+          "skill": "read-comp.views.compare",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Club note: The winning tower measured 82 cm. Thirty builders entered.",
+                  "sv": "Klubbens notis: Vinnartornet var 82 cm högt. Trettio byggare deltog."
+                },
+                {
+                  "en": "Visitor’s post: The winner reached 82 cm. I counted eighteen builders.",
+                  "sv": "Besökarens inlägg: Vinnaren nådde 82 cm. Jag räknade till arton byggare."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The shared height goes in both columns. The counts stay in their own columns.",
+            "sv": "Skriv höjden i båda kolumnerna. Skriv sedan hur många som deltog enligt respektive källa i den källans kolumn."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The shared height goes in both columns. The counts stay in their own columns.",
+                "sv": "Skriv höjden i båda kolumnerna. Skriv sedan hur många som deltog enligt respektive källa i den källans kolumn."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Use the visitor’s own words to find their count.",
+                "sv": "Läs vad besökaren skrev om hur många som deltog."
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare-contest-reports-compare-work-check",
+          "type": "check",
+          "skill": "read-comp.views.compare",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many builders did the visitor count?",
+              "sv": "Hur många byggare räknade besökaren?"
+            },
+            "options": [
+              {
+                "en": "Thirty",
+                "sv": "Trettio"
+              },
+              {
+                "en": "Eighteen",
+                "sv": "Arton"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.compare-contest-reports.compare.text"
+          },
+          "why": "compare-contest-reports-compare-work",
+          "feedback": {
+            "en": "Mark where reports agree and differ. Keep each claim with its source.",
+            "sv": "Markera vilka uppgifter som stämmer överens och vilka som skiljer sig åt. Skriv vilken källa varje uppgift kommer från."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Club note: The winning tower measured 82 cm. Thirty builders entered.",
+                  "sv": "Klubbens notis: Vinnartornet var 82 cm högt. Trettio byggare deltog."
+                },
+                {
+                  "en": "Visitor’s post: The winner reached 82 cm. I counted eighteen builders.",
+                  "sv": "Besökarens inlägg: Vinnaren nådde 82 cm. Jag räknade till arton byggare."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.views.compare"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.compare.text"
+        },
+        {
+          "id": "compare-contest-reports-compare-check",
+          "type": "check",
+          "skill": "read-comp.views.compare",
+          "why": "compare-contest-reports-compare-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two reports agree that a mural opened on Saturday. Only one calls it beautiful. What can both support?",
+              "sv": "Två rapporter säger att en väggmålning invigdes på lördagen. Bara en kallar den vacker. Vilken uppgift får stöd av båda rapporterna?"
+            },
+            "options": [
+              {
+                "en": "It opened on Saturday.",
+                "sv": "Den invigdes på lördagen."
+              },
+              {
+                "en": "It was beautiful.",
+                "sv": "Den var vacker."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.compare-contest-reports.compare.text"
+          },
+          "feedback": {
+            "en": "Mark where reports agree and differ. Keep each claim with its source.",
+            "sv": "Markera vilka uppgifter som stämmer överens och vilka som skiljer sig åt. Skriv vilken källa varje uppgift kommer från."
+          },
+          "uses": [
+            "read-comp.views.compare"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.compare.text"
+        },
+        {
+          "id": "compare-contest-reports-compare-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can two columns help when details disagree?",
+            "sv": "Hur kan två kolumner hjälpa när uppgifterna skiljer sig åt?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.views.compare"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.compare.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.compare-contest-reports.compare.text",
+        "en": "Club note: The winning tower measured 82 cm. Thirty builders entered. Visitor’s post: The winner reached 82 cm. I counted eighteen builders.\n\nTwo reports agree that a mural opened on Saturday. Only one calls it beautiful.",
+        "sv": "Klubbens notis: Vinnartornet var 82 cm högt. Trettio byggare deltog. Besökarens inlägg: Vinnaren nådde 82 cm. Jag räknade till arton byggare.\n\nTvå rapporter säger att en väggmålning invigdes på lördagen. Bara en kallar den vacker."
+      }
+    },
+    {
+      "id": "reading.read-comp.compare-contest-reports.purpose",
+      "subject": "reading",
+      "unit": "reading.read-comp.compare-contest-reports",
+      "skills": [
+        "read-comp.claims.evaluate",
+        "read-comp.purpose.analyse",
+        "read-comp.views.compare"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Notice opinions and purpose",
+        "sv": "Åsikter och syfte"
+      },
+      "summary": {
+        "en": "Separate checkable claims from judgments. Notice words that invite the reader to share a feeling.",
+        "sv": "Skilj uppgifter som går att kontrollera från omdömen. Lägg märke till ord som får läsaren att känna som den som skriver."
+      },
+      "beats": [
+        {
+          "id": "compare-contest-reports-purpose-model",
+          "type": "explainer",
+          "skill": "read-comp.claims.evaluate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Club post: Our brilliant boat show filled twelve tables. What a triumph!",
+                  "sv": "Klubbens inlägg: Vår fantastiska båtutställning fyllde tolv bord. Vilken succé!"
+                },
+                {
+                  "en": "A parent wrote: My daughter’s boat deserved the top prize.",
+                  "sv": "En förälder skrev: Min dotters båt borde ha fått förstapriset."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Separate checkable claims from judgments. Notice words that invite the reader to share a feeling.",
+                "sv": "Skilj uppgifter som går att kontrollera från omdömen. Lägg märke till ord som får läsaren att känna som den som skriver."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The club says brilliant and triumph. Those words suggest it wants readers to celebrate.",
+                "sv": "Klubben använder orden ”fantastiska” och ”succé”. Det låter som att klubben vill att läsarna ska glädjas åt framgången."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Opinion",
+                "sv": "Åsikt"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The race started at noon” can be checked. “It was the best race ever” tells you how someone feels.",
+                "sv": "”Loppet började klockan tolv” går att kontrollera. ”Det var det bästa loppet någonsin” visar vad någon tycker."
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.claims.evaluate",
+            "opinion"
+          ]
+        },
+        {
+          "id": "compare-contest-reports-purpose-model-check",
+          "type": "check",
+          "skill": "read-comp.claims.evaluate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word shows the club’s enthusiasm?",
+              "sv": "Vilket ord visar klubbens entusiasm?"
+            },
+            "options": [
+              {
+                "en": "Brilliant",
+                "sv": "Fantastiska"
+              },
+              {
+                "en": "Twelve",
+                "sv": "Tolv"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.compare-contest-reports.purpose.text"
+          },
+          "why": "compare-contest-reports-purpose-model",
+          "feedback": {
+            "en": "Separate checkable claims from judgments. Notice words that invite the reader to share a feeling.",
+            "sv": "Skilj uppgifter som går att kontrollera från omdömen. Lägg märke till ord som får läsaren att känna som den som skriver."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Club post: Our brilliant boat show filled twelve tables. What a triumph!",
+                  "sv": "Klubbens inlägg: Vår fantastiska båtutställning fyllde tolv bord. Vilken succé!"
+                },
+                {
+                  "en": "A parent wrote: My daughter’s boat deserved the top prize.",
+                  "sv": "En förälder skrev: Min dotters båt borde ha fått förstapriset."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.claims.evaluate"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.purpose.text"
+        },
+        {
+          "id": "compare-contest-reports-purpose-match",
+          "type": "match",
+          "skill": "read-comp.claims.evaluate",
+          "pairs": [
+            [
+              {
+                "en": "Twelve tables",
+                "sv": "Tolv bord"
+              },
+              {
+                "en": "A checkable count",
+                "sv": "Ett antal som går att kontrollera"
+              }
+            ],
+            [
+              {
+                "en": "What a triumph!",
+                "sv": "Vilken succé!"
+              },
+              {
+                "en": "An enthusiastic judgment",
+                "sv": "Ett entusiastiskt omdöme"
+              }
+            ],
+            [
+              {
+                "en": "My daughter’s boat deserved the top prize.",
+                "sv": "Min dotters båt borde ha fått förstapriset."
+              },
+              {
+                "en": "A personal view",
+                "sv": "En personlig åsikt"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.claims.evaluate"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.purpose.text"
+        },
+        {
+          "id": "compare-contest-reports-purpose-work",
+          "type": "worked",
+          "skill": "read-comp.claims.evaluate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Club post: Our brilliant boat show filled twelve tables. What a triumph!",
+                  "sv": "Klubbens inlägg: Vår fantastiska båtutställning fyllde tolv bord. Vilken succé!"
+                },
+                {
+                  "en": "A parent wrote: My daughter’s boat deserved the top prize.",
+                  "sv": "En förälder skrev: Min dotters båt borde ha fått förstapriset."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The club says brilliant and triumph. Those words suggest it wants readers to celebrate.",
+            "sv": "Klubben använder orden ”fantastiska” och ”succé”. Det låter som att klubben vill att läsarna ska glädjas åt framgången."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The club says brilliant and triumph. Those words suggest it wants readers to celebrate.",
+                "sv": "Klubben använder orden ”fantastiska” och ”succé”. Det låter som att klubben vill att läsarna ska glädjas åt framgången."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Think about what matters personally to the parent.",
+                "sv": "Fundera på varför det här kan vara viktigt för just den föräldern."
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare-contest-reports-purpose-work-check",
+          "type": "check",
+          "skill": "read-comp.claims.evaluate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What might shape the parent’s opinion?",
+              "sv": "Vad kan påverka förälderns åsikt?"
+            },
+            "options": [
+              {
+                "en": "The tables were counted.",
+                "sv": "Borden räknades."
+              },
+              {
+                "en": "Their child competed.",
+                "sv": "Förälderns barn deltog."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.compare-contest-reports.purpose.text"
+          },
+          "why": "compare-contest-reports-purpose-work",
+          "feedback": {
+            "en": "Separate checkable claims from judgments. Notice words that invite the reader to share a feeling.",
+            "sv": "Skilj uppgifter som går att kontrollera från omdömen. Lägg märke till ord som får läsaren att känna som den som skriver."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Club post: Our brilliant boat show filled twelve tables. What a triumph!",
+                  "sv": "Klubbens inlägg: Vår fantastiska båtutställning fyllde tolv bord. Vilken succé!"
+                },
+                {
+                  "en": "A parent wrote: My daughter’s boat deserved the top prize.",
+                  "sv": "En förälder skrev: Min dotters båt borde ha fått förstapriset."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.claims.evaluate",
+            "opinion"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.purpose.text"
+        },
+        {
+          "id": "compare-contest-reports-purpose-check",
+          "type": "check",
+          "skill": "read-comp.claims.evaluate",
+          "why": "compare-contest-reports-purpose-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence expresses an opinion?",
+              "sv": "Vilken mening uttrycker en åsikt?"
+            },
+            "options": [
+              {
+                "en": "The blue boat was the most beautiful.",
+                "sv": "Den blå båten var vackrast."
+              },
+              {
+                "en": "The blue boat had two sails.",
+                "sv": "Den blå båten hade två segel."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.compare-contest-reports.purpose.text"
+          },
+          "feedback": {
+            "en": "Separate checkable claims from judgments. Notice words that invite the reader to share a feeling.",
+            "sv": "Skilj uppgifter som går att kontrollera från omdömen. Lägg märke till ord som får läsaren att känna som den som skriver."
+          },
+          "uses": [
+            "read-comp.claims.evaluate",
+            "opinion"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.purpose.text"
+        },
+        {
+          "id": "compare-contest-reports-purpose-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which words would you underline to show that a writer is celebrating?",
+            "sv": "Vilka ord skulle du stryka under för att visa att skribenten vill fira?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.claims.evaluate"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.purpose.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.compare-contest-reports.purpose.text",
+        "en": "Club post: Our brilliant boat show filled twelve tables. What a triumph! A parent wrote: My daughter’s boat deserved the top prize.",
+        "sv": "Klubbens inlägg: Vår fantastiska båtutställning fyllde tolv bord. Vilken succé! En förälder skrev: Min dotters båt borde ha fått förstapriset."
+      }
+    },
+    {
+      "id": "reading.read-comp.compare-contest-reports.verify",
+      "subject": "reading",
+      "unit": "reading.read-comp.compare-contest-reports",
+      "skills": [
+        "read-comp.causes.connect",
+        "read-comp.claims.evaluate",
+        "read-comp.sources.synthesise"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Check claims and sum up fairly",
+        "sv": "Granska och sammanfatta"
+      },
+      "summary": {
+        "en": "Check a disputed claim against another source. Keep reported concerns separate from confirmed details.",
+        "sv": "När källorna säger olika saker kan du kontrollera uppgiften i en annan källa. Skriv vad du kan bekräfta och ange vem som har uttryckt oro."
+      },
+      "beats": [
+        {
+          "id": "compare-contest-reports-verify-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Both posts say the garden show took place.",
+                  "sv": "Båda inläggen säger att trädgårdsutställningen ägde rum."
+                },
+                {
+                  "en": "A visitor says some plants got more light. The judge sells the winning brand.",
+                  "sv": "En besökare säger att vissa växter fick mer ljus. Domaren säljer det vinnande märket."
+                },
+                {
+                  "en": "The posts give different entry counts.",
+                  "sv": "Inläggen anger olika antal bidrag."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Check a disputed claim against another source. Keep reported concerns separate from confirmed details.",
+                "sv": "När källorna säger olika saker kan du kontrollera uppgiften i en annan källa. Skriv vad du kan bekräfta och ange vem som har uttryckt oro."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Unequal light could affect plant growth. Selling the brand could give the judge a personal interest.",
+                "sv": "Om växterna får olika mycket ljus kan de växa olika bra. Domaren kan ha ett eget intresse av att märket vinner eftersom domaren säljer det."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Claim and evidence",
+                "sv": "Påstående och belägg"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The new wheel rolls farther” is a claim. A record showing 8 metres instead of 5 in the same test is evidence that supports it.",
+                "sv": "”Det nya hjulet rullar längre” är ett påstående. Ett resultat på 8 meter i stället för 5 i samma test är ett belägg som stöder det."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Old wheel · 5 m",
+                      "sv": "Gammalt hjul · 5 m"
+                    },
+                    {
+                      "en": "New wheel · 8 m",
+                      "sv": "Nytt hjul · 8 m"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "main-idea",
+            "inference"
+          ]
+        },
+        {
+          "id": "compare-contest-reports-verify-model-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What could help verify the number of entries?",
+              "sv": "Vad kan hjälpa dig att kontrollera antalet bidrag?"
+            },
+            "options": [
+              {
+                "en": "The list of entries checked in at the show",
+                "sv": "Listan över bidrag som registrerades på utställningen"
+              },
+              {
+                "en": "An average of the two claims",
+                "sv": "Medelvärdet av de två uppgifterna"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.compare-contest-reports.verify.text"
+          },
+          "why": "compare-contest-reports-verify-model",
+          "feedback": {
+            "en": "Check a disputed claim against another source. Keep reported concerns separate from confirmed details.",
+            "sv": "När källorna säger olika saker kan du kontrollera uppgiften i en annan källa. Skriv vad du kan bekräfta och ange vem som har uttryckt oro."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Both posts say the garden show took place.",
+                  "sv": "Båda inläggen säger att trädgårdsutställningen ägde rum."
+                },
+                {
+                  "en": "A visitor says some plants got more light. The judge sells the winning brand.",
+                  "sv": "En besökare säger att vissa växter fick mer ljus. Domaren säljer det vinnande märket."
+                },
+                {
+                  "en": "The posts give different entry counts.",
+                  "sv": "Inläggen anger olika antal bidrag."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.verify.text"
+        },
+        {
+          "id": "compare-contest-reports-verify-match",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "pairs": [
+            [
+              {
+                "en": "Unequal light",
+                "sv": "Olika mycket ljus"
+              },
+              {
+                "en": "A possible unfair condition",
+                "sv": "En skillnad som kan göra jämförelsen orättvis"
+              }
+            ],
+            [
+              {
+                "en": "Judge sells the winning brand.",
+                "sv": "Domaren säljer det vinnande märket."
+              },
+              {
+                "en": "Possible conflict of interest",
+                "sv": "En möjlig intressekonflikt"
+              }
+            ],
+            [
+              {
+                "en": "Different counts",
+                "sv": "Olika antal"
+              },
+              {
+                "en": "Check the entry record.",
+                "sv": "Kontrollera listan över bidrag."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.verify.text"
+        },
+        {
+          "id": "compare-contest-reports-verify-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Both posts say the garden show took place.",
+                  "sv": "Båda inläggen säger att trädgårdsutställningen ägde rum."
+                },
+                {
+                  "en": "A visitor says some plants got more light. The judge sells the winning brand.",
+                  "sv": "En besökare säger att vissa växter fick mer ljus. Domaren säljer det vinnande märket."
+                },
+                {
+                  "en": "The posts give different entry counts.",
+                  "sv": "Inläggen anger olika antal bidrag."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Unequal light could affect plant growth. Selling the brand could give the judge a personal interest.",
+            "sv": "Om växterna får olika mycket ljus kan de växa olika bra. Domaren kan ha ett eget intresse av att märket vinner eftersom domaren säljer det."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Unequal light could affect plant growth. Selling the brand could give the judge a personal interest.",
+                "sv": "Om växterna får olika mycket ljus kan de växa olika bra. Domaren kan ha ett eget intresse av att märket vinner eftersom domaren säljer det."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Pick a summary that credits the visitor for the concern.",
+                "sv": "Välj en sammanfattning som visar att invändningen kommer från besökaren."
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare-contest-reports-verify-work-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which summary keeps the agreement and the concern?",
+              "sv": "Vilken sammanfattning återger både vad källorna är överens om och vad besökaren ifrågasätter?"
+            },
+            "options": [
+              {
+                "en": "The show proved that all plants got equal light.",
+                "sv": "Utställningen bevisade att alla växter fick lika mycket ljus."
+              },
+              {
+                "en": "The show took place, and a visitor questioned the conditions.",
+                "sv": "Utställningen ägde rum och en besökare ifrågasatte förhållandena."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.compare-contest-reports.verify.text"
+          },
+          "why": "compare-contest-reports-verify-work",
+          "feedback": {
+            "en": "Check a disputed claim against another source. Keep reported concerns separate from confirmed details.",
+            "sv": "När källorna säger olika saker kan du kontrollera uppgiften i en annan källa. Skriv vad du kan bekräfta och ange vem som har uttryckt oro."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Both posts say the garden show took place.",
+                  "sv": "Båda inläggen säger att trädgårdsutställningen ägde rum."
+                },
+                {
+                  "en": "A visitor says some plants got more light. The judge sells the winning brand.",
+                  "sv": "En besökare säger att vissa växter fick mer ljus. Domaren säljer det vinnande märket."
+                },
+                {
+                  "en": "The posts give different entry counts.",
+                  "sv": "Inläggen anger olika antal bidrag."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "main-idea"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.verify.text"
+        },
+        {
+          "id": "compare-contest-reports-verify-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "compare-contest-reports-verify-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A report says a judge designed one of the entries. What is fair to infer?",
+              "sv": "En rapport säger att en domare utformade ett av bidragen. Vilken slutsats är rimlig?"
+            },
+            "options": [
+              {
+                "en": "The judge may have a personal interest in the result.",
+                "sv": "Domaren kan ha ett eget intresse av hur det går."
+              },
+              {
+                "en": "The judge definitely changed the scores.",
+                "sv": "Domaren ändrade definitivt poängen."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.compare-contest-reports.verify.text"
+          },
+          "feedback": {
+            "en": "Check a disputed claim against another source. Keep reported concerns separate from confirmed details.",
+            "sv": "När källorna säger olika saker kan du kontrollera uppgiften i en annan källa. Skriv vad du kan bekräfta och ange vem som har uttryckt oro."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "inference"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.verify.text"
+        },
+        {
+          "id": "compare-contest-reports-verify-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can you report a concern without presenting it as proven?",
+            "sv": "Hur kan du berätta vad någon ifrågasätter och visa att uppgiften fortfarande är osäker?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.compare-contest-reports.verify.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.compare-contest-reports.verify.text",
+        "en": "Both posts say the garden show took place. A visitor says some plants got more light. The judge sells the winning brand. The posts give different entry counts.\n\nA report says a judge designed one of the entries.",
+        "sv": "Båda inläggen säger att trädgårdsutställningen ägde rum. En besökare säger att vissa växter fick mer ljus. Domaren säljer det vinnande märket. Inläggen anger olika antal bidrag.\n\nEn rapport säger att en domare utformade ett av bidragen."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "8-3",
+      "lessons": [
+        "reading.read-comp.compare-contest-reports.compare",
+        "reading.read-comp.compare-contest-reports.purpose",
+        "reading.read-comp.compare-contest-reports.verify"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "8-3",
+      "q": 0,
+      "beat": "compare-contest-reports-compare-work",
+      "skill": "read-comp.views.compare"
+    },
+    {
+      "mission": "8-3",
+      "q": 1,
+      "beat": "compare-contest-reports-compare-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "8-3",
+      "q": 2,
+      "beat": "compare-contest-reports-purpose-work",
+      "skill": "read-comp.claims.evaluate"
+    },
+    {
+      "mission": "8-3",
+      "q": 3,
+      "beat": "compare-contest-reports-purpose-work",
+      "skill": "read-comp.purpose.analyse"
+    },
+    {
+      "mission": "8-3",
+      "q": 4,
+      "beat": "compare-contest-reports-purpose-work",
+      "skill": "read-comp.views.compare"
+    },
+    {
+      "mission": "8-3",
+      "q": 5,
+      "beat": "compare-contest-reports-verify-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "8-3",
+      "q": 6,
+      "beat": "compare-contest-reports-purpose-work",
+      "skill": "read-comp.purpose.analyse"
+    },
+    {
+      "mission": "8-3",
+      "q": 7,
+      "beat": "compare-contest-reports-verify-work",
+      "skill": "read-comp.claims.evaluate"
+    },
+    {
+      "mission": "8-3",
+      "q": 8,
+      "beat": "compare-contest-reports-verify-work",
+      "skill": "read-comp.claims.evaluate"
+    },
+    {
+      "mission": "8-3",
+      "q": 9,
+      "beat": "compare-contest-reports-verify-work",
+      "skill": "read-comp.sources.synthesise"
+    }
+  ]
+}

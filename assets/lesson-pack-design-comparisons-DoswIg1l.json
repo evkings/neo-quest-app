@@ -1,0 +1,1603 @@
+{
+  "unit": "maths.data.design-comparisons",
+  "lessons": [
+    {
+      "id": "maths.data.design-comparisons.mean-range",
+      "subject": "maths",
+      "unit": "maths.data.design-comparisons",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Find the mean and range",
+        "sv": "Medelvärde och variationsbredd"
+      },
+      "summary": {
+        "en": "Divide the sum by the number of runs for the mean. Subtract the smallest from the largest for the range.",
+        "sv": "Lägg ihop åksträckorna och dela summan med antalet åk för att få medelvärdet. Dra det minsta värdet från det största för att få variationsbredden."
+      },
+      "beats": [
+        {
+          "id": "design-comparisons-mean-range-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramp A",
+                  "sv": "Ramp A"
+                },
+                {
+                  "en": "2.0 m",
+                  "sv": "2,0 m"
+                },
+                {
+                  "en": "2.2 m",
+                  "sv": "2,2 m"
+                },
+                {
+                  "en": "2.4 m",
+                  "sv": "2,4 m"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Imagine a distance marker for each run of the same ramp.",
+                "sv": "Tänk dig en markering för varje åksträcka på samma ramp."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide the sum by the number of runs for the mean. Subtract the smallest from the largest for the range.",
+                "sv": "Lägg ihop åksträckorna och dela summan med antalet åk för att få medelvärdet. Dra det minsta värdet från det största för att få variationsbredden."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Imagine sharing the total equally. Two runs of 4 and 8 metres give a mean of (4 + 8) ÷ 2 = 6 metres.",
+                "sv": "Tänk dig att du delar summan lika. Två åk på 4 och 8 meter ger medelvärdet (4 + 8) ÷ 2 = 6 meter."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    4,
+                    8
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "data.summary.centre",
+            "mean",
+            "range"
+          ]
+        },
+        {
+          "id": "design-comparisons-mean-range-model-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What do you divide by for these runs?",
+              "sv": "Vilket tal delar du summan med?"
+            },
+            "options": [
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "design-comparisons-mean-range-model",
+          "feedback": {
+            "en": "Divide the sum by the number of runs for the mean. Subtract the smallest from the largest for the range.",
+            "sv": "Lägg ihop åksträckorna och dela summan med antalet åk för att få medelvärdet. Dra det minsta värdet från det största för att få variationsbredden."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramp A",
+                  "sv": "Ramp A"
+                },
+                {
+                  "en": "2.0 m",
+                  "sv": "2,0 m"
+                },
+                {
+                  "en": "2.2 m",
+                  "sv": "2,2 m"
+                },
+                {
+                  "en": "2.4 m",
+                  "sv": "2,4 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "data.summary.centre"
+          ]
+        },
+        {
+          "id": "design-comparisons-mean-range-try",
+          "type": "match",
+          "skill": "data.summary.centre",
+          "pairs": [
+            [
+              {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              {
+                "en": "Divide the sum by the number of values",
+                "sv": "Dela summan med antalet värden"
+              }
+            ],
+            [
+              {
+                "en": "Range",
+                "sv": "Variationsbredd"
+              },
+              {
+                "en": "Subtract the endpoints",
+                "sv": "Dra det minsta från det största"
+              }
+            ],
+            [
+              {
+                "en": "Best run",
+                "sv": "Längsta åket"
+              },
+              {
+                "en": "Find the maximum",
+                "sv": "Hitta det största värdet"
+              }
+            ]
+          ],
+          "uses": [
+            "data.summary.centre",
+            "mean",
+            "range"
+          ]
+        },
+        {
+          "id": "design-comparisons-mean-range-worked",
+          "type": "worked",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramp B",
+                  "sv": "Ramp B"
+                },
+                {
+                  "en": "1.5 m",
+                  "sv": "1,5 m"
+                },
+                {
+                  "en": "2.5 m",
+                  "sv": "2,5 m"
+                },
+                {
+                  "en": "3.5 m",
+                  "sv": "3,5 m"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The mean is 7.5 m divided by three, giving 2.5 m. Now measure the spread.",
+            "sv": "Dela 7,5 m med tre så får du medelvärdet 2,5 m. Räkna nu ut variationsbredden."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The mean is 7.5 m divided by three, giving 2.5 m. Now measure the spread.",
+                "sv": "Dela 7,5 m med tre så får du medelvärdet 2,5 m. Räkna nu ut variationsbredden."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-comparisons-mean-range-worked-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many metres separate the shortest and longest runs?",
+              "sv": "Hur många meter skiljer det kortaste åket från det längsta?"
+            },
+            "answer": 2
+          },
+          "why": "design-comparisons-mean-range-worked",
+          "feedback": {
+            "en": "The mean is 7.5 m divided by three, giving 2.5 m. Now measure the spread.",
+            "sv": "Dela 7,5 m med tre så får du medelvärdet 2,5 m. Räkna nu ut variationsbredden."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramp B",
+                  "sv": "Ramp B"
+                },
+                {
+                  "en": "1.5 m",
+                  "sv": "1,5 m"
+                },
+                {
+                  "en": "2.5 m",
+                  "sv": "2,5 m"
+                },
+                {
+                  "en": "3.5 m",
+                  "sv": "3,5 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "data.summary.centre"
+          ]
+        },
+        {
+          "id": "design-comparisons-mean-range-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Four design means are 2, 3, 4 and 5 m. What is their mean in metres?",
+              "sv": "Fyra ramper har medelvärdena 2, 3, 4 och 5 m. Vad är deras medelvärde i meter?"
+            },
+            "answer": 3.5
+          },
+          "why": "design-comparisons-mean-range-worked",
+          "feedback": {
+            "en": "Divide the sum by the number of runs for the mean. Subtract the smallest from the largest for the range.",
+            "sv": "Lägg ihop åksträckorna och dela summan med antalet åk för att få medelvärdet. Dra det minsta värdet från det största för att få variationsbredden."
+          },
+          "uses": [
+            "data.summary.centre"
+          ]
+        },
+        {
+          "id": "design-comparisons-mean-range-reflect",
+          "type": "reflect",
+          "skill": "data.summary.centre",
+          "prompt": {
+            "en": "What can range tell you that mean leaves out?",
+            "sv": "Vad säger variationsbredden som medelvärdet inte visar?"
+          },
+          "mode": "text",
+          "uses": [
+            "data.summary.centre",
+            "mean",
+            "range"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.data.design-comparisons.criteria",
+      "subject": "maths",
+      "unit": "maths.data.design-comparisons",
+      "skills": [
+        "data.samples.compare"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 8,
+      "prerequisites": [
+        "maths.data.design-comparisons.mean-range"
+      ],
+      "title": {
+        "en": "Judge designs fairly",
+        "sv": "Bedöm ramper rättvist"
+      },
+      "summary": {
+        "en": "Read the criterion before judging. Consistency favours a small range. Measure each design from the same reference line.",
+        "sv": "Läs vad som ska bedömas innan du jämför ramperna. En liten variationsbredd visar att resultaten är jämna. Mät från samma linje för varje ramp."
+      },
+      "beats": [
+        {
+          "id": "design-comparisons-criteria-model",
+          "type": "explainer",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A: max 3.4 m",
+                  "sv": "A: max 3,4 m"
+                },
+                {
+                  "en": "A: range 0.2 m",
+                  "sv": "A: variationsbredd 0,2 m"
+                },
+                {
+                  "en": "B: max 4.1 m",
+                  "sv": "B: max 4,1 m"
+                },
+                {
+                  "en": "B: range 1.8 m",
+                  "sv": "B: variationsbredd 1,8 m"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Two ramps trade places depending on which result the judge looks at.",
+                "sv": "Vilken ramp som hamnar först beror på vad domaren bedömer."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Read the criterion before judging. Consistency favours a small range. Measure each design from the same reference line.",
+                "sv": "Läs vad som ska bedömas innan du jämför ramperna. En liten variationsbredd visar att resultaten är jämna. Mät från samma linje för varje ramp."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Compare results",
+                "sv": "Jämför resultaten"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Two teams can have the same mean. Scores of 4 and 6 are closer together than 1 and 9, even though both pairs average 5.",
+                "sv": "Två lag kan ha samma medelvärde. Poängen 4 och 6 ligger närmare varandra än 1 och 9, trots att båda paren har medelvärdet 5."
+              }
+            },
+            {
+              "heading": {
+                "en": "Fair comparisons",
+                "sv": "Rättvisa jämförelser"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A fair test changes one thing. A controlled variable stays the same, like the track when you compare wheels. Predict the result before you test.",
+                "sv": "Ändra en sak i ett rättvist test. En kontrollvariabel är densamma varje gång, som banan när du jämför hjul. Förutsäg resultatet innan du testar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Change the wheels",
+                      "sv": "Byt hjul"
+                    },
+                    {
+                      "en": "Keep the track",
+                      "sv": "Behåll banan"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "data.samples.compare",
+            "range",
+            "fair-test"
+          ]
+        },
+        {
+          "id": "design-comparisons-criteria-model-check",
+          "type": "check",
+          "skill": "data.samples.compare",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which ramp has more consistent results?",
+              "sv": "Vilken ramp har jämnare resultat?"
+            },
+            "options": [
+              {
+                "en": "A",
+                "sv": "A"
+              },
+              {
+                "en": "B",
+                "sv": "B"
+              },
+              {
+                "en": "Both",
+                "sv": "Båda"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "design-comparisons-criteria-model",
+          "feedback": {
+            "en": "Read the criterion before judging. Consistency favours a small range. Measure each design from the same reference line.",
+            "sv": "Läs vad som ska bedömas innan du jämför ramperna. En liten variationsbredd visar att resultaten är jämna. Mät från samma linje för varje ramp."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A: max 3.4 m",
+                  "sv": "A: max 3,4 m"
+                },
+                {
+                  "en": "A: range 0.2 m",
+                  "sv": "A: variationsbredd 0,2 m"
+                },
+                {
+                  "en": "B: max 4.1 m",
+                  "sv": "B: max 4,1 m"
+                },
+                {
+                  "en": "B: range 1.8 m",
+                  "sv": "B: variationsbredd 1,8 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "data.samples.compare",
+            "range"
+          ]
+        },
+        {
+          "id": "design-comparisons-criteria-try",
+          "type": "match",
+          "skill": "data.samples.compare",
+          "pairs": [
+            [
+              {
+                "en": "Longest single run",
+                "sv": "Längsta åket"
+              },
+              {
+                "en": "Maximum",
+                "sv": "Största värdet"
+              }
+            ],
+            [
+              {
+                "en": "Most consistent",
+                "sv": "Jämnast resultat"
+              },
+              {
+                "en": "Smallest range",
+                "sv": "Minsta variationsbredden"
+              }
+            ],
+            [
+              {
+                "en": "Same reference for both",
+                "sv": "Samma mätlinje för båda"
+              },
+              {
+                "en": "Fair comparison",
+                "sv": "Rättvis jämförelse"
+              }
+            ]
+          ],
+          "uses": [
+            "data.samples.compare",
+            "range",
+            "fair-test"
+          ]
+        },
+        {
+          "id": "design-comparisons-criteria-worked",
+          "type": "worked",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramp C",
+                  "sv": "Ramp C"
+                },
+                {
+                  "en": "2.8 m",
+                  "sv": "2,8 m"
+                },
+                {
+                  "en": "2.9 m",
+                  "sv": "2,9 m"
+                },
+                {
+                  "en": "3.0 m",
+                  "sv": "3,0 m"
+                },
+                {
+                  "en": "Ramp D",
+                  "sv": "Ramp D"
+                },
+                {
+                  "en": "2.0 m",
+                  "sv": "2,0 m"
+                },
+                {
+                  "en": "2.2 m",
+                  "sv": "2,2 m"
+                },
+                {
+                  "en": "3.5 m",
+                  "sv": "3,5 m"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Compare the maximum of each ramp. Ramp C reached 3 m while ramp D reached 3.5 m.",
+            "sv": "Jämför det längsta åket på varje ramp. På ramp C blev det 3 m och på ramp D 3,5 m."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Compare the maximum of each ramp. Ramp C reached 3 m while ramp D reached 3.5 m.",
+                "sv": "Jämför det längsta åket på varje ramp. På ramp C blev det 3 m och på ramp D 3,5 m."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-comparisons-criteria-worked-check",
+          "type": "check",
+          "skill": "data.samples.compare",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which wins under the longest-run rule?",
+              "sv": "Vilken vinner om det längsta åket räknas?"
+            },
+            "options": [
+              {
+                "en": "C",
+                "sv": "C"
+              },
+              {
+                "en": "D",
+                "sv": "D"
+              },
+              {
+                "en": "A tie",
+                "sv": "Oavgjort"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "design-comparisons-criteria-worked",
+          "feedback": {
+            "en": "Compare the maximum of each ramp. Ramp C reached 3 m while ramp D reached 3.5 m.",
+            "sv": "Jämför det längsta åket på varje ramp. På ramp C blev det 3 m och på ramp D 3,5 m."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ramp C",
+                  "sv": "Ramp C"
+                },
+                {
+                  "en": "2.8 m",
+                  "sv": "2,8 m"
+                },
+                {
+                  "en": "2.9 m",
+                  "sv": "2,9 m"
+                },
+                {
+                  "en": "3.0 m",
+                  "sv": "3,0 m"
+                },
+                {
+                  "en": "Ramp D",
+                  "sv": "Ramp D"
+                },
+                {
+                  "en": "2.0 m",
+                  "sv": "2,0 m"
+                },
+                {
+                  "en": "2.2 m",
+                  "sv": "2,2 m"
+                },
+                {
+                  "en": "3.5 m",
+                  "sv": "3,5 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "data.samples.compare"
+          ]
+        },
+        {
+          "id": "design-comparisons-criteria-check",
+          "type": "check",
+          "skill": "data.samples.compare",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which rule makes a fair comparison?",
+              "sv": "Vilken regel gör jämförelsen rättvis?"
+            },
+            "options": [
+              {
+                "en": "Use the same start line",
+                "sv": "Använd samma startlinje"
+              },
+              {
+                "en": "Choose the start after each run",
+                "sv": "Välj startlinjen efter varje åk"
+              },
+              {
+                "en": "Measure the ramps in different ways",
+                "sv": "Mät ramperna på olika sätt"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "design-comparisons-criteria-worked",
+          "feedback": {
+            "en": "Read the criterion before judging. Consistency favours a small range. Measure each design from the same reference line.",
+            "sv": "Läs vad som ska bedömas innan du jämför ramperna. En liten variationsbredd visar att resultaten är jämna. Mät från samma linje för varje ramp."
+          },
+          "uses": [
+            "data.samples.compare",
+            "fair-test"
+          ]
+        },
+        {
+          "id": "design-comparisons-criteria-reflect",
+          "type": "reflect",
+          "skill": "data.samples.compare",
+          "prompt": {
+            "en": "How could the same results support two different winners?",
+            "sv": "Hur kan samma resultat ge två olika vinnare?"
+          },
+          "mode": "text",
+          "uses": [
+            "data.samples.compare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.data.design-comparisons.improvement",
+      "subject": "maths",
+      "unit": "maths.data.design-comparisons",
+      "skills": [
+        "fractions.percent.change"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 10,
+      "prerequisites": [
+        "maths.data.design-comparisons.criteria"
+      ],
+      "title": {
+        "en": "Compare improvement as a percentage",
+        "sv": "Förbättring i procent"
+      },
+      "summary": {
+        "en": "Divide the gain by the original, then multiply by 100. For criteria met, divide the number met by the total.",
+        "sv": "Dela ökningen med det ursprungliga värdet och multiplicera med 100. Dela antalet uppfyllda kriterier med antalet kriterier totalt."
+      },
+      "beats": [
+        {
+          "id": "design-comparisons-improvement-model",
+          "type": "explainer",
+          "skill": "fractions.percent.change",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "filled": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Four shaded pieces show the original distance. One extra piece shows the gain.",
+                "sv": "Fyra färgade delar visar den ursprungliga sträckan. En extra del visar ökningen."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Divide the gain by the original, then multiply by 100. For criteria met, divide the number met by the total.",
+                "sv": "Dela ökningen med det ursprungliga värdet och multiplicera med 100. Dela antalet uppfyllda kriterier med antalet kriterier totalt."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Percentage change",
+                "sv": "Förändring i procent"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Use the starting amount as your whole. A change of 2 from a start of 10 is 2/10, or 20%.",
+                "sv": "Utgå från det du hade från början. En ändring med 2 från startvärdet 10 är 2/10, alltså 20 %."
+              }
+            }
+          ],
+          "teaches": [
+            "fractions.percent.change",
+            "fraction",
+            "percent"
+          ]
+        },
+        {
+          "id": "design-comparisons-improvement-model-check",
+          "type": "check",
+          "skill": "fractions.percent.change",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What fraction of the original is the gain?",
+              "sv": "Hur stor del av det ursprungliga värdet är ökningen?"
+            },
+            "options": [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "1/5",
+                "sv": "1/5"
+              },
+              {
+                "en": "4/5",
+                "sv": "4/5"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "design-comparisons-improvement-model",
+          "feedback": {
+            "en": "Divide the gain by the original, then multiply by 100. For criteria met, divide the number met by the total.",
+            "sv": "Dela ökningen med det ursprungliga värdet och multiplicera med 100. Dela antalet uppfyllda kriterier med antalet kriterier totalt."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "filled": 4
+            }
+          },
+          "uses": [
+            "fractions.percent.change",
+            "fraction"
+          ]
+        },
+        {
+          "id": "design-comparisons-improvement-try",
+          "type": "match",
+          "skill": "fractions.percent.change",
+          "pairs": [
+            [
+              {
+                "en": "Gain 10 from 50",
+                "sv": "Ökar med 10 från 50"
+              },
+              {
+                "en": "20%",
+                "sv": "20 %"
+              }
+            ],
+            [
+              {
+                "en": "Gain 10 from 40",
+                "sv": "Ökar med 10 från 40"
+              },
+              {
+                "en": "25%",
+                "sv": "25 %"
+              }
+            ],
+            [
+              {
+                "en": "Gain 10 from 20",
+                "sv": "Ökar med 10 från 20"
+              },
+              {
+                "en": "50%",
+                "sv": "50 %"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.percent.change",
+            "percent"
+          ]
+        },
+        {
+          "id": "design-comparisons-improvement-worked",
+          "type": "worked",
+          "skill": "fractions.percent.change",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Before",
+                  "sv": "Före"
+                },
+                {
+                  "en": "120 cm",
+                  "sv": "120 cm"
+                },
+                {
+                  "en": "After",
+                  "sv": "Efter"
+                },
+                {
+                  "en": "150 cm",
+                  "sv": "150 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The gain is 30 cm. Compare it with the original 120 cm.",
+            "sv": "Sträckan ökade med 30 cm. Jämför ökningen med sträckan före ändringen, 120 cm."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The gain is 30 cm. Compare it with the original 120 cm.",
+                "sv": "Sträckan ökade med 30 cm. Jämför ökningen med sträckan före ändringen, 120 cm."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-comparisons-improvement-worked-check",
+          "type": "check",
+          "skill": "fractions.percent.change",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the percentage increase?",
+              "sv": "Hur stor är ökningen i procent?"
+            },
+            "answer": 25
+          },
+          "why": "design-comparisons-improvement-worked",
+          "feedback": {
+            "en": "The gain is 30 cm. Compare it with the original 120 cm.",
+            "sv": "Sträckan ökade med 30 cm. Jämför ökningen med sträckan före ändringen, 120 cm."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Before",
+                  "sv": "Före"
+                },
+                {
+                  "en": "120 cm",
+                  "sv": "120 cm"
+                },
+                {
+                  "en": "After",
+                  "sv": "Efter"
+                },
+                {
+                  "en": "150 cm",
+                  "sv": "150 cm"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.percent.change",
+            "percent"
+          ]
+        },
+        {
+          "id": "design-comparisons-improvement-check",
+          "type": "check",
+          "skill": "fractions.percent.change",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A design meets 6 out of 8 criteria. What percentage does it meet?",
+              "sv": "En ramp uppfyller 6 av 8 kriterier. Hur stor andel av kriterierna är det i procent?"
+            },
+            "answer": 75
+          },
+          "why": "design-comparisons-improvement-worked",
+          "feedback": {
+            "en": "Divide the 6 criteria met by the 8 total. Then multiply by 100 for a percentage.",
+            "sv": "Dela de 6 uppfyllda kriterierna med alla 8. Multiplicera sedan med 100 för att få procent."
+          },
+          "uses": [
+            "fractions.percent.change",
+            "percent"
+          ]
+        },
+        {
+          "id": "design-comparisons-improvement-reflect",
+          "type": "reflect",
+          "skill": "fractions.percent.change",
+          "prompt": {
+            "en": "Why can the same gain give different percentages for two ramps?",
+            "sv": "Varför kan samma ökning ge olika procenttal för två ramper?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.percent.change",
+            "percent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.data.design-comparisons.design-bars",
+      "subject": "maths",
+      "unit": "maths.data.design-comparisons",
+      "skills": [
+        "data.charts.bar"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Data and probability"
+      },
+      "level": 4,
+      "prerequisites": [
+        "maths.data.design-comparisons.improvement"
+      ],
+      "title": {
+        "en": "Choose bars for categories",
+        "sv": "Stapeldiagram för kategorier"
+      },
+      "summary": {
+        "en": "Use a bar chart to compare different ramp designs. Use one scale for all the bars and start it at zero.",
+        "sv": "Visa de olika rampmodellerna i ett stapeldiagram. Använd samma skala för alla staplar och låt den börja vid noll."
+      },
+      "beats": [
+        {
+          "id": "design-comparisons-design-bars-model",
+          "type": "explainer",
+          "skill": "data.charts.bar",
+          "scene": {
+            "kit": "dataChart",
+            "props": {
+              "chart": {
+                "kind": "bar",
+                "labels": [
+                  {
+                    "en": "A",
+                    "sv": "A"
+                  },
+                  {
+                    "en": "B",
+                    "sv": "B"
+                  },
+                  {
+                    "en": "C",
+                    "sv": "C"
+                  },
+                  {
+                    "en": "D",
+                    "sv": "D"
+                  }
+                ],
+                "values": [
+                  2,
+                  3,
+                  1,
+                  4
+                ],
+                "xLabel": {
+                  "en": "Ramp",
+                  "sv": "Ramp"
+                },
+                "yLabel": {
+                  "en": "Mean roll distance (m)",
+                  "sv": "Genomsnittlig rullsträcka (m)"
+                },
+                "yMin": 0,
+                "yMax": 5,
+                "yStep": 1
+              }
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "chart",
+              "caption": {
+                "en": "Each bar shows the mean roll distance for one ramp. Read the metres on the left.",
+                "sv": "Varje stapel visar hur långt det rullar i genomsnitt på en ramp. Läs av antalet meter på skalan till vänster."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "chart",
+              "caption": {
+                "en": "Use a bar chart to compare different ramp designs. Use one scale for all the bars and start it at zero.",
+                "sv": "Visa de olika rampmodellerna i ett stapeldiagram. Använd samma skala för alla staplar och låt den börja vid noll."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Read the scale",
+                "sv": "Läs av skalan"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Check the gap between marks. If the labels go 0, 5, 10, each step stands for five.",
+                "sv": "Kolla avståndet mellan markeringarna. Står det 0, 5, 10 betyder varje steg fem."
+              }
+            }
+          ],
+          "teaches": [
+            "data.charts.bar",
+            "mean"
+          ]
+        },
+        {
+          "id": "design-comparisons-design-bars-model-check",
+          "type": "check",
+          "skill": "data.charts.bar",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which design has the greatest mean here?",
+              "sv": "Vilken ramp har störst medelvärde här?"
+            },
+            "options": [
+              {
+                "en": "A",
+                "sv": "A"
+              },
+              {
+                "en": "C",
+                "sv": "C"
+              },
+              {
+                "en": "D",
+                "sv": "D"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "design-comparisons-design-bars-model",
+          "feedback": {
+            "en": "Use a bar chart to compare different ramp designs. Use one scale for all the bars and start it at zero.",
+            "sv": "Visa de olika rampmodellerna i ett stapeldiagram. Använd samma skala för alla staplar och låt den börja vid noll."
+          },
+          "scene": {
+            "kit": "dataChart",
+            "props": {
+              "chart": {
+                "kind": "bar",
+                "labels": [
+                  {
+                    "en": "A",
+                    "sv": "A"
+                  },
+                  {
+                    "en": "B",
+                    "sv": "B"
+                  },
+                  {
+                    "en": "C",
+                    "sv": "C"
+                  },
+                  {
+                    "en": "D",
+                    "sv": "D"
+                  }
+                ],
+                "values": [
+                  2,
+                  3,
+                  1,
+                  4
+                ],
+                "xLabel": {
+                  "en": "Ramp",
+                  "sv": "Ramp"
+                },
+                "yLabel": {
+                  "en": "Mean roll distance (m)",
+                  "sv": "Genomsnittlig rullsträcka (m)"
+                },
+                "yMin": 0,
+                "yMax": 5,
+                "yStep": 1
+              }
+            }
+          },
+          "uses": [
+            "data.charts.bar",
+            "mean"
+          ]
+        },
+        {
+          "id": "design-comparisons-design-bars-try",
+          "type": "match",
+          "skill": "data.charts.bar",
+          "pairs": [
+            [
+              {
+                "en": "Ramp name",
+                "sv": "Rampnamn"
+              },
+              {
+                "en": "Category label",
+                "sv": "Kategorins namn"
+              }
+            ],
+            [
+              {
+                "en": "Mean roll distance",
+                "sv": "Genomsnittlig rullsträcka"
+              },
+              {
+                "en": "Bar length",
+                "sv": "Stapelns längd"
+              }
+            ],
+            [
+              {
+                "en": "Zero",
+                "sv": "Noll"
+              },
+              {
+                "en": "Common starting point",
+                "sv": "Gemensam startpunkt"
+              }
+            ]
+          ],
+          "uses": [
+            "data.charts.bar",
+            "mean"
+          ]
+        },
+        {
+          "id": "design-comparisons-design-bars-worked",
+          "type": "worked",
+          "skill": "data.charts.bar",
+          "scene": {
+            "kit": "dataChart",
+            "props": {
+              "chart": {
+                "kind": "bar",
+                "labels": [
+                  {
+                    "en": "A",
+                    "sv": "A"
+                  },
+                  {
+                    "en": "B",
+                    "sv": "B"
+                  },
+                  {
+                    "en": "C",
+                    "sv": "C"
+                  }
+                ],
+                "values": [
+                  3,
+                  1,
+                  4
+                ],
+                "xLabel": {
+                  "en": "Ramp",
+                  "sv": "Ramp"
+                },
+                "yLabel": {
+                  "en": "Mean roll distance (m)",
+                  "sv": "Genomsnittlig rullsträcka (m)"
+                },
+                "yMin": 0,
+                "yMax": 5,
+                "yStep": 1
+              }
+            }
+          },
+          "previewText": {
+            "en": "Each step on the scale is one metre. All bars start at zero.",
+            "sv": "Varje steg på skalan är en meter. Alla staplar börjar på noll."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Each step on the scale is one metre. All bars start at zero.",
+                "sv": "Varje steg på skalan är en meter. Alla staplar börjar på noll."
+              },
+              "highlight": "chart",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "design-comparisons-design-bars-worked-check",
+          "type": "check",
+          "skill": "data.charts.bar",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many metres greater is C's mean than B's?",
+              "sv": "Hur många meter större är C:s medelvärde än B:s?"
+            },
+            "answer": 3
+          },
+          "why": "design-comparisons-design-bars-worked",
+          "feedback": {
+            "en": "Imagine that each block is one metre. Compare the lengths from their common start.",
+            "sv": "Tänk dig att varje ruta motsvarar en meter. Jämför hur långt staplarna når från samma startpunkt."
+          },
+          "scene": {
+            "kit": "dataChart",
+            "props": {
+              "chart": {
+                "kind": "bar",
+                "labels": [
+                  {
+                    "en": "A",
+                    "sv": "A"
+                  },
+                  {
+                    "en": "B",
+                    "sv": "B"
+                  },
+                  {
+                    "en": "C",
+                    "sv": "C"
+                  }
+                ],
+                "values": [
+                  3,
+                  1,
+                  4
+                ],
+                "xLabel": {
+                  "en": "Ramp",
+                  "sv": "Ramp"
+                },
+                "yLabel": {
+                  "en": "Mean roll distance (m)",
+                  "sv": "Genomsnittlig rullsträcka (m)"
+                },
+                "yMin": 0,
+                "yMax": 5,
+                "yStep": 1
+              }
+            }
+          },
+          "uses": [
+            "data.charts.bar",
+            "mean"
+          ]
+        },
+        {
+          "id": "design-comparisons-design-bars-check",
+          "type": "check",
+          "skill": "data.charts.bar",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which chart compares the means of four ramp designs most directly?",
+              "sv": "Vilket diagram jämför medelvärdena för fyra ramper tydligast?"
+            },
+            "options": [
+              {
+                "en": "Bar chart",
+                "sv": "Stapeldiagram"
+              },
+              {
+                "en": "Pie chart",
+                "sv": "Cirkeldiagram"
+              },
+              {
+                "en": "Map",
+                "sv": "Karta"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "design-comparisons-design-bars-worked",
+          "feedback": {
+            "en": "Use a bar chart to compare different ramp designs. Use one scale for all the bars and start it at zero.",
+            "sv": "Visa de olika rampmodellerna i ett stapeldiagram. Använd samma skala för alla staplar och låt den börja vid noll."
+          },
+          "uses": [
+            "data.charts.bar"
+          ]
+        },
+        {
+          "id": "design-comparisons-design-bars-reflect",
+          "type": "reflect",
+          "skill": "data.charts.bar",
+          "prompt": {
+            "en": "What labels would make the bar lengths easy to interpret?",
+            "sv": "Vilka etiketter hjälper dig att förstå vad längden på staplarna betyder?"
+          },
+          "mode": "text",
+          "uses": [
+            "data.charts.bar"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "9-7",
+      "lessons": [
+        "maths.data.design-comparisons.mean-range",
+        "maths.data.design-comparisons.criteria",
+        "maths.data.design-comparisons.improvement",
+        "maths.data.design-comparisons.design-bars"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "9-7",
+      "q": 0,
+      "beat": "design-comparisons-mean-range-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "9-7",
+      "q": 1,
+      "beat": "design-comparisons-mean-range-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "9-7",
+      "q": 2,
+      "beat": "design-comparisons-mean-range-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "9-7",
+      "q": 3,
+      "beat": "design-comparisons-mean-range-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "9-7",
+      "q": 10,
+      "beat": "design-comparisons-mean-range-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "9-7",
+      "q": 4,
+      "beat": "design-comparisons-criteria-model",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "9-7",
+      "q": 5,
+      "beat": "design-comparisons-criteria-worked",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "9-7",
+      "q": 11,
+      "beat": "design-comparisons-criteria-model",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "9-7",
+      "q": 6,
+      "beat": "design-comparisons-improvement-worked",
+      "skill": "fractions.percent.change"
+    },
+    {
+      "mission": "9-7",
+      "q": 7,
+      "beat": "design-comparisons-improvement-worked",
+      "skill": "fractions.percent.change"
+    },
+    {
+      "mission": "9-7",
+      "q": 8,
+      "beat": "design-comparisons-improvement-worked",
+      "skill": "fractions.percent.change"
+    },
+    {
+      "mission": "9-7",
+      "q": 9,
+      "beat": "design-comparisons-design-bars-model",
+      "skill": "data.charts.bar"
+    }
+  ]
+}

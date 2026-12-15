@@ -1,0 +1,693 @@
+{
+  "unit": "writing.writing.fair-test-report",
+  "lessons": [
+    {
+      "id": "writing.writing.fair-test-report.plan-the-sections",
+      "subject": "writing",
+      "unit": "writing.writing.fair-test-report",
+      "skills": [
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Turn notes into report sections"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Turn notes into report sections",
+        "sv": "Rapportens delar"
+      },
+      "summary": {
+        "en": "Start with Aim, Hypothesis, Variables and Method. Give the question, prediction, fair-test details and procedure.",
+        "sv": "Börja med ”Syfte”, ”Hypotes”, ”Variabler” och ”Metod”. Skriv vad du undersöker och förutspår. Beskriv hur du gör och vad som förblir likadant."
+      },
+      "beats": [
+        {
+          "id": "fair-test-report-plan-the-sections-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Aim",
+                  "sv": "Syfte"
+                },
+                {
+                  "en": "Hypothesis",
+                  "sv": "Hypotes"
+                },
+                {
+                  "en": "Variables",
+                  "sv": "Variabler"
+                },
+                {
+                  "en": "Method",
+                  "sv": "Metod"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Start with Aim, Hypothesis, Variables and Method. Give the question, prediction, fair-test details and procedure.",
+                "sv": "Börja med ”Syfte”, ”Hypotes”, ”Variabler” och ”Metod”. Skriv vad du undersöker och förutspår. Beskriv hur du gör och vad som förblir likadant."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Finish with Results, Conclusion and Evaluation. Give measurements, interpret the pattern and suggest an improvement.",
+                "sv": "Avsluta med resultat, slutsats och utvärdering. Visa mätvärden, tolka mönstret och föreslå en förbättring."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which heading lists what stayed the same?",
+                "sv": "Under vilken rubrik skriver du vad som var likadant i alla försök?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which heading lists what stayed the same?",
+                    "sv": "Under vilken rubrik skriver du vad som var likadant i alla försök?"
+                  },
+                  "options": [
+                    {
+                      "en": "Variables",
+                      "sv": "Variabler"
+                    },
+                    {
+                      "en": "Results",
+                      "sv": "Resultat"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Predict in Hypothesis. Describe completed actions in Method using past tense and passive voice.",
+                  "sv": "Skriv vad du tror kommer att hända under ”Hypotes”. Under ”Metod” beskriver du vad som gjordes. Använd dåtid och passiv form."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Report sections",
+                "sv": "Rapportens delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“We measured each roll” belongs in the method. “The car rolled 40 cm” belongs in the results.",
+                "sv": "”Vi mätte varje åk” hör till metoden. ”Bilen rullade 40 cm” hör till resultatet."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.events.sequence",
+            "turn-notes-into-report-sections"
+          ],
+          "teaches": [
+            "read-comp.events.sequence",
+            "turn-notes-into-report-sections",
+            "hypothesis",
+            "evidence"
+          ]
+        },
+        {
+          "id": "fair-test-report-plan-the-sections-match",
+          "type": "match",
+          "skill": "read-comp.events.sequence",
+          "pairs": [
+            [
+              {
+                "en": "Aim",
+                "sv": "Syfte"
+              },
+              {
+                "en": "Does wheel size affect roll distance?",
+                "sv": "Påverkar hjulstorleken hur långt bilen rullar?"
+              }
+            ],
+            [
+              {
+                "en": "Hypothesis",
+                "sv": "Hypotes"
+              },
+              {
+                "en": "Larger wheels may roll farther because they cross bumps more easily.",
+                "sv": "Bilen kan rulla längre med större hjul eftersom de lättare tar sig över ojämnheter."
+              }
+            ],
+            [
+              {
+                "en": "Variables",
+                "sv": "Variabler"
+              },
+              {
+                "en": "We changed the wheel size and measured the distance. The surface and start line stayed the same.",
+                "sv": "Vi ändrade hjulstorleken och mätte sträckan. Underlaget och startlinjen var desamma."
+              }
+            ],
+            [
+              {
+                "en": "Method",
+                "sv": "Metod"
+              },
+              {
+                "en": "The car was released from the marked line.",
+                "sv": "Bilen släpptes från den markerade linjen."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.events.sequence",
+            "turn-notes-into-report-sections",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "fair-test-report-plan-the-sections-worked",
+          "type": "worked",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Board width",
+                  "sv": "Brädans bredd"
+                },
+                {
+                  "en": "Bending",
+                  "sv": "Böjning"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Aim: Find out whether board width changes how much it bends.",
+            "sv": "Syfte: Ta reda på om brädans bredd påverkar hur mycket den böjs."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Aim: Find out whether board width changes how much it bends.",
+                "sv": "Syfte: Ta reda på om brädans bredd påverkar hur mycket den böjs."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Use a prediction with a reason before describing the test.",
+                "sv": "Skriv vad du tror kommer att hända och varför innan du beskriver försöket."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which line fits the hypothesis?",
+                  "sv": "Vilken rad passar som hypotes?"
+                },
+                "options": [
+                  {
+                    "en": "The narrow board bent 4 mm.",
+                    "sv": "Den smala brädan böjdes 4 mm."
+                  },
+                  {
+                    "en": "A wider board may bend less because more wood supports the load.",
+                    "sv": "En bredare bräda kan böjas mindre eftersom mer trä bär lasten."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Predict in Hypothesis. Describe completed actions in Method using past tense and passive voice.",
+                "sv": "Skriv vad du tror kommer att hända under ”Hypotes”. Under ”Metod” beskriver du vad som gjordes. Använd dåtid och passiv form."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.events.sequence",
+            "turn-notes-into-report-sections",
+            "hypothesis",
+            "evidence"
+          ]
+        },
+        {
+          "id": "fair-test-report-plan-the-sections-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "fair-test-report-plan-the-sections-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which line fits the method in a finished report?",
+              "sv": "Vilken mening passar under ”Metod” i en färdig rapport?"
+            },
+            "options": [
+              {
+                "en": "Place a weight on the board.",
+                "sv": "Lägg en vikt på brädan."
+              },
+              {
+                "en": "A weight was placed in the middle of the board.",
+                "sv": "En vikt placerades mitt på brädan."
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Predict in Hypothesis. Describe completed actions in Method using past tense and passive voice.",
+            "sv": "Skriv vad du tror kommer att hända under ”Hypotes”. Under ”Metod” beskriver du vad som gjordes. Använd dåtid och passiv form."
+          },
+          "uses": [
+            "read-comp.events.sequence",
+            "turn-notes-into-report-sections"
+          ]
+        },
+        {
+          "id": "fair-test-report-plan-the-sections-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which note will you put under Variables?",
+            "sv": "Vilken anteckning ska du lägga under ”Variabler”?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.events.sequence",
+            "turn-notes-into-report-sections"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing.writing.fair-test-report.evidence-and-evaluation",
+      "subject": "writing",
+      "unit": "writing.writing.fair-test-report",
+      "skills": [
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Support your report with measurements"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Support your report with measurements",
+        "sv": "Mätvärden som belägg"
+      },
+      "summary": {
+        "en": "Pull at least three numbers from your notes. Include units and say what each number measures.",
+        "sv": "Välj minst tre mätvärden ur dina anteckningar. Skriv vad du mätte och vilken enhet du använde för varje värde."
+      },
+      "beats": [
+        {
+          "id": "fair-test-report-evidence-and-evaluation-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Results",
+                  "sv": "Resultat"
+                },
+                {
+                  "en": "Conclusion",
+                  "sv": "Slutsats"
+                },
+                {
+                  "en": "Evaluation",
+                  "sv": "Utvärdering"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Pull at least three numbers from your notes. Include units and say what each number measures.",
+                "sv": "Välj minst tre mätvärden ur dina anteckningar. Skriv vad du mätte och vilken enhet du använde för varje värde."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use your results to answer the aim. Then suggest a change that addresses a limitation.",
+                "sv": "Använd resultaten för att svara på frågan du ställde under ”Syfte”. Föreslå sedan en ändring som löser ett problem med försöket."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Where should you suggest a better way to position the ruler next time?",
+                "sv": "Under vilken rubrik föreslår du hur linjalen kan ligga bättre nästa gång?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Where should you suggest a better way to position the ruler next time?",
+                    "sv": "Under vilken rubrik föreslår du hur linjalen kan ligga bättre nästa gång?"
+                  },
+                  "options": [
+                    {
+                      "en": "Results",
+                      "sv": "Resultat"
+                    },
+                    {
+                      "en": "Evaluation",
+                      "sv": "Utvärdering"
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Keep the numbers in Results. Use them to support your Conclusion and improve the method in Evaluation.",
+                  "sv": "Skriv mätvärdena under ”Resultat”. Använd dem som stöd för slutsatsen och föreslå hur metoden kan förbättras under ”Utvärdering”."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Claim and evidence",
+                "sv": "Påstående och belägg"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The new wheel rolls farther” is a claim. A record showing 8 metres instead of 5 in the same test is evidence that supports it.",
+                "sv": "”Det nya hjulet rullar längre” är ett påstående. Ett resultat på 8 meter i stället för 5 i samma test är ett belägg som stöder det."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Old wheel · 5 m",
+                      "sv": "Gammalt hjul · 5 m"
+                    },
+                    {
+                      "en": "New wheel · 8 m",
+                      "sv": "Nytt hjul · 8 m"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "From prediction to conclusion",
+                "sv": "Från gissning till slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A prediction says what you expect before a test. A conclusion tells what the results show afterwards.",
+                "sv": "En förutsägelse berättar vad du tror före ett test. En slutsats berättar vad resultaten visar efteråt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Before · prediction",
+                      "sv": "Före · förutsägelse"
+                    },
+                    {
+                      "en": "After · conclusion",
+                      "sv": "Efter · slutsats"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "support-your-report-with-measurements"
+          ],
+          "teaches": [
+            "read-comp.evidence.support",
+            "support-your-report-with-measurements",
+            "conclusion",
+            "evidence"
+          ]
+        },
+        {
+          "id": "fair-test-report-evidence-and-evaluation-match",
+          "type": "match",
+          "skill": "read-comp.evidence.support",
+          "pairs": [
+            [
+              {
+                "en": "Results",
+                "sv": "Resultat"
+              },
+              {
+                "en": "At 10 cm, the mean was 71 cm. At 20 cm, it was 94 cm.",
+                "sv": "Vid 10 cm var medelvärdet 71 cm. Vid 20 cm var det 94 cm."
+              }
+            ],
+            [
+              {
+                "en": "Conclusion",
+                "sv": "Slutsats"
+              },
+              {
+                "en": "The higher setting gave a longer mean distance in this test.",
+                "sv": "Med den högre inställningen rullade bilen i genomsnitt längre i det här försöket."
+              }
+            ],
+            [
+              {
+                "en": "Evaluation",
+                "sv": "Utvärdering"
+              },
+              {
+                "en": "The ruler shifted. Tape it down to keep the zero mark fixed.",
+                "sv": "Linjalen flyttade sig. Tejpa den så att nollmarkeringen ligger kvar."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "support-your-report-with-measurements",
+            "conclusion"
+          ]
+        },
+        {
+          "id": "fair-test-report-evidence-and-evaluation-worked",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Small wheels",
+                  "sv": "Små hjul"
+                },
+                {
+                  "en": "48 cm",
+                  "sv": "48 cm"
+                },
+                {
+                  "en": "Large wheels",
+                  "sv": "Stora hjul"
+                },
+                {
+                  "en": "62 cm",
+                  "sv": "62 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Small wheels averaged 48 cm. Large wheels averaged 62 cm.",
+            "sv": "Med små hjul rullade bilen i snitt 48 cm, med stora 62 cm."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Small wheels averaged 48 cm. Large wheels averaged 62 cm.",
+                "sv": "Med små hjul rullade bilen i snitt 48 cm, med stora 62 cm."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The conclusion should compare these two results.",
+                "sv": "Slutsatsen ska jämföra de två resultaten."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which conclusion stays within what this test shows?",
+                  "sv": "Vilken slutsats håller sig till det som försöket visar?"
+                },
+                "options": [
+                  {
+                    "en": "Large wheels work best on every surface.",
+                    "sv": "Stora hjul fungerar bäst på alla underlag."
+                  },
+                  {
+                    "en": "In this test, the large wheels rolled farther on average.",
+                    "sv": "I det här försöket rullade bilen i genomsnitt längre med stora hjul."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Keep the numbers in Results. Use them to support your Conclusion and improve the method in Evaluation.",
+                "sv": "Skriv mätvärdena under ”Resultat”. Använd dem som stöd för slutsatsen och föreslå hur metoden kan förbättras under ”Utvärdering”."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "support-your-report-with-measurements",
+            "conclusion"
+          ]
+        },
+        {
+          "id": "fair-test-report-evidence-and-evaluation-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "fair-test-report-evidence-and-evaluation-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The car hit a wall on some runs. Which change addresses that limitation?",
+              "sv": "Bilen slog i en vägg i vissa försök. Vilken ändring löser det problemet?"
+            },
+            "options": [
+              {
+                "en": "Use a clear path with room for the full roll.",
+                "sv": "Använd en fri sträcka där bilen kan rulla hela vägen."
+              },
+              {
+                "en": "Label the car with a new name.",
+                "sv": "Sätt en etikett med ett nytt namn på bilen."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Keep the numbers in Results. Use them to support your Conclusion and improve the method in Evaluation.",
+            "sv": "Skriv mätvärdena under ”Resultat”. Använd dem som stöd för slutsatsen och föreslå hur metoden kan förbättras under ”Utvärdering”."
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "support-your-report-with-measurements"
+          ]
+        },
+        {
+          "id": "fair-test-report-evidence-and-evaluation-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which two measurements will you compare to support your conclusion?",
+            "sv": "Vilka två mätvärden ska du jämföra för att stödja slutsatsen?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.evidence.support",
+            "support-your-report-with-measurements",
+            "conclusion",
+            "evidence"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "9-9",
+      "lessons": [
+        "writing.writing.fair-test-report.plan-the-sections",
+        "writing.writing.fair-test-report.evidence-and-evaluation"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "9-9",
+      "q": 0,
+      "beat": "fair-test-report-evidence-and-evaluation-worked",
+      "skill": "read-comp.evidence.support"
+    }
+  ]
+}

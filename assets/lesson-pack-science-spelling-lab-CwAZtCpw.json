@@ -1,0 +1,1321 @@
+{
+  "unit": "english.english-lang.science-spelling-lab",
+  "lessons": [
+    {
+      "id": "english.english-lang.science-spelling-lab.notice-letter-groups",
+      "subject": "english",
+      "unit": "english.english-lang.science-spelling-lab",
+      "skills": [
+        "english-lang.words.spelling"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "English language"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Notice tricky letter groups",
+        "sv": "Knepiga bokstavsgrupper"
+      },
+      "summary": {
+        "en": "Use letter groups and related words to check spelling.",
+        "sv": "Använd bokstavsgrupper och besläktade ord för att kontrollera stavningen."
+      },
+      "beats": [
+        {
+          "id": "notice-letter-groups-model",
+          "type": "explainer",
+          "skill": "english-lang.words.spelling",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "temper + ature",
+                  "sv": "temper + ature",
+                  "englishPractice": true
+                },
+                {
+                  "en": "sep + a + rate",
+                  "sv": "sep + a + rate",
+                  "englishPractice": true
+                },
+                {
+                  "en": "occur → occurred",
+                  "sv": "occur → occurred",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Break a long word into groups you can picture. Keep the middle a in separate.",
+                "sv": "Dela upp långa ord i grupper du kan se framför dig. Behåll a i mitten av separate."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Temperature keeps the letters of temper at the start. In accurate, notice the double c.",
+                "sv": "Temperature börjar med bokstäverna i temper. Lägg märke till dubbelt c i accurate."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Occur ends in a stressed syllable. Double its final r before ed.",
+                "sv": "I ”occur” ligger betoningen på sista stavelsen. Dubbla r:et innan du lägger till ”ed”."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Check the letters",
+                "sv": "Kolla bokstäverna"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Split a long word into chunks you can remember. In “different”, dif + fer + ent helps you spot both f letters.",
+                "sv": "Dela upp långa ord i bitar som du minns. I ”different” hjälper dif + fer + ent dig att se båda f:en."
+              }
+            }
+          ],
+          "teaches": [
+            "english-lang.words.spelling",
+            "notice-tricky-letter-groups"
+          ]
+        },
+        {
+          "id": "notice-letter-groups-model-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which spelling doubles the final r of occur before ed?",
+              "sv": "Vilken stavning dubblar sista r:et i occur före ed?"
+            },
+            "options": [
+              {
+                "en": "occured",
+                "sv": "occured",
+                "englishPractice": true
+              },
+              {
+                "en": "occurred",
+                "sv": "occurred",
+                "englishPractice": true
+              },
+              {
+                "en": "ocurred",
+                "sv": "ocurred",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "notice-letter-groups-model",
+          "feedback": {
+            "en": "Keep both c letters in occur, then double the r before ed.",
+            "sv": "Behåll båda c:na i occur och dubbla sedan r:et före ed."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "temper + ature",
+                  "sv": "temper + ature",
+                  "englishPractice": true
+                },
+                {
+                  "en": "sep + a + rate",
+                  "sv": "sep + a + rate",
+                  "englishPractice": true
+                },
+                {
+                  "en": "occur → occurred",
+                  "sv": "occur → occurred",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.spelling",
+            "notice-tricky-letter-groups"
+          ]
+        },
+        {
+          "id": "notice-letter-groups-interact",
+          "skill": "english-lang.words.spelling",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "accurate",
+                "sv": "accurate",
+                "englishPractice": true
+              },
+              {
+                "en": "notice the double c",
+                "sv": "lägg märke till dubbelt c"
+              }
+            ],
+            [
+              {
+                "en": "pressure",
+                "sv": "pressure",
+                "englishPractice": true
+              },
+              {
+                "en": "notice the double s",
+                "sv": "lägg märke till dubbelt s"
+              }
+            ],
+            [
+              {
+                "en": "definitely",
+                "sv": "definitely",
+                "englishPractice": true
+              },
+              {
+                "en": "keep finite in the middle",
+                "sv": "behåll finite i mitten"
+              }
+            ],
+            [
+              {
+                "en": "receive",
+                "sv": "receive",
+                "englishPractice": true
+              },
+              {
+                "en": "use ei after c in this word",
+                "sv": "skriv ei efter c i det här ordet"
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.words.spelling",
+            "notice-tricky-letter-groups"
+          ]
+        },
+        {
+          "id": "notice-letter-groups-work",
+          "type": "worked",
+          "skill": "english-lang.words.spelling",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "dist + ance",
+                  "sv": "dist + ance",
+                  "englishPractice": true
+                },
+                {
+                  "en": "distance",
+                  "sv": "distance",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Break distance after dist. Picture the a at the start of ance.",
+            "sv": "Dela upp ”distance” i ”dist” och ”ance”. Lägg märke till a:et i början av ”ance”."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Break distance after dist. Picture the a at the start of ance.",
+                "sv": "Dela upp ”distance” i ”dist” och ”ance”. Lägg märke till a:et i början av ”ance”."
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "dist + ance",
+                      "sv": "dist + ance",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "The ___ to the mark.",
+                      "sv": "The ___ to the mark.",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              },
+              "highlight": "tiles",
+              "show": {
+                "en": "Use the groups to finish the label for a diagram.",
+                "sv": "Använd bokstavsgrupperna för att fylla i etiketten på bilden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "notice-letter-groups-work-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which spelling belongs in the gap?",
+              "sv": "Vilken stavning passar i luckan?"
+            },
+            "options": [
+              {
+                "en": "distence",
+                "sv": "distence",
+                "englishPractice": true
+              },
+              {
+                "en": "distance",
+                "sv": "distance",
+                "englishPractice": true
+              },
+              {
+                "en": "distanse",
+                "sv": "distanse",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "notice-letter-groups-work",
+          "feedback": {
+            "en": "The last group is ance, with a and c.",
+            "sv": "Den sista gruppen är ance, med a och c."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "dist + ance",
+                  "sv": "dist + ance",
+                  "englishPractice": true
+                },
+                {
+                  "en": "The ___ to the mark.",
+                  "sv": "The ___ to the mark.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.spelling",
+            "notice-tricky-letter-groups"
+          ]
+        },
+        {
+          "id": "notice-letter-groups-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "why": "notice-letter-groups-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which spelling keeps finite together?",
+              "sv": "I vilken stavning står bokstäverna i finite tillsammans?"
+            },
+            "options": [
+              {
+                "en": "definitely",
+                "sv": "definitely",
+                "englishPractice": true
+              },
+              {
+                "en": "definately",
+                "sv": "definately",
+                "englishPractice": true
+              },
+              {
+                "en": "definitly",
+                "sv": "definitly",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Add de before finite and ly after it.",
+            "sv": "Börja med ”de”, lägg till ”finite” och avsluta med ”ly”."
+          },
+          "uses": [
+            "english-lang.words.spelling",
+            "notice-tricky-letter-groups"
+          ]
+        },
+        {
+          "id": "notice-letter-groups-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which letter group will you picture to check a word?",
+            "sv": "Vilken bokstavsgrupp kan du se framför dig för att minnas stavningen?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.words.spelling",
+            "notice-tricky-letter-groups"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.science-spelling-lab.science-word-endings",
+      "subject": "english",
+      "unit": "english.english-lang.science-spelling-lab",
+      "skills": [
+        "english-lang.words.morphology",
+        "english-lang.words.spelling"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "English language"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Build science words",
+        "sv": "Så bildas NO-ord"
+      },
+      "summary": {
+        "en": "Spot the base and ending in science vocabulary.",
+        "sv": "Hitta grundorden och ändelserna i engelska NO-ord."
+      },
+      "beats": [
+        {
+          "id": "science-word-endings-model",
+          "type": "explainer",
+          "skill": "english-lang.words.morphology",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "equip + ment",
+                  "sv": "equip + ment",
+                  "englishPractice": true
+                },
+                {
+                  "en": "react + ion",
+                  "sv": "react + ion",
+                  "englishPractice": true
+                },
+                {
+                  "en": "electric + ian",
+                  "sv": "electric + ian",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Equipment keeps the base equip with one p and adds ment.",
+                "sv": "Equipment behåller grundordet equip med ett p och får ändelsen ment."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Reaction ends in tion. The t is already part of react.",
+                "sv": "”Reaction” bildas av ”react” och ”ion”. T:et finns redan i grundordet."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Electrician ends in cian, a spelling you see in some jobs. The c comes from electric.",
+                "sv": "Electrician slutar på cian, som finns i vissa engelska yrkesnamn. Bokstaven c kommer från electric."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "english-lang.words.morphology",
+            "build-science-words",
+            "conclusion",
+            "inference"
+          ]
+        },
+        {
+          "id": "science-word-endings-model-check",
+          "type": "check",
+          "skill": "english-lang.words.morphology",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word adds ment to equip?",
+              "sv": "Vilket ord lägger till ment efter equip?"
+            },
+            "options": [
+              {
+                "en": "equippment",
+                "sv": "equippment",
+                "englishPractice": true
+              },
+              {
+                "en": "equipment",
+                "sv": "equipment",
+                "englishPractice": true
+              },
+              {
+                "en": "equipmant",
+                "sv": "equipmant",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "science-word-endings-model",
+          "feedback": {
+            "en": "Equip has one p. Adding ment keeps that spelling.",
+            "sv": "Equip har ett p. Ändelsen ment ändrar inte den stavningen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "equip + ment",
+                  "sv": "equip + ment",
+                  "englishPractice": true
+                },
+                {
+                  "en": "react + ion",
+                  "sv": "react + ion",
+                  "englishPractice": true
+                },
+                {
+                  "en": "electric + ian",
+                  "sv": "electric + ian",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.morphology",
+            "build-science-words"
+          ]
+        },
+        {
+          "id": "science-word-endings-interact",
+          "skill": "english-lang.words.morphology",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "equipment",
+                "sv": "equipment",
+                "englishPractice": true
+              },
+              {
+                "en": "things you use for the work",
+                "sv": "saker du använder i arbetet"
+              }
+            ],
+            [
+              {
+                "en": "reaction",
+                "sv": "reaction",
+                "englishPractice": true
+              },
+              {
+                "en": "what happens in response",
+                "sv": "något som händer som svar på en förändring"
+              }
+            ],
+            [
+              {
+                "en": "electrician",
+                "sv": "electrician",
+                "englishPractice": true
+              },
+              {
+                "en": "a person who works with wiring",
+                "sv": "en person som arbetar med elinstallationer"
+              }
+            ],
+            [
+              {
+                "en": "conclusion",
+                "sv": "conclusion",
+                "englishPractice": true
+              },
+              {
+                "en": "what you infer from results",
+                "sv": "det du kommer fram till utifrån resultaten"
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.words.morphology",
+            "build-science-words",
+            "conclusion",
+            "inference"
+          ]
+        },
+        {
+          "id": "science-word-endings-work",
+          "type": "worked",
+          "skill": "english-lang.words.morphology",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "observe",
+                  "sv": "observe",
+                  "englishPractice": true
+                },
+                {
+                  "en": "observation",
+                  "sv": "observation",
+                  "englishPractice": true
+                },
+                {
+                  "en": "conclude → conclusion",
+                  "sv": "conclude → conclusion",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Observation keeps observ and adds ation. Conclusion ends with sion.",
+            "sv": "Observation behåller observ och får ändelsen ation. Conclusion slutar på sion."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Observation keeps observ and adds ation. Conclusion ends with sion.",
+                "sv": "Observation behåller observ och får ändelsen ation. Conclusion slutar på sion."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "observ",
+                      "sv": "observ",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "ation",
+                      "sv": "ation",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              },
+              "highlight": "tiles",
+              "show": {
+                "en": "Fit the two groups together to name something you noticed.",
+                "sv": "Sätt ihop grupperna till ett ord för något du lade märke till."
+              }
+            }
+          ]
+        },
+        {
+          "id": "science-word-endings-work-check",
+          "type": "check",
+          "skill": "english-lang.words.morphology",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word do the tiles spell?",
+              "sv": "Vilket ord får du när du sätter ihop rutorna?"
+            },
+            "options": [
+              {
+                "en": "observasion",
+                "sv": "observasion",
+                "englishPractice": true
+              },
+              {
+                "en": "observation",
+                "sv": "observation",
+                "englishPractice": true
+              },
+              {
+                "en": "obsarvation",
+                "sv": "obsarvation",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "science-word-endings-work",
+          "feedback": {
+            "en": "Observ plus ation makes observation.",
+            "sv": "Observ och ation bildar observation."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "observ",
+                  "sv": "observ",
+                  "englishPractice": true
+                },
+                {
+                  "en": "ation",
+                  "sv": "ation",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.morphology",
+            "build-science-words"
+          ]
+        },
+        {
+          "id": "science-word-endings-check",
+          "type": "check",
+          "skill": "english-lang.words.morphology",
+          "why": "science-word-endings-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which spelling names a person who works with electricity?",
+              "sv": "Hur stavas ordet för en person som arbetar med el?"
+            },
+            "options": [
+              {
+                "en": "electrition",
+                "sv": "electrition",
+                "englishPractice": true
+              },
+              {
+                "en": "electrician",
+                "sv": "electrician",
+                "englishPractice": true
+              },
+              {
+                "en": "electrisian",
+                "sv": "electrisian",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Electric keeps its final c before ian.",
+            "sv": "Electric behåller sitt sista c före ian."
+          },
+          "uses": [
+            "english-lang.words.morphology",
+            "build-science-words"
+          ]
+        },
+        {
+          "id": "science-word-endings-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How do the base and ending help you check a science word?",
+            "sv": "Hur hjälper grundordet och ändelsen dig att kontrollera stavningen av ett fackord?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.words.morphology",
+            "build-science-words"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.science-spelling-lab.more-than-one-finding",
+      "subject": "english",
+      "unit": "english.english-lang.science-spelling-lab",
+      "skills": [
+        "english-lang.words.morphology"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "English language"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Change is to es in some plurals",
+        "sv": "Plural på ”es”"
+      },
+      "summary": {
+        "en": "Form the plurals of analysis and hypothesis.",
+        "sv": "Bilda plural av analysis och hypothesis."
+      },
+      "beats": [
+        {
+          "id": "more-than-one-finding-model",
+          "type": "explainer",
+          "skill": "english-lang.words.morphology",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "one analysis",
+                  "sv": "one analysis",
+                  "englishPractice": true
+                },
+                {
+                  "en": "two analyses",
+                  "sv": "two analyses",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Some science words change their ending to show more than one.",
+                "sv": "Vissa engelska NO-ord byter ändelse i plural."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Analysis ends in is. For the plural, replace that last is with es.",
+                "sv": "Analysis slutar på is. Byt ut sista is mot es för att bilda plural."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Hypothesis follows the same pattern. Keep hypothes and change is to es.",
+                "sv": "Hypothesis följer samma mönster. Behåll hypothes och byt is mot es."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "english-lang.words.morphology",
+            "change-is-to-es-in-some-plurals",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "more-than-one-finding-model-check",
+          "type": "check",
+          "skill": "english-lang.words.morphology",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which ending marks the plural of analysis?",
+              "sv": "Vilken ändelse har pluralformen av analysis?"
+            },
+            "options": [
+              {
+                "en": "is",
+                "sv": "is",
+                "englishPractice": true
+              },
+              {
+                "en": "es",
+                "sv": "es",
+                "englishPractice": true
+              },
+              {
+                "en": "ies",
+                "sv": "ies",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "more-than-one-finding-model",
+          "feedback": {
+            "en": "Analyses keeps analys and ends with es.",
+            "sv": "Analyses behåller analys och slutar på es."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "one analysis",
+                  "sv": "one analysis",
+                  "englishPractice": true
+                },
+                {
+                  "en": "two analyses",
+                  "sv": "two analyses",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.morphology",
+            "change-is-to-es-in-some-plurals"
+          ]
+        },
+        {
+          "id": "more-than-one-finding-interact",
+          "skill": "english-lang.words.morphology",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "one hypothesis",
+              "sv": "one hypothesis",
+              "englishPractice": true
+            },
+            {
+              "en": "three analyses",
+              "sv": "three analyses",
+              "englishPractice": true
+            },
+            {
+              "en": "two hypotheses",
+              "sv": "two hypotheses",
+              "englishPractice": true
+            },
+            {
+              "en": "one analysis",
+              "sv": "one analysis",
+              "englishPractice": true
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Singular",
+              "sv": "Singular"
+            },
+            {
+              "en": "Plural",
+              "sv": "Plural"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "feedback": {
+            "en": "Check the last two letters and the number before the word.",
+            "sv": "Titta på de två sista bokstäverna och talet som står före ordet."
+          },
+          "uses": [
+            "english-lang.words.morphology",
+            "change-is-to-es-in-some-plurals",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "more-than-one-finding-work",
+          "type": "worked",
+          "skill": "english-lang.words.morphology",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "analys + is",
+                  "sv": "analys + is",
+                  "englishPractice": true
+                },
+                {
+                  "en": "analys + es",
+                  "sv": "analys + es",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Use analysis for one set of results examined. Use analyses for more than one examination.",
+            "sv": "Använd analysis för en analys. Använd analyses för flera analyser."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Use analysis for one set of results examined. Use analyses for more than one examination.",
+                "sv": "Använd analysis för en analys. Använd analyses för flera analyser."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "hypothes + is",
+                      "sv": "hypothes + is",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "hypothes + ___",
+                      "sv": "hypothes + ___",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              },
+              "highlight": "tiles",
+              "show": {
+                "en": "The class has two ideas to test. Use the plural.",
+                "sv": "Klassen har två idéer att pröva. Välj pluralformen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "more-than-one-finding-work-check",
+          "type": "check",
+          "skill": "english-lang.words.morphology",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Complete the sentence “We tested two ___”.",
+              "sv": "Fyll i meningen ”We tested two ___”."
+            },
+            "options": [
+              {
+                "en": "hypothesis",
+                "sv": "hypothesis",
+                "englishPractice": true
+              },
+              {
+                "en": "hypotheses",
+                "sv": "hypotheses",
+                "englishPractice": true
+              },
+              {
+                "en": "hypothesises",
+                "sv": "hypothesises",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "more-than-one-finding-work",
+          "feedback": {
+            "en": "Replace the final is with es to make hypotheses.",
+            "sv": "Byt ut sista is mot es för att bilda hypotheses."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "hypothes + is",
+                  "sv": "hypothes + is",
+                  "englishPractice": true
+                },
+                {
+                  "en": "hypothes + ___",
+                  "sv": "hypothes + ___",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.morphology",
+            "change-is-to-es-in-some-plurals",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "more-than-one-finding-check",
+          "type": "check",
+          "skill": "english-lang.words.morphology",
+          "why": "more-than-one-finding-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word fits? We compared three ___.",
+              "sv": "Vilket ord fyller i luckan? ”We compared three ___.”"
+            },
+            "options": [
+              {
+                "en": "analysis",
+                "sv": "analysis",
+                "englishPractice": true
+              },
+              {
+                "en": "analysises",
+                "sv": "analysises",
+                "englishPractice": true
+              },
+              {
+                "en": "analyses",
+                "sv": "analyses",
+                "englishPractice": true
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "Three calls for the plural analyses.",
+            "sv": "Efter three behövs pluralformen analyses."
+          },
+          "uses": [
+            "english-lang.words.morphology",
+            "change-is-to-es-in-some-plurals"
+          ]
+        },
+        {
+          "id": "more-than-one-finding-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How would you turn hypothesis into a plural?",
+            "sv": "Hur skriver du hypothesis i plural?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.words.morphology",
+            "change-is-to-es-in-some-plurals",
+            "hypothesis"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-10",
+      "lessons": [
+        "english.english-lang.science-spelling-lab.notice-letter-groups",
+        "english.english-lang.science-spelling-lab.science-word-endings",
+        "english.english-lang.science-spelling-lab.more-than-one-finding"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-10",
+      "q": 0,
+      "beat": "notice-letter-groups-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-10",
+      "q": 1,
+      "beat": "notice-letter-groups-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-10",
+      "q": 2,
+      "beat": "science-word-endings-work",
+      "skill": "english-lang.words.morphology"
+    },
+    {
+      "mission": "6-10",
+      "q": 3,
+      "beat": "notice-letter-groups-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-10",
+      "q": 4,
+      "beat": "science-word-endings-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-10",
+      "q": 5,
+      "beat": "notice-letter-groups-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-10",
+      "q": 6,
+      "beat": "notice-letter-groups-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-10",
+      "q": 7,
+      "beat": "science-word-endings-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-10",
+      "q": 8,
+      "beat": "science-word-endings-work",
+      "skill": "english-lang.words.morphology"
+    },
+    {
+      "mission": "6-10",
+      "q": 9,
+      "beat": "science-word-endings-work",
+      "skill": "english-lang.words.morphology"
+    },
+    {
+      "mission": "6-10",
+      "q": 10,
+      "beat": "notice-letter-groups-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-10",
+      "q": 11,
+      "beat": "notice-letter-groups-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-10",
+      "q": 12,
+      "beat": "more-than-one-finding-work",
+      "skill": "english-lang.words.morphology"
+    },
+    {
+      "mission": "6-10",
+      "q": 13,
+      "beat": "more-than-one-finding-work",
+      "skill": "english-lang.words.morphology"
+    },
+    {
+      "mission": "6-10",
+      "q": 14,
+      "beat": "notice-letter-groups-work",
+      "skill": "english-lang.words.spelling"
+    }
+  ]
+}

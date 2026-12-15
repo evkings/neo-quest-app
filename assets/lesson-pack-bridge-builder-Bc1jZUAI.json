@@ -1,0 +1,1166 @@
+{
+  "unit": "reading.read-comp.bridge-builder",
+  "lessons": [
+    {
+      "id": "reading.read-comp.bridge-builder.read-the-build",
+      "subject": "reading",
+      "unit": "reading.read-comp.bridge-builder",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Find goals and parts",
+        "sv": "Mål, delar och citat"
+      },
+      "summary": {
+        "en": "Look for the goal, the part or the exact words the question asks for.",
+        "sv": "Läs frågan först. Leta efter målet, delen eller de exakta ord som efterfrågas."
+      },
+      "beats": [
+        {
+          "id": "read-the-build-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Goal",
+                  "sv": "Mål"
+                },
+                {
+                  "en": "Part",
+                  "sv": "Del"
+                },
+                {
+                  "en": "Quote",
+                  "sv": "Citat"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Inez wanted to get a rover onto a ledge. She set a crate under a board.",
+                "sv": "Inez ville få upp en robotbil på en avsats. Hon ställde en låda under en bräda."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Look for the goal, the part or the exact words the question asks for.",
+                "sv": "Läs frågan först. Leta efter målet, delen eller de exakta ord som efterfrågas."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Find a detail",
+                "sv": "Hitta en detalj"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A detail is one small piece of information. In “Mia put three red cups on the shelf”, three tells how many and the shelf tells where.",
+                "sv": "En detalj är en liten bit information. I ”Mia ställde tre röda muggar på hyllan” visar tre hur många och hyllan var de står."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "How many? Three",
+                      "sv": "Hur många? Tre"
+                    },
+                    {
+                      "en": "Where? On the shelf",
+                      "sv": "Var? På hyllan"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate"
+          ]
+        },
+        {
+          "id": "read-the-build-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What was Inez's goal?",
+              "sv": "Vad var Inez mål?"
+            },
+            "options": [
+              {
+                "en": "Get the rover onto the ledge.",
+                "sv": "Få upp robotbilen på avsatsen."
+              },
+              {
+                "en": "Put a crate under the board.",
+                "sv": "Ställa en låda under brädan."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bridge-builder.read-the-build.text"
+          },
+          "why": "read-the-build-model",
+          "feedback": {
+            "en": "Look for the goal, the part or the exact words the question asks for.",
+            "sv": "Läs frågan först. Leta efter målet, delen eller de exakta ord som efterfrågas."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Goal",
+                  "sv": "Mål"
+                },
+                {
+                  "en": "Part",
+                  "sv": "Del"
+                },
+                {
+                  "en": "Quote",
+                  "sv": "Citat"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-build.text"
+        },
+        {
+          "id": "read-the-build-interact",
+          "skill": "read-comp.detail.locate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Goal",
+                "sv": "Mål"
+              },
+              {
+                "en": "Reach the ledge.",
+                "sv": "Nå avsatsen."
+              }
+            ],
+            [
+              {
+                "en": "Support",
+                "sv": "Stöd"
+              },
+              {
+                "en": "A crate under the board.",
+                "sv": "En låda under brädan."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-build.text"
+        },
+        {
+          "id": "read-the-build-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Goal",
+                  "sv": "Mål"
+                },
+                {
+                  "en": "Part",
+                  "sv": "Del"
+                },
+                {
+                  "en": "Quote",
+                  "sv": "Citat"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "For a quote, go back to the speaker's words. Copy the missing part from there.",
+            "sv": "Gå tillbaka till det som sades och skriv av orden som saknas i citatet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“Testing is part of design,” said Inez. She drew a path to the tower.",
+                "sv": "”När man ska konstruera något måste man också testa”, sa Inez. Hon ritade en väg till tornet."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "For a quote, go back to the speaker's words. Copy the missing part from there.",
+                "sv": "Gå tillbaka till det som sades och skriv av orden som saknas i citatet."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "“Testing is part of design,” said Inez. She drew a path to the tower.",
+                "sv": "”När man ska konstruera något måste man också testa”, sa Inez. Hon ritade en väg till tornet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "read-the-build-work-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "“Testing is part of ___.” Which word fits the quote?",
+              "sv": "”När man ska ___ något måste man också testa.” Vilket ord saknas i citatet?"
+            },
+            "options": [
+              {
+                "en": "drawing",
+                "sv": "rita"
+              },
+              {
+                "en": "design",
+                "sv": "konstruera"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bridge-builder.read-the-build.text"
+          },
+          "why": "read-the-build-work",
+          "feedback": {
+            "en": "For a quote, go back to the speaker's words. Copy the missing part from there.",
+            "sv": "Gå tillbaka till det som sades och skriv av orden som saknas i citatet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Goal",
+                  "sv": "Mål"
+                },
+                {
+                  "en": "Part",
+                  "sv": "Del"
+                },
+                {
+                  "en": "Quote",
+                  "sv": "Citat"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-build.text"
+        },
+        {
+          "id": "read-the-build-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "read-the-build-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "In level one, the bot finds a flag. In level two, it climbs a tower. What does level two feature?",
+              "sv": "På nivå ett hittar roboten en flagga. På nivå två klättrar den upp i ett torn. Vad finns på nivå två?"
+            },
+            "options": [
+              {
+                "en": "A tower",
+                "sv": "Ett torn"
+              },
+              {
+                "en": "A flag",
+                "sv": "En flagga"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bridge-builder.read-the-build.text"
+          },
+          "feedback": {
+            "en": "Find “level two”. The tower belongs to that level, while the flag belongs to level one.",
+            "sv": "Leta efter ”nivå två”. Tornet finns på den nivån och flaggan finns på nivå ett."
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-build.text"
+        },
+        {
+          "id": "read-the-build-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What does the bot do in level two after finding the flag in level one? (e.g. climbs a tower)",
+            "sv": "Vad gör roboten på bana två efter att ha hittat flaggan på bana ett? (t.ex. klättrar upp i ett torn)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-build.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.bridge-builder.read-the-build.text",
+        "en": "Inez wanted to get a rover onto a ledge. She set a crate under a board.\n\n“Testing is part of design,” said Inez. She drew a path to the tower.\n\nIn level one, the bot finds a flag. In level two, it climbs a tower.",
+        "sv": "Inez ville få upp en robotbil på en avsats. Hon ställde en låda under en bräda.\n\n”När man ska konstruera något måste man också testa”, sa Inez. Hon ritade en väg till tornet.\n\nPå nivå ett hittar roboten en flagga. På nivå två klättrar den upp i ett torn."
+      }
+    },
+    {
+      "id": "reading.read-comp.bridge-builder.repairs-in-order",
+      "subject": "reading",
+      "unit": "reading.read-comp.bridge-builder",
+      "skills": [
+        "read-comp.causes.connect",
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Match a fix to a problem",
+        "sv": "Problem och lösning"
+      },
+      "summary": {
+        "en": "Put events in order, then ask what caused the problem. A useful fix targets that cause.",
+        "sv": "Sätt händelserna i ordning för att hitta orsaken till problemet. En bra lösning tar itu med orsaken."
+      },
+      "beats": [
+        {
+          "id": "repairs-in-order-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A game bot slid down a smooth ramp. Ali added a grippy strip, and it reached the top.",
+                "sv": "En robot i spelet gled nerför den hala rampen. Ali satte dit en remsa som gav bättre grepp. Då kom roboten hela vägen upp."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Put events in order, then ask what caused the problem. A useful fix targets that cause.",
+                "sv": "Sätt händelserna i ordning för att hitta orsaken till problemet. En bra lösning tar itu med orsaken."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Cause and effect",
+                "sv": "Orsak och följd"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The path flooded because it rained.” Rain is the cause, and water on the path is the effect.",
+                "sv": "”Stigen svämmade över för att det regnade.” Regnet är orsaken och vattnet på stigen är följden."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Rain",
+                      "sv": "Regn"
+                    },
+                    {
+                      "en": "Flooded path",
+                      "sv": "Översvämmad stig"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect"
+          ]
+        },
+        {
+          "id": "repairs-in-order-model-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why did Ali add a strip?",
+              "sv": "Varför satte Ali dit remsan?"
+            },
+            "options": [
+              {
+                "en": "To make the ramp longer.",
+                "sv": "För att göra rampen längre."
+              },
+              {
+                "en": "To give the bot more grip.",
+                "sv": "För att roboten skulle få bättre grepp."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bridge-builder.repairs-in-order.text"
+          },
+          "why": "repairs-in-order-model",
+          "feedback": {
+            "en": "Put events in order, then ask what caused the problem. A useful fix targets that cause.",
+            "sv": "Sätt händelserna i ordning för att hitta orsaken till problemet. En bra lösning tar itu med orsaken."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.repairs-in-order.text"
+        },
+        {
+          "id": "repairs-in-order-interact",
+          "skill": "read-comp.causes.connect",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Bot reaches the top",
+              "sv": "Roboten når toppen"
+            },
+            {
+              "en": "Ali adds a strip",
+              "sv": "Ali sätter dit en remsa"
+            },
+            {
+              "en": "Bot slides down",
+              "sv": "Roboten glider ner"
+            }
+          ],
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "feedback": {
+            "en": "Put events in order, then ask what caused the problem. A useful fix targets that cause.",
+            "sv": "Sätt händelserna i ordning för att hitta orsaken till problemet. En bra lösning tar itu med orsaken."
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.repairs-in-order.text"
+        },
+        {
+          "id": "repairs-in-order-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The uneven load tipped the cart. Spreading the load tackles that cause.",
+            "sv": "Kärran välte för att lasten låg ojämnt. Det kan Mae lösa genom att fördela lasten jämnt."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Mae's cart tipped sideways. Its load was all on one side. Mae spread the load evenly.",
+                "sv": "Maes kärra välte åt sidan. Hela lasten låg på ena sidan. Mae fördelade lasten jämnt."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The uneven load tipped the cart. Spreading the load tackles that cause.",
+                "sv": "Kärran välte för att lasten låg ojämnt. Det kan Mae lösa genom att fördela lasten jämnt."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Mae's cart tipped sideways. Its load was all on one side. Mae spread the load evenly.",
+                "sv": "Maes kärra välte åt sidan. Hela lasten låg på ena sidan. Mae fördelade lasten jämnt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "repairs-in-order-work-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did Mae do after the cart tipped?",
+              "sv": "Vad gjorde Mae när kärran hade vält?"
+            },
+            "options": [
+              {
+                "en": "She spread the load evenly.",
+                "sv": "Hon fördelade lasten jämnt."
+              },
+              {
+                "en": "She moved everything to one side.",
+                "sv": "Hon flyttade allt till ena sidan."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bridge-builder.repairs-in-order.text"
+          },
+          "why": "repairs-in-order-work",
+          "feedback": {
+            "en": "The uneven load tipped the cart. Spreading the load tackles that cause.",
+            "sv": "Kärran välte för att lasten låg ojämnt. Det kan Mae lösa genom att fördela lasten jämnt."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Problem",
+                  "sv": "Problem"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                },
+                {
+                  "en": "Result",
+                  "sv": "Resultat"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.repairs-in-order.text"
+        },
+        {
+          "id": "repairs-in-order-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "repairs-in-order-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The wheel rubbed against the frame. Ren moved it a little farther out. Why did Ren move it?",
+              "sv": "Hjulet skavde mot ramen. Ren flyttade ut det en bit. Varför flyttade Ren på hjulet?"
+            },
+            "options": [
+              {
+                "en": "To make the frame taller.",
+                "sv": "För att göra ramen högre."
+              },
+              {
+                "en": "To give the wheel room to turn.",
+                "sv": "För att ge hjulet plats att snurra."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bridge-builder.repairs-in-order.text"
+          },
+          "feedback": {
+            "en": "The wheel rubbed the frame. Moving it out gives it room to turn.",
+            "sv": "Hjulet skavde mot ramen. När Ren flyttar ut det får det plats att snurra."
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.repairs-in-order.text"
+        },
+        {
+          "id": "repairs-in-order-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How did moving the wheel out help it spin? (e.g. it stopped rubbing the frame)",
+            "sv": "Hur gjorde Ren det lättare för hjulet att snurra genom att flytta ut det? (t.ex. det skavde inte längre mot ramen)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.repairs-in-order.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.bridge-builder.repairs-in-order.text",
+        "en": "A game bot slid down a smooth ramp. Ali added a grippy strip, and it reached the top.\n\nMae's cart tipped sideways. Its load was all on one side. Mae spread the load evenly.\n\nThe wheel rubbed against the frame. Ren moved it a little farther out.",
+        "sv": "En robot i spelet gled nerför den hala rampen. Ali satte dit en remsa som gav bättre grepp. Då kom roboten hela vägen upp.\n\nMaes kärra välte åt sidan. Hela lasten låg på ena sidan. Mae fördelade lasten jämnt.\n\nHjulet skavde mot ramen. Ren flyttade ut det en bit."
+      }
+    },
+    {
+      "id": "reading.read-comp.bridge-builder.read-the-response",
+      "subject": "reading",
+      "unit": "reading.read-comp.bridge-builder",
+      "skills": [
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Infer an attitude",
+        "sv": "Tolka inställningen"
+      },
+      "summary": {
+        "en": "Use what a character says and does to infer how they see a challenge.",
+        "sv": "Läs vad personen säger och gör. Vad avslöjar det om hur personen ser på utmaningen?"
+      },
+      "beats": [
+        {
+          "id": "read-the-response-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Words",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Attitude",
+                  "sv": "Inställning"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "“Let's try the tower next,” said Jun. He grinned and opened the new level.",
+                "sv": "”Vi testar tornet härnäst”, sa Jun. Han log stort och öppnade den nya nivån."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use what a character says and does to infer how they see a challenge.",
+                "sv": "Läs vad personen säger och gör. Det ger ledtrådar till hur personen ser på utmaningen."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Clue and inference",
+                "sv": "Ledtråd och slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A clue is a detail that helps you work something out. Wet footprints lead inside, so you might infer that someone just came in from the rain.",
+                "sv": "En ledtråd är en detalj som hjälper dig att förstå något. Våta fotspår leder in, så du kan dra slutsatsen att någon just kom in från regnet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Wet footprints",
+                      "sv": "Våta fotspår"
+                    },
+                    {
+                      "en": "Rain outside",
+                      "sv": "Regn ute"
+                    },
+                    {
+                      "en": "Someone came in",
+                      "sv": "Någon kom in"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.clues.infer"
+          ]
+        },
+        {
+          "id": "read-the-response-model-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How does Jun seem to feel about the tower?",
+              "sv": "Hur verkar Jun känna inför tornet?"
+            },
+            "options": [
+              {
+                "en": "Eager to try it",
+                "sv": "Sugen på att prova"
+              },
+              {
+                "en": "Tired of building",
+                "sv": "Trött på att bygga"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bridge-builder.read-the-response.text"
+          },
+          "why": "read-the-response-model",
+          "feedback": {
+            "en": "Use what a character says and does to infer how they see a challenge.",
+            "sv": "Läs vad personen säger och gör. Vad avslöjar det om hur personen ser på utmaningen?"
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Words",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Attitude",
+                  "sv": "Inställning"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-response.text"
+        },
+        {
+          "id": "read-the-response-interact",
+          "skill": "read-comp.clues.infer",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "“What can I change?”",
+                "sv": "”Vad kan jag ändra?”"
+              },
+              {
+                "en": "Wants to improve the plan.",
+                "sv": "Vill förbättra planen."
+              }
+            ],
+            [
+              {
+                "en": "“Can we try another level?”",
+                "sv": "”Kan vi testa en nivå till?”"
+              },
+              {
+                "en": "Wants another challenge.",
+                "sv": "Vill ha en utmaning till."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-response.text"
+        },
+        {
+          "id": "read-the-response-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Words",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Attitude",
+                  "sv": "Inställning"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Noor treats the jam as a clue. She looks for something she can improve.",
+            "sv": "För Noor är stoppet en ledtråd. Hon letar efter något hon kan förbättra."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The lift jammed. Noor said, “The jam tells us where to look.” She checked the pulley.",
+                "sv": "Hissen fastnade. ”Stoppet visar var vi ska leta”, sa Noor. Hon undersökte blocket."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Noor treats the jam as a clue. She looks for something she can improve.",
+                "sv": "För Noor är stoppet en ledtråd. Hon letar efter något hon kan förbättra."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The lift jammed. Noor said, “The jam tells us where to look.” She checked the pulley.",
+                "sv": "Hissen fastnade. ”Stoppet visar var vi ska leta”, sa Noor. Hon undersökte blocket."
+              }
+            }
+          ]
+        },
+        {
+          "id": "read-the-response-work-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does Noor's line suggest?",
+              "sv": "Vad visar det Noor säger?"
+            },
+            "options": [
+              {
+                "en": "Every jam fixes itself.",
+                "sv": "Sådana stopp försvinner alltid av sig själva."
+              },
+              {
+                "en": "A setback can guide your next try.",
+                "sv": "Ett bakslag kan visa vad du ska prova härnäst."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bridge-builder.read-the-response.text"
+          },
+          "why": "read-the-response-work",
+          "feedback": {
+            "en": "Noor treats the jam as a clue. She looks for something she can improve.",
+            "sv": "För Noor är stoppet en ledtråd. Hon letar efter något hon kan förbättra."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Words",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Action",
+                  "sv": "Handling"
+                },
+                {
+                  "en": "Attitude",
+                  "sv": "Inställning"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-response.text"
+        },
+        {
+          "id": "read-the-response-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "read-the-response-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Ivo smiled at the leaning tower. “I know what to change,” he said. What does this suggest?",
+              "sv": "Ivo log när han såg det lutande tornet. ”Jag vet vad jag ska ändra”, sa han. Vad tyder det på?"
+            },
+            "options": [
+              {
+                "en": "He is ready to try a new plan.",
+                "sv": "Han är redo att pröva en ny plan."
+              },
+              {
+                "en": "He wants to stop building.",
+                "sv": "Han vill sluta bygga."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bridge-builder.read-the-response.text"
+          },
+          "feedback": {
+            "en": "Ivo smiles and says he knows what to change. Together, those clues suggest he wants to continue.",
+            "sv": "Ivo ler och säger att han vet vad han ska ändra. Det tyder på att han vill fortsätta."
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-response.text"
+        },
+        {
+          "id": "read-the-response-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What did Ivo say that showed he was ready to fix the leaning tower? (e.g. he knew what to change)",
+            "sv": "Vad sa Ivo som visade att han var redo att fixa det lutande tornet? (t.ex. han visste vad han skulle ändra)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.bridge-builder.read-the-response.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.bridge-builder.read-the-response.text",
+        "en": "“Let's try the tower next,” said Jun. He grinned and opened the new level.\n\nThe lift jammed. Noor said, “The jam tells us where to look.” She checked the pulley.\n\nIvo smiled at the leaning tower. “I know what to change,” he said.",
+        "sv": "”Vi testar tornet härnäst”, sa Jun. Han log stort och öppnade den nya nivån.\n\nHissen fastnade. ”Stoppet visar var vi ska leta”, sa Noor. Hon undersökte blocket.\n\nIvo log när han såg det lutande tornet. ”Jag vet vad jag ska ändra”, sa han."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "1-2",
+      "lessons": [
+        "reading.read-comp.bridge-builder.read-the-build",
+        "reading.read-comp.bridge-builder.repairs-in-order",
+        "reading.read-comp.bridge-builder.read-the-response"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "1-2",
+      "q": 0,
+      "beat": "read-the-build-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "1-2",
+      "q": 1,
+      "beat": "read-the-build-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "1-2",
+      "q": 2,
+      "beat": "repairs-in-order-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "1-2",
+      "q": 3,
+      "beat": "read-the-build-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "1-2",
+      "q": 4,
+      "beat": "repairs-in-order-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "1-2",
+      "q": 5,
+      "beat": "repairs-in-order-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "1-2",
+      "q": 6,
+      "beat": "read-the-build-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "1-2",
+      "q": 7,
+      "beat": "read-the-response-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "1-2",
+      "q": 8,
+      "beat": "read-the-build-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "1-2",
+      "q": 9,
+      "beat": "read-the-response-work",
+      "skill": "read-comp.clues.infer"
+    }
+  ]
+}

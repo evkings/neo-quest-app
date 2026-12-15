@@ -1,0 +1,2787 @@
+{
+  "unit": "review.boss.9-12",
+  "lessons": [
+    {
+      "id": "review.boss.9-12.boss-9-12-solve",
+      "subject": "maths",
+      "unit": "review.boss.9-12",
+      "skills": [
+        "operations.inverse.twoStep",
+        "operations.expressions.substitute"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "operations"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Equations, expressions and terms",
+        "sv": "Ekvationer, uttryck och termer"
+      },
+      "summary": {
+        "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+        "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+      },
+      "beats": [
+        {
+          "id": "boss-9-12-solve-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Undo two steps",
+                  "sv": "Lös i två steg"
+                },
+                {
+                  "en": "Substitute a value",
+                  "sv": "Sätt in ett värde"
+                },
+                {
+                  "en": "Use a term rule",
+                  "sv": "Regel för talföljden"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+                "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Replace the letter with its value. Do the multiplication before adding or subtracting.",
+                "sv": "Byt ut bokstaven mot dess värde. Multiplicera innan du adderar eller subtraherar."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "In an nth-term rule, n is the position. Substitute that position, then follow the operations.",
+                "sv": "I regeln för en talföljd visar n talets plats. Sätt in platsens nummer och räkna ut värdet."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "operations.inverse.twoStep",
+            "equations-expressions-and-terms",
+            "operations.expressions.substitute"
+          ]
+        },
+        {
+          "id": "boss-9-12-solve-worked-solve",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Undo two steps",
+                  "sv": "Lös i två steg"
+                }
+              ]
+            }
+          },
+          "skill": "operations.inverse.twoStep",
+          "previewText": {
+            "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+            "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 2x + 5 = 19, subtract five from both sides. Then divide both sides by two.",
+                "sv": "För att lösa 2x + 5 = 19, dra bort fem från båda leden. Dela sedan båda leden med två."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Undo two steps",
+                "sv": "Lös i två steg"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Solve 2x + 5 = 19.",
+                  "sv": "Lös 2x + 5 = 19."
+                },
+                "options": [
+                  {
+                    "en": "x = 12",
+                    "sv": "x = 12"
+                  },
+                  {
+                    "en": "x = 7",
+                    "sv": "x = 7"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+                "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+              }
+            }
+          ],
+          "uses": [
+            "operations.inverse.twoStep",
+            "equations-expressions-and-terms"
+          ]
+        },
+        {
+          "id": "boss-9-12-solve-worked-sub",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Substitute a value",
+                  "sv": "Sätt in ett värde"
+                }
+              ]
+            }
+          },
+          "skill": "operations.expressions.substitute",
+          "previewText": {
+            "en": "Replace the letter with its value. Do the multiplication before adding or subtracting.",
+            "sv": "Byt ut bokstaven mot dess värde. Multiplicera innan du adderar eller subtraherar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "If n = 4, then 3n + 2 becomes 3 × 4 + 2. That gives 14.",
+                "sv": "Om n = 4 blir 3n + 2 till 3 × 4 + 2. Det ger 14."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Substitute a value",
+                "sv": "Sätt in ett värde"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Find 3n + 2 when n = 5.",
+                  "sv": "Räkna ut 3n + 2 när n = 5."
+                },
+                "options": [
+                  {
+                    "en": "30",
+                    "sv": "30"
+                  },
+                  {
+                    "en": "17",
+                    "sv": "17"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Replace the letter with its value. Do the multiplication before adding or subtracting.",
+                "sv": "Byt ut bokstaven mot dess värde. Multiplicera innan du adderar eller subtraherar."
+              }
+            }
+          ],
+          "uses": [
+            "operations.expressions.substitute",
+            "equations-expressions-and-terms"
+          ]
+        },
+        {
+          "id": "boss-9-12-solve-worked-nth",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Use a term rule",
+                  "sv": "Regel för talföljden"
+                }
+              ]
+            }
+          },
+          "skill": "operations.expressions.substitute",
+          "previewText": {
+            "en": "In an nth-term rule, n is the position. Substitute that position, then follow the operations.",
+            "sv": "I regeln för en talföljd visar n talets plats. Sätt in platsens nummer och räkna ut värdet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 2n + 3, the fourth term comes from 2 × 4 + 3. That equals 11.",
+                "sv": "Med 2n + 3 blir den fjärde termen 2 × 4 + 3. Det är 11."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Use a term rule",
+                "sv": "Regel för talföljden"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the sixth term of 2n + 3?",
+                  "sv": "Vad är den sjätte termen för 2n + 3?"
+                },
+                "options": [
+                  {
+                    "en": "11",
+                    "sv": "11"
+                  },
+                  {
+                    "en": "15",
+                    "sv": "15"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "In an nth-term rule, n is the position. Substitute that position, then follow the operations.",
+                "sv": "I regeln för en talföljd visar n talets plats. Sätt in platsens nummer och räkna ut värdet."
+              }
+            }
+          ],
+          "uses": [
+            "operations.expressions.substitute",
+            "equations-expressions-and-terms"
+          ]
+        },
+        {
+          "id": "boss-9-12-solve-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "why": "boss-9-12-solve-worked-solve",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Solve 4x − 2 = 18.",
+              "sv": "Lös 4x − 2 = 18."
+            },
+            "options": [
+              {
+                "en": "x = 5",
+                "sv": "x = 5"
+              },
+              {
+                "en": "x = 4",
+                "sv": "x = 4"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+            "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+          },
+          "uses": [
+            "operations.inverse.twoStep",
+            "equations-expressions-and-terms"
+          ]
+        },
+        {
+          "id": "boss-9-12-solve-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What would you do to both sides of 4x − 2 = 18 first? (e.g. add two)",
+            "sv": "Vad skulle du göra på båda sidor av 4x − 2 = 18 först? (t.ex. lägg till två)"
+          },
+          "uses": [
+            "operations.inverse.twoStep",
+            "equations-expressions-and-terms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.9-12.boss-9-12-addFrac",
+      "subject": "maths",
+      "unit": "review.boss.9-12",
+      "skills": [
+        "fractions.operations.add",
+        "fractions.amount.find",
+        "data.chance.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "fractions"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Fractions and chance",
+        "sv": "Bråk och sannolikhet"
+      },
+      "summary": {
+        "en": "Rewrite fractions with equal denominators. Then add the top numbers and keep the bottom number.",
+        "sv": "Skriv om bråken med samma nämnare. Addera sedan täljarna och behåll nämnaren."
+      },
+      "beats": [
+        {
+          "id": "boss-9-12-addFrac-model",
+          "type": "explainer",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Add equal-sized parts",
+                  "sv": "Addera lika stora delar"
+                },
+                {
+                  "en": "Find a share",
+                  "sv": "Räkna ut en andel"
+                },
+                {
+                  "en": "Count possible outcomes",
+                  "sv": "Räkna möjliga utfall"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Rewrite fractions with equal denominators. Then add the top numbers and keep the bottom number.",
+                "sv": "Skriv om bråken med samma nämnare. Addera sedan täljarna och behåll nämnaren."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide by the bottom number. Then multiply by the top number.",
+                "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Start with equally likely outcomes. Divide the number of favourable outcomes by the total number of possible outcomes.",
+                "sv": "Kontrollera att alla utfall är lika sannolika. Dela sedan antalet utfall du vill ha med antalet möjliga utfall."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "fractions.operations.add",
+            "fractions-and-chance",
+            "fractions.amount.find",
+            "data.chance.simple",
+            "probability"
+          ]
+        },
+        {
+          "id": "boss-9-12-addFrac-worked-addFrac",
+          "type": "worked",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 8,
+              "filled": 4
+            }
+          },
+          "skill": "fractions.operations.add",
+          "previewText": {
+            "en": "Rewrite fractions with equal denominators. Then add the top numbers and keep the bottom number.",
+            "sv": "Skriv om bråken med samma nämnare. Addera sedan täljarna och behåll nämnaren."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 1/2 + 1/8, write the half as 4/8. Now the pieces are the same size.",
+                "sv": "Skriv halvan som 4/8 i 1/2 + 1/8. Nu är delarna lika stora."
+              },
+              "highlight": "bar",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Add equal-sized parts",
+                "sv": "Addera lika stora delar"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is 4/8 + 1/8?",
+                  "sv": "Vad är 4/8 + 1/8?"
+                },
+                "options": [
+                  {
+                    "en": "5/16",
+                    "sv": "5/16"
+                  },
+                  {
+                    "en": "5/8",
+                    "sv": "5/8"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Rewrite fractions with equal denominators. Then add the top numbers and keep the bottom number.",
+                "sv": "Skriv om bråken med samma nämnare. Addera sedan täljarna och behåll nämnaren."
+              }
+            }
+          ],
+          "uses": [
+            "fractions.operations.add",
+            "fractions-and-chance"
+          ]
+        },
+        {
+          "id": "boss-9-12-addFrac-worked-share",
+          "type": "worked",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 4,
+              "filled": 3
+            }
+          },
+          "skill": "fractions.amount.find",
+          "previewText": {
+            "en": "Divide by the bottom number. Then multiply by the top number.",
+            "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 3/4 of 28, split 28 into four sevens. Take three sevens.",
+                "sv": "Dela 28 i fyra grupper med sju i varje. Tre av grupperna är 3/4 av 28."
+              },
+              "highlight": "bar"
+            },
+            {
+              "show": {
+                "en": "Find a share",
+                "sv": "Räkna ut en andel"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is 3/4 of 16?",
+                  "sv": "Vad är 3/4 av 16?"
+                },
+                "options": [
+                  {
+                    "en": "4",
+                    "sv": "4"
+                  },
+                  {
+                    "en": "12",
+                    "sv": "12"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Divide by the bottom number. Then multiply by the top number.",
+                "sv": "Dela med nämnaren. Multiplicera sedan med täljaren."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Whole: 16",
+                      "sv": "Helhet: 16"
+                    },
+                    {
+                      "en": "Share: 3/4",
+                      "sv": "Andel: 3/4"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "fractions.amount.find",
+            "fractions-and-chance"
+          ]
+        },
+        {
+          "id": "boss-9-12-addFrac-worked-chance",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Count possible outcomes",
+                  "sv": "Räkna möjliga utfall"
+                }
+              ]
+            }
+          },
+          "skill": "data.chance.simple",
+          "previewText": {
+            "en": "Start with equally likely outcomes. Divide the number of favourable outcomes by the total number of possible outcomes.",
+            "sv": "Kontrollera att alla utfall är lika sannolika. Dela sedan antalet utfall du vill ha med antalet möjliga utfall."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "On a fair die, four faces show numbers above two. That probability is 4/6, or 2/3.",
+                "sv": "På en tärning där alla sidor är lika sannolika finns fyra sidor med tal större än två. Sannolikheten är 4/6, alltså 2/3."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Count possible outcomes",
+                "sv": "Räkna möjliga utfall"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the chance of rolling a six?",
+                  "sv": "Vad är sannolikheten att slå en sexa?"
+                },
+                "options": [
+                  {
+                    "en": "5/6",
+                    "sv": "5/6"
+                  },
+                  {
+                    "en": "1/6",
+                    "sv": "1/6"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Start with equally likely outcomes. Divide the number of favourable outcomes by the total number of possible outcomes.",
+                "sv": "Kontrollera att alla utfall är lika sannolika. Dela sedan antalet utfall du vill ha med antalet möjliga utfall."
+              }
+            }
+          ],
+          "uses": [
+            "data.chance.simple",
+            "fractions-and-chance",
+            "probability"
+          ]
+        },
+        {
+          "id": "boss-9-12-addFrac-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "why": "boss-9-12-addFrac-worked-addFrac",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is 1/3 + 1/6?",
+              "sv": "Vad är 1/3 + 1/6?"
+            },
+            "options": [
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "2/9",
+                "sv": "2/9"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Rewrite fractions with equal denominators. Then add the top numbers and keep the bottom number.",
+            "sv": "Skriv om bråken med samma nämnare. Addera sedan täljarna och behåll nämnaren."
+          },
+          "uses": [
+            "fractions.operations.add",
+            "fractions-and-chance"
+          ]
+        },
+        {
+          "id": "boss-9-12-addFrac-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "How can you rename one third so it is easier to add one sixth? (e.g. write it as two sixths)",
+            "sv": "Hur kan du skriva en tredjedel så att det blir lättare att lägga till en sjättedel? (t.ex. skriv två sjättedelar)"
+          },
+          "uses": [
+            "fractions.operations.add",
+            "fractions-and-chance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.9-12.boss-9-12-mean",
+      "subject": "science",
+      "unit": "review.boss.9-12",
+      "skills": [
+        "data.summary.centre",
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "data"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Variables and averages",
+        "sv": "Variabler och medelvärden"
+      },
+      "summary": {
+        "en": "Add the values, then divide by how many values there are.",
+        "sv": "Lägg ihop värdena och dela summan med antalet värden."
+      },
+      "beats": [
+        {
+          "id": "boss-9-12-mean-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find the mean",
+                  "sv": "Räkna ut medelvärdet"
+                },
+                {
+                  "en": "What you change",
+                  "sv": "Det du ändrar"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Add the values, then divide by how many values there are.",
+                "sv": "Lägg ihop värdena och dela summan med antalet värden."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The independent variable is the factor you choose to change.",
+                "sv": "Den oberoende variabeln är det du ändrar."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The dependent variable is what you measure.",
+                "sv": "Den beroende variabeln är det du mäter."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "The mean shares a total equally. For 3 and 7 the mean is (3 + 7) ÷ 2 = 5.",
+                "sv": "Medelvärdet fördelar summan jämnt. För 3 och 7 är medelvärdet (3 + 7) ÷ 2 = 5."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    3,
+                    7
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "data.summary.centre",
+            "variables-and-averages",
+            "mean",
+            "read-comp.detail.locate"
+          ]
+        },
+        {
+          "id": "boss-9-12-mean-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find the mean",
+                  "sv": "Räkna ut medelvärdet"
+                },
+                {
+                  "en": "What you change",
+                  "sv": "Det du ändrar"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Find the mean",
+                "sv": "Räkna ut medelvärdet"
+              },
+              "reveal": {
+                "en": "Imagine levelling stacks of 5, 6 and 10 blocks. Share 21 blocks among three stacks.",
+                "sv": "Tänk dig tre staplar med 5, 6 och 10 klossar. Jämna ut dem genom att dela de 21 klossarna lika."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    5,
+                    6,
+                    10
+                  ],
+                  "filled": 3
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "What you change",
+                "sv": "Det du ändrar"
+              },
+              "reveal": {
+                "en": "Compare whether wheel width changes roll distance. Choose wheel widths, then measure how far the toy rolls.",
+                "sv": "Testa om hjulens bredd påverkar rullsträckan. Välj olika bredder och mät sedan hur långt leksaken rullar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "What you change",
+                      "sv": "Det du ändrar"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "data.summary.centre",
+            "variables-and-averages",
+            "mean"
+          ]
+        },
+        {
+          "id": "boss-9-12-mean-worked-mean",
+          "type": "worked",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                5,
+                6,
+                10
+              ],
+              "filled": 3
+            }
+          },
+          "skill": "data.summary.centre",
+          "previewText": {
+            "en": "Add the values, then divide by how many values there are.",
+            "sv": "Lägg ihop värdena och dela summan med antalet värden."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Imagine levelling stacks of 5, 6 and 10 blocks. Share 21 blocks among three stacks.",
+                "sv": "Tänk dig tre staplar med 5, 6 och 10 klossar. Jämna ut dem genom att dela de 21 klossarna lika."
+              },
+              "highlight": "bar",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Find the mean",
+                "sv": "Räkna ut medelvärdet"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the mean of 3, 5 and 10?",
+                  "sv": "Vad är medelvärdet av 3, 5 och 10?"
+                },
+                "options": [
+                  {
+                    "en": "5",
+                    "sv": "5"
+                  },
+                  {
+                    "en": "6",
+                    "sv": "6"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Add the values, then divide by how many values there are.",
+                "sv": "Lägg ihop värdena och dela summan med antalet värden."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    3,
+                    5,
+                    10
+                  ],
+                  "filled": 3
+                }
+              }
+            }
+          ],
+          "uses": [
+            "data.summary.centre",
+            "variables-and-averages",
+            "mean"
+          ]
+        },
+        {
+          "id": "boss-9-12-mean-worked-variable",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What you change",
+                  "sv": "Det du ändrar"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.detail.locate",
+          "previewText": {
+            "en": "The independent variable is the factor you choose to change. The dependent variable is what you measure.",
+            "sv": "Den oberoende variabeln är det du ändrar. Den beroende variabeln är det du mäter."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Compare whether wheel width changes roll distance. Choose wheel widths, then measure how far the toy rolls.",
+                "sv": "Testa om hjulens bredd påverkar rullsträckan. Välj olika bredder och mät sedan hur långt leksaken rullar."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "What you change",
+                "sv": "Det du ändrar"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which factor did you choose?",
+                  "sv": "Vilken faktor valde du att ändra?"
+                },
+                "options": [
+                  {
+                    "en": "Roll distance",
+                    "sv": "Rullsträckan"
+                  },
+                  {
+                    "en": "Wheel width",
+                    "sv": "Hjulens bredd"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "The independent variable is the factor you choose to change. The dependent variable is what you measure.",
+                "sv": "Den oberoende variabeln är det du ändrar. Den beroende variabeln är det du mäter."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "variables-and-averages"
+          ]
+        },
+        {
+          "id": "boss-9-12-mean-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "why": "boss-9-12-mean-worked-mean",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the mean of 1.2, 1.6 and 2.0?",
+              "sv": "Vad är medelvärdet av 1,2, 1,6 och 2,0?"
+            },
+            "options": [
+              {
+                "en": "1.6",
+                "sv": "1,6"
+              },
+              {
+                "en": "4.8",
+                "sv": "4,8"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Add the values, then divide by how many values there are.",
+            "sv": "Lägg ihop värdena och dela summan med antalet värden."
+          },
+          "uses": [
+            "data.summary.centre",
+            "variables-and-averages",
+            "mean"
+          ]
+        },
+        {
+          "id": "boss-9-12-mean-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What would you do after adding 1.2, 1.6 and 2.0 to find their mean? (e.g. divide by three)",
+            "sv": "Vad gör du när du lagt ihop 1,2, 1,6 och 2,0 för att få medelvärdet? (t.ex. dela med tre)"
+          },
+          "uses": [
+            "data.summary.centre",
+            "variables-and-averages"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.9-12.boss-9-12-balanced",
+      "subject": "physics",
+      "unit": "review.boss.9-12",
+      "skills": [
+        "operations.signed.calculate",
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "operations"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Forces and energy",
+        "sv": "Krafter och energi"
+      },
+      "summary": {
+        "en": "Equal opposite forces on the same object cancel in the total.",
+        "sv": "Lika stora motriktade krafter på samma föremål tar ut varandra."
+      },
+      "beats": [
+        {
+          "id": "boss-9-12-balanced-model",
+          "type": "explainer",
+          "skill": "operations.signed.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Balanced forces",
+                  "sv": "Balanserade krafter"
+                },
+                {
+                  "en": "From height to motion",
+                  "sv": "Från lägesenergi till rörelse"
+                },
+                {
+                  "en": "Forces come in pairs",
+                  "sv": "Krafter uppstår i par"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Equal opposite forces on the same object cancel in the total.",
+                "sv": "Lika stora motriktade krafter på samma föremål tar ut varandra."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A marble loses gravitational potential energy as it rolls downhill. Much of it becomes kinetic energy.",
+                "sv": "När en kula rullar nedför minskar lägesenergin. Mycket av den omvandlas till rörelseenergi."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "When one object pushes another, the other pushes back equally in the opposite direction. The forces act on different objects.",
+                "sv": "När ett föremål trycker på ett annat trycker det andra tillbaka lika hårt åt motsatt håll. Krafterna verkar på olika föremål."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "operations.signed.calculate",
+            "forces-and-energy",
+            "force",
+            "read-comp.causes.connect",
+            "energy"
+          ]
+        },
+        {
+          "id": "boss-9-12-balanced-worked-balanced",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "← 12 N",
+                  "sv": "← 12 N"
+                },
+                {
+                  "en": "12 N →",
+                  "sv": "12 N →"
+                }
+              ]
+            }
+          },
+          "skill": "operations.signed.calculate",
+          "previewText": {
+            "en": "Equal opposite forces on the same object cancel in the total.",
+            "sv": "Lika stora motriktade krafter på samma föremål tar ut varandra."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Two hands pull the same box. Each pulls with 12 N in the opposite direction.",
+                "sv": "Två händer drar i samma låda. De drar med 12 N var åt motsatta håll."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Balanced forces",
+                "sv": "Balanserade krafter"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the net force along the line of pull?",
+                  "sv": "Hur stor är nettokraften längs dragriktningen?"
+                },
+                "options": [
+                  {
+                    "en": "24 N",
+                    "sv": "24 N"
+                  },
+                  {
+                    "en": "0 N",
+                    "sv": "0 N"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Equal opposite forces on the same object cancel in the total.",
+                "sv": "Lika stora motriktade krafter på samma föremål tar ut varandra."
+              }
+            }
+          ],
+          "uses": [
+            "operations.signed.calculate",
+            "forces-and-energy",
+            "force"
+          ]
+        },
+        {
+          "id": "boss-9-12-balanced-worked-bottom",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "From height to motion",
+                  "sv": "Från lägesenergi till rörelse"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.causes.connect",
+          "previewText": {
+            "en": "A marble loses gravitational potential energy as it rolls downhill. Much of it becomes kinetic energy.",
+            "sv": "När en kula rullar nedför minskar lägesenergin. Mycket av den omvandlas till rörelseenergi."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "On an ideal ramp, the marble has most kinetic energy at the lowest point.",
+                "sv": "På en ideal ramp har kulan mest rörelseenergi längst ner."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "From height to motion",
+                "sv": "Från lägesenergi till rörelse"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which energy grows as the model marble goes downhill?",
+                  "sv": "Vilken energi ökar när modellkulan rullar nedför?"
+                },
+                "options": [
+                  {
+                    "en": "Gravitational potential energy",
+                    "sv": "Lägesenergi"
+                  },
+                  {
+                    "en": "Kinetic energy",
+                    "sv": "Rörelseenergi"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "A marble loses gravitational potential energy as it rolls downhill. Much of it becomes kinetic energy.",
+                "sv": "När en kula rullar nedför minskar lägesenergin. Mycket av den omvandlas till rörelseenergi."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "forces-and-energy",
+            "energy"
+          ]
+        },
+        {
+          "id": "boss-9-12-balanced-worked-newton",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Forces come in pairs",
+                  "sv": "Krafter uppstår i par"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.causes.connect",
+          "previewText": {
+            "en": "When one object pushes another, the other pushes back equally in the opposite direction. The forces act on different objects.",
+            "sv": "När ett föremål trycker på ett annat trycker det andra tillbaka lika hårt åt motsatt håll. Krafterna verkar på olika föremål."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A jumping rider pushes the ground down. The ground pushes the rider up.",
+                "sv": "När en åkare hoppar trycker åkaren ner mot marken. Marken trycker upp åkaren."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Forces come in pairs",
+                "sv": "Krafter uppstår i par"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Where does the upward force act?",
+                  "sv": "Var verkar kraften uppåt?"
+                },
+                "options": [
+                  {
+                    "en": "On the ground",
+                    "sv": "På marken"
+                  },
+                  {
+                    "en": "On the rider",
+                    "sv": "På åkaren"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "When one object pushes another, the other pushes back equally in the opposite direction. The forces act on different objects.",
+                "sv": "När ett föremål trycker på ett annat trycker det andra tillbaka lika hårt åt motsatt håll. Krafterna verkar på olika föremål."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "forces-and-energy",
+            "force"
+          ]
+        },
+        {
+          "id": "boss-9-12-balanced-check",
+          "type": "check",
+          "skill": "operations.signed.calculate",
+          "why": "boss-9-12-balanced-worked-balanced",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two equal arrows point right on one object. Are they balanced?",
+              "sv": "Två lika stora pilar pekar åt höger på ett föremål. Är krafterna balanserade?"
+            },
+            "options": [
+              {
+                "en": "No, they add together.",
+                "sv": "Nej, krafterna verkar åt samma håll och läggs ihop."
+              },
+              {
+                "en": "Yes, all equal forces balance.",
+                "sv": "Ja, alla lika stora krafter balanserar varandra."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Equal opposite forces on the same object cancel in the total.",
+            "sv": "Lika stora motriktade krafter på samma föremål tar ut varandra."
+          },
+          "uses": [
+            "operations.signed.calculate",
+            "forces-and-energy",
+            "force"
+          ]
+        },
+        {
+          "id": "boss-9-12-balanced-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What happens when two forces push the same object to the right? (e.g. the pushes add up)",
+            "sv": "Vad händer när två krafter trycker samma föremål åt höger? (t.ex. krafterna läggs ihop)"
+          },
+          "uses": [
+            "operations.signed.calculate",
+            "forces-and-energy",
+            "force"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.9-12.boss-9-12-chemical",
+      "subject": "chemistry",
+      "unit": "review.boss.9-12",
+      "skills": [
+        "read-comp.evidence.support",
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "read-comp"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Reaction and pH clues",
+        "sv": "Reaktioner och pH"
+      },
+      "summary": {
+        "en": "A chemical change makes new substances. A change of shape or state alone can leave the substance unchanged.",
+        "sv": "Vid en kemisk förändring bildas nya ämnen. Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+      },
+      "beats": [
+        {
+          "id": "boss-9-12-chemical-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spot new substances",
+                  "sv": "Upptäck nya ämnen"
+                },
+                {
+                  "en": "The neutral mark",
+                  "sv": "Neutralt pH"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A chemical change makes new substances.",
+                "sv": "Vid en kemisk förändring bildas nya ämnen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A change of shape or state alone can leave the substance unchanged.",
+                "sv": "Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "On a classroom pH scale, 7 is neutral at room conditions. Lower values are acidic.",
+                "sv": "Vid rumstemperatur är pH 7 neutralt. Lägre pH betyder att lösningen är sur."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Chemical change",
+                "sv": "Kemisk förändring"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Rust is a new substance, so rusting is a chemical change. Freezing and melting only change the state of the same substance.",
+                "sv": "Rost är ett nytt ämne, så när järn rostar sker en kemisk förändring. När något fryser eller smälter ändrar samma ämne bara form."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Iron and oxygen",
+                      "sv": "Järn och syre"
+                    },
+                    {
+                      "en": "Water",
+                      "sv": "Vatten"
+                    },
+                    {
+                      "en": "Rust",
+                      "sv": "Rost"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.evidence.support",
+            "reaction-and-ph-clues",
+            "ph",
+            "acid",
+            "melting",
+            "rust",
+            "read-vocab.context.simple",
+            "gas",
+            "chemical-change"
+          ]
+        },
+        {
+          "id": "boss-9-12-chemical-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spot new substances",
+                  "sv": "Upptäck nya ämnen"
+                },
+                {
+                  "en": "The neutral mark",
+                  "sv": "Neutralt pH"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Spot new substances",
+                "sv": "Upptäck nya ämnen"
+              },
+              "reveal": {
+                "en": "Iron reacting with oxygen can form rust. Melting ice still leaves water.",
+                "sv": "När järn reagerar med syre kan det bildas rost. Smält is är fortfarande vatten."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Spot new substances",
+                      "sv": "Upptäck nya ämnen"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "The neutral mark",
+                "sv": "Neutralt pH"
+              },
+              "reveal": {
+                "en": "Compare pH 4 and pH 7. The lower reading is on the acidic side.",
+                "sv": "Jämför pH 4 och pH 7. Det lägre pH-värdet visar att lösningen är sur."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "The neutral mark",
+                      "sv": "Neutralt pH"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "reaction-and-ph-clues",
+            "ph",
+            "acid",
+            "melting",
+            "rust"
+          ]
+        },
+        {
+          "id": "boss-9-12-chemical-worked-chemical",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spot new substances",
+                  "sv": "Upptäck nya ämnen"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.evidence.support",
+          "previewText": {
+            "en": "A chemical change makes new substances. A change of shape or state alone can leave the substance unchanged.",
+            "sv": "Vid en kemisk förändring bildas nya ämnen. Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Iron reacting with oxygen can form rust. Melting ice still leaves water.",
+                "sv": "När järn reagerar med syre kan det bildas rost. Smält is är fortfarande vatten."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Spot new substances",
+                "sv": "Upptäck nya ämnen"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which example forms a new substance?",
+                  "sv": "I vilket exempel bildas ett nytt ämne?"
+                },
+                "options": [
+                  {
+                    "en": "Ice melting",
+                    "sv": "Is som smälter"
+                  },
+                  {
+                    "en": "Iron rusting",
+                    "sv": "Järn som rostar"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "A chemical change makes new substances. A change of shape or state alone can leave the substance unchanged.",
+                "sv": "Vid en kemisk förändring bildas nya ämnen. Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "reaction-and-ph-clues",
+            "melting",
+            "rust"
+          ]
+        },
+        {
+          "id": "boss-9-12-chemical-worked-neutral",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The neutral mark",
+                  "sv": "Neutralt pH"
+                }
+              ]
+            }
+          },
+          "skill": "read-vocab.context.simple",
+          "previewText": {
+            "en": "On a classroom pH scale, 7 is neutral at room conditions. Lower values are acidic.",
+            "sv": "Vid rumstemperatur är pH 7 neutralt. Lägre pH betyder att lösningen är sur."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Compare pH 4 and pH 7. The lower reading is on the acidic side.",
+                "sv": "Jämför pH 4 och pH 7. Det lägre pH-värdet visar att lösningen är sur."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The neutral mark",
+                "sv": "Neutralt pH"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which is acidic at room conditions?",
+                  "sv": "Vilket värde är surt vid rumstemperatur?"
+                },
+                "options": [
+                  {
+                    "en": "pH 7",
+                    "sv": "pH 7"
+                  },
+                  {
+                    "en": "pH 4",
+                    "sv": "pH 4"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "On a classroom pH scale, 7 is neutral at room conditions. Lower values are acidic.",
+                "sv": "Vid rumstemperatur är pH 7 neutralt. Lägre pH betyder att lösningen är sur."
+              }
+            }
+          ],
+          "uses": [
+            "read-vocab.context.simple",
+            "reaction-and-ph-clues",
+            "ph",
+            "acid"
+          ]
+        },
+        {
+          "id": "boss-9-12-chemical-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "boss-9-12-chemical-worked-chemical",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why can gas in a reaction signal a chemical change?",
+              "sv": "Varför kan gas i en reaktion tyda på en kemisk förändring?"
+            },
+            "options": [
+              {
+                "en": "A new substance may have formed.",
+                "sv": "Ett nytt ämne kan ha bildats."
+              },
+              {
+                "en": "Gas has no mass.",
+                "sv": "Gas har ingen massa."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A chemical change makes new substances. A change of shape or state alone can leave the substance unchanged.",
+            "sv": "Vid en kemisk förändring bildas nya ämnen. Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "reaction-and-ph-clues",
+            "gas",
+            "chemical-change"
+          ]
+        },
+        {
+          "id": "boss-9-12-chemical-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What might gas bubbles show when two substances react? (e.g. a new substance formed)",
+            "sv": "Vad kan gasbubblor visa när två ämnen reagerar? (t.ex. ett nytt ämne bildades)"
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "reaction-and-ph-clues",
+            "gas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.9-12.boss-9-12-primary",
+      "subject": "history",
+      "unit": "review.boss.9-12",
+      "skills": [
+        "read-comp.sources.synthesise"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "read-comp"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Evidence from the past",
+        "sv": "Belägg från förr"
+      },
+      "summary": {
+        "en": "A primary source gives direct evidence for your question. An account written later may interpret that evidence.",
+        "sv": "En primärkälla ger uppgifter direkt från det du undersöker. En skildring som skrivs senare kan tolka de uppgifterna."
+      },
+      "beats": [
+        {
+          "id": "boss-9-12-primary-model",
+          "type": "explainer",
+          "skill": "read-comp.sources.synthesise",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "First-hand evidence",
+                  "sv": "Uppgifter från källan"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A primary source gives direct evidence for your question.",
+                "sv": "En primärkälla ger uppgifter direkt från det du undersöker."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An account written later may interpret that evidence.",
+                "sv": "En skildring som skrivs senare kan tolka de uppgifterna."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A photo taken at an event can give direct evidence of what was there.",
+                "sv": "Ett foto som togs under en händelse kan visa vad som fanns där."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-comp.sources.synthesise",
+            "evidence-from-the-past",
+            "evidence"
+          ]
+        },
+        {
+          "id": "boss-9-12-primary-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "First-hand evidence",
+                  "sv": "Uppgifter från källan"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 50,
+              "y": 75,
+              "label": {
+                "en": "First-hand evidence",
+                "sv": "Uppgifter från källan"
+              },
+              "reveal": {
+                "en": "An old photo taken at a skate event shows what was there.",
+                "sv": "Ett gammalt foto från en skatetävling visar vad som fanns där."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "First-hand evidence",
+                      "sv": "Uppgifter från källan"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.sources.synthesise",
+            "evidence-from-the-past",
+            "evidence"
+          ]
+        },
+        {
+          "id": "boss-9-12-primary-worked-primary",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "First-hand evidence",
+                  "sv": "Uppgifter från källan"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.sources.synthesise",
+          "previewText": {
+            "en": "A primary source gives direct evidence for your question. An account written later may interpret that evidence.",
+            "sv": "En primärkälla ger uppgifter direkt från det du undersöker. En skildring som skrivs senare kan tolka de uppgifterna."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "An old photo taken at a skate event shows what was there.",
+                "sv": "Ett gammalt foto från en skatetävling visar vad som fanns där."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "First-hand evidence",
+                "sv": "Uppgifter från källan"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which source directly shows the event?",
+                  "sv": "Vilken källa visar själva händelsen?"
+                },
+                "options": [
+                  {
+                    "en": "A drawing made from rumours",
+                    "sv": "En teckning gjord utifrån rykten"
+                  },
+                  {
+                    "en": "A photo taken there",
+                    "sv": "Ett foto taget där"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "A primary source gives direct evidence for your question. An account written later may interpret that evidence.",
+                "sv": "En primärkälla ger uppgifter direkt från det du undersöker. En skildring som skrivs senare kan tolka de uppgifterna."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.sources.synthesise",
+            "evidence-from-the-past"
+          ]
+        },
+        {
+          "id": "boss-9-12-primary-check",
+          "type": "check",
+          "skill": "read-comp.sources.synthesise",
+          "why": "boss-9-12-primary-worked-primary",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "If you study an inventor's tests, which source is primary?",
+              "sv": "Vilken källa är primär om du undersöker en uppfinnares försök?"
+            },
+            "options": [
+              {
+                "en": "Their original notes",
+                "sv": "Uppfinnarens egna anteckningar"
+              },
+              {
+                "en": "A recent article about them",
+                "sv": "En ny artikel om uppfinnaren"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A primary source gives direct evidence for your question. An account written later may interpret that evidence.",
+            "sv": "En primärkälla ger uppgifter direkt från det du undersöker. En skildring som skrivs senare kan tolka de uppgifterna."
+          },
+          "uses": [
+            "read-comp.sources.synthesise",
+            "evidence-from-the-past"
+          ]
+        },
+        {
+          "id": "boss-9-12-primary-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What could you read to see what the inventor wrote during a test? (e.g. the inventor's own notes)",
+            "sv": "Vad kan du läsa för att se vad uppfinnaren själv skrev under ett försök? (t.ex. uppfinnarens egna anteckningar)"
+          },
+          "uses": [
+            "read-comp.sources.synthesise",
+            "evidence-from-the-past"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.9-12.boss-9-12-cycle",
+      "subject": "design",
+      "unit": "review.boss.9-12",
+      "skills": [
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "read-comp"
+      },
+      "level": 2,
+      "prerequisites": [],
+      "title": {
+        "en": "From question to evaluation",
+        "sv": "Från fråga till utvärdering"
+      },
+      "summary": {
+        "en": "Investigate the need, develop ideas, create a solution, then evaluate it against your criteria.",
+        "sv": "Undersök behovet, ta fram idéer och skapa en lösning. Kontrollera sedan hur väl lösningen uppfyller dina kriterier."
+      },
+      "beats": [
+        {
+          "id": "boss-9-12-cycle-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Order the design cycle",
+                  "sv": "Steg i designprocessen"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Investigate the need, develop ideas, create a solution, then evaluate it against your criteria.",
+                "sv": "Undersök behovet, ta fram idéer och skapa en lösning. Kontrollera sedan hur väl lösningen uppfyller dina kriterier."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Begin with the need you want to solve.",
+                "sv": "Börja med att ta reda på vad som behövs."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Develop ideas that address it.",
+                "sv": "Ta fram idéer som kan möta behovet."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-comp.events.sequence",
+            "from-question-to-evaluation"
+          ]
+        },
+        {
+          "id": "boss-9-12-cycle-sort",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Create",
+              "sv": "Skapa"
+            },
+            {
+              "en": "Investigate",
+              "sv": "Undersök"
+            },
+            {
+              "en": "Evaluate",
+              "sv": "Utvärdera"
+            },
+            {
+              "en": "Develop",
+              "sv": "Utveckla"
+            }
+          ],
+          "order": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": {
+            "en": "Investigate the need, develop ideas, create a solution, then evaluate it against your criteria.",
+            "sv": "Undersök behovet, ta fram idéer och skapa en lösning. Kontrollera sedan hur väl lösningen uppfyller dina kriterier."
+          },
+          "uses": [
+            "read-comp.events.sequence",
+            "from-question-to-evaluation"
+          ]
+        },
+        {
+          "id": "boss-9-12-cycle-worked-cycle",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Order the design cycle",
+                  "sv": "Steg i designprocessen"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.events.sequence",
+          "previewText": {
+            "en": "Investigate the need, develop ideas, create a solution, then evaluate it against your criteria.",
+            "sv": "Undersök behovet, ta fram idéer och skapa en lösning. Kontrollera sedan hur väl lösningen uppfyller dina kriterier."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For a model ramp, find the need first. Sketch options, build a model and check it.",
+                "sv": "Fundera först på vad modellrampen ska klara. Skissa olika förslag, bygg en modell och prova den."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Order the design cycle",
+                "sv": "Steg i designprocessen"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What comes directly after sketching and choosing an idea?",
+                  "sv": "Vad kommer direkt efter att du skissat och valt en idé?"
+                },
+                "options": [
+                  {
+                    "en": "Investigate the original need.",
+                    "sv": "Undersök det ursprungliga behovet."
+                  },
+                  {
+                    "en": "Create a solution.",
+                    "sv": "Skapa en lösning."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Investigate the need, develop ideas, create a solution, then evaluate it against your criteria.",
+                "sv": "Undersök behovet, ta fram idéer och skapa en lösning. Kontrollera sedan hur väl lösningen uppfyller dina kriterier."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.events.sequence",
+            "from-question-to-evaluation"
+          ]
+        },
+        {
+          "id": "boss-9-12-cycle-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "boss-9-12-cycle-worked-cycle",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What belongs to evaluation?",
+              "sv": "Vad hör till utvärderingen?"
+            },
+            "options": [
+              {
+                "en": "Compare the model with the criteria.",
+                "sv": "Jämför modellen med kriterierna."
+              },
+              {
+                "en": "Choose the problem before sketching.",
+                "sv": "Välj problemet innan du skissar."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Investigate the need, develop ideas, create a solution, then evaluate it against your criteria.",
+            "sv": "Undersök behovet, ta fram idéer och skapa en lösning. Kontrollera sedan hur väl lösningen uppfyller dina kriterier."
+          },
+          "uses": [
+            "read-comp.events.sequence",
+            "from-question-to-evaluation"
+          ]
+        },
+        {
+          "id": "boss-9-12-cycle-paper",
+          "type": "realWorld",
+          "adult": true,
+          "place": {
+            "en": "At home",
+            "sv": "Hemma"
+          },
+          "kit": [
+            {
+              "en": "Paper",
+              "sv": "Papper"
+            },
+            {
+              "en": "Pencil",
+              "sv": "Penna"
+            }
+          ],
+          "evidence": "none",
+          "steps": [
+            {
+              "en": "Work with an adult.",
+              "sv": "Gör uppgiften med en vuxen."
+            },
+            {
+              "en": "Choose something to design for storing game cards.",
+              "sv": "Välj vad du vill göra för att förvara spelkort."
+            },
+            {
+              "en": "Sketch an idea and write one criterion you could use to evaluate it.",
+              "sv": "Skissa en idé och skriv ett kriterium som visar om den fungerar."
+            }
+          ],
+          "uses": [
+            "read-comp.events.sequence",
+            "from-question-to-evaluation"
+          ]
+        },
+        {
+          "id": "boss-9-12-cycle-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What would you compare the finished model with to see if it works? (e.g. the requirements from the plan)",
+            "sv": "Vad jämför du den färdiga modellen med för att se om den fungerar? (t.ex. kraven i planen)"
+          },
+          "uses": [
+            "read-comp.events.sequence",
+            "from-question-to-evaluation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review.boss.9-12.boss-9-12-claim",
+      "subject": "english",
+      "unit": "review.boss.9-12",
+      "skills": [
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "english-lang"
+      },
+      "level": 10,
+      "prerequisites": [],
+      "title": {
+        "en": "Scientific claims",
+        "sv": "Vetenskapliga påståenden"
+      },
+      "summary": {
+        "en": "A scientific claim says what the results suggest. Name what changed and what was measured.",
+        "sv": "Ett vetenskapligt påstående säger vad resultaten tyder på. Säg vad som ändrades och vad som mättes."
+      },
+      "beats": [
+        {
+          "id": "boss-9-12-claim-model",
+          "type": "explainer",
+          "skill": "english-lang.language.register",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Write an evidence-based claim",
+                  "sv": "Påståenden med belägg"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A scientific claim says what the results suggest.",
+                "sv": "Ett vetenskapligt påstående säger vad resultaten tyder på."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Name what changed and what was measured.",
+                "sv": "Säg vad som ändrades och vad som mättes."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Support the claim with a measurement from the results.",
+                "sv": "Stöd påståendet med ett mätvärde från resultaten."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "english-lang.language.register",
+            "scientific-claims",
+            "evidence",
+            "claim",
+            "inference"
+          ]
+        },
+        {
+          "id": "boss-9-12-claim-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Write an evidence-based claim",
+                  "sv": "Påståenden med belägg"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 50,
+              "y": 75,
+              "label": {
+                "en": "Write an evidence-based claim",
+                "sv": "Påståenden med belägg"
+              },
+              "reveal": {
+                "en": "“The results suggest felt reduces roll distance” connects the surface to a measured outcome.",
+                "sv": "”The results suggest felt reduces roll distance” kopplar underlaget till den uppmätta rullsträckan. Påståendet är försiktigt formulerat."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Write an evidence-based claim",
+                      "sv": "Påståenden med belägg"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "scientific-claims",
+            "evidence",
+            "claim"
+          ]
+        },
+        {
+          "id": "boss-9-12-claim-worked-claim",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Write an evidence-based claim",
+                  "sv": "Påståenden med belägg"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.language.register",
+          "previewText": {
+            "en": "A scientific claim says what the results suggest. Name what changed and what was measured.",
+            "sv": "Ett vetenskapligt påstående säger vad resultaten tyder på. Säg vad som ändrades och vad som mättes."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“The results suggest felt reduces roll distance” connects the surface to a measured outcome.",
+                "sv": "”The results suggest felt reduces roll distance” kopplar underlaget till den uppmätta rullsträckan. Påståendet är försiktigt formulerat."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Write an evidence-based claim",
+                "sv": "Påståenden med belägg"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which detail can you measure?",
+                  "sv": "Vilken detalj kan du mäta?"
+                },
+                "options": [
+                  {
+                    "en": "How cool the track looks",
+                    "sv": "Hur häftig banan ser ut"
+                  },
+                  {
+                    "en": "Roll distance",
+                    "sv": "Rullsträckan"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "A scientific claim says what the results suggest. Name what changed and what was measured.",
+                "sv": "Ett vetenskapligt påstående säger vad resultaten tyder på. Säg vad som ändrades och vad som mättes."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "scientific-claims"
+          ]
+        },
+        {
+          "id": "boss-9-12-claim-check",
+          "type": "check",
+          "skill": "english-lang.language.register",
+          "why": "boss-9-12-claim-worked-claim",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence fits a science report?",
+              "sv": "Vilken mening passar i en laborationsrapport?"
+            },
+            "options": [
+              {
+                "en": "The results suggest that wider wheels roll further.",
+                "sv": "The results suggest that wider wheels roll further."
+              },
+              {
+                "en": "Wide wheels are totally the best.",
+                "sv": "Wide wheels are totally the best."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A scientific claim says what the results suggest. Name what changed and what was measured.",
+            "sv": "Ett vetenskapligt påstående säger vad resultaten tyder på. Säg vad som ändrades och vad som mättes."
+          },
+          "uses": [
+            "english-lang.language.register",
+            "scientific-claims",
+            "inference"
+          ]
+        },
+        {
+          "id": "boss-9-12-claim-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "How could you report what the wheel test showed without making a claim about all wheels? (e.g. say “in our test”)",
+            "sv": "Hur kan du berätta vad hjultestet visade utan att säga att det gäller alla hjul? (t.ex. skriv ”i vårt test”)"
+          },
+          "uses": [
+            "english-lang.language.register",
+            "scientific-claims",
+            "claim"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "9-12",
+      "lessons": [
+        "review.boss.9-12.boss-9-12-solve",
+        "review.boss.9-12.boss-9-12-addFrac",
+        "review.boss.9-12.boss-9-12-mean",
+        "review.boss.9-12.boss-9-12-balanced",
+        "review.boss.9-12.boss-9-12-chemical",
+        "review.boss.9-12.boss-9-12-primary",
+        "review.boss.9-12.boss-9-12-cycle",
+        "review.boss.9-12.boss-9-12-claim"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "9-12",
+      "q": 0,
+      "beat": "boss-9-12-solve-worked-solve",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "9-12",
+      "q": 1,
+      "beat": "boss-9-12-solve-worked-sub",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "9-12",
+      "q": 5,
+      "beat": "boss-9-12-solve-worked-nth",
+      "skill": "operations.expressions.substitute"
+    },
+    {
+      "mission": "9-12",
+      "q": 2,
+      "beat": "boss-9-12-addFrac-worked-addFrac",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "9-12",
+      "q": 3,
+      "beat": "boss-9-12-addFrac-worked-share",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "9-12",
+      "q": 4,
+      "beat": "boss-9-12-addFrac-worked-chance",
+      "skill": "data.chance.simple"
+    },
+    {
+      "mission": "9-12",
+      "q": 6,
+      "beat": "boss-9-12-mean-worked-mean",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "9-12",
+      "q": 7,
+      "beat": "boss-9-12-mean-worked-variable",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "9-12",
+      "q": 8,
+      "beat": "boss-9-12-balanced-worked-balanced",
+      "skill": "operations.signed.calculate"
+    },
+    {
+      "mission": "9-12",
+      "q": 9,
+      "beat": "boss-9-12-balanced-worked-bottom",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "9-12",
+      "q": 10,
+      "beat": "boss-9-12-balanced-worked-newton",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "9-12",
+      "q": 11,
+      "beat": "boss-9-12-chemical-worked-chemical",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "9-12",
+      "q": 12,
+      "beat": "boss-9-12-chemical-worked-neutral",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "9-12",
+      "q": 13,
+      "beat": "boss-9-12-primary-worked-primary",
+      "skill": "read-comp.sources.synthesise"
+    },
+    {
+      "mission": "9-12",
+      "q": 14,
+      "beat": "boss-9-12-cycle-worked-cycle",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "9-12",
+      "q": 15,
+      "beat": "boss-9-12-claim-worked-claim",
+      "skill": "english-lang.language.register"
+    }
+  ]
+}

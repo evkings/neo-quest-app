@@ -1,0 +1,1368 @@
+{
+  "unit": "day3.maths",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day3.maths.skate-park",
+      "subject": "maths",
+      "unit": "day3.maths",
+      "level": 7,
+      "minutes": 40,
+      "skills": [
+        "measurement.perimeter.calculate",
+        "measurement.area.calculate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Skate Park Designer: area & perimeter",
+        "sv": "Rita en skatepark: area och omkrets"
+      },
+      "summary": {
+        "en": "Plan a skate park. Calculate the surface to cover and the distance around each deck.",
+        "sv": "Rita en skatepark. Räkna ut hur stor yta du behöver täcka och hur långt det är runt varje del."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day3.maths.skate-park.cover",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day3.maths.skate-park.supply-desk",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day3.maths.skate-park.practice-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day3.maths.skate-park.boss-mats",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day3.maths.skate-park.cover",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5 tiles per row",
+                  "sv": "5 plattor per rad"
+                },
+                {
+                  "en": "3 rows",
+                  "sv": "3 rader"
+                },
+                {
+                  "en": "15 square tiles",
+                  "sv": "15 kvadratiska plattor"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Area measures the surface. Cover a rectangular landing with equal square tiles.",
+                "sv": "Area mäter ytan. Täck en rektangulär landningsyta med lika stora kvadratiska plattor."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiply 5 tiles in each row by 3 rows. If each tile is one square metre, the total area is 15 square metres.",
+                "sv": "Multiplicera 5 plattor per rad med 3 rader. Om varje platta är en kvadratmeter blir arean 15 kvadratmeter."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Order mats and edging",
+                "sv": "Beställ mattor och kantlister"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A ramp has a rectangular base with four square corners. To order supplies, work out how much mat covers the base and how much trim goes around it.",
+                "sv": "Rampens botten är en rektangel med fyra räta hörn. För att beställa material behöver du veta hur mycket matta som täcker botten och hur lång kantlist som behövs."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Surface → mat",
+                      "sv": "Yta → matta"
+                    },
+                    {
+                      "en": "Edge → trim",
+                      "sv": "Kant → list"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "shape",
+                    "params": {
+                      "a": 5,
+                      "b": 3
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Cover the surface",
+                "sv": "Täck ytan"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Area tells you how much surface to cover. Multiply length by width to count the square metres in a rectangle. Five squares in each of three rows give 5 × 3 = 15 m².",
+                "sv": "Arean visar hur stor yta du ska täcka. Multiplicera längden med bredden för att få rektangelns area i kvadratmeter. Fem rutor i var och en av tre rader ger 5 × 3 = 15 m²."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "5 × 3 = 15 m²",
+                      "sv": "5 × 3 = 15 m²"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "array",
+                    "params": {
+                      "a": 3,
+                      "b": 5
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "area",
+            "base",
+            "rectangle"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.edge",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5 m",
+                  "sv": "5 m"
+                },
+                {
+                  "en": "3 m",
+                  "sv": "3 m"
+                },
+                {
+                  "en": "5 m",
+                  "sv": "5 m"
+                },
+                {
+                  "en": "3 m",
+                  "sv": "3 m"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Perimeter is the distance around a shape. Follow all four sides as if you were laying edging.",
+                "sv": "Omkretsen är sträckan runt en figur. Följ de fyra sidorna som om du lade en list runt kanten."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Add 5 + 3 + 5 + 3. The edging is 16 metres long. A different rectangle can have that same perimeter.",
+                "sv": "Räkna 5 + 3 + 5 + 3. Kantlisten blir 16 meter lång. En annan rektangel kan ha samma omkrets."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Follow the edge",
+                "sv": "Följ kanten"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Perimeter is the distance around a shape. Follow all four sides to get 5 + 3 + 5 + 3 = 16 metres.",
+                "sv": "Omkretsen är sträckan runt en figur. Följ alla fyra sidorna så får du 5 + 3 + 5 + 3 = 16 meter."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "5 + 3 + 5 + 3 = 16 m",
+                      "sv": "5 + 3 + 5 + 3 = 16 m"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "shape",
+                    "params": {
+                      "a": 5,
+                      "b": 3
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "perimeter"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.join",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6 × 4",
+                  "sv": "6 × 4"
+                },
+                {
+                  "en": "2 × 3",
+                  "sv": "2 × 3"
+                },
+                {
+                  "en": "30 m²",
+                  "sv": "30 m²"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Split an L-shaped skate area into two rectangles with no overlap. One is 6 m by 4 m. The other is 2 m by 3 m.",
+                "sv": "Dela en L-formad skateyta i två rektanglar som inte överlappar. Den ena är 6 m gånger 4 m. Den andra är 2 m gånger 3 m."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Add their areas: 24 + 6 = 30 m². For edging, skip the shared join because it is inside the shape.",
+                "sv": "Lägg ihop areorna: 24 + 6 = 30 m². Hoppa över skarven när du lägger kantlisten. Skarven ligger inne i figuren."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Joined rectangles",
+                "sv": "Sammansatta rektanglar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Split an L into two rectangles with no overlap. Add their areas, 6 × 4 + 2 × 3 = 30 m². Skip the shared edge when measuring the outside.",
+                "sv": "Dela L-formen i två rektanglar som inte överlappar. Lägg ihop areorna, 6 × 4 + 2 × 3 = 30 m². Räkna inte med den gemensamma kanten när du mäter utsidan."
+              }
+            }
+          ],
+          "teaches": [
+            "composite-area"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "8 × 3 = 24 m²",
+                  "sv": "8 × 3 = 24 m²"
+                },
+                {
+                  "en": "8 + 3 + 8 + 3 = 22 m",
+                  "sv": "8 + 3 + 8 + 3 = 22 m"
+                },
+                {
+                  "en": "24 − 2 = 22 m²",
+                  "sv": "24 − 2 = 22 m²"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Multiply for the mat and add four sides for the trim. Subtract a 2 m² opening from 24 m² to leave 22 m².",
+                "sv": "Multiplicera för mattan och addera sidorna för listen. Dra bort en öppning på 2 m² från 24 m² så återstår 22 m²."
+              },
+              "card": {
+                "heading": {
+                  "en": "One deck, two measurements",
+                  "sv": "En plattform, två mått"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.supply-desk",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Rubber tiles",
+              "sv": "Gummiplattor"
+            },
+            {
+              "en": "Boundary tape",
+              "sv": "Kanttejp"
+            },
+            {
+              "en": "Tiles and a fence",
+              "sv": "Plattor och staket"
+            },
+            {
+              "en": "Paint the whole surface",
+              "sv": "Måla hela ytan"
+            },
+            {
+              "en": "Trim around a deck",
+              "sv": "List runt en yta"
+            },
+            {
+              "en": "Surface mats and edge pads",
+              "sv": "Ytmattor och kantskydd"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Cover",
+              "sv": "Täcka"
+            },
+            {
+              "en": "Edge",
+              "sv": "Kant"
+            },
+            {
+              "en": "Both",
+              "sv": "Båda"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "The supplies are sorted by where they go.",
+            "sv": "Materialet är sorterat efter var det ska användas."
+          },
+          "uses": [
+            "area",
+            "perimeter"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.design-board",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Check four designs before you open the park.",
+            "sv": "Kontrollera fyra ritningar innan parken öppnar."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "A 4 m by 4 m landing needs how many square metres of mat?",
+                  "sv": "Hur många kvadratmeter matta täcker en yta på 4 m gånger 4 m?"
+                },
+                "options": [
+                  {
+                    "en": "8",
+                    "sv": "8"
+                  },
+                  {
+                    "en": "16",
+                    "sv": "16"
+                  },
+                  {
+                    "en": "20",
+                    "sv": "20"
+                  }
+                ],
+                "answer": 1
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "How much edging surrounds a 6 m by 2 m deck?",
+                  "sv": "Hur mycket kantlist går runt en yta på 6 m gånger 2 m?"
+                },
+                "options": [
+                  {
+                    "en": "8 m",
+                    "sv": "8 m"
+                  },
+                  {
+                    "en": "12 m",
+                    "sv": "12 m"
+                  },
+                  {
+                    "en": "16 m",
+                    "sv": "16 m"
+                  }
+                ],
+                "answer": 2
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two non-overlapping decks have areas 15 and 10 square metres. Find the total.",
+                  "sv": "Två ytor som inte överlappar har areorna 15 och 10 kvadratmeter. Räkna ut den totala arean."
+                },
+                "options": [
+                  {
+                    "en": "25 m²",
+                    "sv": "25 m²"
+                  },
+                  {
+                    "en": "50 m²",
+                    "sv": "50 m²"
+                  },
+                  {
+                    "en": "5 m²",
+                    "sv": "5 m²"
+                  }
+                ],
+                "answer": 0
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Where does edging go on two joined decks?",
+                  "sv": "Var ska kantlisten sitta på två sammanfogade ytor?"
+                },
+                "options": [
+                  {
+                    "en": "Along the join",
+                    "sv": "Längs skarven"
+                  },
+                  {
+                    "en": "Around the outside",
+                    "sv": "Runt utsidan"
+                  },
+                  {
+                    "en": "Across both decks",
+                    "sv": "Tvärs över båda ytorna"
+                  }
+                ],
+                "answer": 1
+              }
+            ]
+          },
+          "uses": [
+            "area",
+            "composite-area",
+            "perimeter"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-1",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 5 m by 2 m. Find its area in square metres.",
+              "sv": "En rektangulär rampbotten är 5 m lång och 2 m bred. Beräkna arean i kvadratmeter."
+            },
+            "answer": 10
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Count the squares inside.",
+              "sv": "Räkna rutorna inuti."
+            },
+            {
+              "en": "Multiply length by width.",
+              "sv": "Multiplicera längden med bredden."
+            },
+            {
+              "en": "5 × 2 = 10 m²",
+              "sv": "5 × 2 = 10 m²"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 5,
+              "b": 2
+            }
+          },
+          "uses": [
+            "area",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-2",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 6 m by 3 m. Find its perimeter in metres.",
+              "sv": "En rektangulär rampbotten är 6 m lång och 3 m bred. Beräkna omkretsen i meter."
+            },
+            "answer": 18
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ kanten runt hela rampen."
+            },
+            {
+              "en": "Add both lengths and both widths.",
+              "sv": "Lägg ihop båda längderna och båda bredderna."
+            },
+            {
+              "en": "2 × (6 + 3) = 18 m",
+              "sv": "2 × (6 + 3) = 18 m"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 6,
+              "b": 3
+            }
+          },
+          "uses": [
+            "perimeter",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.small-deck",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A practice deck is 4 m by 3 m. What is its area in square metres?",
+              "sv": "En övningsyta är 4 m lång och 3 m bred. Hur stor är arean i kvadratmeter?"
+            },
+            "answer": 12
+          },
+          "hints": [
+            {
+              "en": "Picture rows of square tiles.",
+              "sv": "Tänk dig rader med kvadratiska plattor."
+            },
+            {
+              "en": "Multiply 4 by 3.",
+              "sv": "Multiplicera 4 med 3."
+            },
+            {
+              "en": "4 × 3 = 12 square metres cover the deck.",
+              "sv": "4 × 3 = 12 kvadratmeter täcker ytan."
+            }
+          ],
+          "why": "day3.maths.skate-park.example",
+          "uses": [
+            "area"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-3",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 7 m by 4 m. Find its area in square metres.",
+              "sv": "En rektangulär rampbotten är 7 m lång och 4 m bred. Beräkna arean i kvadratmeter."
+            },
+            "answer": 28
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Count the squares inside.",
+              "sv": "Räkna rutorna inuti."
+            },
+            {
+              "en": "Multiply length by width.",
+              "sv": "Multiplicera längden med bredden."
+            },
+            {
+              "en": "7 × 4 = 28 m²",
+              "sv": "7 × 4 = 28 m²"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 7,
+              "b": 4
+            }
+          },
+          "uses": [
+            "area",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-4",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 8 m by 5 m. Find its perimeter in metres.",
+              "sv": "En rektangulär rampbotten är 8 m lång och 5 m bred. Beräkna omkretsen i meter."
+            },
+            "answer": 26
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ kanten runt hela rampen."
+            },
+            {
+              "en": "Add both lengths and both widths.",
+              "sv": "Lägg ihop båda längderna och båda bredderna."
+            },
+            {
+              "en": "2 × (8 + 5) = 26 m",
+              "sv": "2 × (8 + 5) = 26 m"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 8,
+              "b": 5
+            }
+          },
+          "uses": [
+            "perimeter",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-5",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 9 m by 2 m. Find its area in square metres.",
+              "sv": "En rektangulär rampbotten är 9 m lång och 2 m bred. Beräkna arean i kvadratmeter."
+            },
+            "answer": 18
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Count the squares inside.",
+              "sv": "Räkna rutorna inuti."
+            },
+            {
+              "en": "Multiply length by width.",
+              "sv": "Multiplicera längden med bredden."
+            },
+            {
+              "en": "9 × 2 = 18 m²",
+              "sv": "9 × 2 = 18 m²"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 9,
+              "b": 2
+            }
+          },
+          "uses": [
+            "area",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-6",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 10 m by 3 m. Find its perimeter in metres.",
+              "sv": "En rektangulär rampbotten är 10 m lång och 3 m bred. Beräkna omkretsen i meter."
+            },
+            "answer": 26
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ kanten runt hela rampen."
+            },
+            {
+              "en": "Add both lengths and both widths.",
+              "sv": "Lägg ihop båda längderna och båda bredderna."
+            },
+            {
+              "en": "2 × (10 + 3) = 26 m",
+              "sv": "2 × (10 + 3) = 26 m"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 10,
+              "b": 3
+            }
+          },
+          "uses": [
+            "perimeter",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.long-edge",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A deck is 9 m by 4 m. How many metres of edging go all the way around?",
+              "sv": "En yta är 9 m lång och 4 m bred. Hur många meter kantlist behövs runt hela ytan?"
+            },
+            "answer": 26
+          },
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ ytterkanten."
+            },
+            {
+              "en": "Count two 9 m sides and two 4 m sides.",
+              "sv": "Räkna två sidor på 9 m och två på 4 m."
+            },
+            {
+              "en": "9 + 4 + 9 + 4 = 26 metres.",
+              "sv": "9 + 4 + 9 + 4 = 26 meter."
+            }
+          ],
+          "why": "day3.maths.skate-park.example",
+          "uses": [
+            "perimeter",
+            "rectangle"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-7",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 11 m by 4 m. Find its area in square metres.",
+              "sv": "En rektangulär rampbotten är 11 m lång och 4 m bred. Beräkna arean i kvadratmeter."
+            },
+            "answer": 44
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Count the squares inside.",
+              "sv": "Räkna rutorna inuti."
+            },
+            {
+              "en": "Multiply length by width.",
+              "sv": "Multiplicera längden med bredden."
+            },
+            {
+              "en": "11 × 4 = 44 m²",
+              "sv": "11 × 4 = 44 m²"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 11,
+              "b": 4
+            }
+          },
+          "uses": [
+            "area",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-8",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 12 m by 5 m. Find its perimeter in metres.",
+              "sv": "En rektangulär rampbotten är 12 m lång och 5 m bred. Beräkna omkretsen i meter."
+            },
+            "answer": 34
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ kanten runt hela rampen."
+            },
+            {
+              "en": "Add both lengths and both widths.",
+              "sv": "Lägg ihop båda längderna och båda bredderna."
+            },
+            {
+              "en": "2 × (12 + 5) = 34 m",
+              "sv": "2 × (12 + 5) = 34 m"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 12,
+              "b": 5
+            }
+          },
+          "uses": [
+            "perimeter",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-9",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 13 m by 2 m. Find its area in square metres.",
+              "sv": "En rektangulär rampbotten är 13 m lång och 2 m bred. Beräkna arean i kvadratmeter."
+            },
+            "answer": 26
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Count the squares inside.",
+              "sv": "Räkna rutorna inuti."
+            },
+            {
+              "en": "Multiply length by width.",
+              "sv": "Multiplicera längden med bredden."
+            },
+            {
+              "en": "13 × 2 = 26 m²",
+              "sv": "13 × 2 = 26 m²"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 13,
+              "b": 2
+            }
+          },
+          "uses": [
+            "area",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-10",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 14 m by 3 m. Find its perimeter in metres.",
+              "sv": "En rektangulär rampbotten är 14 m lång och 3 m bred. Beräkna omkretsen i meter."
+            },
+            "answer": 34
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ kanten runt hela rampen."
+            },
+            {
+              "en": "Add both lengths and both widths.",
+              "sv": "Lägg ihop båda längderna och båda bredderna."
+            },
+            {
+              "en": "2 × (14 + 3) = 34 m",
+              "sv": "2 × (14 + 3) = 34 m"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 14,
+              "b": 3
+            }
+          },
+          "uses": [
+            "perimeter",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-11",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 15 m by 4 m. Find its area in square metres.",
+              "sv": "En rektangulär rampbotten är 15 m lång och 4 m bred. Beräkna arean i kvadratmeter."
+            },
+            "answer": 60
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Count the squares inside.",
+              "sv": "Räkna rutorna inuti."
+            },
+            {
+              "en": "Multiply length by width.",
+              "sv": "Multiplicera längden med bredden."
+            },
+            {
+              "en": "15 × 4 = 60 m²",
+              "sv": "15 × 4 = 60 m²"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 15,
+              "b": 4
+            }
+          },
+          "uses": [
+            "area",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.joined-decks",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A 9 m by 6 m deck joins a 3 m by 4 m deck without overlap. What is the combined area in square metres?",
+              "sv": "Två ytor på 9 × 6 m och 3 × 4 m överlappar inte. Vad är deras totala area i kvadratmeter?"
+            },
+            "answer": 66
+          },
+          "hints": [
+            {
+              "en": "Find each area separately.",
+              "sv": "Räkna ut varje area för sig."
+            },
+            {
+              "en": "Multiply 9 × 6 and 3 × 4; then add the results.",
+              "sv": "Multiplicera 9 × 6 och 3 × 4. Addera sedan resultaten."
+            },
+            {
+              "en": "54 + 12 = 66 square metres.",
+              "sv": "54 + 12 = 66 kvadratmeter."
+            }
+          ],
+          "why": "day3.maths.skate-park.join",
+          "uses": [
+            "area",
+            "composite-area"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-12",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 16 m by 5 m. Find its perimeter in metres.",
+              "sv": "En rektangulär rampbotten är 16 m lång och 5 m bred. Beräkna omkretsen i meter."
+            },
+            "answer": 42
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ kanten runt hela rampen."
+            },
+            {
+              "en": "Add both lengths and both widths.",
+              "sv": "Lägg ihop båda längderna och båda bredderna."
+            },
+            {
+              "en": "2 × (16 + 5) = 42 m",
+              "sv": "2 × (16 + 5) = 42 m"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 16,
+              "b": 5
+            }
+          },
+          "uses": [
+            "perimeter",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-13",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 17 m by 2 m. Find its area in square metres.",
+              "sv": "En rektangulär rampbotten är 17 m lång och 2 m bred. Beräkna arean i kvadratmeter."
+            },
+            "answer": 34
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Count the squares inside.",
+              "sv": "Räkna rutorna inuti."
+            },
+            {
+              "en": "Multiply length by width.",
+              "sv": "Multiplicera längden med bredden."
+            },
+            {
+              "en": "17 × 2 = 34 m²",
+              "sv": "17 × 2 = 34 m²"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 17,
+              "b": 2
+            }
+          },
+          "uses": [
+            "area",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.practice-14",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular ramp base measures 18 m by 3 m. Find its perimeter in metres.",
+              "sv": "En rektangulär rampbotten är 18 m lång och 3 m bred. Beräkna omkretsen i meter."
+            },
+            "answer": 42
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ kanten runt hela rampen."
+            },
+            {
+              "en": "Add both lengths and both widths.",
+              "sv": "Lägg ihop båda längderna och båda bredderna."
+            },
+            {
+              "en": "2 × (18 + 3) = 42 m",
+              "sv": "2 × (18 + 3) = 42 m"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "visual": {
+            "type": "shape",
+            "params": {
+              "a": 18,
+              "b": 3
+            }
+          },
+          "uses": [
+            "perimeter",
+            "rectangle",
+            "base"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.boss-mats",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A practice deck is 7 m by 6 m. What is its area in square metres?",
+              "sv": "En övningsyta är 7 m lång och 6 m bred. Hur stor är arean i kvadratmeter?"
+            },
+            "answer": 42
+          },
+          "hints": [
+            {
+              "en": "Picture rows of square tiles.",
+              "sv": "Tänk dig rader med kvadratiska plattor."
+            },
+            {
+              "en": "Multiply 7 by 6.",
+              "sv": "Multiplicera 7 med 6."
+            },
+            {
+              "en": "7 × 6 = 42 square metres cover the deck.",
+              "sv": "7 × 6 = 42 kvadratmeter täcker ytan."
+            }
+          ],
+          "why": "day3.maths.skate-park.example",
+          "uses": [
+            "area"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.boss-edging",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A deck is 10 m by 7 m. How many metres of edging go all the way around?",
+              "sv": "En yta är 10 m lång och 7 m bred. Hur många meter kantlist behövs runt hela ytan?"
+            },
+            "answer": 34
+          },
+          "hints": [
+            {
+              "en": "Trace the outside edge.",
+              "sv": "Följ ytterkanten."
+            },
+            {
+              "en": "Count two 10 m sides and two 7 m sides.",
+              "sv": "Räkna två sidor på 10 m och två på 7 m."
+            },
+            {
+              "en": "10 + 7 + 10 + 7 = 34 metres.",
+              "sv": "10 + 7 + 10 + 7 = 34 meter."
+            }
+          ],
+          "why": "day3.maths.skate-park.example",
+          "uses": [
+            "perimeter",
+            "rectangle"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.boss-compare",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A 2 m by 8 m deck and a 4 m by 4 m deck cover the same area. Which uses less edging?",
+              "sv": "En yta på 2 m gånger 8 m och en yta på 4 m gånger 4 m har samma area. Vilken behöver mindre kantlist?"
+            },
+            "options": [
+              {
+                "en": "The 2 × 8 deck",
+                "sv": "Ytan 2 × 8"
+              },
+              {
+                "en": "They use the same",
+                "sv": "De behöver lika mycket"
+              },
+              {
+                "en": "The 4 × 4 deck",
+                "sv": "Ytan 4 × 4"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Compare the distances around the decks.",
+              "sv": "Jämför sträckorna runt ytorna."
+            },
+            {
+              "en": "Add all four sides for each deck.",
+              "sv": "Addera alla fyra sidor för varje yta."
+            },
+            {
+              "en": "The square takes 16 m of edging. The long deck takes 20 m.",
+              "sv": "Kvadraten behöver 16 m kantlist. Den långa ytan behöver 20 m."
+            }
+          ],
+          "why": "day3.maths.skate-park.example",
+          "uses": [
+            "area",
+            "perimeter"
+          ]
+        },
+        {
+          "id": "day3.maths.skate-park.boss-cutout",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A 12 m by 8 m deck has a 3 m by 2 m opening. How many square metres of mat cover the remaining deck?",
+              "sv": "En yta på 12 m gånger 8 m har en öppning som är 3 m gånger 2 m. Hur många kvadratmeter matta täcker resten?"
+            },
+            "answer": 90
+          },
+          "hints": [
+            {
+              "en": "The opening takes away part of the rectangle.",
+              "sv": "Öppningen tar bort en del av rektangeln."
+            },
+            {
+              "en": "Subtract the area of a 3 m by 2 m rectangle from 12 × 8.",
+              "sv": "Dra bort arean av 3 m gånger 2 m från 12 × 8."
+            },
+            {
+              "en": "96 − 6 = 90 square metres to cover.",
+              "sv": "96 − 6 = 90 kvadratmeter att täcka."
+            }
+          ],
+          "why": "day3.maths.skate-park.join",
+          "uses": [
+            "area",
+            "composite-area"
+          ]
+        }
+      ]
+    }
+  ]
+}

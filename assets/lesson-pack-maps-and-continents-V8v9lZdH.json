@@ -1,0 +1,1415 @@
+{
+  "unit": "geography.world.maps-and-continents",
+  "lessons": [
+    {
+      "id": "geography.world.maps-and-continents.world",
+      "subject": "geography",
+      "unit": "geography.world.maps-and-continents",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Maps and places"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Land and ocean",
+        "sv": "Land och hav"
+      },
+      "summary": {
+        "en": "A world map shows how land and water fit together.",
+        "sv": "På en världskarta ser du var landområdena och haven ligger."
+      },
+      "beats": [
+        {
+          "id": "maps-and-continents-world-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Asia",
+                  "sv": "Asien"
+                },
+                {
+                  "en": "Pacific",
+                  "sv": "Stilla havet"
+                },
+                {
+                  "en": "Cyprus • Med.",
+                  "sv": "Cypern • Medelh."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A world map shows how land and water fit together.",
+                "sv": "På en världskarta ser du var landområdena och haven ligger."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "In the seven-continent model, Asia covers the most land. The Pacific covers the most ocean area.",
+                "sv": "I modellen med sju världsdelar har Asien störst yta. Stilla havet är den största oceanen."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Africa, Antarctica, Europe, North America, South America and Australia complete the model.",
+                "sv": "Afrika, Antarktis, Europa, Nordamerika, Sydamerika och Australien är de övriga världsdelarna."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The Mediterranean is a sea between continents. Cyprus lies in its eastern part.",
+                "sv": "Medelhavet ligger mellan flera världsdelar. Cypern ligger i den östra delen."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Land and ocean",
+                "sv": "Land och hav"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Check the details",
+                "sv": "Kolla detaljerna"
+              },
+              "quickCheck": "confirm",
+              "frame": 3
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 3,
+              "example": true,
+              "explanation": {
+                "en": "To find Cyprus, start between Europe and Africa. Follow the Mediterranean east to the island.",
+                "sv": "För att hitta Cypern börjar du mellan Europa och Afrika. Följ Medelhavet österut till ön."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Europe",
+                      "sv": "Europa"
+                    },
+                    {
+                      "en": "Cyprus",
+                      "sv": "Cypern"
+                    },
+                    {
+                      "en": "Africa",
+                      "sv": "Afrika"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate",
+            "land-and-ocean",
+            "coastline"
+          ]
+        },
+        {
+          "id": "maps-and-continents-world-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which name belongs to an ocean?",
+              "sv": "Vilket av namnen är ett hav?"
+            },
+            "options": [
+              {
+                "en": "Pacific",
+                "sv": "Stilla havet"
+              },
+              {
+                "en": "Asia",
+                "sv": "Asien"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "maps-and-continents-world-model",
+          "feedback": {
+            "en": "Africa, Antarctica, Europe, North America, South America and Australia complete the model.",
+            "sv": "Afrika, Antarktis, Europa, Nordamerika, Sydamerika och Australien är de övriga världsdelarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Asia",
+                  "sv": "Asien"
+                },
+                {
+                  "en": "Pacific",
+                  "sv": "Stilla havet"
+                },
+                {
+                  "en": "Cyprus • Med.",
+                  "sv": "Cypern • Medelh."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "land-and-ocean"
+          ]
+        },
+        {
+          "id": "maps-and-continents-world-match",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "pairs": [
+            [
+              {
+                "en": "Antarctica",
+                "sv": "Antarktis"
+              },
+              {
+                "en": "Continent",
+                "sv": "Världsdel"
+              }
+            ],
+            [
+              {
+                "en": "Mediterranean",
+                "sv": "Medelhavet"
+              },
+              {
+                "en": "Sea",
+                "sv": "Hav"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "land-and-ocean"
+          ]
+        },
+        {
+          "id": "maps-and-continents-world-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Asia",
+                  "sv": "Asien"
+                },
+                {
+                  "en": "Pacific",
+                  "sv": "Stilla havet"
+                },
+                {
+                  "en": "Cyprus • Med.",
+                  "sv": "Cypern • Medelh."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Imagine a map of Cyprus. The coastline is the boundary between the island and the sea.",
+            "sv": "Tänk dig en karta över Cypern. Kustlinjen är gränsen mellan ön och havet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Imagine a map of Cyprus. The coastline separates the island from the sea.",
+                "sv": "Tänk dig en karta över Cypern. Kustlinjen är gränsen mellan ön och havet."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Imagine a map of Cyprus. The coastline is the boundary between the island and the sea.",
+                "sv": "Tänk dig en karta över Cypern. Kustlinjen är gränsen mellan ön och havet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Asia",
+                      "sv": "Asien"
+                    },
+                    {
+                      "en": "Pacific",
+                      "sv": "Stilla havet"
+                    },
+                    {
+                      "en": "Cyprus • Med.",
+                      "sv": "Cypern • Medelh."
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "maps-and-continents-world-work-check",
+          "type": "miniGame",
+          "skill": "read-comp.detail.locate",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which side of the coastline contains the island?",
+                  "sv": "På vilken sida om kustlinjen ligger ön?"
+                },
+                "options": [
+                  {
+                    "en": "The water side",
+                    "sv": "Havssidan"
+                  },
+                  {
+                    "en": "The land side",
+                    "sv": "Landsidan"
+                  }
+                ],
+                "answer": 1,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Cyprus: island",
+                        "sv": "Cypern: ö"
+                      },
+                      {
+                        "en": "Coastline: land meets water",
+                        "sv": "Kustlinje: land möter vatten"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "A coastline is where land meets water.",
+                  "sv": "En kustlinje visar var land möter vatten."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "land-and-ocean",
+            "coastline"
+          ]
+        },
+        {
+          "id": "maps-and-continents-world-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "maps-and-continents-world-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which label belongs inside a large land region?",
+              "sv": "Vilket namn hör till en världsdel?"
+            },
+            "options": [
+              {
+                "en": "South America",
+                "sv": "Sydamerika"
+              },
+              {
+                "en": "Atlantic Ocean",
+                "sv": "Atlanten"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The Atlantic label goes on water. South America is a continent.",
+            "sv": "Atlanten är ett hav. Sydamerika är en världsdel."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "land-and-ocean"
+          ]
+        },
+        {
+          "id": "maps-and-continents-world-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How does a coastline help you spot islands?",
+            "sv": "Hur hjälper en kustlinje dig att hitta öar?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate",
+            "land-and-ocean",
+            "coastline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.world.maps-and-continents.symbols",
+      "subject": "geography",
+      "unit": "geography.world.maps-and-continents",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Maps and places"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Reading map clues",
+        "sv": "Läs kartans ledtrådar"
+      },
+      "summary": {
+        "en": "Map clues tell you direction, position or height.",
+        "sv": "Kartans ledtrådar visar riktning, läge eller höjd."
+      },
+      "beats": [
+        {
+          "id": "maps-and-continents-symbols-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "↑ North",
+                  "sv": "↑ Norr"
+                },
+                {
+                  "en": "→ East",
+                  "sv": "→ Öster"
+                },
+                {
+                  "en": "Equator 0°",
+                  "sv": "Ekvatorn 0°"
+                },
+                {
+                  "en": "40 m contour",
+                  "sv": "Höjdkurva 40 m"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Map clues tell you direction, position or height.",
+                "sv": "Kartans ledtrådar visar riktning, läge eller höjd."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Most maps put north at the top. Check the arrow before choosing a direction.",
+                "sv": "På de flesta kartor är norr uppåt. Kontrollera pilen innan du väljer riktning."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Halfway from north to east is northeast. The equator circles Earth halfway between the poles.",
+                "sv": "Halvvägs mellan norr och öster ligger nordost. Ekvatorn går runt jorden mitt emellan polerna."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A contour connects points at the same height. Its label tells you their elevation.",
+                "sv": "En höjdkurva förbinder punkter på samma höjd. Siffran anger höjden."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Reading map clues",
+                "sv": "Läs kartans ledtrådar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Check the details",
+                "sv": "Kolla detaljerna"
+              },
+              "quickCheck": "confirm",
+              "frame": 3
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 3,
+              "example": true,
+              "explanation": {
+                "en": "A trail goes up and right on a north-up map. Combine north and east to call that direction northeast.",
+                "sv": "En stig går uppåt och åt höger på en karta med norr uppåt. Norr och öster tillsammans blir nordost."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "↑ N",
+                      "sv": "↑ N"
+                    },
+                    {
+                      "en": "→ E",
+                      "sv": "→ Ö"
+                    },
+                    {
+                      "en": "↗ NE",
+                      "sv": "↗ NO"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-vocab.context.simple",
+            "reading-map-clues",
+            "contour",
+            "direction"
+          ]
+        },
+        {
+          "id": "maps-and-continents-symbols-model-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which clue shows where north is?",
+              "sv": "Vilken ledtråd visar åt vilket håll norr är?"
+            },
+            "options": [
+              {
+                "en": "The contour label",
+                "sv": "Höjdkurvans siffra"
+              },
+              {
+                "en": "The north arrow",
+                "sv": "Norrpilen"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "maps-and-continents-symbols-model",
+          "feedback": {
+            "en": "Most maps put north at the top. Check the arrow before choosing a direction.",
+            "sv": "På de flesta kartor är norr uppåt. Kontrollera pilen innan du väljer riktning."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "↑ North",
+                  "sv": "↑ Norr"
+                },
+                {
+                  "en": "→ East",
+                  "sv": "→ Öster"
+                },
+                {
+                  "en": "Equator 0°",
+                  "sv": "Ekvatorn 0°"
+                },
+                {
+                  "en": "40 m contour",
+                  "sv": "Höjdkurva 40 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-vocab.context.simple",
+            "reading-map-clues",
+            "contour"
+          ]
+        },
+        {
+          "id": "maps-and-continents-symbols-match",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "pairs": [
+            [
+              {
+                "en": "Equator",
+                "sv": "Ekvator"
+              },
+              {
+                "en": "Separates north and south latitude",
+                "sv": "Skiljer nordliga breddgrader från sydliga"
+              }
+            ],
+            [
+              {
+                "en": "Contour",
+                "sv": "Höjdkurva"
+              },
+              {
+                "en": "Connects equal heights",
+                "sv": "Binder ihop punkter på samma höjd"
+              }
+            ]
+          ],
+          "uses": [
+            "read-vocab.context.simple",
+            "reading-map-clues",
+            "contour"
+          ]
+        },
+        {
+          "id": "maps-and-continents-symbols-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "↑ North",
+                  "sv": "↑ Norr"
+                },
+                {
+                  "en": "→ East",
+                  "sv": "→ Öster"
+                },
+                {
+                  "en": "Equator 0°",
+                  "sv": "Ekvatorn 0°"
+                },
+                {
+                  "en": "40 m contour",
+                  "sv": "Höjdkurva 40 m"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A line up and right combines north and east on a north-up map.",
+            "sv": "Norr är uppåt. En pil snett uppåt åt höger pekar mot nordost."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A line up and right combines north and east on a north-up map.",
+                "sv": "Norr är uppåt. En pil snett uppåt åt höger pekar mot nordost."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "A line up and right combines north and east on a north-up map.",
+                "sv": "Norr är uppåt. En pil snett uppåt åt höger pekar mot nordost."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "↑ North",
+                      "sv": "↑ Norr"
+                    },
+                    {
+                      "en": "→ East",
+                      "sv": "→ Öster"
+                    },
+                    {
+                      "en": "Equator 0°",
+                      "sv": "Ekvatorn 0°"
+                    },
+                    {
+                      "en": "40 m contour",
+                      "sv": "Höjdkurva 40 m"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "maps-and-continents-symbols-work-check",
+          "type": "miniGame",
+          "skill": "read-vocab.context.simple",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "North is up. Which direction does an arrow pointing up and left show?",
+                  "sv": "Norr är uppåt. Vilket väderstreck visar en pil snett uppåt åt vänster?"
+                },
+                "options": [
+                  {
+                    "en": "Northwest",
+                    "sv": "Nordväst"
+                  },
+                  {
+                    "en": "Southwest",
+                    "sv": "Sydväst"
+                  }
+                ],
+                "answer": 0,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "↑ North",
+                        "sv": "↑ Norr"
+                      },
+                      {
+                        "en": "↖ Direction to name",
+                        "sv": "↖ Vilket väderstreck?"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Start with the north arrow and turn towards west.",
+                  "sv": "Utgå från norrpilen och vrid mot väster."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "read-vocab.context.simple",
+            "reading-map-clues",
+            "direction"
+          ]
+        },
+        {
+          "id": "maps-and-continents-symbols-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "maps-and-continents-symbols-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two dots sit on one contour. What do they share?",
+              "sv": "Två punkter ligger på samma höjdkurva. Vad har de gemensamt?"
+            },
+            "options": [
+              {
+                "en": "Direction",
+                "sv": "Riktning"
+              },
+              {
+                "en": "Height",
+                "sv": "Höjd"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The labelled height applies along the whole curve.",
+            "sv": "Alla punkter längs kurvan ligger på samma höjd."
+          },
+          "uses": [
+            "read-vocab.context.simple",
+            "reading-map-clues",
+            "contour"
+          ]
+        },
+        {
+          "id": "maps-and-continents-symbols-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which clue would you look for on a turned map?",
+            "sv": "Vilken ledtråd skulle du leta efter om kartan var vriden?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-vocab.context.simple",
+            "reading-map-clues"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.world.maps-and-continents.zoom",
+      "subject": "geography",
+      "unit": "geography.world.maps-and-continents",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Maps and places"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Zooming in on places",
+        "sv": "Från världen till gatan"
+      },
+      "summary": {
+        "en": "Zoom in from a continent to a country, a town and a street.",
+        "sv": "Zooma in från en världsdel till ett land. Fortsätt till en stad och sedan en gata."
+      },
+      "beats": [
+        {
+          "id": "maps-and-continents-zoom-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Europe → Sweden",
+                  "sv": "Europa → Sverige"
+                },
+                {
+                  "en": "Sweden → capital",
+                  "sv": "Sverige → huvudstad"
+                },
+                {
+                  "en": "City → street",
+                  "sv": "Stad → gata"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Zoom in from a continent to a country, a town and a street.",
+                "sv": "Zooma in från en världsdel till ett land. Fortsätt till en stad och sedan en gata."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Borders separate countries. Sweden shares land borders with Norway and Finland.",
+                "sv": "Gränser skiljer länder åt. Sverige har landgränser mot Norge och Finland."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The capital usually houses the government. Stockholm’s centre stretches across islands and mainland.",
+                "sv": "I huvudstaden finns oftast landets regering. Stockholms centrum ligger både på öar och på fastlandet."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Zooming in on places",
+                "sv": "Från världen till gatan"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Country and capital",
+                "sv": "Land och huvudstad"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Stockholm is the capital of Sweden and Nicosia is the capital of Cyprus. In France look for Paris, in Spain for Madrid and in Italy for Rome.",
+                "sv": "Stockholm är Sveriges huvudstad och Nicosia är Cyperns. I Frankrike letar du efter Paris, i Spanien efter Madrid och i Italien efter Rom."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Sweden → Stockholm",
+                      "sv": "Sverige → Stockholm"
+                    },
+                    {
+                      "en": "Cyprus → Nicosia",
+                      "sv": "Cypern → Nicosia"
+                    },
+                    {
+                      "en": "Italy → Rome",
+                      "sv": "Italien → Rom"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "example": true,
+              "explanation": {
+                "en": "To find a street in Stockholm, start in Europe. Zoom in on Sweden, then Stockholm and finally the street.",
+                "sv": "För att hitta en gata i Stockholm börjar du i Europa. Zooma in Sverige, sedan Stockholm och till sist gatan."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Europe",
+                      "sv": "Europa"
+                    },
+                    {
+                      "en": "Sweden",
+                      "sv": "Sverige"
+                    },
+                    {
+                      "en": "Stockholm",
+                      "sv": "Stockholm"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate",
+            "zooming-in-on-places",
+            "sequence",
+            "capital"
+          ]
+        },
+        {
+          "id": "maps-and-continents-zoom-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which takes up less space on the map?",
+              "sv": "Vilket tar mindre plats på kartan?"
+            },
+            "options": [
+              {
+                "en": "A street",
+                "sv": "En gata"
+              },
+              {
+                "en": "A country",
+                "sv": "Ett land"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "maps-and-continents-zoom-model",
+          "feedback": {
+            "en": "Borders separate countries. Sweden shares land borders with Norway and Finland.",
+            "sv": "Gränser skiljer länder åt. Sverige har landgränser mot Norge och Finland."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Europe → Sweden",
+                  "sv": "Europa → Sverige"
+                },
+                {
+                  "en": "Sweden → capital",
+                  "sv": "Sverige → huvudstad"
+                },
+                {
+                  "en": "City → street",
+                  "sv": "Stad → gata"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "zooming-in-on-places"
+          ]
+        },
+        {
+          "id": "maps-and-continents-zoom-match",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "pairs": [
+            [
+              {
+                "en": "Sweden",
+                "sv": "Sverige"
+              },
+              {
+                "en": "Stockholm",
+                "sv": "Stockholm"
+              }
+            ],
+            [
+              {
+                "en": "Cyprus",
+                "sv": "Cypern"
+              },
+              {
+                "en": "Nicosia",
+                "sv": "Nicosia"
+              }
+            ],
+            [
+              {
+                "en": "France",
+                "sv": "Frankrike"
+              },
+              {
+                "en": "Paris",
+                "sv": "Paris"
+              }
+            ],
+            [
+              {
+                "en": "Spain",
+                "sv": "Spanien"
+              },
+              {
+                "en": "Madrid",
+                "sv": "Madrid"
+              }
+            ],
+            [
+              {
+                "en": "Italy",
+                "sv": "Italien"
+              },
+              {
+                "en": "Rome",
+                "sv": "Rom"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "zooming-in-on-places",
+            "capital"
+          ]
+        },
+        {
+          "id": "maps-and-continents-zoom-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Europe → Sweden",
+                  "sv": "Europa → Sverige"
+                },
+                {
+                  "en": "Sweden → capital",
+                  "sv": "Sverige → huvudstad"
+                },
+                {
+                  "en": "City → street",
+                  "sv": "Stad → gata"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The Sweden tile points to a capital. Sweden’s capital is Stockholm.",
+            "sv": "Pilen från Sverige pekar mot landets huvudstad. Den heter Stockholm."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The Sweden tile points to a capital. Sweden’s capital is Stockholm.",
+                "sv": "Pilen från Sverige pekar mot landets huvudstad. Den heter Stockholm."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The Sweden tile points to a capital. Sweden’s capital is Stockholm.",
+                "sv": "Pilen från Sverige pekar mot landets huvudstad. Den heter Stockholm."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Europe → Sweden",
+                      "sv": "Europa → Sverige"
+                    },
+                    {
+                      "en": "Sweden → capital",
+                      "sv": "Sverige → huvudstad"
+                    },
+                    {
+                      "en": "City → street",
+                      "sv": "Stad → gata"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "maps-and-continents-zoom-work-check",
+          "type": "miniGame",
+          "skill": "read-comp.detail.locate",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What city label should you find inside Spain?",
+                  "sv": "Vilken av städerna hittar du inom Spaniens gränser?"
+                },
+                "options": [
+                  {
+                    "en": "Rome",
+                    "sv": "Rom"
+                  },
+                  {
+                    "en": "Madrid",
+                    "sv": "Madrid"
+                  }
+                ],
+                "answer": 1,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Country: Spain",
+                        "sv": "Land: Spanien"
+                      },
+                      {
+                        "en": "Find its capital",
+                        "sv": "Hitta huvudstaden"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Madrid is in Spain. Rome is in Italy.",
+                  "sv": "Madrid ligger i Spanien. Rom ligger i Italien."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "zooming-in-on-places"
+          ]
+        },
+        {
+          "id": "maps-and-continents-zoom-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "maps-and-continents-zoom-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sequence zooms in?",
+              "sv": "Vilket alternativ går från ett större område till ett mindre?"
+            },
+            "options": [
+              {
+                "en": "Italy → Rome",
+                "sv": "Italien → Rom"
+              },
+              {
+                "en": "Paris → France",
+                "sv": "Paris → Frankrike"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A city is smaller than the country it lies in.",
+            "sv": "En stad är mindre än landet den ligger i."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "zooming-in-on-places",
+            "sequence",
+            "capital"
+          ]
+        },
+        {
+          "id": "maps-and-continents-zoom-apply",
+          "notePrompt": {
+            "en": "What detail on your sketch could you also find in the atlas? (e.g. where the coast bends)",
+            "sv": "Vilken detalj från din skiss kunde du också hitta i kartboken? (t.ex. var kusten svänger)"
+          },
+          "type": "realWorld",
+          "place": {
+            "en": "At the kitchen table",
+            "sv": "Vid köksbordet"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "An atlas",
+              "sv": "En kartbok"
+            },
+            {
+              "en": "Paper and pencil",
+              "sv": "Papper och penna"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Work with an adult.",
+              "sv": "Gör uppgiften tillsammans med en vuxen."
+            },
+            {
+              "en": "Find Sweden on a world map and on a map of Europe.",
+              "sv": "Hitta Sverige på en världskarta och på en Europakarta."
+            },
+            {
+              "en": "Sketch Sweden and label each country that touches it by land.",
+              "sv": "Skissa Sverige. Skriv ut vilka länder som har landgräns mot Sverige."
+            },
+            {
+              "en": "Compare your sketch with the atlas.",
+              "sv": "Jämför din skiss med kartboken."
+            }
+          ],
+          "evidence": "note",
+          "uses": [
+            "read-comp.detail.locate",
+            "zooming-in-on-places"
+          ]
+        },
+        {
+          "id": "maps-and-continents-zoom-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What can a city map show that a world map leaves out?",
+            "sv": "Vad kan du se på en stadskarta som inte syns på en världskarta?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate",
+            "zooming-in-on-places"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "0-8",
+      "lessons": [
+        "geography.world.maps-and-continents.world",
+        "geography.world.maps-and-continents.symbols",
+        "geography.world.maps-and-continents.zoom"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "0-8",
+      "q": 0,
+      "beat": "maps-and-continents-world-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-8",
+      "q": 1,
+      "beat": "maps-and-continents-world-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-8",
+      "q": 2,
+      "beat": "maps-and-continents-world-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-8",
+      "q": 3,
+      "beat": "maps-and-continents-zoom-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-8",
+      "q": 4,
+      "beat": "maps-and-continents-symbols-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "0-8",
+      "q": 5,
+      "beat": "maps-and-continents-symbols-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "0-8",
+      "q": 6,
+      "beat": "maps-and-continents-zoom-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-8",
+      "q": 7,
+      "beat": "maps-and-continents-zoom-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-8",
+      "q": 8,
+      "beat": "maps-and-continents-symbols-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "0-8",
+      "q": 9,
+      "beat": "maps-and-continents-world-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-8",
+      "q": 10,
+      "beat": "maps-and-continents-zoom-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "0-8",
+      "q": 11,
+      "beat": "maps-and-continents-symbols-model",
+      "skill": "read-vocab.context.simple"
+    }
+  ]
+}

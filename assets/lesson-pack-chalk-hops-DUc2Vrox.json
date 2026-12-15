@@ -1,0 +1,938 @@
+{
+  "unit": "maths.number.chalk-hops",
+  "lessons": [
+    {
+      "id": "maths.number.chalk-hops.right-left",
+      "subject": "maths",
+      "unit": "maths.number.chalk-hops",
+      "skills": [
+        "number.signed.locate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Number"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Find and compare signed numbers",
+        "sv": "Jämför tal med tecken"
+      },
+      "summary": {
+        "en": "The greater number lies farther right. This also works for negative numbers.",
+        "sv": "På tallinjen ligger det större talet längre åt höger. Det gäller även negativa tal."
+      },
+      "beats": [
+        {
+          "id": "chalk-hops-right-left-model",
+          "type": "explainer",
+          "skill": "number.signed.locate",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -10,
+              "max": 0,
+              "value": -7
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "marker",
+              "caption": {
+                "en": "Imagine chalk marks along the ground. Each mark to the right is one greater.",
+                "sv": "Tänk dig kritstreck på marken. För varje steg åt höger ökar talet med ett."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "marker",
+              "caption": {
+                "en": "The greater number lies farther right. This also works for negative numbers.",
+                "sv": "På tallinjen ligger det större talet längre åt höger. Det gäller även negativa tal."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Below zero",
+                "sv": "Under noll"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Negative numbers sit to the left of zero. From −2, two steps right bring you to zero.",
+                "sv": "Negativa tal står till vänster om noll. Från −2 kommer du till noll med två steg åt höger."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": -4,
+                  "max": 4,
+                  "value": -2
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "number.signed.locate"
+          ]
+        },
+        {
+          "id": "chalk-hops-right-left-model-check",
+          "type": "check",
+          "skill": "number.signed.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which number lies farther right: −7 or −2?",
+              "sv": "Vilket tal ligger längre åt höger: −7 eller −2?"
+            },
+            "options": [
+              {
+                "en": "−7",
+                "sv": "−7"
+              },
+              {
+                "en": "−2",
+                "sv": "−2"
+              },
+              {
+                "en": "They line up",
+                "sv": "De ligger på samma plats"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "chalk-hops-right-left-model",
+          "feedback": {
+            "en": "The greater number lies farther right. This also works for negative numbers.",
+            "sv": "På tallinjen ligger det större talet längre åt höger. Det gäller även negativa tal."
+          },
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -10,
+              "max": 0,
+              "value": -7
+            }
+          },
+          "uses": [
+            "number.signed.locate"
+          ]
+        },
+        {
+          "id": "chalk-hops-right-left-try",
+          "type": "guidedTry",
+          "skill": "number.signed.locate",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -10,
+              "max": 0,
+              "value": -7
+            }
+          },
+          "task": {
+            "en": "Move the marker to the greater of −8 and −2.",
+            "sv": "Flytta markören till det tal som är störst, −8 eller −2."
+          },
+          "controls": [
+            {
+              "prop": "value",
+              "min": -10,
+              "max": 0,
+              "step": 1,
+              "label": {
+                "en": "Marker position",
+                "sv": "Markörens läge"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "prop": "value",
+              "value": -2,
+              "feedback": {
+                "en": "The greater number lies farther right. This also works for negative numbers.",
+                "sv": "På tallinjen ligger det större talet längre åt höger. Det gäller även negativa tal."
+              }
+            }
+          ],
+          "uses": [
+            "number.signed.locate"
+          ]
+        },
+        {
+          "id": "chalk-hops-right-left-worked",
+          "type": "worked",
+          "skill": "number.signed.locate",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -10,
+              "max": 0,
+              "value": -4
+            }
+          },
+          "previewText": {
+            "en": "Locate −4 to the left of zero. Compare it with the mark three places farther right.",
+            "sv": "Hitta −4 till vänster om noll. Jämför med strecket tre steg längre åt höger."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Locate −4 to the left of zero. Compare it with the mark three places farther right.",
+                "sv": "Hitta −4 till vänster om noll. Jämför med strecket tre steg längre åt höger."
+              },
+              "highlight": "marker",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "chalk-hops-right-left-worked-check",
+          "type": "check",
+          "skill": "number.signed.locate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What number is at that mark?",
+              "sv": "Vilket tal hör till det strecket?"
+            },
+            "answer": -1
+          },
+          "why": "chalk-hops-right-left-worked",
+          "feedback": {
+            "en": "Locate −4 to the left of zero. Compare it with the mark three places farther right.",
+            "sv": "Hitta −4 till vänster om noll. Jämför med strecket tre steg längre åt höger."
+          },
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -10,
+              "max": 0,
+              "value": -4
+            }
+          },
+          "uses": [
+            "number.signed.locate"
+          ]
+        },
+        {
+          "id": "chalk-hops-right-left-check",
+          "type": "check",
+          "skill": "number.signed.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which is greater, −9 or −5?",
+              "sv": "Vilket är störst, −9 eller −5?"
+            },
+            "options": [
+              {
+                "en": "−9",
+                "sv": "−9"
+              },
+              {
+                "en": "−5",
+                "sv": "−5"
+              },
+              {
+                "en": "They are equal",
+                "sv": "De är lika"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "chalk-hops-right-left-worked",
+          "feedback": {
+            "en": "The greater number lies farther right. This also works for negative numbers.",
+            "sv": "På tallinjen ligger det större talet längre åt höger. Det gäller även negativa tal."
+          },
+          "uses": [
+            "number.signed.locate"
+          ]
+        },
+        {
+          "id": "chalk-hops-right-left-reflect",
+          "type": "reflect",
+          "skill": "number.signed.locate",
+          "prompt": {
+            "en": "How can you compare two negative numbers by picturing zero?",
+            "sv": "Hur hjälper nollan på tallinjen dig att jämföra två negativa tal?"
+          },
+          "mode": "text",
+          "uses": [
+            "number.signed.locate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.number.chalk-hops.cross-zero",
+      "subject": "maths",
+      "unit": "maths.number.chalk-hops",
+      "skills": [
+        "operations.signed.calculate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Number"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.number.chalk-hops.right-left"
+      ],
+      "title": {
+        "en": "Hop across zero",
+        "sv": "Hoppa över nollan"
+      },
+      "summary": {
+        "en": "Adding a positive number moves right. Subtracting a positive number moves left. Use zero as a landmark.",
+        "sv": "När du adderar ett positivt tal går du åt höger. När du subtraherar ett positivt tal går du åt vänster. Använd noll som riktmärke."
+      },
+      "beats": [
+        {
+          "id": "chalk-hops-cross-zero-model",
+          "type": "explainer",
+          "skill": "operations.signed.calculate",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -5,
+              "max": 5,
+              "value": -4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "marker",
+              "caption": {
+                "en": "Start at the marked point. Adding four means four steps to the right.",
+                "sv": "Börja vid markören. När du lägger till fyra går du fyra steg åt höger."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "marker",
+              "caption": {
+                "en": "Adding a positive number moves right. Subtracting a positive number moves left. Use zero as a landmark.",
+                "sv": "När du adderar ett positivt tal går du åt höger. När du subtraherar ett positivt tal går du åt vänster. Använd noll som riktmärke."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Below zero",
+                "sv": "Under noll"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Negative numbers sit to the left of zero. From −2, two steps right bring you to zero.",
+                "sv": "Negativa tal står till vänster om noll. Från −2 kommer du till noll med två steg åt höger."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": -4,
+                  "max": 4,
+                  "value": -2
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.signed.calculate"
+          ]
+        },
+        {
+          "id": "chalk-hops-cross-zero-model-check",
+          "type": "check",
+          "skill": "operations.signed.calculate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Where do four hops right from −4 put you?",
+              "sv": "Var hamnar du efter fyra hopp åt höger från −4?"
+            },
+            "options": [
+              {
+                "en": "−8",
+                "sv": "−8"
+              },
+              {
+                "en": "0",
+                "sv": "0"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "chalk-hops-cross-zero-model",
+          "feedback": {
+            "en": "Adding a positive number moves right. Subtracting a positive number moves left. Use zero as a landmark.",
+            "sv": "När du adderar ett positivt tal går du åt höger. När du subtraherar ett positivt tal går du åt vänster. Använd noll som riktmärke."
+          },
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -5,
+              "max": 5,
+              "value": -4
+            }
+          },
+          "uses": [
+            "operations.signed.calculate"
+          ]
+        },
+        {
+          "id": "chalk-hops-cross-zero-try",
+          "type": "guidedTry",
+          "skill": "operations.signed.calculate",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -5,
+              "max": 5,
+              "value": -4
+            }
+          },
+          "task": {
+            "en": "Start at −4 and move seven marks right.",
+            "sv": "Börja på −4 och gå sju steg åt höger."
+          },
+          "controls": [
+            {
+              "prop": "value",
+              "min": -5,
+              "max": 5,
+              "step": 1,
+              "label": {
+                "en": "Landing mark",
+                "sv": "Där du landar"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "prop": "value",
+              "value": 3,
+              "feedback": {
+                "en": "Adding a positive number moves right. Subtracting a positive number moves left. Use zero as a landmark.",
+                "sv": "När du adderar ett positivt tal går du åt höger. När du subtraherar ett positivt tal går du åt vänster. Använd noll som riktmärke."
+              }
+            }
+          ],
+          "uses": [
+            "operations.signed.calculate"
+          ]
+        },
+        {
+          "id": "chalk-hops-cross-zero-worked",
+          "type": "worked",
+          "skill": "operations.signed.calculate",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -5,
+              "max": 5,
+              "value": 3
+            }
+          },
+          "previewText": {
+            "en": "For 3 − 8, start at 3. Hop three places left to zero. Five hops remain.",
+            "sv": "För 3 − 8 börjar du på 3. Hoppa tre steg åt vänster till noll. Fem hopp återstår."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 3 − 8, start at 3. Hop three places left to zero. Five hops remain.",
+                "sv": "För 3 − 8 börjar du på 3. Hoppa tre steg åt vänster till noll. Fem hopp återstår."
+              },
+              "highlight": "marker",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The marker is now at zero. Move the remaining five steps to the left.",
+                "sv": "Markören står nu på noll. Gå fem steg till åt vänster."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": -5,
+                  "max": 5,
+                  "value": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "chalk-hops-cross-zero-worked-check",
+          "type": "check",
+          "skill": "operations.signed.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Where do you land?",
+              "sv": "Var landar du?"
+            },
+            "answer": -5
+          },
+          "why": "chalk-hops-cross-zero-worked",
+          "feedback": {
+            "en": "Adding a positive number moves right. Subtracting a positive number moves left. Use zero as a landmark.",
+            "sv": "När du adderar ett positivt tal går du åt höger. När du subtraherar ett positivt tal går du åt vänster. Använd noll som riktmärke."
+          },
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -5,
+              "max": 5,
+              "value": 0
+            }
+          },
+          "uses": [
+            "operations.signed.calculate"
+          ]
+        },
+        {
+          "id": "chalk-hops-cross-zero-check",
+          "type": "check",
+          "skill": "operations.signed.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Start at −7 and move 12 to the right. Where do you land?",
+              "sv": "Börja på −7 och gå 12 steg åt höger. Var landar du?"
+            },
+            "answer": 5
+          },
+          "why": "chalk-hops-cross-zero-worked",
+          "feedback": {
+            "en": "Adding a positive number moves right. Subtracting a positive number moves left. Use zero as a landmark.",
+            "sv": "När du adderar ett positivt tal går du åt höger. När du subtraherar ett positivt tal går du åt vänster. Använd noll som riktmärke."
+          },
+          "uses": [
+            "operations.signed.calculate"
+          ]
+        },
+        {
+          "id": "chalk-hops-cross-zero-reflect",
+          "type": "reflect",
+          "skill": "operations.signed.calculate",
+          "prompt": {
+            "en": "How can zero split a longer hop into two parts?",
+            "sv": "Hur kan nollan dela upp ett längre hopp i två delar?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.signed.calculate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.number.chalk-hops.undo-hop",
+      "subject": "maths",
+      "unit": "maths.number.chalk-hops",
+      "skills": [
+        "operations.inverse.oneStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Number"
+      },
+      "level": 8,
+      "prerequisites": [
+        "maths.number.chalk-hops.cross-zero"
+      ],
+      "title": {
+        "en": "Work backwards from the landing",
+        "sv": "Räkna bakåt från landningen"
+      },
+      "summary": {
+        "en": "To recover the start, reverse the hop from its landing point. Undo addition with subtraction and subtraction with addition.",
+        "sv": "Börja där du landade och gå tillbaka till starten. Byt addition mot subtraktion eller subtraktion mot addition."
+      },
+      "beats": [
+        {
+          "id": "chalk-hops-undo-hop-model",
+          "type": "explainer",
+          "skill": "operations.inverse.oneStep",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -5,
+              "max": 5,
+              "value": 2
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "marker",
+              "caption": {
+                "en": "Imagine a chalk arrow ending at 2. Its starting mark has been rubbed out.",
+                "sv": "Tänk dig en pil som slutar på 2. Startstrecket har suddats bort."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "marker",
+              "caption": {
+                "en": "To recover the start, reverse the hop from its landing point. Undo addition with subtraction and subtraction with addition.",
+                "sv": "Börja där du landade och gå tillbaka till starten. Byt addition mot subtraktion eller subtraktion mot addition."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Below zero",
+                "sv": "Under noll"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Negative numbers sit to the left of zero. From −2, two steps right bring you to zero.",
+                "sv": "Negativa tal står till vänster om noll. Från −2 kommer du till noll med två steg åt höger."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": -4,
+                  "max": 4,
+                  "value": -2
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "chalk-hops-undo-hop-model-check",
+          "type": "check",
+          "skill": "operations.inverse.oneStep",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "If x + 5 = 2, which hop finds x?",
+              "sv": "Om x + 5 = 2, hur hoppar du för att hitta x?"
+            },
+            "options": [
+              {
+                "en": "Five right from 2",
+                "sv": "Fem åt höger från 2"
+              },
+              {
+                "en": "Five left from 2",
+                "sv": "Fem åt vänster från 2"
+              },
+              {
+                "en": "Two right from 5",
+                "sv": "Två åt höger från 5"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "chalk-hops-undo-hop-model",
+          "feedback": {
+            "en": "To recover the start, reverse the hop from its landing point. Undo addition with subtraction and subtraction with addition.",
+            "sv": "Börja där du landade och gå tillbaka till starten. Byt addition mot subtraktion eller subtraktion mot addition."
+          },
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -5,
+              "max": 5,
+              "value": 2
+            }
+          },
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "chalk-hops-undo-hop-try",
+          "type": "match",
+          "skill": "operations.inverse.oneStep",
+          "pairs": [
+            [
+              {
+                "en": "x + 4 = 9",
+                "sv": "x + 4 = 9"
+              },
+              {
+                "en": "x = 5",
+                "sv": "x = 5"
+              }
+            ],
+            [
+              {
+                "en": "x − 3 = 9",
+                "sv": "x − 3 = 9"
+              },
+              {
+                "en": "x = 12",
+                "sv": "x = 12"
+              }
+            ],
+            [
+              {
+                "en": "x + 7 = 4",
+                "sv": "x + 7 = 4"
+              },
+              {
+                "en": "x = −3",
+                "sv": "x = −3"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "chalk-hops-undo-hop-worked",
+          "type": "worked",
+          "skill": "operations.inverse.oneStep",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -10,
+              "max": 0,
+              "value": -8
+            }
+          },
+          "previewText": {
+            "en": "For x − 4 = −8, the landing is −8. Undo four steps left by taking four steps right.",
+            "sv": "I x − 4 = −8 landar du på −8 efter fyra steg åt vänster. Gå fyra steg åt höger för att komma tillbaka."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For x − 4 = −8, the landing is −8. Undo four steps left by taking four steps right.",
+                "sv": "I x − 4 = −8 landar du på −8 efter fyra steg åt vänster. Gå fyra steg åt höger för att komma tillbaka."
+              },
+              "highlight": "marker",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "chalk-hops-undo-hop-worked-check",
+          "type": "check",
+          "skill": "operations.inverse.oneStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Where was the start?",
+              "sv": "Var började du?"
+            },
+            "answer": -4
+          },
+          "why": "chalk-hops-undo-hop-worked",
+          "feedback": {
+            "en": "For x − 4 = −8, the landing is −8. Undo four steps left by taking four steps right.",
+            "sv": "I x − 4 = −8 landar du på −8 efter fyra steg åt vänster. Gå fyra steg åt höger för att komma tillbaka."
+          },
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -10,
+              "max": 0,
+              "value": -8
+            }
+          },
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "chalk-hops-undo-hop-check",
+          "type": "check",
+          "skill": "operations.inverse.oneStep",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Solve x + 9 = 4.",
+              "sv": "Lös x + 9 = 4."
+            },
+            "answer": -5
+          },
+          "why": "chalk-hops-undo-hop-worked",
+          "feedback": {
+            "en": "To recover the start, reverse the hop from its landing point. Undo addition with subtraction and subtraction with addition.",
+            "sv": "Börja där du landade och gå tillbaka till starten. Byt addition mot subtraktion eller subtraktion mot addition."
+          },
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        },
+        {
+          "id": "chalk-hops-undo-hop-reflect",
+          "type": "reflect",
+          "skill": "operations.inverse.oneStep",
+          "prompt": {
+            "en": "How could you use the original hop to check the recovered start?",
+            "sv": "Hur kan du hoppa från startpunkten för att kontrollera att den stämmer?"
+          },
+          "mode": "text",
+          "uses": [
+            "operations.inverse.oneStep"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-11",
+      "lessons": [
+        "maths.number.chalk-hops.right-left",
+        "maths.number.chalk-hops.cross-zero",
+        "maths.number.chalk-hops.undo-hop"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-11",
+      "q": 7,
+      "beat": "chalk-hops-right-left-model",
+      "skill": "number.signed.locate"
+    },
+    {
+      "mission": "6-11",
+      "q": 4,
+      "beat": "chalk-hops-cross-zero-model",
+      "skill": "operations.signed.calculate"
+    },
+    {
+      "mission": "6-11",
+      "q": 5,
+      "beat": "chalk-hops-cross-zero-model",
+      "skill": "operations.signed.calculate"
+    },
+    {
+      "mission": "6-11",
+      "q": 6,
+      "beat": "chalk-hops-cross-zero-model",
+      "skill": "operations.signed.calculate"
+    },
+    {
+      "mission": "6-11",
+      "q": 0,
+      "beat": "chalk-hops-undo-hop-worked",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-11",
+      "q": 1,
+      "beat": "chalk-hops-undo-hop-worked",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-11",
+      "q": 2,
+      "beat": "chalk-hops-undo-hop-worked",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-11",
+      "q": 3,
+      "beat": "chalk-hops-undo-hop-worked",
+      "skill": "operations.inverse.oneStep"
+    }
+  ]
+}

@@ -1,0 +1,1532 @@
+{
+  "unit": "maths.measurement.park-surfaces",
+  "lessons": [
+    {
+      "id": "maths.measurement.park-surfaces.cover-a-rectangle",
+      "subject": "maths",
+      "unit": "maths.measurement.park-surfaces",
+      "skills": [
+        "measurement.area.calculate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Measurement"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Covering a rectangle",
+        "sv": "Täck en rektangel"
+      },
+      "summary": {
+        "en": "Find area by counting rows of square units.",
+        "sv": "Räkna lika stora kvadrater rad för rad för att få fram arean."
+      },
+      "beats": [
+        {
+          "id": "cover-a-rectangle-model",
+          "type": "explainer",
+          "skill": "measurement.area.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                }
+              ],
+              "squareTiles": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A park deck has three rows of square mats.",
+                "sv": "På ett trädäck i parken ligger tre rader med kvadratiska mattor."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "There are four one-square-metre mats in each row.",
+                "sv": "I varje rad ligger fyra mattor på en kvadratmeter var."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiply four by three to count every mat.",
+                "sv": "Multiplicera fyra med tre för att få antalet mattor."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Area and perimeter",
+                "sv": "Area och omkrets"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Area counts the squares inside a rectangle. Perimeter measures the distance around it, so add the four sides.",
+                "sv": "Arean visar hur många rutor som ryms i rektangeln. Omkretsen är sträckan runt den, så lägg ihop de fyra sidorna."
+              }
+            }
+          ],
+          "teaches": [
+            "measurement.area.calculate",
+            "area"
+          ]
+        },
+        {
+          "id": "cover-a-rectangle-model-check",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the area of the deck?",
+              "sv": "Hur stor är trädäckets area?"
+            },
+            "options": [
+              {
+                "en": "12 m²",
+                "sv": "12 m²"
+              },
+              {
+                "en": "7 m²",
+                "sv": "7 m²"
+              },
+              {
+                "en": "14 m",
+                "sv": "14 m"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "cover-a-rectangle-model",
+          "feedback": {
+            "en": "Multiply the side lengths to count square units. Divide to find a missing length.",
+            "sv": "Multiplicera sidlängderna för att få arean. Dividera arean med den kända sidlängden för att få den andra."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                },
+                {
+                  "en": "1 m²",
+                  "sv": "1 m²"
+                }
+              ],
+              "squareTiles": true
+            }
+          },
+          "uses": [
+            "measurement.area.calculate",
+            "area"
+          ]
+        },
+        {
+          "id": "cover-a-rectangle-interact",
+          "skill": "measurement.area.calculate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "3 rows of 4",
+                "sv": "3 rader med 4"
+              },
+              {
+                "en": "12 m²",
+                "sv": "12 m²"
+              }
+            ],
+            [
+              {
+                "en": "4 rows of 4",
+                "sv": "4 rader med 4"
+              },
+              {
+                "en": "16 m²",
+                "sv": "16 m²"
+              }
+            ],
+            [
+              {
+                "en": "2 rows of 5",
+                "sv": "2 rader med 5"
+              },
+              {
+                "en": "10 m²",
+                "sv": "10 m²"
+              }
+            ]
+          ],
+          "uses": [
+            "measurement.area.calculate"
+          ]
+        },
+        {
+          "id": "cover-a-rectangle-work",
+          "type": "worked",
+          "skill": "measurement.area.calculate",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                6,
+                6,
+                3
+              ],
+              "filled": 3
+            }
+          },
+          "previewText": {
+            "en": "A 6 m by 2.5 m deck has area 15 m².",
+            "sv": "Trädäcket är 6 m långt och 2,5 m brett. Arean är 15 m²."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "A 6 m by 2.5 m deck has area 15 m².",
+                "sv": "Trädäcket är 6 m långt och 2,5 m brett. Arean är 15 m²."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    6,
+                    6,
+                    3
+                  ],
+                  "filled": 3
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "One bag covers 5 m². The deck has three groups of 5 m².",
+                "sv": "En säck räcker till 5 m². Trädäcket består av tre delar på 5 m² var."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    5,
+                    5,
+                    5
+                  ],
+                  "filled": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "cover-a-rectangle-work-check",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many bags cover the deck?",
+              "sv": "Hur många säckar behövs för trädäcket?"
+            },
+            "answer": 3
+          },
+          "why": "cover-a-rectangle-work",
+          "feedback": {
+            "en": "Multiply the side lengths to count square units. Divide to find a missing length.",
+            "sv": "Multiplicera sidlängderna för att få arean. Dividera arean med den kända sidlängden för att få den andra."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                5,
+                5,
+                5
+              ],
+              "filled": 3
+            }
+          },
+          "uses": [
+            "measurement.area.calculate"
+          ]
+        },
+        {
+          "id": "cover-a-rectangle-work-2",
+          "type": "worked",
+          "skill": "measurement.area.calculate",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                6,
+                6,
+                3
+              ],
+              "filled": 3
+            }
+          },
+          "previewText": {
+            "en": "A 6 m by 2.5 m deck has area 15 m².",
+            "sv": "Trädäcket är 6 m långt och 2,5 m brett. Arean är 15 m²."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "To find a missing width, divide the area by the known length.",
+                "sv": "Räkna ut bredden genom att dividera arean med längden."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Area ÷ length",
+                      "sv": "Area ÷ längd"
+                    },
+                    {
+                      "en": "=",
+                      "sv": "="
+                    },
+                    {
+                      "en": "Width",
+                      "sv": "Bredd"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "cover-a-rectangle-check",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "why": "cover-a-rectangle-work",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A deck is 4 m by 2.5 m. What is its area in square metres?",
+              "sv": "Ett trädäck är 4 m långt och 2,5 m brett. Vad är arean i kvadratmeter?"
+            },
+            "answer": 10
+          },
+          "feedback": {
+            "en": "Multiply the side lengths to count square units. Divide to find a missing length.",
+            "sv": "Multiplicera sidlängderna för att få arean. Dividera arean med den kända sidlängden för att få den andra."
+          },
+          "uses": [
+            "measurement.area.calculate",
+            "area"
+          ]
+        },
+        {
+          "id": "cover-a-rectangle-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which two measurements do you multiply to find how much the deck covers? (e.g. the length and width)",
+            "sv": "Vilka två mått multiplicerar du för att få fram trädäckets yta? (t.ex. längden och bredden)"
+          },
+          "mode": "text",
+          "uses": [
+            "measurement.area.calculate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.measurement.park-surfaces.around-the-edge",
+      "subject": "maths",
+      "unit": "maths.measurement.park-surfaces",
+      "skills": [
+        "measurement.perimeter.calculate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Measurement"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Measuring the edge",
+        "sv": "Mät omkretsen"
+      },
+      "summary": {
+        "en": "Find perimeter by adding side lengths.",
+        "sv": "Lägg ihop sidlängderna för att räkna ut omkretsen."
+      },
+      "beats": [
+        {
+          "id": "around-the-edge-model",
+          "type": "explainer",
+          "skill": "measurement.perimeter.calculate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "┌",
+                  "sv": "┌"
+                },
+                {
+                  "en": "4 m",
+                  "sv": "4 m"
+                },
+                {
+                  "en": "─",
+                  "sv": "─"
+                },
+                {
+                  "en": "┐",
+                  "sv": "┐"
+                },
+                {
+                  "en": "2 m",
+                  "sv": "2 m"
+                },
+                {
+                  "en": "·",
+                  "sv": "·"
+                },
+                {
+                  "en": "·",
+                  "sv": "·"
+                },
+                {
+                  "en": "2 m",
+                  "sv": "2 m"
+                },
+                {
+                  "en": "└",
+                  "sv": "└"
+                },
+                {
+                  "en": "4 m",
+                  "sv": "4 m"
+                },
+                {
+                  "en": "─",
+                  "sv": "─"
+                },
+                {
+                  "en": "┘",
+                  "sv": "┘"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A deck has two long sides and two short sides.",
+                "sv": "Ett trädäck har två långa och två korta sidor."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each long side is four metres. Each short side is two metres.",
+                "sv": "Varje långsida är fyra meter. Varje kortsida är två meter."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Add the four sides to work out how much edging you need.",
+                "sv": "Lägg ihop de fyra sidlängderna. Då vet du hur mycket kantlist du behöver."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Area and perimeter",
+                "sv": "Area och omkrets"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Area counts the squares inside a rectangle. Perimeter measures the distance around it, so add the four sides.",
+                "sv": "Arean visar hur många rutor som ryms i rektangeln. Omkretsen är sträckan runt den, så lägg ihop de fyra sidorna."
+              }
+            }
+          ],
+          "teaches": [
+            "measurement.perimeter.calculate",
+            "perimeter",
+            "rectangle"
+          ]
+        },
+        {
+          "id": "around-the-edge-model-check",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many metres of edging do you need?",
+              "sv": "Hur många meter kantlist behöver du?"
+            },
+            "options": [
+              {
+                "en": "6",
+                "sv": "6"
+              },
+              {
+                "en": "8",
+                "sv": "8"
+              },
+              {
+                "en": "12",
+                "sv": "12"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "around-the-edge-model",
+          "feedback": {
+            "en": "Perimeter counts the lengths along the outside edge. Add each side once.",
+            "sv": "Omkretsen är längden runt hela figuren. Räkna med varje sida en gång."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "┌",
+                  "sv": "┌"
+                },
+                {
+                  "en": "4 m",
+                  "sv": "4 m"
+                },
+                {
+                  "en": "─",
+                  "sv": "─"
+                },
+                {
+                  "en": "┐",
+                  "sv": "┐"
+                },
+                {
+                  "en": "2 m",
+                  "sv": "2 m"
+                },
+                {
+                  "en": "·",
+                  "sv": "·"
+                },
+                {
+                  "en": "·",
+                  "sv": "·"
+                },
+                {
+                  "en": "2 m",
+                  "sv": "2 m"
+                },
+                {
+                  "en": "└",
+                  "sv": "└"
+                },
+                {
+                  "en": "4 m",
+                  "sv": "4 m"
+                },
+                {
+                  "en": "─",
+                  "sv": "─"
+                },
+                {
+                  "en": "┘",
+                  "sv": "┘"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "measurement.perimeter.calculate"
+          ]
+        },
+        {
+          "id": "around-the-edge-interact",
+          "skill": "measurement.perimeter.calculate",
+          "type": "build",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 + 4",
+                  "sv": "4 + 4"
+                },
+                {
+                  "en": "+ 2 + 2",
+                  "sv": "+ 2 + 2"
+                }
+              ]
+            }
+          },
+          "parts": [
+            {
+              "en": "+ 2 + 2",
+              "sv": "+ 2 + 2"
+            },
+            {
+              "en": "= 12",
+              "sv": "= 12"
+            },
+            {
+              "en": "4 + 4",
+              "sv": "4 + 4"
+            }
+          ],
+          "target": [
+            2,
+            0,
+            1
+          ],
+          "feedback": {
+            "en": "The two long edges and the two short edges give 12 m.",
+            "sv": "Långsidorna och kortsidorna är tillsammans 12 m."
+          },
+          "text": {
+            "en": "Tap the pieces in order to build the equation for the perimeter.",
+            "sv": "Tryck på delarna i rätt ordning så att likheten visar omkretsen."
+          },
+          "uses": [
+            "measurement.perimeter.calculate",
+            "perimeter"
+          ]
+        },
+        {
+          "id": "around-the-edge-work",
+          "type": "worked",
+          "skill": "measurement.perimeter.calculate",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "filled": 4
+            }
+          },
+          "previewText": {
+            "en": "A square has four equal sides. Its perimeter is 24 m.",
+            "sv": "En kvadrat har fyra lika långa sidor. Omkretsen är 24 m."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "A square has four equal sides. Its perimeter is 24 m.",
+                "sv": "En kvadrat har fyra lika långa sidor. Omkretsen är 24 m."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    6,
+                    6,
+                    6,
+                    6
+                  ],
+                  "filled": 4
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Divide the perimeter into four equal lengths.",
+                "sv": "Dela omkretsen i fyra lika långa delar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "24 m",
+                      "sv": "24 m"
+                    },
+                    {
+                      "en": "÷",
+                      "sv": "÷"
+                    },
+                    {
+                      "en": "4",
+                      "sv": "4"
+                    },
+                    {
+                      "en": "= ?",
+                      "sv": "= ?"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "around-the-edge-work-check",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many metres long is one side?",
+              "sv": "Hur många meter lång är en sida?"
+            },
+            "answer": 6
+          },
+          "why": "around-the-edge-work",
+          "feedback": {
+            "en": "Perimeter counts the lengths along the outside edge. Add each side once.",
+            "sv": "Omkretsen är längden runt hela figuren. Räkna med varje sida en gång."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "24 m",
+                  "sv": "24 m"
+                },
+                {
+                  "en": "÷",
+                  "sv": "÷"
+                },
+                {
+                  "en": "4",
+                  "sv": "4"
+                },
+                {
+                  "en": "= ?",
+                  "sv": "= ?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "measurement.perimeter.calculate"
+          ]
+        },
+        {
+          "id": "around-the-edge-work-2",
+          "type": "worked",
+          "skill": "measurement.perimeter.calculate",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "filled": 4
+            }
+          },
+          "previewText": {
+            "en": "A square has four equal sides. Its perimeter is 24 m.",
+            "sv": "En kvadrat har fyra lika långa sidor. Omkretsen är 24 m."
+          },
+          "steps": [
+            {
+              "highlight": "tiles",
+              "show": {
+                "en": "Each side is 6 m. Multiply 6 by 6 for area, or 4 by 6 for perimeter.",
+                "sv": "Varje sida är 6 m. Multiplicera 6 med 6 för arean och 4 med 6 för omkretsen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "6 × 6",
+                      "sv": "6 × 6"
+                    },
+                    {
+                      "en": "36 m²",
+                      "sv": "36 m²"
+                    },
+                    {
+                      "en": "4 × 6",
+                      "sv": "4 × 6"
+                    },
+                    {
+                      "en": "24 m",
+                      "sv": "24 m"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "around-the-edge-check",
+          "type": "check",
+          "skill": "measurement.perimeter.calculate",
+          "why": "around-the-edge-work",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangle is 6 m by 5 m. What is its perimeter in metres?",
+              "sv": "En rektangel har sidor på 6 m och 5 m. Vad är omkretsen i meter?"
+            },
+            "answer": 22
+          },
+          "feedback": {
+            "en": "Perimeter counts the lengths along the outside edge. Add each side once.",
+            "sv": "Omkretsen är längden runt hela figuren. Räkna med varje sida en gång."
+          },
+          "uses": [
+            "measurement.perimeter.calculate",
+            "perimeter",
+            "rectangle"
+          ]
+        },
+        {
+          "id": "around-the-edge-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which lengths would you add to go all the way around the rectangle? (e.g. both long sides and both short sides)",
+            "sv": "Vilka längder lägger du ihop för att komma hela vägen runt rektangeln? (t.ex. båda långsidorna och båda kortsidorna)"
+          },
+          "mode": "text",
+          "uses": [
+            "measurement.perimeter.calculate",
+            "rectangle"
+          ]
+        },
+        {
+          "id": "around-the-edge-home",
+          "type": "realWorld",
+          "adult": false,
+          "evidence": "none",
+          "place": {
+            "en": "At home",
+            "sv": "Hemma"
+          },
+          "kit": [
+            {
+              "en": "Paper",
+              "sv": "Papper"
+            },
+            {
+              "en": "Ruler",
+              "sv": "Linjal"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Draw a rectangle and label its side lengths.",
+              "sv": "Rita en rektangel och märk ut sidlängderna."
+            },
+            {
+              "en": "Work out how much tape would go around it.",
+              "sv": "Räkna ut hur mycket tejp du behöver för att täcka hela kanten."
+            }
+          ],
+          "uses": [
+            "measurement.perimeter.calculate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.measurement.park-surfaces.split-the-surface",
+      "subject": "maths",
+      "unit": "maths.measurement.park-surfaces",
+      "skills": [
+        "measurement.area.calculate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Measurement"
+      },
+      "level": 7,
+      "prerequisites": [
+        "maths.measurement.park-surfaces.cover-a-rectangle"
+      ],
+      "title": {
+        "en": "Splitting a surface",
+        "sv": "Dela upp en yta"
+      },
+      "summary": {
+        "en": "Use known shapes to work out the area of a larger design.",
+        "sv": "Dela upp ritningen i figurer vars area du kan räkna ut. Då kan du få fram hela arean."
+      },
+      "beats": [
+        {
+          "id": "split-the-surface-model",
+          "type": "explainer",
+          "skill": "measurement.area.calculate",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 2
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine a rectangle four metres wide and three metres high. Its area is 12 m².",
+                "sv": "Tänk dig en rektangel som är fyra meter bred och tre meter hög. Arean är 12 m²."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine cutting the rectangle along its diagonal. The shaded half of the bar represents one of the triangles.",
+                "sv": "Tänk dig att du delar rektangeln längs diagonalen. Den färgade halvan av stapeln motsvarar en av trianglarna."
+              },
+              "params": {
+                "value": 1
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Each triangle covers half the rectangle’s twelve square metres.",
+                "sv": "Varje triangel täcker hälften av rektangelns tolv kvadratmeter."
+              },
+              "params": {
+                "value": 1
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Triangle area",
+                "sv": "Triangelns area"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Pick one side as the base. Measure height at a right angle to it. Multiply base by height and divide by two.",
+                "sv": "Välj en sida som bas. Mät höjden i rät vinkel mot basen. Multiplicera basen med höjden och dela med två."
+              }
+            }
+          ],
+          "teaches": [
+            "measurement.area.calculate",
+            "area",
+            "triangle-area",
+            "base",
+            "rectangle"
+          ]
+        },
+        {
+          "id": "split-the-surface-model-check",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the area of one triangle in square metres?",
+              "sv": "Hur stor är triangelns area i kvadratmeter?"
+            },
+            "options": [
+              {
+                "en": "6",
+                "sv": "6"
+              },
+              {
+                "en": "7",
+                "sv": "7"
+              },
+              {
+                "en": "12",
+                "sv": "12"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "split-the-surface-model",
+          "feedback": {
+            "en": "Split, combine or remove known areas. Keep track of which pieces belong to the shape.",
+            "sv": "Dela upp figuren och lägg till eller dra bort kända areor. Håll reda på vilka delar som ingår."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 1,
+              "total": 2
+            }
+          },
+          "uses": [
+            "measurement.area.calculate",
+            "area"
+          ]
+        },
+        {
+          "id": "split-the-surface-interact",
+          "skill": "measurement.area.calculate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Half of 12 m²",
+                "sv": "Hälften av 12 m²"
+              },
+              {
+                "en": "6 m²",
+                "sv": "6 m²"
+              }
+            ],
+            [
+              {
+                "en": "Remove 3 m² from 12 m²",
+                "sv": "Ta bort 3 m² från 12 m²"
+              },
+              {
+                "en": "9 m²",
+                "sv": "9 m²"
+              }
+            ],
+            [
+              {
+                "en": "Join 5 m² and 12 m²",
+                "sv": "Lägg ihop 5 m² och 12 m²"
+              },
+              {
+                "en": "17 m²",
+                "sv": "17 m²"
+              }
+            ]
+          ],
+          "uses": [
+            "measurement.area.calculate"
+          ]
+        },
+        {
+          "id": "split-the-surface-work",
+          "type": "worked",
+          "skill": "measurement.area.calculate",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                12,
+                4
+              ],
+              "filled": 2
+            }
+          },
+          "previewText": {
+            "en": "An L-shaped design combines areas of 12 m² and 4 m². The bar shows those two parts.",
+            "sv": "En L-formad yta består av två delar med areorna 12 m² och 4 m². Stapeln visar delarna."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "An L-shaped design combines areas of 12 m² and 4 m². The bar shows those two parts.",
+                "sv": "En L-formad yta består av två delar med areorna 12 m² och 4 m². Stapeln visar delarna."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    12,
+                    4
+                  ],
+                  "filled": 2
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "Now start with 16 m² and remove a 4 m² sandbox.",
+                "sv": "Börja nu med 16 m² och ta bort en sandlåda på 4 m²."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    12,
+                    4
+                  ],
+                  "filled": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "split-the-surface-work-check",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many square metres remain?",
+              "sv": "Hur många kvadratmeter blir kvar?"
+            },
+            "answer": 12
+          },
+          "why": "split-the-surface-work",
+          "feedback": {
+            "en": "Split, combine or remove known areas. Keep track of which pieces belong to the shape.",
+            "sv": "Dela upp figuren och lägg till eller dra bort kända areor. Håll reda på vilka delar som ingår."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                12,
+                4
+              ],
+              "filled": 1
+            }
+          },
+          "uses": [
+            "measurement.area.calculate"
+          ]
+        },
+        {
+          "id": "split-the-surface-work-2",
+          "type": "worked",
+          "skill": "measurement.area.calculate",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                12,
+                4
+              ],
+              "filled": 2
+            }
+          },
+          "previewText": {
+            "en": "An L-shaped design combines areas of 12 m² and 4 m². The bar shows those two parts.",
+            "sv": "En L-formad yta består av två delar med areorna 12 m² och 4 m². Stapeln visar delarna."
+          },
+          "steps": [
+            {
+              "highlight": "bar",
+              "show": {
+                "en": "For a third, divide the entire area into three equal pieces.",
+                "sv": "Dela hela ytan i tre lika stora delar för att få fram en tredjedel."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 1,
+                  "total": 3
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "split-the-surface-check",
+          "type": "check",
+          "skill": "measurement.area.calculate",
+          "why": "split-the-surface-work",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A triangle has base 5 m and height 2 m. Find its area.",
+              "sv": "En triangel har basen 5 m och höjden 2 m. Beräkna arean."
+            },
+            "answer": 5
+          },
+          "feedback": {
+            "en": "Split, combine or remove known areas. Keep track of which pieces belong to the shape.",
+            "sv": "Dela upp figuren och lägg till eller dra bort kända areor. Håll reda på vilka delar som ingår."
+          },
+          "uses": [
+            "measurement.area.calculate",
+            "area",
+            "triangle-area",
+            "base"
+          ]
+        },
+        {
+          "id": "split-the-surface-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "A rectangle has the same base and height as the triangle. How do you find the triangle's area from the rectangle's? (e.g. halve it)",
+            "sv": "Vad gör du med ytan av en rektangel med samma bas och höjd för att få triangelns yta? (t.ex. ta hälften)"
+          },
+          "mode": "text",
+          "uses": [
+            "measurement.area.calculate",
+            "area",
+            "rectangle",
+            "base"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "4-1",
+      "lessons": [
+        "maths.measurement.park-surfaces.cover-a-rectangle",
+        "maths.measurement.park-surfaces.around-the-edge",
+        "maths.measurement.park-surfaces.split-the-surface"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "4-1",
+      "q": 0,
+      "beat": "cover-a-rectangle-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 1,
+      "beat": "around-the-edge-work",
+      "skill": "measurement.perimeter.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 2,
+      "beat": "cover-a-rectangle-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 3,
+      "beat": "around-the-edge-work",
+      "skill": "measurement.perimeter.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 4,
+      "beat": "cover-a-rectangle-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 5,
+      "beat": "cover-a-rectangle-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 6,
+      "beat": "cover-a-rectangle-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 7,
+      "beat": "cover-a-rectangle-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 8,
+      "beat": "around-the-edge-work",
+      "skill": "measurement.perimeter.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 9,
+      "beat": "split-the-surface-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 10,
+      "beat": "split-the-surface-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 11,
+      "beat": "cover-a-rectangle-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 12,
+      "beat": "split-the-surface-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 13,
+      "beat": "split-the-surface-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 14,
+      "beat": "around-the-edge-work",
+      "skill": "measurement.perimeter.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 15,
+      "beat": "cover-a-rectangle-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 16,
+      "beat": "cover-a-rectangle-work",
+      "skill": "measurement.area.calculate"
+    },
+    {
+      "mission": "4-1",
+      "q": 17,
+      "beat": "split-the-surface-work",
+      "skill": "measurement.area.calculate"
+    }
+  ]
+}

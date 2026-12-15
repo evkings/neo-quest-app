@@ -1,0 +1,330 @@
+{
+  "unit": "maths.number.count-a-row",
+  "lessons": [
+    {
+      "id": "maths.number.count-a-row.lesson",
+      "subject": "maths",
+      "unit": "maths.number.count-a-row",
+      "skills": [
+        "number.count.objects"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "number"
+      },
+      "level": 1,
+      "prerequisites": [],
+      "title": {
+        "en": "Count a row of tiles",
+        "sv": "Räkna brickor på en rad"
+      },
+      "summary": {
+        "en": "Count each tile once and use the last count to name the whole group.",
+        "sv": "Räkna varje bricka en gång. Det sista talet visar hur många brickor det finns."
+      },
+      "beats": [
+        {
+          "id": "count-a-row-model",
+          "type": "explainer",
+          "skill": "number.count.objects",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 8,
+              "filled": 8
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Point to each green tile as you count from left to right. Say one number for each tile.",
+                "sv": "Peka på varje grön bricka när du räknar från vänster till höger. Säg ett tal för varje bricka."
+              },
+              "duration": 7
+            },
+            {
+              "at": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "The last number tells you how many tiles there are altogether.",
+                "sv": "Det sista talet visar hur många brickor det finns sammanlagt."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Count once",
+                "sv": "Räkna en gång"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Start at one end and touch each tile once. The last number you say tells how many tiles there are.",
+                "sv": "Börja i ena änden och peka på varje platta en gång. Det sista talet du säger visar hur många plattor det finns."
+              }
+            }
+          ],
+          "teaches": [
+            "number.count.objects"
+          ]
+        },
+        {
+          "id": "count-a-row-model-check",
+          "type": "check",
+          "skill": "number.count.objects",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many green tiles are in this row?",
+              "sv": "Hur många gröna brickor finns på raden?"
+            },
+            "options": [
+              {
+                "en": "7",
+                "sv": "7"
+              },
+              {
+                "en": "8",
+                "sv": "8"
+              },
+              {
+                "en": "9",
+                "sv": "9"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "count-a-row-model",
+          "feedback": {
+            "en": "Touch every tile once, including the tile at the end.",
+            "sv": "Peka på varje bricka en gång, även den sista."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 8,
+              "filled": 8
+            }
+          },
+          "uses": [
+            "number.count.objects"
+          ]
+        },
+        {
+          "id": "count-a-row-try",
+          "skill": "number.count.objects",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "● ● ●",
+                "sv": "● ● ●"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              }
+            ],
+            [
+              {
+                "en": "● ● ● ●",
+                "sv": "● ● ● ●"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            [
+              {
+                "en": "● ● ● ● ●",
+                "sv": "● ● ● ● ●"
+              },
+              {
+                "en": "5",
+                "sv": "5"
+              }
+            ]
+          ],
+          "uses": [
+            "number.count.objects"
+          ]
+        },
+        {
+          "id": "count-a-row-worked",
+          "type": "worked",
+          "skill": "number.count.objects",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 12,
+              "filled": 12
+            }
+          },
+          "previewText": {
+            "en": "Twelve is the last count, so there are twelve tiles.",
+            "sv": "Tolv är det sista talet, så det finns tolv brickor."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 12,
+                  "filled": 10
+                }
+              },
+              "show": {
+                "en": "Count the green tiles. There are ten green tiles and two blue tiles.",
+                "sv": "Räkna de gröna brickorna. Det finns tio gröna brickor och två blå."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 12,
+                  "filled": 10
+                }
+              },
+              "show": {
+                "en": "Keep counting on from ten as you point to the blue tiles.",
+                "sv": "Fortsätt räkna från tio när du pekar på de blå brickorna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "count-a-row-worked-check",
+          "type": "check",
+          "skill": "number.count.objects",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many tiles are there in all?",
+              "sv": "Hur många brickor finns det sammanlagt?"
+            },
+            "answer": 12
+          },
+          "why": "count-a-row-worked",
+          "feedback": {
+            "en": "Say eleven and twelve for the blue tiles.",
+            "sv": "Räkna de blå brickorna som elva och tolv."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 12,
+              "filled": 10
+            }
+          },
+          "uses": [
+            "number.count.objects"
+          ]
+        },
+        {
+          "id": "count-a-row-worked-2",
+          "type": "worked",
+          "skill": "number.count.objects",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 12,
+              "filled": 12
+            }
+          },
+          "previewText": {
+            "en": "Twelve is the last count, so there are twelve tiles.",
+            "sv": "Tolv är det sista talet, så det finns tolv brickor."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Twelve is the last count, so there are twelve tiles.",
+                "sv": "Tolv är det sista talet, så det finns tolv brickor."
+              }
+            }
+          ]
+        },
+        {
+          "id": "count-a-row-check",
+          "type": "check",
+          "skill": "number.count.objects",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 16,
+              "filled": 16
+            }
+          },
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many green tiles are in this new row?",
+              "sv": "Hur många gröna brickor finns på den här raden?"
+            },
+            "answer": 16
+          },
+          "feedback": {
+            "en": "Point at each tile as you say its number.",
+            "sv": "Peka på varje bricka när du säger talet."
+          },
+          "uses": [
+            "number.count.objects"
+          ]
+        },
+        {
+          "id": "count-a-row-reflect",
+          "type": "reflect",
+          "skill": "number.count.objects",
+          "prompt": {
+            "en": "How sure do you feel about counting each tile once?",
+            "sv": "Hur säker är du på att räkna varje bricka en gång?"
+          },
+          "mode": "confidence",
+          "uses": [
+            "number.count.objects"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-20",
+      "lessons": [
+        "maths.number.count-a-row.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

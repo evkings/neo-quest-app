@@ -1,0 +1,389 @@
+{
+  "unit": "maths.measurement.linear-rental-graphs",
+  "lessons": [
+    {
+      "id": "maths.measurement.linear-rental-graphs.lesson",
+      "subject": "maths",
+      "unit": "maths.measurement.linear-rental-graphs",
+      "skills": [
+        "measurement.functions.linear"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Gradient and starting value",
+        "sv": "Lutning och startvärde"
+      },
+      "summary": {
+        "en": "Read a linear rental model from its graph coordinates and equation.",
+        "sv": "Läs av hur hyran beror på antalet brädor. Använd koordinaterna på den räta linjen och linjens ekvation."
+      },
+      "beats": [
+        {
+          "id": "linear-rental-graphs-model",
+          "type": "explainer",
+          "skill": "measurement.functions.linear",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "(0, 5)",
+                  "sv": "(0, 5)"
+                },
+                {
+                  "en": "(1, 8)",
+                  "sv": "(1, 8)"
+                },
+                {
+                  "en": "(2, 11)",
+                  "sv": "(2, 11)"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each pair gives the number of boards and the price in euros. The price grows by €3 for each additional board.",
+                "sv": "Varje talpar visar antalet brädor och priset i euro. Priset ökar med 3 € för varje extra bräda."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Starting fee",
+                "sv": "Startavgift"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A starting fee is the price before you use anything. On a graph, look for the cost where the amount used is zero.",
+                "sv": "Startavgiften är det du betalar innan du har använt något. Leta i grafen efter kostnaden när du har använt noll."
+              }
+            },
+            {
+              "heading": {
+                "en": "Gradient",
+                "sv": "Lutning"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "If the cost climbs by €8 for two more boards, divide 8 by 2. The gradient tells you the cost goes up €4 per board.",
+                "sv": "Stiger priset med 8 euro för två brädor till delar du 8 med 2. Lutningen visar att priset stiger med 4 euro per bräda."
+              }
+            }
+          ],
+          "teaches": [
+            "measurement.functions.linear",
+            "gradient"
+          ]
+        },
+        {
+          "id": "linear-rental-graphs-model-check",
+          "type": "check",
+          "skill": "measurement.functions.linear",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the price at zero boards in this model?",
+              "sv": "Vad är priset enligt modellen när antalet brädor är noll?"
+            },
+            "options": [
+              {
+                "en": "€0",
+                "sv": "0 €"
+              },
+              {
+                "en": "€3",
+                "sv": "3 €"
+              },
+              {
+                "en": "€5",
+                "sv": "5 €"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "linear-rental-graphs-model",
+          "feedback": {
+            "en": "At x = 0, the y-value is the starting price.",
+            "sv": "Vid x = 0 är y-värdet startpriset."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "(0, 5)",
+                  "sv": "(0, 5)"
+                },
+                {
+                  "en": "(1, 8)",
+                  "sv": "(1, 8)"
+                },
+                {
+                  "en": "(2, 11)",
+                  "sv": "(2, 11)"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "measurement.functions.linear"
+          ]
+        },
+        {
+          "id": "linear-rental-graphs-try",
+          "type": "match",
+          "skill": "measurement.functions.linear",
+          "pairs": [
+            [
+              {
+                "en": "Starting price",
+                "sv": "Startpris"
+              },
+              {
+                "en": "5",
+                "sv": "5"
+              }
+            ],
+            [
+              {
+                "en": "Price per extra board",
+                "sv": "Pris per extra bräda"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              }
+            ],
+            [
+              {
+                "en": "Price at two boards",
+                "sv": "Pris för två brädor"
+              },
+              {
+                "en": "11",
+                "sv": "11"
+              }
+            ]
+          ],
+          "uses": [
+            "measurement.functions.linear"
+          ]
+        },
+        {
+          "id": "linear-rental-graphs-worked",
+          "type": "worked",
+          "skill": "measurement.functions.linear",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "C = 5b + 4",
+                  "sv": "C = 5b + 4"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For this rental plan, 0 boards cost €4 and 2 boards cost €14. The starting value is €4.",
+                "sv": "I den här prismodellen är priset 4 € vid 0 brädor och 14 € vid 2 brädor. Startvärdet är 4 €."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "(0, 4)",
+                      "sv": "(0, 4)"
+                    },
+                    {
+                      "en": "(2, 14)",
+                      "sv": "(2, 14)"
+                    }
+                  ]
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The price rises by €10 for two extra boards. Divide the price increase by the number of extra boards.",
+                "sv": "Priset ökar med 10 € när antalet brädor ökar med två. Dela prisökningen med antalet extra brädor."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "m = (14 − 4) ÷ (2 − 0)",
+                      "sv": "m = (14 − 4) ÷ (2 − 0)"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "linear-rental-graphs-worked-check",
+          "type": "check",
+          "skill": "measurement.functions.linear",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is the gradient in euros per board?",
+              "sv": "Vad är lutningen i euro per bräda?"
+            },
+            "answer": 5
+          },
+          "why": "linear-rental-graphs-worked",
+          "feedback": {
+            "en": "The rise of 10 is spread across two units of x.",
+            "sv": "Priset ökar med 10 € när x ökar med två steg."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "m = (14 − 4) ÷ (2 − 0)",
+                  "sv": "m = (14 − 4) ÷ (2 − 0)"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "measurement.functions.linear",
+            "gradient"
+          ]
+        },
+        {
+          "id": "linear-rental-graphs-worked-2",
+          "type": "worked",
+          "skill": "measurement.functions.linear",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "C = 5b + 4",
+                  "sv": "C = 5b + 4"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The rule C = 5b + 4 gives a cost C for b boards.",
+                "sv": "Med formeln C = 5b + 4 räknar du ut kostnaden C för b brädor."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "C = 5b + 4",
+                      "sv": "C = 5b + 4"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "linear-rental-graphs-check",
+          "type": "check",
+          "skill": "measurement.functions.linear",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A straight line goes through (0, 7) and (3, 19). Which equation fits it?",
+              "sv": "En rät linje går genom (0, 7) och (3, 19). Vilken ekvation passar?"
+            },
+            "options": [
+              {
+                "en": "y = 7x + 4",
+                "sv": "y = 7x + 4"
+              },
+              {
+                "en": "y = 4x + 7",
+                "sv": "y = 4x + 7"
+              },
+              {
+                "en": "y = 12x + 7",
+                "sv": "y = 12x + 7"
+              },
+              {
+                "en": "y = 4x + 19",
+                "sv": "y = 4x + 19"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "linear-rental-graphs-worked-2",
+          "feedback": {
+            "en": "The line crosses the y-axis at 7. When x increases by 3, y increases by 12, so the gradient is 4.",
+            "sv": "Linjen skär y-axeln vid 7. När x ökar med 3 ökar y med 12. Lutningen är 12 delat med 3, alltså 4."
+          },
+          "uses": [
+            "measurement.functions.linear"
+          ]
+        },
+        {
+          "id": "linear-rental-graphs-reflect",
+          "type": "reflect",
+          "skill": "measurement.functions.linear",
+          "prompt": {
+            "en": "What would change in your equation if the starting price rose by €2?",
+            "sv": "Vad skulle ändras i ekvationen om startpriset höjdes med 2 €?"
+          },
+          "mode": "text",
+          "uses": [
+            "measurement.functions.linear"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-12",
+      "lessons": [
+        "maths.measurement.linear-rental-graphs.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

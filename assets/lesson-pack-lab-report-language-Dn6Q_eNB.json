@@ -1,0 +1,1096 @@
+{
+  "unit": "english.english-lang.lab-report-language",
+  "lessons": [
+    {
+      "id": "english.english-lang.lab-report-language.headings",
+      "subject": "english",
+      "unit": "english.english-lang.lab-report-language",
+      "skills": [
+        "english-lang.clauses.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Headings that guide the reader"
+      },
+      "level": 10,
+      "prerequisites": [],
+      "title": {
+        "en": "Headings that guide the reader",
+        "sv": "Rapportens rubriker"
+      },
+      "summary": {
+        "en": "Put Aim, Hypothesis and Method first. These give the question, prediction and procedure.",
+        "sv": "Skriv frågan under ”Aim” och vad du tror kommer att hända under ”Hypothesis”. Beskriv hur du gjorde under ”Method”."
+      },
+      "beats": [
+        {
+          "id": "lab-report-language-headings-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Aim",
+                  "sv": "Aim",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Hypothesis",
+                  "sv": "Hypothesis",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Method",
+                  "sv": "Method",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Results",
+                  "sv": "Results",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Conclusion",
+                  "sv": "Conclusion",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Evaluation",
+                  "sv": "Evaluation",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Put Aim, Hypothesis and Method first. These give the question, prediction and procedure.",
+                "sv": "Skriv frågan under ”Aim” och vad du tror kommer att hända under ”Hypothesis”. Beskriv hur du gjorde under ”Method”."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Then write Results, Conclusion and Evaluation. Give measurements, interpret them and judge the method.",
+                "sv": "Visa mätvärdena under ”Results”. Förklara vad de visar under ”Conclusion” och bedöm metoden under ”Evaluation”."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Where would a table of measurements go?",
+                "sv": "Var hör en tabell med mätvärden hemma?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Where would a table of measurements go?",
+                    "sv": "Var hör en tabell med mätvärden hemma?"
+                  },
+                  "options": [
+                    {
+                      "en": "Method",
+                      "sv": "Method",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "Results",
+                      "sv": "Results",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Put measurements under Results. Use Conclusion to explain what the results mean.",
+                  "sv": "Skriv mätvärdena under ”Results”. Förklara vad resultaten betyder under ”Conclusion”."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Report sections",
+                "sv": "Rapportens delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“We measured each roll” belongs in the method. “The car rolled 40 cm” belongs in the results.",
+                "sv": "”Vi mätte varje åk” hör till metoden. ”Bilen rullade 40 cm” hör till resultatet."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.connect",
+            "headings-that-guide-the-reader"
+          ],
+          "teaches": [
+            "english-lang.clauses.connect",
+            "headings-that-guide-the-reader",
+            "hypothesis",
+            "conclusion"
+          ]
+        },
+        {
+          "id": "lab-report-language-headings-match",
+          "type": "match",
+          "skill": "english-lang.clauses.connect",
+          "pairs": [
+            [
+              {
+                "en": "What do you want to find out?",
+                "sv": "Vad vill du ta reda på?"
+              },
+              {
+                "en": "Aim",
+                "sv": "Aim",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "What do you expect?",
+                "sv": "Vad tror du kommer att hända?"
+              },
+              {
+                "en": "Hypothesis",
+                "sv": "Hypothesis",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "What did you do?",
+                "sv": "Vad gjorde du?"
+              },
+              {
+                "en": "Method",
+                "sv": "Method",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "What did you measure?",
+                "sv": "Vad mätte du?"
+              },
+              {
+                "en": "Results",
+                "sv": "Results",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "What do the results show?",
+                "sv": "Vad visar resultaten?"
+              },
+              {
+                "en": "Conclusion",
+                "sv": "Conclusion",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "What could you improve?",
+                "sv": "Vad kan du förbättra?"
+              },
+              {
+                "en": "Evaluation",
+                "sv": "Evaluation",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.clauses.connect",
+            "headings-that-guide-the-reader",
+            "hypothesis",
+            "conclusion"
+          ]
+        },
+        {
+          "id": "lab-report-language-headings-worked",
+          "type": "worked",
+          "skill": "english-lang.clauses.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Aim",
+                  "sv": "Aim",
+                  "englishPractice": true
+                },
+                {
+                  "en": "42 cm",
+                  "sv": "42 cm",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Results",
+                  "sv": "Results",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Aim: To find out whether fabric affects roll distance.",
+            "sv": "Aim: To find out whether fabric affects roll distance.",
+            "englishPractice": true
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Aim: To find out whether fabric affects roll distance.",
+                "sv": "Aim: To find out whether fabric affects roll distance.",
+                "englishPractice": true
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The cotton run ended at 42 cm.",
+                "sv": "The cotton run ended at 42 cm.",
+                "englishPractice": true
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which heading should the measurement go under?",
+                  "sv": "Vilken rubrik passar mätvärdet?"
+                },
+                "options": [
+                  {
+                    "en": "Results",
+                    "sv": "Results",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "Conclusion",
+                    "sv": "Conclusion",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "The 42 cm measurement goes under Results. Explain what it means under Conclusion.",
+                "sv": "Mätvärdet 42 cm hör hemma under ”Results”. Förklara vad det betyder under ”Conclusion”."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.connect",
+            "headings-that-guide-the-reader",
+            "conclusion"
+          ]
+        },
+        {
+          "id": "lab-report-language-headings-check",
+          "type": "check",
+          "skill": "english-lang.clauses.connect",
+          "why": "lab-report-language-headings-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which heading fits a suggestion for keeping the wheels from rolling off the board?",
+              "sv": "Var passar ett förslag på hur hjulen kan hindras från att rulla av brädan?"
+            },
+            "options": [
+              {
+                "en": "Hypothesis",
+                "sv": "Hypothesis",
+                "englishPractice": true
+              },
+              {
+                "en": "Evaluation",
+                "sv": "Evaluation",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Use Evaluation to judge the method and propose changes. The word starts like “evaluate”.",
+            "sv": "Bedöm metoden och föreslå ändringar under ”Evaluation”. Ordet börjar som ”evaluate”."
+          },
+          "uses": [
+            "english-lang.clauses.connect",
+            "headings-that-guide-the-reader",
+            "hypothesis"
+          ]
+        },
+        {
+          "id": "lab-report-language-headings-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which heading would help a reader repeat your test? Explain.",
+            "sv": "Vilken rubrik hjälper en läsare att upprepa ditt test? Förklara."
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.clauses.connect",
+            "headings-that-guide-the-reader"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.lab-report-language.measured-language",
+      "subject": "english",
+      "unit": "english.english-lang.lab-report-language",
+      "skills": [
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Facts in report language"
+      },
+      "level": 10,
+      "prerequisites": [],
+      "title": {
+        "en": "Facts in report language",
+        "sv": "Fakta i en rapport"
+      },
+      "summary": {
+        "en": "Write what you observed. Include a measurement if you have one.",
+        "sv": "Skriv vad du observerade. Ta med ett mätvärde om du har ett."
+      },
+      "beats": [
+        {
+          "id": "lab-report-language-measured-language-model",
+          "type": "explainer",
+          "skill": "english-lang.language.register",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Measure",
+                  "sv": "Mät"
+                },
+                {
+                  "en": "Vague",
+                  "sv": "Vagt"
+                },
+                {
+                  "en": "Reaction",
+                  "sv": "Reaktion"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Write what you observed. Include a measurement if you have one.",
+                "sv": "Skriv vad du observerade. Ta med ett mätvärde om du har ett."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Replace vague quantities and praise with facts a reader can check.",
+                "sv": "Byt ut otydliga mängder och beröm mot fakta som läsaren kan kontrollera."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which sentence reports a measurement?",
+                "sv": "Vilken mening anger ett mätvärde?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which sentence reports a measurement?",
+                    "sv": "Vilken mening anger ett mätvärde?"
+                  },
+                  "options": [
+                    {
+                      "en": "The board was huge.",
+                      "sv": "The board was huge.",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "The board was 28 cm long.",
+                      "sv": "The board was 28 cm long.",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "An objective line tells readers what happened. It can include a count, length or other observation.",
+                  "sv": "En saklig mening berättar vad som hände. Du kan ange hur många, hur långt eller något annat du lade märke till."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Precise wording",
+                "sv": "Exakta ord"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The car went far” leaves you guessing. “The car rolled 2 metres” tells a reader exactly what happened.",
+                "sv": "”Bilen åkte långt” gör att du får gissa. ”Bilen rullade 2 meter” berättar precis vad som hände."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "facts-in-report-language"
+          ],
+          "teaches": [
+            "english-lang.language.register",
+            "facts-in-report-language",
+            "observation"
+          ]
+        },
+        {
+          "id": "lab-report-language-measured-language-match",
+          "type": "match",
+          "skill": "english-lang.language.register",
+          "pairs": [
+            [
+              {
+                "en": "Measured length",
+                "sv": "Uppmätt längd"
+              },
+              {
+                "en": "The board was 28 cm long.",
+                "sv": "The board was 28 cm long.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Vague amount",
+                "sv": "Otydlig mängd"
+              },
+              {
+                "en": "We used loads of tape.",
+                "sv": "We used loads of tape.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Personal reaction",
+                "sv": "Personlig reaktion"
+              },
+              {
+                "en": "The new surface was brilliant.",
+                "sv": "The new surface was brilliant.",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "facts-in-report-language"
+          ]
+        },
+        {
+          "id": "lab-report-language-measured-language-worked",
+          "type": "worked",
+          "skill": "english-lang.language.register",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "65 cm",
+                  "sv": "65 cm",
+                  "englishPractice": true
+                },
+                {
+                  "en": "20 g",
+                  "sv": "20 g",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“It went really far” becomes “The wheel rolled 65 cm.”",
+            "sv": "“It went really far” becomes “The wheel rolled 65 cm.”",
+            "englishPractice": true
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“It went really far” becomes “The wheel rolled 65 cm.”",
+                "sv": "“It went really far” becomes “The wheel rolled 65 cm.”",
+                "englishPractice": true
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "We added loads of sand.",
+                "sv": "We added loads of sand.",
+                "englishPractice": true
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which revision gives a precise amount?",
+                  "sv": "Vilken ändring anger en exakt mängd?"
+                },
+                "options": [
+                  {
+                    "en": "We added 20 g of sand.",
+                    "sv": "We added 20 g of sand.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "We added a bunch of sand.",
+                    "sv": "We added a bunch of sand.",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "An objective line tells readers what happened. It can include a count, length or other observation.",
+                "sv": "En saklig mening berättar vad som hände. Du kan ange hur många, hur långt eller något annat du lade märke till."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "facts-in-report-language"
+          ]
+        },
+        {
+          "id": "lab-report-language-measured-language-check",
+          "type": "check",
+          "skill": "english-lang.language.register",
+          "why": "lab-report-language-measured-language-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which observation belongs in a formal report?",
+              "sv": "Vilken observation passar i en formell rapport?"
+            },
+            "options": [
+              {
+                "en": "Luckily, the seam held.",
+                "sv": "Luckily, the seam held.",
+                "englishPractice": true
+              },
+              {
+                "en": "The seam held in all four trials.",
+                "sv": "The seam held in all four trials.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "An objective line tells readers what happened. It can include a count, length or other observation.",
+            "sv": "En saklig mening berättar vad som hände. Du kan ange hur många, hur långt eller något annat du lade märke till."
+          },
+          "uses": [
+            "english-lang.language.register",
+            "facts-in-report-language",
+            "observation"
+          ]
+        },
+        {
+          "id": "lab-report-language-measured-language-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would you measure to replace “a heavy board”?",
+            "sv": "Vad skulle du mäta för att ersätta ”a heavy board”?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.language.register",
+            "facts-in-report-language"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.lab-report-language.method-voice",
+      "subject": "english",
+      "unit": "english.english-lang.lab-report-language",
+      "skills": [
+        "english-lang.voice.passive",
+        "english-lang.sentences.past"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Past tense and passive voice"
+      },
+      "level": 10,
+      "prerequisites": [],
+      "title": {
+        "en": "Past tense and passive voice",
+        "sv": "Dåtid och passiv form"
+      },
+      "summary": {
+        "en": "A report method describes actions already completed. Write them in the past tense.",
+        "sv": "I rapportens metoddel beskriver du vad du gjorde. Skriv därför i dåtid."
+      },
+      "beats": [
+        {
+          "id": "lab-report-language-method-voice-model",
+          "type": "explainer",
+          "skill": "english-lang.voice.passive",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Weigh",
+                  "sv": "Weigh",
+                  "englishPractice": true
+                },
+                {
+                  "en": "We weighed",
+                  "sv": "We weighed",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Were weighed",
+                  "sv": "Were weighed",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A report method describes actions already completed. Write them in the past tense.",
+                "sv": "I rapportens metoddel beskriver du vad du gjorde. Skriv därför i dåtid."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "To focus on what received an action, put it first. Use “was” or “were”.",
+                "sv": "Vill du lyfta fram det som något gjordes med? Sätt det först och använd ”was” eller ”were” i passiv form."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which line describes completed work?",
+                "sv": "Vilken rad beskriver något som redan gjorts?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which line describes completed work?",
+                    "sv": "Vilken rad beskriver något som redan gjorts?"
+                  },
+                  "options": [
+                    {
+                      "en": "We will weigh the washers.",
+                      "sv": "We will weigh the washers.",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "The washers were weighed.",
+                      "sv": "The washers were weighed.",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "In the past passive, use “was” for one gap and “were” for several gaps.",
+                  "sv": "I passiv dåtid skriver du ”was” för en springa och ”were” för flera springor."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Who did it?",
+                "sv": "Vem gjorde det?"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“Jo tested the ramp” puts Jo first. The passive version “The ramp was tested by Jo” puts the ramp first.",
+                "sv": "I ”Jo tested the ramp” kommer Jo först. I den passiva meningen ”The ramp was tested by Jo” kommer rampen först."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.voice.passive",
+            "past-tense-and-passive-voice"
+          ],
+          "teaches": [
+            "english-lang.voice.passive",
+            "past-tense-and-passive-voice",
+            "passive"
+          ]
+        },
+        {
+          "id": "lab-report-language-method-voice-match",
+          "type": "match",
+          "skill": "english-lang.voice.passive",
+          "pairs": [
+            [
+              {
+                "en": "Instruction",
+                "sv": "Instruktion"
+              },
+              {
+                "en": "Weigh the washers.",
+                "sv": "Weigh the washers.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Past active",
+                "sv": "Aktiv form i dåtid"
+              },
+              {
+                "en": "We weighed the washers.",
+                "sv": "We weighed the washers.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Past passive",
+                "sv": "Passiv form i dåtid"
+              },
+              {
+                "en": "The washers were weighed.",
+                "sv": "The washers were weighed.",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.voice.passive",
+            "past-tense-and-passive-voice",
+            "passive"
+          ]
+        },
+        {
+          "id": "lab-report-language-method-voice-worked",
+          "type": "worked",
+          "skill": "english-lang.voice.passive",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The edge",
+                  "sv": "The edge",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Was taped",
+                  "sv": "Was taped",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "We taped the edge. → The edge was taped.",
+            "sv": "We taped the edge. → The edge was taped.",
+            "englishPractice": true
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "We taped the edge. → The edge was taped.",
+                "sv": "We taped the edge. → The edge was taped.",
+                "englishPractice": true
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "We marked the strips. → The strips ___.",
+                "sv": "We marked the strips. → The strips ___.",
+                "englishPractice": true
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which ending fits passive voice and the plural subject?",
+                  "sv": "Vilket slut passar i passiv form när meningen handlar om flera remsor?"
+                },
+                "options": [
+                  {
+                    "en": "was marked",
+                    "sv": "was marked",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "were marked",
+                    "sv": "were marked",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "In the past passive, use “was” for one gap and “were” for several gaps.",
+                "sv": "I passiv dåtid skriver du ”was” för en springa och ”were” för flera springor."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.voice.passive",
+            "past-tense-and-passive-voice",
+            "passive"
+          ]
+        },
+        {
+          "id": "lab-report-language-method-voice-check",
+          "type": "check",
+          "skill": "english-lang.voice.passive",
+          "why": "lab-report-language-method-voice-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which version puts the measured object first?",
+              "sv": "Vilken version sätter det som mättes först?"
+            },
+            "options": [
+              {
+                "en": "We measured the gap.",
+                "sv": "We measured the gap.",
+                "englishPractice": true
+              },
+              {
+                "en": "The gap was measured.",
+                "sv": "The gap was measured.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "In the past passive, use “was” for one gap and “were” for several gaps.",
+            "sv": "I passiv dåtid skriver du ”was” för en springa och ”were” för flera springor."
+          },
+          "uses": [
+            "english-lang.voice.passive",
+            "past-tense-and-passive-voice"
+          ]
+        },
+        {
+          "id": "lab-report-language-method-voice-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Rewrite “We lifted the board” with the board first.",
+            "sv": "Skriv om ”We lifted the board” så att ”The board” står först."
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.voice.passive",
+            "past-tense-and-passive-voice"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "9-4",
+      "lessons": [
+        "english.english-lang.lab-report-language.headings",
+        "english.english-lang.lab-report-language.measured-language",
+        "english.english-lang.lab-report-language.method-voice"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "9-4",
+      "q": 0,
+      "beat": "lab-report-language-headings-worked",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "9-4",
+      "q": 1,
+      "beat": "lab-report-language-measured-language-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-4",
+      "q": 2,
+      "beat": "lab-report-language-method-voice-worked",
+      "skill": "english-lang.sentences.past"
+    },
+    {
+      "mission": "9-4",
+      "q": 3,
+      "beat": "lab-report-language-headings-worked",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "9-4",
+      "q": 4,
+      "beat": "lab-report-language-headings-worked",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "9-4",
+      "q": 5,
+      "beat": "lab-report-language-headings-worked",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "9-4",
+      "q": 6,
+      "beat": "lab-report-language-measured-language-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-4",
+      "q": 7,
+      "beat": "lab-report-language-headings-worked",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "9-4",
+      "q": 8,
+      "beat": "lab-report-language-measured-language-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-4",
+      "q": 9,
+      "beat": "lab-report-language-headings-worked",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "9-4",
+      "q": 10,
+      "beat": "lab-report-language-method-voice-worked",
+      "skill": "english-lang.voice.passive"
+    },
+    {
+      "mission": "9-4",
+      "q": 11,
+      "beat": "lab-report-language-headings-worked",
+      "skill": "english-lang.clauses.connect"
+    }
+  ]
+}

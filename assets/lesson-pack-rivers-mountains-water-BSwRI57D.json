@@ -1,0 +1,1012 @@
+{
+  "unit": "geography.world.rivers-mountains-water",
+  "lessons": [
+    {
+      "id": "geography.world.rivers-mountains-water.cycle",
+      "subject": "geography",
+      "unit": "geography.world.rivers-mountains-water",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Water and landforms"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Water travels in a loop",
+        "sv": "Vattnets kretslopp"
+      },
+      "summary": {
+        "en": "The Sun warms water. Some evaporates into invisible water vapour.",
+        "sv": "Solen värmer vattnet. En del avdunstar och blir osynlig vattenånga."
+      },
+      "beats": [
+        {
+          "id": "rivers-mountains-water-cycle-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sea → vapour ↑",
+                  "sv": "Hav → ånga ↑"
+                },
+                {
+                  "en": "Cloud → rain ↓",
+                  "sv": "Moln → regn ↓"
+                },
+                {
+                  "en": "River → sea",
+                  "sv": "Flod → hav"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The Sun warms water. Some evaporates into invisible water vapour.",
+                "sv": "Solen värmer vattnet. En del avdunstar och blir osynlig vattenånga."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "As moist air cools, vapour condenses into droplets. They can form clouds.",
+                "sv": "När fuktig luft kyls kondenserar ångan till droppar. De kan bilda moln."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Rain is precipitation. Some water runs downhill into rivers and returns to the sea.",
+                "sv": "Regn är nederbörd. En del av vattnet rinner ner i floder och tillbaka till havet."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "water-travels-in-a-loop",
+            "liquid",
+            "evaporation"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-cycle-match",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "pairs": [
+            [
+              {
+                "en": "Evaporation",
+                "sv": "Avdunstning"
+              },
+              {
+                "en": "Liquid becomes vapour",
+                "sv": "Flytande vatten blir ånga"
+              }
+            ],
+            [
+              {
+                "en": "Precipitation",
+                "sv": "Nederbörd"
+              },
+              {
+                "en": "Water falls from clouds",
+                "sv": "Vatten faller från moln"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "water-travels-in-a-loop",
+            "liquid",
+            "evaporation"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-cycle-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sea → vapour ↑",
+                  "sv": "Hav → ånga ↑"
+                },
+                {
+                  "en": "Cloud → rain ↓",
+                  "sv": "Moln → regn ↓"
+                },
+                {
+                  "en": "River → sea",
+                  "sv": "Flod → hav"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A puddle shrinks in sunlight. Some liquid water becomes vapour and mixes with air.",
+            "sv": "En vattenpöl krymper i solen. En del vatten blir ånga och blandas med luften."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A puddle shrinks in sunlight. Some liquid water becomes vapour and mixes with air.",
+                "sv": "En vattenpöl krymper i solen. En del vatten blir ånga och blandas med luften."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "A puddle shrinks in sunlight. Some liquid water becomes vapour and mixes with air.",
+                "sv": "En vattenpöl krymper i solen. En del vatten blir ånga och blandas med luften."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Sea → vapour ↑",
+                      "sv": "Hav → ånga ↑"
+                    },
+                    {
+                      "en": "Cloud → rain ↓",
+                      "sv": "Moln → regn ↓"
+                    },
+                    {
+                      "en": "River → sea",
+                      "sv": "Flod → hav"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What can happen when that moist air cools?",
+                  "sv": "Vad kan hända när den fuktiga luften kyls?"
+                },
+                "options": [
+                  {
+                    "en": "The vapour turns into soil",
+                    "sv": "Ångan blir till jord"
+                  },
+                  {
+                    "en": "Droplets can form",
+                    "sv": "Droppar kan bildas"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Cooling can turn water vapour into liquid droplets.",
+                "sv": "När vattenånga kyls kan den bilda vattendroppar."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "water-travels-in-a-loop"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-cycle-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "rivers-mountains-water-cycle-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Where can rainwater go after it reaches a hillside?",
+              "sv": "Vart kan regnvatten ta vägen när det landar på en sluttning?"
+            },
+            "options": [
+              {
+                "en": "Downhill into a stream",
+                "sv": "Nerför sluttningen till en bäck"
+              },
+              {
+                "en": "Uphill towards the crest",
+                "sv": "Uppför sluttningen mot krönet"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Gravity pulls runoff downhill.",
+            "sv": "Tyngdkraften får vattnet att rinna nerför sluttningen."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "water-travels-in-a-loop"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-cycle-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Where could you spot part of the water cycle near home?",
+            "sv": "Var skulle du kunna se en del av vattnets kretslopp nära hemmet?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect",
+            "water-travels-in-a-loop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.world.rivers-mountains-water.course",
+      "subject": "geography",
+      "unit": "geography.world.rivers-mountains-water",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Water and landforms"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Follow a river",
+        "sv": "Följ en flod"
+      },
+      "summary": {
+        "en": "A river runs downhill from its source to its mouth.",
+        "sv": "En flod rinner nedåt från sin källa till sin mynning."
+      },
+      "beats": [
+        {
+          "id": "rivers-mountains-water-course-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Source → river",
+                  "sv": "Källa → flod"
+                },
+                {
+                  "en": "Tributary ↘ main",
+                  "sv": "Biflod ↘ flod"
+                },
+                {
+                  "en": "River → mouth",
+                  "sv": "Flod → mynning"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A river runs downhill from its source to its mouth.",
+                "sv": "En flod rinner nedåt från sin källa till sin mynning."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A tributary joins a larger river. A meander is a looping bend in the channel.",
+                "sv": "En biflod rinner ut i en större flod. En meander är en slingrande krök i floden."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "At its mouth a river enters another body of water. Towns grow near waterways for water, food and transport.",
+                "sv": "Vid mynningen rinner floden ut i ett annat vattendrag, en sjö eller havet. Nära vatten finns dricksvatten och mat. Där är det också lättare att frakta varor, så städer kan växa fram."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-vocab.context.simple",
+            "follow-a-river"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-course-match",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "pairs": [
+            [
+              {
+                "en": "Source",
+                "sv": "Källa"
+              },
+              {
+                "en": "Where flow begins",
+                "sv": "Där floden börjar"
+              }
+            ],
+            [
+              {
+                "en": "Mouth",
+                "sv": "Mynning"
+              },
+              {
+                "en": "Where the river flows out",
+                "sv": "Där floden rinner ut"
+              }
+            ],
+            [
+              {
+                "en": "Meander",
+                "sv": "Meander"
+              },
+              {
+                "en": "A loop in the channel",
+                "sv": "En slingrande krök"
+              }
+            ]
+          ],
+          "uses": [
+            "read-vocab.context.simple",
+            "follow-a-river"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-course-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Source → river",
+                  "sv": "Källa → flod"
+                },
+                {
+                  "en": "Tributary ↘ main",
+                  "sv": "Biflod ↘ flod"
+                },
+                {
+                  "en": "River → mouth",
+                  "sv": "Flod → mynning"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Follow a stream downhill. Where it joins the main river, its water adds to the flow.",
+            "sv": "Följ bäcken nerför backen. Där den rinner ut i floden ökar flodens vattenflöde."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Follow a stream downhill. Where it joins the main river, its water adds to the flow.",
+                "sv": "Följ bäcken nerför backen. Där den rinner ut i floden ökar flodens vattenflöde."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Follow a stream downhill. Where it joins the main river, its water adds to the flow.",
+                "sv": "Följ bäcken nerför backen. Där den rinner ut i floden ökar flodens vattenflöde."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Source → river",
+                      "sv": "Källa → flod"
+                    },
+                    {
+                      "en": "Tributary ↘ main",
+                      "sv": "Biflod ↘ flod"
+                    },
+                    {
+                      "en": "River → mouth",
+                      "sv": "Flod → mynning"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "The main river spreads into a lake. Which feature have you reached?",
+                  "sv": "Huvudfloden rinner ut i en sjö. Vad har du kommit till?"
+                },
+                "options": [
+                  {
+                    "en": "Its mouth",
+                    "sv": "Flodens mynning"
+                  },
+                  {
+                    "en": "Its source",
+                    "sv": "Flodens källa"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "The mouth is the river’s outlet. The source is its start.",
+                "sv": "Vid mynningen rinner floden ut. Vid källan börjar den."
+              }
+            }
+          ],
+          "uses": [
+            "read-vocab.context.simple",
+            "follow-a-river"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-course-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "rivers-mountains-water-course-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why might a village grow by a river crossing?",
+              "sv": "Varför kan en by växa fram där människor korsar en flod?"
+            },
+            "options": [
+              {
+                "en": "The river makes the land flat everywhere",
+                "sv": "Floden gör all mark platt"
+              },
+              {
+                "en": "Water and trade routes are nearby",
+                "sv": "Vatten och handelsvägar finns nära"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Waterways can supply water and carry goods.",
+            "sv": "Från ett vattendrag kan man hämta vatten och längs det kan man frakta varor."
+          },
+          "uses": [
+            "read-vocab.context.simple",
+            "follow-a-river"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-course-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would you label first on a sketch of a river?",
+            "sv": "Vad skulle du märka ut först på en skiss av en flod?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-vocab.context.simple",
+            "follow-a-river"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.world.rivers-mountains-water.atlas",
+      "subject": "geography",
+      "unit": "geography.world.rivers-mountains-water",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Water and landforms"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Landmarks in an atlas",
+        "sv": "Floder och berg"
+      },
+      "summary": {
+        "en": "To find a landmark in an atlas, start with its continent or country.",
+        "sv": "Leta först upp rätt världsdel eller land. Då blir det lättare att hitta platsen i kartboken."
+      },
+      "beats": [
+        {
+          "id": "rivers-mountains-water-atlas-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Volga • Europe",
+                  "sv": "Volga • Europa"
+                },
+                {
+                  "en": "Everest • Asia",
+                  "sv": "Everest • Asien"
+                },
+                {
+                  "en": "Kebnekaise • Sweden",
+                  "sv": "Kebnekaise • Sverige"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "To find a landmark in an atlas, start with its continent or country.",
+                "sv": "Leta först upp rätt världsdel eller land. Då blir det lättare att hitta platsen i kartboken."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The Volga is Europe’s longest river. Sweden’s eastern shore faces the Baltic Sea system.",
+                "sv": "Volga är Europas längsta flod. Längs Sveriges östkust ligger Östersjön och dess vikar."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Everest in the Himalayas rises highest above sea level. Sweden’s highest mountain is Kebnekaise.",
+                "sv": "Mount Everest i Himalaya når högst över havet. Sveriges högsta berg är Kebnekaise."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate",
+            "landmarks-in-an-atlas"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-atlas-match",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "pairs": [
+            [
+              {
+                "en": "Nile",
+                "sv": "Nilen"
+              },
+              {
+                "en": "Africa",
+                "sv": "Afrika"
+              }
+            ],
+            [
+              {
+                "en": "Amazon",
+                "sv": "Amazonfloden"
+              },
+              {
+                "en": "South America",
+                "sv": "Sydamerika"
+              }
+            ],
+            [
+              {
+                "en": "Mississippi",
+                "sv": "Mississippifloden"
+              },
+              {
+                "en": "North America",
+                "sv": "Nordamerika"
+              }
+            ],
+            [
+              {
+                "en": "Yangtze",
+                "sv": "Yangtzefloden"
+              },
+              {
+                "en": "Asia",
+                "sv": "Asien"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "landmarks-in-an-atlas"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-atlas-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Volga • Europe",
+                  "sv": "Volga • Europa"
+                },
+                {
+                  "en": "Everest • Asia",
+                  "sv": "Everest • Asien"
+                },
+                {
+                  "en": "Kebnekaise • Sweden",
+                  "sv": "Kebnekaise • Sverige"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The Everest tile gives Asia as the continent. The mountain is in the Himalayas.",
+            "sv": "På brickan står det att Everest ligger i Asien. Berget ligger i Himalaya."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The Everest tile gives Asia as the continent. The mountain is in the Himalayas.",
+                "sv": "På brickan står det att Everest ligger i Asien. Berget ligger i Himalaya."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The Everest tile gives Asia as the continent. The mountain is in the Himalayas.",
+                "sv": "På brickan står det att Everest ligger i Asien. Berget ligger i Himalaya."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Volga • Europe",
+                      "sv": "Volga • Europa"
+                    },
+                    {
+                      "en": "Everest • Asia",
+                      "sv": "Everest • Asien"
+                    },
+                    {
+                      "en": "Kebnekaise • Sweden",
+                      "sv": "Kebnekaise • Sverige"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which region helps you narrow the search for Kebnekaise?",
+                  "sv": "Vilket område kan du börja leta i för att hitta Kebnekaise?"
+                },
+                "options": [
+                  {
+                    "en": "South America",
+                    "sv": "Sydamerika"
+                  },
+                  {
+                    "en": "Sweden",
+                    "sv": "Sverige"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Find Sweden, then look for the mountain in the north.",
+                "sv": "Hitta Sverige och leta sedan efter berget i norr."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "landmarks-in-an-atlas"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-atlas-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "rivers-mountains-water-atlas-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You want to mark the Nile. Which continent should you open to?",
+              "sv": "Du vill märka ut Nilen. Vilken världsdel ska du slå upp?"
+            },
+            "options": [
+              {
+                "en": "Africa",
+                "sv": "Afrika"
+              },
+              {
+                "en": "North America",
+                "sv": "Nordamerika"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The Nile flows through northeastern Africa.",
+            "sv": "Nilen rinner genom nordöstra Afrika."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "landmarks-in-an-atlas"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-atlas-apply",
+          "notePrompt": {
+            "en": "Where did the water go after the bend you drew? (e.g. into a larger river)",
+            "sv": "Vart tog vattnet vägen efter kröken du ritade? (t.ex. till en större flod)"
+          },
+          "type": "realWorld",
+          "place": {
+            "en": "At the kitchen table",
+            "sv": "Vid köksbordet"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "An atlas",
+              "sv": "En kartbok"
+            },
+            {
+              "en": "Paper and pencil",
+              "sv": "Papper och penna"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Work with an adult.",
+              "sv": "Gör uppgiften tillsammans med en vuxen."
+            },
+            {
+              "en": "Find a river on a regional map.",
+              "sv": "Hitta en flod på en karta över ett område."
+            },
+            {
+              "en": "Trace it from higher ground towards its outlet.",
+              "sv": "Följ floden från högre upp i terrängen ner mot mynningen."
+            },
+            {
+              "en": "Sketch one bend and label where the water goes next.",
+              "sv": "Rita en krök och märk ut vart vattnet rinner sedan."
+            }
+          ],
+          "evidence": "note",
+          "uses": [
+            "read-comp.detail.locate",
+            "landmarks-in-an-atlas"
+          ]
+        },
+        {
+          "id": "rivers-mountains-water-atlas-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can a continent label help you find a river?",
+            "sv": "Hur kan världsdelens namn hjälpa dig att hitta en flod?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate",
+            "landmarks-in-an-atlas"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "2-8",
+      "lessons": [
+        "geography.world.rivers-mountains-water.cycle",
+        "geography.world.rivers-mountains-water.course",
+        "geography.world.rivers-mountains-water.atlas"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "2-8",
+      "q": 0,
+      "beat": "rivers-mountains-water-cycle-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "2-8",
+      "q": 1,
+      "beat": "rivers-mountains-water-course-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "2-8",
+      "q": 2,
+      "beat": "rivers-mountains-water-course-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "2-8",
+      "q": 3,
+      "beat": "rivers-mountains-water-course-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "2-8",
+      "q": 4,
+      "beat": "rivers-mountains-water-atlas-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-8",
+      "q": 5,
+      "beat": "rivers-mountains-water-atlas-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-8",
+      "q": 6,
+      "beat": "rivers-mountains-water-atlas-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-8",
+      "q": 7,
+      "beat": "rivers-mountains-water-atlas-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-8",
+      "q": 8,
+      "beat": "rivers-mountains-water-atlas-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-8",
+      "q": 9,
+      "beat": "rivers-mountains-water-atlas-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-8",
+      "q": 10,
+      "beat": "rivers-mountains-water-course-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "2-8",
+      "q": 11,
+      "beat": "rivers-mountains-water-course-model",
+      "skill": "read-vocab.context.simple"
+    }
+  ]
+}

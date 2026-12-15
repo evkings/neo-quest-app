@@ -1,0 +1,1114 @@
+{
+  "unit": "maths.fractions.fraction-calculations",
+  "lessons": [
+    {
+      "id": "maths.fractions.fraction-calculations.common-parts",
+      "subject": "maths",
+      "unit": "maths.fractions.fraction-calculations",
+      "skills": [
+        "fractions.operations.add"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Fractions"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Adding and subtracting fractions",
+        "sv": "Addera och subtrahera bråk"
+      },
+      "summary": {
+        "en": "Rename the fractions so the pieces have the same size. Then count the pieces.",
+        "sv": "Skriv bråken med samma nämnare så att delarna är lika stora. Räkna sedan delarna."
+      },
+      "beats": [
+        {
+          "id": "fraction-calculations-common-parts-model",
+          "type": "explainer",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Rename the fractions so the pieces have the same size. Then count the pieces.",
+                "sv": "Skriv bråken med samma nämnare så att delarna är lika stora. Räkna sedan delarna."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "The bar shows one half as two quarters. Adding one more quarter would give three quarters.",
+                "sv": "I stapeln ser du att två fjärdedelar täcker hälften. Med en fjärdedel till blir det tre fjärdedelar."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Fraction parts",
+                "sv": "Bråkets delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In 3/4 the denominator, 4, counts equal parts in the whole. The numerator, 3, counts the parts you take.",
+                "sv": "I 3/4 visar nämnaren 4 hur många lika stora delar det finns totalt. Täljaren 3 visar hur många du tar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 4,
+                  "filled": 3
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "fractions.operations.add",
+            "fraction"
+          ]
+        },
+        {
+          "id": "fraction-calculations-common-parts-model-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which fraction shows the same share as one half?",
+              "sv": "Vilket bråk är lika stort som en halv?"
+            },
+            "options": [
+              {
+                "en": "2/4",
+                "sv": "2/4"
+              },
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "fraction-calculations-common-parts-model",
+          "feedback": {
+            "en": "Rewrite the fraction with the common denominator. Its value stays the same.",
+            "sv": "Skriv om bråket med den gemensamma nämnaren. Bråket ska fortfarande vara lika stort."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 4
+            }
+          },
+          "uses": [
+            "fractions.operations.add",
+            "fraction"
+          ]
+        },
+        {
+          "id": "fraction-calculations-common-parts-connect",
+          "skill": "fractions.operations.add",
+          "type": "guidedTry",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 6,
+              "filled": 0
+            }
+          },
+          "task": {
+            "en": "Shade an amount equal to one third. The bar is split into sixths.",
+            "sv": "Färglägg så mycket som en tredjedel av stapeln. Stapeln är delad i sjättedelar."
+          },
+          "controls": [
+            {
+              "prop": "filled",
+              "label": {
+                "en": "Shaded sixths",
+                "sv": "Färglagda sjättedelar"
+              },
+              "min": 0,
+              "max": 6,
+              "step": 1
+            }
+          ],
+          "checks": [
+            {
+              "prop": "filled",
+              "value": 2
+            }
+          ],
+          "feedback": {
+            "en": "Two sixths cover the same amount as one third.",
+            "sv": "Två sjättedelar täcker lika mycket som en tredjedel."
+          },
+          "uses": [
+            "fractions.operations.add"
+          ]
+        },
+        {
+          "id": "fraction-calculations-common-parts-work",
+          "type": "worked",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 4
+            }
+          },
+          "previewText": {
+            "en": "One half is two quarters. Add one quarter to get three quarters.",
+            "sv": "En halv är två fjärdedelar. Lägg till en fjärdedel så får du tre fjärdedelar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "One half is two quarters. Add one quarter to get three quarters.",
+                "sv": "En halv är två fjärdedelar. Lägg till en fjärdedel så får du tre fjärdedelar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 3,
+                  "total": 4
+                }
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "For thirds and sixths, use sixths for both fractions.",
+                "sv": "Skriv båda bråken i sjättedelar när du räknar med tredjedelar och sjättedelar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "filled": 2,
+                  "total": 6
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fraction-calculations-common-parts-work-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is 1/3 + 1/6?",
+              "sv": "Vad är 1/3 + 1/6?"
+            },
+            "options": [
+              {
+                "en": "2/6",
+                "sv": "2/6"
+              },
+              {
+                "en": "3/6",
+                "sv": "3/6"
+              },
+              {
+                "en": "2/9",
+                "sv": "2/9"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "fraction-calculations-common-parts-work",
+          "feedback": {
+            "en": "Rewrite the fraction with the common denominator. Its value stays the same.",
+            "sv": "Skriv om bråket med den gemensamma nämnaren. Bråket ska fortfarande vara lika stort."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 2,
+              "total": 6
+            }
+          },
+          "uses": [
+            "fractions.operations.add"
+          ]
+        },
+        {
+          "id": "fraction-calculations-common-parts-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "why": "fraction-calculations-common-parts-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is 7/10 − 1/5?",
+              "sv": "Vad är 7/10 − 1/5?"
+            },
+            "options": [
+              {
+                "en": "6/10",
+                "sv": "6/10"
+              },
+              {
+                "en": "6/5",
+                "sv": "6/5"
+              },
+              {
+                "en": "5/10",
+                "sv": "5/10"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "Rename one fifth as two tenths. Then take two tenths from seven tenths.",
+            "sv": "Skriv en femtedel som två tiondelar. Dra sedan bort två tiondelar från sju tiondelar."
+          },
+          "uses": [
+            "fractions.operations.add"
+          ]
+        },
+        {
+          "id": "fraction-calculations-common-parts-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Why do the pieces need to be the same size before you count them?",
+            "sv": "Varför ska delarna vara lika stora innan du räknar dem?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.operations.add"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.fraction-calculations.simplify",
+      "subject": "maths",
+      "unit": "maths.fractions.fraction-calculations",
+      "skills": [
+        "fractions.equivalence.rename"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Fractions"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Simplifying a fraction",
+        "sv": "Förkorta ett bråk"
+      },
+      "summary": {
+        "en": "Divide the numerator and denominator by the same factor. The share stays the same.",
+        "sv": "Dividera täljaren och nämnaren med samma faktor. Andelen är fortfarande lika stor."
+      },
+      "beats": [
+        {
+          "id": "fraction-calculations-simplify-model",
+          "type": "explainer",
+          "skill": "fractions.equivalence.rename",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 6,
+              "total": 8
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Divide the numerator and denominator by the same factor. The share stays the same.",
+                "sv": "Dividera täljaren och nämnaren med samma faktor. Andelen är fortfarande lika stor."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Six eighths can be grouped into pairs. That gives three of four equal groups.",
+                "sv": "Gruppera åttondelarna två och två. Sex åttondelar täcker då tre av de fyra lika stora grupperna."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Fraction parts",
+                "sv": "Bråkets delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In 3/4 the denominator, 4, counts equal parts in the whole. The numerator, 3, counts the parts you take.",
+                "sv": "I 3/4 visar nämnaren 4 hur många lika stora delar det finns totalt. Täljaren 3 visar hur många du tar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 4,
+                  "filled": 3
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "fractions.equivalence.rename"
+          ]
+        },
+        {
+          "id": "fraction-calculations-simplify-model-check",
+          "type": "check",
+          "skill": "fractions.equivalence.rename",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What did we divide both numbers by in 6/8?",
+              "sv": "Vilket tal dividerade vi både täljaren och nämnaren i 6/8 med?"
+            },
+            "options": [
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "fraction-calculations-simplify-model",
+          "feedback": {
+            "en": "The simplest form has no common factor greater than one.",
+            "sv": "I enklaste form har täljaren och nämnaren ingen gemensam faktor större än ett."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 6,
+              "total": 8
+            }
+          },
+          "uses": [
+            "fractions.equivalence.rename"
+          ]
+        },
+        {
+          "id": "fraction-calculations-simplify-connect",
+          "type": "match",
+          "skill": "fractions.equivalence.rename",
+          "pairs": [
+            [
+              {
+                "en": "4/8",
+                "sv": "4/8"
+              },
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              }
+            ],
+            [
+              {
+                "en": "6/9",
+                "sv": "6/9"
+              },
+              {
+                "en": "2/3",
+                "sv": "2/3"
+              }
+            ],
+            [
+              {
+                "en": "6/10",
+                "sv": "6/10"
+              },
+              {
+                "en": "3/5",
+                "sv": "3/5"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.equivalence.rename"
+          ]
+        },
+        {
+          "id": "fraction-calculations-simplify-work",
+          "type": "worked",
+          "skill": "fractions.equivalence.rename",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 6,
+              "total": 8
+            }
+          },
+          "previewText": {
+            "en": "Six eighths can be grouped into pairs. That gives three of four equal groups.",
+            "sv": "Gruppera åttondelarna två och två. Sex åttondelar täcker då tre av de fyra lika stora grupperna."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Six eighths can be grouped into pairs. That gives three of four equal groups.",
+                "sv": "Gruppera åttondelarna två och två. Sex åttondelar täcker då tre av de fyra lika stora grupperna."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Find a factor that divides both 10 and 15.",
+                "sv": "Hitta ett tal som både 10 och 15 är delbara med."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "10 ÷ 5",
+                      "sv": "10 ÷ 5"
+                    },
+                    {
+                      "en": "15 ÷ 5",
+                      "sv": "15 ÷ 5"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fraction-calculations-simplify-work-check",
+          "type": "check",
+          "skill": "fractions.equivalence.rename",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Write 10/15 in simplest form.",
+              "sv": "Skriv 10/15 i enklaste form."
+            },
+            "options": [
+              {
+                "en": "5/3",
+                "sv": "5/3"
+              },
+              {
+                "en": "1/5",
+                "sv": "1/5"
+              },
+              {
+                "en": "2/3",
+                "sv": "2/3"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "fraction-calculations-simplify-work",
+          "feedback": {
+            "en": "The simplest form has no common factor greater than one.",
+            "sv": "I enklaste form har täljaren och nämnaren ingen gemensam faktor större än ett."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "10 ÷ 5",
+                  "sv": "10 ÷ 5"
+                },
+                {
+                  "en": "15 ÷ 5",
+                  "sv": "15 ÷ 5"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.equivalence.rename"
+          ]
+        },
+        {
+          "id": "fraction-calculations-simplify-check",
+          "type": "check",
+          "skill": "fractions.equivalence.rename",
+          "why": "fraction-calculations-simplify-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Write 12/20 in simplest form.",
+              "sv": "Skriv 12/20 i enklaste form."
+            },
+            "options": [
+              {
+                "en": "3/5",
+                "sv": "3/5"
+              },
+              {
+                "en": "6/10",
+                "sv": "6/10"
+              },
+              {
+                "en": "2/5",
+                "sv": "2/5"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The simplest form has no common factor greater than one.",
+            "sv": "I enklaste form har täljaren och nämnaren ingen gemensam faktor större än ett."
+          },
+          "uses": [
+            "fractions.equivalence.rename"
+          ]
+        },
+        {
+          "id": "fraction-calculations-simplify-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How could a drawing show that 6/8 equals 3/4?",
+            "sv": "Hur kan en bild visa att 6/8 är lika med 3/4?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.equivalence.rename"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.fraction-calculations.mixed",
+      "subject": "maths",
+      "unit": "maths.fractions.fraction-calculations",
+      "skills": [
+        "fractions.convert.forms"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Fractions"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Wholes and remaining pieces",
+        "sv": "Hela och överblivna delar"
+      },
+      "summary": {
+        "en": "Make whole groups using the denominator. The remaining pieces form the fractional part.",
+        "sv": "Nämnaren visar hur många delar som ryms i en hel. Bilda så många hela som möjligt. Skriv delarna som blir över som ett bråk."
+      },
+      "beats": [
+        {
+          "id": "fraction-calculations-mixed-model",
+          "type": "explainer",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5 thirds",
+                  "sv": "5 tredjedelar"
+                },
+                {
+                  "en": "3 thirds make one whole",
+                  "sv": "3 tredjedelar bildar en hel"
+                },
+                {
+                  "en": "2 thirds remain",
+                  "sv": "2 tredjedelar blir över"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Make whole groups using the denominator. The remaining pieces form the fractional part.",
+                "sv": "Nämnaren visar hur många delar som ryms i en hel. Bilda så många hela som möjligt. Skriv delarna som blir över som ett bråk."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Five thirds make one whole group of three, with two thirds left. Write 1 2/3.",
+                "sv": "Tre av de fem tredjedelarna bildar en hel. Då blir två tredjedelar över. Skriv 1 2/3."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Fraction parts",
+                "sv": "Bråkets delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In 3/4 the denominator, 4, counts equal parts in the whole. The numerator, 3, counts the parts you take.",
+                "sv": "I 3/4 visar nämnaren 4 hur många lika stora delar det finns totalt. Täljaren 3 visar hur många du tar."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 4,
+                  "filled": 3
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "fractions.convert.forms"
+          ]
+        },
+        {
+          "id": "fraction-calculations-mixed-model-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many thirds make one whole?",
+              "sv": "Hur många tredjedelar bildar en hel?"
+            },
+            "options": [
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "5",
+                "sv": "5"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "fraction-calculations-mixed-model",
+          "feedback": {
+            "en": "Each whole adds one full group of pieces. Keep the piece size unchanged.",
+            "sv": "Samla delarna i grupper som var och en blir en hel. Delarna ska fortfarande vara lika stora."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5 thirds",
+                  "sv": "5 tredjedelar"
+                },
+                {
+                  "en": "3 thirds make one whole",
+                  "sv": "3 tredjedelar bildar en hel"
+                },
+                {
+                  "en": "2 thirds remain",
+                  "sv": "2 tredjedelar blir över"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.convert.forms"
+          ]
+        },
+        {
+          "id": "fraction-calculations-mixed-connect",
+          "type": "match",
+          "skill": "fractions.convert.forms",
+          "pairs": [
+            [
+              {
+                "en": "1 1/4",
+                "sv": "1 1/4"
+              },
+              {
+                "en": "5/4",
+                "sv": "5/4"
+              }
+            ],
+            [
+              {
+                "en": "2 1/3",
+                "sv": "2 1/3"
+              },
+              {
+                "en": "7/3",
+                "sv": "7/3"
+              }
+            ],
+            [
+              {
+                "en": "1 2/5",
+                "sv": "1 2/5"
+              },
+              {
+                "en": "7/5",
+                "sv": "7/5"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.convert.forms"
+          ]
+        },
+        {
+          "id": "fraction-calculations-mixed-work",
+          "type": "worked",
+          "skill": "fractions.convert.forms",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5 thirds",
+                  "sv": "5 tredjedelar"
+                },
+                {
+                  "en": "3 thirds make one whole",
+                  "sv": "3 tredjedelar bildar en hel"
+                },
+                {
+                  "en": "2 thirds remain",
+                  "sv": "2 tredjedelar blir över"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Five thirds make one whole group of three, with two thirds left. Write 1 2/3.",
+            "sv": "Tre av de fem tredjedelarna bildar en hel. Då blir två tredjedelar över. Skriv 1 2/3."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Five thirds make one whole group of three, with two thirds left. Write 1 2/3.",
+                "sv": "Tre av de fem tredjedelarna bildar en hel. Då blir två tredjedelar över. Skriv 1 2/3."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Now form groups of four. Keep any pieces left over.",
+                "sv": "Gör nu grupper med fyra delar i varje. Behåll de delar som blir över."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 quarters",
+                      "sv": "4 fjärdedelar"
+                    },
+                    {
+                      "en": "4 quarters",
+                      "sv": "4 fjärdedelar"
+                    },
+                    {
+                      "en": "? quarters",
+                      "sv": "? fjärdedelar"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fraction-calculations-mixed-work-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How can you write 11/4 as a mixed number?",
+              "sv": "Hur skriver du 11/4 i blandad form?"
+            },
+            "options": [
+              {
+                "en": "2 3/4",
+                "sv": "2 3/4"
+              },
+              {
+                "en": "3 2/4",
+                "sv": "3 2/4"
+              },
+              {
+                "en": "2 1/4",
+                "sv": "2 1/4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "fraction-calculations-mixed-work",
+          "feedback": {
+            "en": "Each whole adds one full group of pieces. Keep the piece size unchanged.",
+            "sv": "Samla delarna i grupper som var och en blir en hel. Delarna ska fortfarande vara lika stora."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "4 quarters",
+                  "sv": "4 fjärdedelar"
+                },
+                {
+                  "en": "4 quarters",
+                  "sv": "4 fjärdedelar"
+                },
+                {
+                  "en": "? quarters",
+                  "sv": "? fjärdedelar"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.convert.forms"
+          ]
+        },
+        {
+          "id": "fraction-calculations-mixed-check",
+          "type": "check",
+          "skill": "fractions.convert.forms",
+          "why": "fraction-calculations-mixed-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many fifths are in 3 2/5?",
+              "sv": "Hur många femtedelar finns i 3 2/5?"
+            },
+            "options": [
+              {
+                "en": "15",
+                "sv": "15"
+              },
+              {
+                "en": "17",
+                "sv": "17"
+              },
+              {
+                "en": "13",
+                "sv": "13"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Each whole adds one full group of pieces. Keep the piece size unchanged.",
+            "sv": "Samla delarna i grupper som var och en blir en hel. Delarna ska fortfarande vara lika stora."
+          },
+          "uses": [
+            "fractions.convert.forms"
+          ]
+        },
+        {
+          "id": "fraction-calculations-mixed-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How could you check that a mixed number names the same amount?",
+            "sv": "Hur kan du kontrollera att talet i blandad form är lika stort som bråket?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.convert.forms"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "7-1",
+      "lessons": [
+        "maths.fractions.fraction-calculations.common-parts",
+        "maths.fractions.fraction-calculations.simplify",
+        "maths.fractions.fraction-calculations.mixed"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "7-1",
+      "q": 0,
+      "beat": "fraction-calculations-common-parts-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "7-1",
+      "q": 1,
+      "beat": "fraction-calculations-common-parts-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "7-1",
+      "q": 2,
+      "beat": "fraction-calculations-common-parts-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "7-1",
+      "q": 3,
+      "beat": "fraction-calculations-simplify-work",
+      "skill": "fractions.equivalence.rename"
+    },
+    {
+      "mission": "7-1",
+      "q": 4,
+      "beat": "fraction-calculations-common-parts-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "7-1",
+      "q": 5,
+      "beat": "fraction-calculations-common-parts-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "7-1",
+      "q": 6,
+      "beat": "fraction-calculations-common-parts-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "7-1",
+      "q": 7,
+      "beat": "fraction-calculations-common-parts-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "7-1",
+      "q": 8,
+      "beat": "fraction-calculations-common-parts-work",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "7-1",
+      "q": 9,
+      "beat": "fraction-calculations-simplify-work",
+      "skill": "fractions.equivalence.rename"
+    },
+    {
+      "mission": "7-1",
+      "q": 10,
+      "beat": "fraction-calculations-mixed-work",
+      "skill": "fractions.convert.forms"
+    },
+    {
+      "mission": "7-1",
+      "q": 11,
+      "beat": "fraction-calculations-mixed-work",
+      "skill": "fractions.convert.forms"
+    }
+  ]
+}

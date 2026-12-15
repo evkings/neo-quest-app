@@ -1,0 +1,357 @@
+{
+  "unit": "reading.read-vocab.interpret-specialist-meanings",
+  "lessons": [
+    {
+      "id": "reading.read-vocab.interpret-specialist-meanings.lesson",
+      "subject": "reading",
+      "unit": "reading.read-vocab.interpret-specialist-meanings",
+      "skills": [
+        "read-vocab.context.discipline"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "phaseOrYear": "MYP5",
+        "strand": "Reading vocabulary"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "Interpret specialist meanings",
+        "sv": "Tolka fackord"
+      },
+      "summary": {
+        "en": "A familiar word can take on a precise meaning in a particular field.",
+        "sv": "Ett välkänt ord kan ha en mer exakt betydelse inom ett visst ämne."
+      },
+      "beats": [
+        {
+          "id": "interpret-specialist-meanings-explainer",
+          "type": "explainer",
+          "skill": "read-vocab.context.discipline",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A significant difference",
+                  "sv": "En signifikant skillnad"
+                },
+                {
+                  "en": "A statistical test",
+                  "sv": "Ett statistiskt test"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A familiar word can take on a precise meaning in a particular field.",
+                "sv": "Ett välkänt ord kan ha en mer exakt betydelse inom ett visst ämne."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "In statistics, “significant” refers to a test criterion. The difference itself may be small.",
+                "sv": "I statistik betyder ”signifikant” att resultatet uppfyller ett visst krav i testet. Själva skillnaden kan vara liten."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Word choice",
+                "sv": "Ordval"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“Moved” tells you little about the movement. “Crawled” suggests slow movement, while “raced” suggests a rush.",
+                "sv": "”Moved” säger lite om rörelsen. ”Crawled” får dig att tänka på någon som kryper och ”raced” på någon som rusar."
+              }
+            }
+          ],
+          "teaches": [
+            "read-vocab.context.discipline",
+            "clue"
+          ]
+        },
+        {
+          "id": "interpret-specialist-meanings-model-check",
+          "type": "check",
+          "skill": "read-vocab.context.discipline",
+          "why": "interpret-specialist-meanings-explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A significant difference",
+                  "sv": "En signifikant skillnad"
+                },
+                {
+                  "en": "A statistical test",
+                  "sv": "Ett statistiskt test"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The test found a significant result, although the difference was small.\nWhat tells you that the term is used technically?",
+              "sv": "Testet gav ett signifikant resultat, trots att skillnaden var liten.\nVad tyder på att ”signifikant” används som ett fackord?"
+            },
+            "options": [
+              {
+                "en": "A test produced the result",
+                "sv": "Resultatet kommer från ett test"
+              },
+              {
+                "en": "The difference was described as large",
+                "sv": "Skillnaden beskrevs som stor"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-vocab.interpret-specialist-meanings.lesson.text"
+          },
+          "feedback": {
+            "en": "The test gives the term a statistical meaning in this context.",
+            "sv": "Eftersom det är ett statistiskt test har ”signifikant” en särskild betydelse här."
+          },
+          "uses": [
+            "read-vocab.context.discipline"
+          ],
+          "passageId": "reading.read-vocab.interpret-specialist-meanings.lesson.text"
+        },
+        {
+          "id": "interpret-specialist-meanings-match",
+          "type": "match",
+          "skill": "read-vocab.context.discipline",
+          "pairs": [
+            [
+              {
+                "en": "A statistical test",
+                "sv": "Ett statistiskt test"
+              },
+              {
+                "en": "Significant difference",
+                "sv": "Signifikant skillnad"
+              }
+            ],
+            [
+              {
+                "en": "A legal duty",
+                "sv": "En juridisk skyldighet"
+              },
+              {
+                "en": "Liability",
+                "sv": "Ansvar"
+              }
+            ],
+            [
+              {
+                "en": "A deposit in a bank",
+                "sv": "En insättning på banken"
+              },
+              {
+                "en": "Interest",
+                "sv": "Ränta"
+              }
+            ]
+          ],
+          "uses": [
+            "read-vocab.context.discipline"
+          ],
+          "passageId": "reading.read-vocab.interpret-specialist-meanings.lesson.text"
+        },
+        {
+          "id": "interpret-specialist-meanings-worked",
+          "type": "worked",
+          "skill": "read-vocab.context.discipline",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The bank applies interest to the balance on the account.",
+                  "sv": "Banken beräknar räntan på beloppet på kontot."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Find the nearby terms that identify the field. Read the word in that context.",
+            "sv": "Leta efter ord i närheten som visar vilket ämne det handlar om. Använd dem för att förstå ordet."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The bank applies interest to the balance on the account.",
+                "sv": "Banken beräknar räntan på beloppet på kontot."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Find the nearby terms that identify the field. Read the word in that context.",
+                "sv": "Leta efter ord i närheten som visar vilket ämne det handlar om. Använd dem för att förstå ordet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "interpret-specialist-meanings-worked-check",
+          "type": "check",
+          "skill": "read-vocab.context.discipline",
+          "why": "interpret-specialist-meanings-worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The bank applies interest to the balance on the account.",
+                  "sv": "Banken beräknar räntan på beloppet på kontot."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which clues set the meaning?",
+              "sv": "Vilka ord ger ledtrådar till betydelsen?"
+            },
+            "options": [
+              {
+                "en": "“Applies” alone",
+                "sv": "Bara ”beräknar”"
+              },
+              {
+                "en": "“Bank” and “account”",
+                "sv": "”Banken” och ”kontot”"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-vocab.interpret-specialist-meanings.lesson.text"
+          },
+          "feedback": {
+            "en": "Banking terms point to a payment linked to the account balance.",
+            "sv": "”Banken” och ”kontot” visar att räntan beror på beloppet på kontot."
+          },
+          "uses": [
+            "read-vocab.context.discipline",
+            "clue"
+          ],
+          "passageId": "reading.read-vocab.interpret-specialist-meanings.lesson.text"
+        },
+        {
+          "id": "interpret-specialist-meanings-check",
+          "type": "check",
+          "skill": "read-vocab.context.discipline",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The agreement defines the supplier’s liability for damage to the equipment.",
+                  "sv": "Avtalet reglerar leverantörens ansvar för skador på utrustningen."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The agreement defines the supplier’s liability for damage to the equipment.\nWhich meaning fits the context?",
+              "sv": "Avtalet reglerar leverantörens ansvar för skador på utrustningen.\nVilken betydelse passar i sammanhanget?"
+            },
+            "options": [
+              {
+                "en": "A general feeling of guilt",
+                "sv": "En allmän känsla av skuld"
+              },
+              {
+                "en": "A legal obligation to answer for damage",
+                "sv": "En juridisk skyldighet att ta ansvar för skador"
+              },
+              {
+                "en": "The likelihood of damage",
+                "sv": "Sannolikheten för skador"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-vocab.interpret-specialist-meanings.lesson.text"
+          },
+          "feedback": {
+            "en": "The agreement assigns responsibility if damage occurs.",
+            "sv": "Avtalet anger vem som ansvarar om skador uppstår."
+          },
+          "uses": [
+            "read-vocab.context.discipline"
+          ],
+          "passageId": "reading.read-vocab.interpret-specialist-meanings.lesson.text"
+        },
+        {
+          "id": "interpret-specialist-meanings-reflect",
+          "type": "reflect",
+          "skill": "read-vocab.context.discipline",
+          "prompt": {
+            "en": "What clue could help you distinguish an everyday meaning from a specialist meaning?",
+            "sv": "Vilka ledtrådar kan visa att ett vanligt ord används som ett fackord?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-vocab.context.discipline",
+            "clue"
+          ],
+          "passageId": "reading.read-vocab.interpret-specialist-meanings.lesson.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-vocab.interpret-specialist-meanings.lesson.text",
+        "en": "The test found a significant result, although the difference was small.\n\nThe bank applies interest to the balance on the account.\n\nThe agreement defines the supplier’s liability for damage to the equipment.",
+        "sv": "Testet gav ett signifikant resultat, trots att skillnaden var liten.\n\nBanken beräknar räntan på beloppet på kontot.\n\nAvtalet reglerar leverantörens ansvar för skador på utrustningen."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "102-4",
+      "lessons": [
+        "reading.read-vocab.interpret-specialist-meanings.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

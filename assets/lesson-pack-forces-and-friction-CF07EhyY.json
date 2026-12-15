@@ -1,0 +1,1250 @@
+{
+  "unit": "physics.world.forces-and-friction",
+  "lessons": [
+    {
+      "id": "physics.world.forces-and-friction.pushes-and-pulls",
+      "subject": "physics",
+      "unit": "physics.world.forces-and-friction",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Forces"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Pushes, pulls and gravity",
+        "sv": "Knuffar, drag och tyngdkraft"
+      },
+      "summary": {
+        "en": "A force is a push or pull. Equal pushes in opposite directions balance.",
+        "sv": "En kraft är en knuff eller ett drag. Lika stora knuffar åt motsatta håll tar ut varandra."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Push →",
+                  "sv": "Knuff →"
+                },
+                {
+                  "en": "← Pull",
+                  "sv": "← Drag"
+                },
+                {
+                  "en": "↓ Gravity",
+                  "sv": "↓ Tyngdkraft"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A force is a push or pull. Equal pushes in opposite directions balance.",
+                "sv": "En kraft är en knuff eller ett drag. Lika stora knuffar åt motsatta håll tar ut varandra."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A push moves a drawer away from your hand. A pull draws it toward you.",
+                "sv": "När du knuffar till lådan rör den sig bort från dig. När du drar i den kommer den mot dig."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Gravity pulls toward Earth. On a slope, part of that pull acts along the slope.",
+                "sv": "Tyngdkraften drar föremål mot jorden. En del av kraften verkar längs backen, nedför sluttningen."
+              }
+            }
+          ],
+          "id": "forces-and-friction-pushes-and-pulls-explainer",
+          "skill": "read-comp.causes.connect",
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "pushes-pulls-and-gravity",
+            "gravity"
+          ]
+        },
+        {
+          "id": "forces-and-friction-pushes-and-pulls-explainer-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What pulls a wagon down a slope?",
+              "sv": "Vad drar en vagn nerför en backe?"
+            },
+            "options": [
+              {
+                "en": "Gravity",
+                "sv": "Tyngdkraften"
+              },
+              {
+                "en": "A push from the ground",
+                "sv": "En knuff från marken"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "forces-and-friction-pushes-and-pulls-explainer",
+          "feedback": {
+            "en": "Gravity pulls toward Earth. On a slope, part of that pull acts along the slope.",
+            "sv": "Tyngdkraften drar föremål mot jorden. En del av kraften verkar längs backen, nedför sluttningen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Push →",
+                  "sv": "Knuff →"
+                },
+                {
+                  "en": "← Pull",
+                  "sv": "← Drag"
+                },
+                {
+                  "en": "↓ Gravity",
+                  "sv": "↓ Tyngdkraft"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "pushes-pulls-and-gravity"
+          ]
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Pull a drawer open",
+                "sv": "Dra ut en låda"
+              },
+              {
+                "en": "Pull toward you",
+                "sv": "Dra mot dig"
+              }
+            ],
+            [
+              {
+                "en": "Close a drawer",
+                "sv": "Stäng en låda"
+              },
+              {
+                "en": "Push away from you",
+                "sv": "Knuffa den ifrån dig"
+              }
+            ],
+            [
+              {
+                "en": "Drop a ball",
+                "sv": "Släpp en boll"
+              },
+              {
+                "en": "Gravity pulls downward",
+                "sv": "Tyngdkraften drar nedåt"
+              }
+            ]
+          ],
+          "id": "forces-and-friction-pushes-and-pulls-match",
+          "uses": [
+            "read-comp.causes.connect",
+            "pushes-pulls-and-gravity",
+            "gravity"
+          ]
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cart at rest",
+                  "sv": "Vagn i vila"
+                },
+                {
+                  "en": "→ 5 N",
+                  "sv": "→ 5 N"
+                },
+                {
+                  "en": "← 5 N",
+                  "sv": "← 5 N"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A pull draws an object toward you. Opposite pushes of equal size have zero net force.",
+            "sv": "När du drar i föremålet rör det sig mot dig. Lika stora knuffar åt motsatta håll tar ut varandra. Den sammanlagda kraften blir noll."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The cart starts still. The two pushes balance, so the cart stays still.",
+                "sv": "Vagnen står still från början. Knuffarna tar ut varandra, så vagnen står kvar."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Gravity pulls harder on a larger mass. That mass also takes more force to change its motion.",
+                "sv": "Ju större massa ett föremål har, desto starkare drar tyngdkraften i det. Då krävs också mer kraft för att ändra hur det rör sig."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Same slope",
+                      "sv": "Samma backe"
+                    },
+                    {
+                      "en": "Ideal model",
+                      "sv": "Utan motstånd"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "id": "forces-and-friction-pushes-and-pulls-worked",
+          "skill": "read-comp.causes.connect"
+        },
+        {
+          "id": "forces-and-friction-pushes-and-pulls-worked-check",
+          "type": "miniGame",
+          "skill": "read-comp.causes.connect",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "How does the motion compare for two riders released together in this model?",
+                  "sv": "Hur rör sig två åkare som startar samtidigt i den här modellen?"
+                },
+                "options": [
+                  {
+                    "en": "The heavier rider pulls ahead.",
+                    "sv": "Den tyngre åkaren drar ifrån."
+                  },
+                  {
+                    "en": "Their motion changes equally.",
+                    "sv": "Rörelsen förändras på samma sätt för båda."
+                  }
+                ],
+                "answer": 1,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Same slope",
+                        "sv": "Samma backe"
+                      },
+                      {
+                        "en": "Ideal model",
+                        "sv": "Utan motstånd"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Both the gravitational pull and the resistance to changing motion scale with mass.",
+                  "sv": "Tyngdkraften drar starkare ju större massan är. Samtidigt blir rörelsen svårare att ändra."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "pushes-pulls-and-gravity"
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A box starts still. Two hands push equally from opposite ends. What happens?",
+              "sv": "En låda står still. Två händer knuffar lika hårt från varsin ände. Vad händer?"
+            },
+            "options": [
+              {
+                "en": "It stays still.",
+                "sv": "Den står kvar."
+              },
+              {
+                "en": "It moves toward one hand.",
+                "sv": "Den rör sig mot ena handen."
+              }
+            ],
+            "answer": 0
+          },
+          "why": "forces-and-friction-pushes-and-pulls-worked",
+          "feedback": {
+            "en": "The forces are equal and opposite, so the total force is zero.",
+            "sv": "Krafterna är lika stora och verkar åt motsatta håll. Därför blir den sammanlagda kraften noll."
+          },
+          "id": "forces-and-friction-pushes-and-pulls-check",
+          "skill": "read-comp.causes.connect",
+          "uses": [
+            "read-comp.causes.connect",
+            "pushes-pulls-and-gravity"
+          ]
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "When do you need to pull something at home?",
+            "sv": "När behöver du dra i något hemma?"
+          },
+          "mode": "text",
+          "id": "forces-and-friction-pushes-and-pulls-reflect",
+          "uses": [
+            "read-comp.causes.connect",
+            "pushes-pulls-and-gravity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.world.forces-and-friction.rolling-and-grip",
+      "subject": "physics",
+      "unit": "physics.world.forces-and-friction",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Forces"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Rolling and grip",
+        "sv": "Rullning och grepp"
+      },
+      "summary": {
+        "en": "Friction acts at contact surfaces. It gives shoes grip and can resist rolling or sliding.",
+        "sv": "Friktion verkar där två ytor möts. Den gör att skorna får grepp och kan bromsa något som rullar eller glider."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Smooth concrete",
+                  "sv": "Slät betong"
+                },
+                {
+                  "en": "Grass",
+                  "sv": "Gräs"
+                },
+                {
+                  "en": "Grip tape",
+                  "sv": "Grepptejp"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Friction acts at contact surfaces.",
+                "sv": "Friktion verkar där ytor möts."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "It gives shoes grip and can resist rolling or sliding.",
+                "sv": "Friktionen ger skorna grepp och kan bromsa något som rullar eller glider."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Give a wheel the same push on grass and smooth concrete. It usually rolls farther on concrete.",
+                "sv": "Ge ett hjul en lika stor knuff på gräs som på slät betong. Det rullar oftast längre på betongen."
+              }
+            }
+          ],
+          "id": "forces-and-friction-rolling-and-grip-explainer",
+          "skill": "read-comp.causes.connect",
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "rolling-and-grip",
+            "friction"
+          ]
+        },
+        {
+          "id": "forces-and-friction-rolling-and-grip-explainer-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which surface usually resists the wheel more?",
+              "sv": "Vilket underlag brukar bromsa hjulet mer?"
+            },
+            "options": [
+              {
+                "en": "Smooth concrete",
+                "sv": "Slät betong"
+              },
+              {
+                "en": "Grass",
+                "sv": "Gräs"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "forces-and-friction-rolling-and-grip-explainer",
+          "feedback": {
+            "en": "Give a wheel the same push on grass and smooth concrete. It usually rolls farther on concrete.",
+            "sv": "Ge ett hjul en lika stor knuff på gräs som på slät betong. Det rullar oftast längre på betongen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Smooth concrete",
+                  "sv": "Slät betong"
+                },
+                {
+                  "en": "Grass",
+                  "sv": "Gräs"
+                },
+                {
+                  "en": "Grip tape",
+                  "sv": "Grepptejp"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "rolling-and-grip"
+          ]
+        },
+        {
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ball bearings",
+                  "sv": "Kullager"
+                },
+                {
+                  "en": "Grip tape",
+                  "sv": "Grepptejp"
+                },
+                {
+                  "en": "Brake pads",
+                  "sv": "Bromsbelägg"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Ball bearings",
+                "sv": "Kullager"
+              },
+              "reveal": {
+                "en": "Help a wheel spin with less friction",
+                "sv": "Minskar friktionen så att hjulet snurrar lättare"
+              }
+            },
+            {
+              "label": {
+                "en": "Grip tape",
+                "sv": "Grepptejp"
+              },
+              "reveal": {
+                "en": "Helps a shoe stay in place",
+                "sv": "Ger skon grepp så att den inte glider"
+              }
+            },
+            {
+              "label": {
+                "en": "Brake pads",
+                "sv": "Bromsbelägg"
+              },
+              "reveal": {
+                "en": "Press to resist motion",
+                "sv": "Trycker mot hjulet så att det bromsas"
+              }
+            }
+          ],
+          "id": "forces-and-friction-rolling-and-grip-tapReveal",
+          "text": {
+            "en": "Tap each card to explore the clues. Think about which parts touch. Bearings help wheels turn, grip tape holds shoes, and brakes add friction.",
+            "sv": "Öppna varje kort och se vilka delar som möts. Kullager hjälper hjulen att snurra, grepptejp ger skorna grepp och bromsar ökar friktionen."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "rolling-and-grip",
+            "friction"
+          ]
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Smooth tile",
+                  "sv": "Slätt klinkergolv"
+                },
+                {
+                  "en": "Thin rug",
+                  "sv": "Tunn matta"
+                },
+                {
+                  "en": "Thick rug",
+                  "sv": "Tjock matta"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The car rolls farthest on tile and shortest on thick rug. The thick rug resists rolling most.",
+            "sv": "Bilen rullar längst på klinkergolvet och kortast på den tjocka mattan. Den tjocka mattan bromsar mest."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The car rolls farthest on tile and shortest on thick rug. The thick rug resists rolling most.",
+                "sv": "Bilen rullar längst på klinkergolvet och kortast på den tjocka mattan. Den tjocka mattan bromsar mest."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The cart rolls across felt and across wood after equal pushes.",
+                "sv": "Vagnen får en lika stor knuff på filt som på trä."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Same cart and push",
+                      "sv": "Samma vagn, lika stor knuff"
+                    },
+                    {
+                      "en": "Shorter on felt",
+                      "sv": "Rullar kortare på filt"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "id": "forces-and-friction-rolling-and-grip-worked",
+          "skill": "read-comp.causes.connect"
+        },
+        {
+          "id": "forces-and-friction-rolling-and-grip-worked-check",
+          "type": "miniGame",
+          "skill": "read-comp.causes.connect",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which surface offers more rolling resistance here?",
+                  "sv": "Vilket underlag bromsar vagnen mer här?"
+                },
+                "options": [
+                  {
+                    "en": "Felt",
+                    "sv": "Filt"
+                  },
+                  {
+                    "en": "Wood",
+                    "sv": "Trä"
+                  }
+                ],
+                "answer": 0,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "Same cart and push",
+                        "sv": "Samma vagn, lika stor knuff"
+                      },
+                      {
+                        "en": "Shorter on felt",
+                        "sv": "Rullar kortare på filt"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "A shorter roll in this comparison points to greater rolling resistance.",
+                  "sv": "En kortare rullsträcka i det här försöket tyder på större rullmotstånd."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "rolling-and-grip"
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What changes when a brake pad presses against a wheel?",
+              "sv": "Vad ändras när ett bromsbelägg trycker mot ett hjul?"
+            },
+            "options": [
+              {
+                "en": "The wheel loses its weight.",
+                "sv": "Hjulet förlorar sin tyngd."
+              },
+              {
+                "en": "Friction at the wheel increases.",
+                "sv": "Friktionen mot hjulet ökar."
+              }
+            ],
+            "answer": 1
+          },
+          "why": "forces-and-friction-rolling-and-grip-worked",
+          "feedback": {
+            "en": "A brake uses contact to resist the turning wheel.",
+            "sv": "När bromsen trycker mot hjulet gör friktionen att hjulet snurrar långsammare."
+          },
+          "id": "forces-and-friction-rolling-and-grip-check",
+          "skill": "read-comp.causes.connect",
+          "uses": [
+            "read-comp.causes.connect",
+            "rolling-and-grip",
+            "friction"
+          ]
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "Where would you want extra grip on a scooter?",
+            "sv": "Var på en sparkcykel skulle du vilja ha extra grepp?"
+          },
+          "mode": "text",
+          "id": "forces-and-friction-rolling-and-grip-reflect",
+          "uses": [
+            "read-comp.causes.connect",
+            "rolling-and-grip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.world.forces-and-friction.distance-per-part",
+      "subject": "physics",
+      "unit": "physics.world.forces-and-friction",
+      "skills": [
+        "measurement.rates.speed"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Forces"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Distance per equal interval",
+        "sv": "Sträcka per tidsintervall"
+      },
+      "summary": {
+        "en": "Divide the total distance by the number of equal intervals. This gives the average distance per interval.",
+        "sv": "Dela hela sträckan med antalet lika långa tidsintervall. Då får du den genomsnittliga sträckan per intervall."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Distance",
+                  "sv": "Sträcka"
+                },
+                {
+                  "en": "Equal intervals",
+                  "sv": "Lika långa intervall"
+                },
+                {
+                  "en": "Metres per interval",
+                  "sv": "Meter per intervall"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide the total distance by the number of equal intervals.",
+                "sv": "Dela hela sträckan med antalet lika långa tidsintervall."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "This gives the average distance per interval.",
+                "sv": "Då får du den genomsnittliga sträckan per intervall."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "If a scooter covers 18 metres across 3 equal intervals, divide 18 by 3.",
+                "sv": "En sparkcykel rullar 18 meter på 3 lika långa tidsintervall. Dela 18 med 3."
+              }
+            }
+          ],
+          "id": "forces-and-friction-distance-per-part-explainer",
+          "skill": "measurement.rates.speed",
+          "cards": [
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            }
+          ],
+          "teaches": [
+            "measurement.rates.speed",
+            "distance-per-equal-interval"
+          ]
+        },
+        {
+          "id": "forces-and-friction-distance-per-part-explainer-check",
+          "type": "check",
+          "skill": "measurement.rates.speed",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which number counts the equal intervals?",
+              "sv": "Vilket tal visar hur många intervall det är?"
+            },
+            "options": [
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "18",
+                "sv": "18"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "forces-and-friction-distance-per-part-explainer",
+          "feedback": {
+            "en": "If a scooter covers 18 metres across 3 equal intervals, divide 18 by 3.",
+            "sv": "En sparkcykel rullar 18 meter på 3 lika långa tidsintervall. Dela 18 med 3."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "18 m total",
+                  "sv": "18 m totalt"
+                },
+                {
+                  "en": "3 equal intervals",
+                  "sv": "3 lika långa intervall"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "measurement.rates.speed",
+            "distance-per-equal-interval"
+          ]
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "12 m over 3 intervals",
+                "sv": "12 m på 3 intervall"
+              },
+              {
+                "en": "4 m per interval",
+                "sv": "4 m per intervall"
+              }
+            ],
+            [
+              {
+                "en": "12 m over 2 intervals",
+                "sv": "12 m på 2 intervall"
+              },
+              {
+                "en": "6 m per interval",
+                "sv": "6 m per intervall"
+              }
+            ],
+            [
+              {
+                "en": "12 m over 4 intervals",
+                "sv": "12 m på 4 intervall"
+              },
+              {
+                "en": "3 m per interval",
+                "sv": "3 m per intervall"
+              }
+            ]
+          ],
+          "id": "forces-and-friction-distance-per-part-match",
+          "uses": [
+            "measurement.rates.speed",
+            "distance-per-equal-interval"
+          ]
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                7,
+                7,
+                7,
+                7
+              ],
+              "filled": 4
+            }
+          },
+          "previewText": {
+            "en": "Share 28 metres equally between 4 intervals. Each share is 7 metres.",
+            "sv": "Fördela 28 meter jämnt på 4 intervall. Det blir 7 meter per intervall."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Share 28 metres equally between 4 intervals. Each share is 7 metres.",
+                "sv": "Fördela 28 meter jämnt på 4 intervall. Det blir 7 meter per intervall."
+              },
+              "highlight": "bar",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Imagine sharing the 24 metres into six equal parts.",
+                "sv": "Tänk dig att du delar upp 24 meter i sex lika stora delar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "24 m total",
+                      "sv": "24 m totalt"
+                    },
+                    {
+                      "en": "6 equal intervals",
+                      "sv": "6 lika långa intervall"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "id": "forces-and-friction-distance-per-part-worked",
+          "skill": "measurement.rates.speed"
+        },
+        {
+          "id": "forces-and-friction-distance-per-part-worked-check",
+          "type": "miniGame",
+          "skill": "measurement.rates.speed",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the average distance per interval?",
+                  "sv": "Hur lång blir sträckan i genomsnitt per intervall?"
+                },
+                "options": [
+                  {
+                    "en": "6 m",
+                    "sv": "6 m"
+                  },
+                  {
+                    "en": "4 m",
+                    "sv": "4 m"
+                  }
+                ],
+                "answer": 1,
+                "scene": {
+                  "kit": "sentenceTiles",
+                  "props": {
+                    "tiles": [
+                      {
+                        "en": "24 m total",
+                        "sv": "24 m totalt"
+                      },
+                      {
+                        "en": "6 equal intervals",
+                        "sv": "6 lika långa intervall"
+                      }
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Use six as the divisor. Each equal share is four metres.",
+                  "sv": "Dela med sex. Då blir det fyra meter per intervall."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "measurement.rates.speed",
+            "distance-per-equal-interval"
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A toy rolls 27 metres across 3 equal intervals. What is the average per interval?",
+              "sv": "En leksak rullar 27 meter på 3 lika långa tidsintervall. Hur långt rullar den i genomsnitt per intervall?"
+            },
+            "options": [
+              {
+                "en": "9 m",
+                "sv": "9 m"
+              },
+              {
+                "en": "24 m",
+                "sv": "24 m"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "forces-and-friction-distance-per-part-worked",
+          "feedback": {
+            "en": "Divide the whole distance into three equal shares.",
+            "sv": "Dela hela sträckan i tre lika stora delar."
+          },
+          "id": "forces-and-friction-distance-per-part-check",
+          "skill": "measurement.rates.speed",
+          "uses": [
+            "measurement.rates.speed",
+            "distance-per-equal-interval"
+          ]
+        },
+        {
+          "type": "realWorld",
+          "place": {
+            "en": "Clear floor space",
+            "sv": "Fri golvyta"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "Toy car",
+              "sv": "Leksaksbil"
+            },
+            {
+              "en": "Small rug",
+              "sv": "Liten matta"
+            },
+            {
+              "en": "Paper and pencil",
+              "sv": "Papper och penna"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Work with an adult and clear a stretch of floor.",
+              "sv": "Gör försöket tillsammans med en vuxen. Se till att ni har en fri yta på golvet."
+            },
+            {
+              "en": "Give the car similar gentle pushes on the rug and the bare floor.",
+              "sv": "Ge bilen ungefär lika lätta knuffar på mattan och direkt på golvet."
+            },
+            {
+              "en": "Mark which roll went farther and note one reason why.",
+              "sv": "Skriv var bilen rullade längst och ge en tänkbar förklaring."
+            }
+          ],
+          "evidence": "note",
+          "id": "forces-and-friction-distance-per-part-realWorld",
+          "notePrompt": {
+            "en": "Which roll went farther, and what might explain it? (e.g. the smooth surface had less grip)",
+            "sv": "Vilken rullning gick längst, och vad kan det bero på? (t.ex. det släta underlaget gav mindre grepp)"
+          },
+          "uses": [
+            "measurement.rates.speed",
+            "distance-per-equal-interval"
+          ]
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "How would you check your division with multiplication?",
+            "sv": "Hur kan du kontrollera divisionen med multiplikation?"
+          },
+          "mode": "text",
+          "id": "forces-and-friction-distance-per-part-reflect",
+          "uses": [
+            "measurement.rates.speed",
+            "distance-per-equal-interval"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "0-7",
+      "lessons": [
+        "physics.world.forces-and-friction.pushes-and-pulls",
+        "physics.world.forces-and-friction.rolling-and-grip",
+        "physics.world.forces-and-friction.distance-per-part"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "0-7",
+      "q": 0,
+      "beat": "forces-and-friction-pushes-and-pulls-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 1,
+      "beat": "forces-and-friction-pushes-and-pulls-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 2,
+      "beat": "forces-and-friction-rolling-and-grip-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 3,
+      "beat": "forces-and-friction-rolling-and-grip-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 4,
+      "beat": "forces-and-friction-rolling-and-grip-tapReveal",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 5,
+      "beat": "forces-and-friction-rolling-and-grip-tapReveal",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 6,
+      "beat": "forces-and-friction-distance-per-part-worked",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-7",
+      "q": 7,
+      "beat": "forces-and-friction-pushes-and-pulls-explainer",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 8,
+      "beat": "forces-and-friction-pushes-and-pulls-worked",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 9,
+      "beat": "forces-and-friction-rolling-and-grip-worked",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 10,
+      "beat": "forces-and-friction-pushes-and-pulls-worked",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 11,
+      "beat": "forces-and-friction-pushes-and-pulls-worked",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "0-7",
+      "q": 12,
+      "beat": "forces-and-friction-distance-per-part-worked",
+      "skill": "measurement.rates.speed"
+    },
+    {
+      "mission": "0-7",
+      "q": 13,
+      "beat": "forces-and-friction-rolling-and-grip-tapReveal",
+      "skill": "read-comp.causes.connect"
+    }
+  ]
+}
