@@ -1,0 +1,2116 @@
+{
+  "unit": "day4.density",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day4.science.density",
+      "subject": "science",
+      "unit": "day4.density",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "operations.division.share",
+        "measurement.volume.prisms"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "science"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Float or Sink? Density Lab",
+        "sv": "Flyta eller sjunka? Densitetslabbet"
+      },
+      "summary": {
+        "en": "Test virtual samples and compare their average density with water.",
+        "sv": "Undersök proverna i labbet på skärmen. Jämför deras genomsnittliga densitet med vattnets."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day4.science.density.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day4.science.density.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day4.science.density.practice-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day4.science.density.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day4.science.density.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mass: 12 g",
+                  "sv": "Massa: 12 g"
+                },
+                {
+                  "en": "Volume: 4 cm³",
+                  "sv": "Volym: 4 cm³"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Mass tells how much matter a sample contains.",
+                "sv": "Massan anger hur mycket materia ett prov innehåller."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Volume tells how much space it takes up.",
+                "sv": "Volymen anger hur stor plats det tar."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Will the boat float?",
+                "sv": "Flyter båten?"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A heavy boat can float while a small coin sinks. Compare how much matter each holds with the space it takes up to predict what happens in water.",
+                "sv": "En tung båt kan flyta medan ett litet mynt sjunker. Jämför hur mycket materia varje föremål innehåller med hur stor plats det tar för att förutsäga vad som händer i vatten."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Boat",
+                      "sv": "Båt"
+                    },
+                    {
+                      "en": "Coin",
+                      "sv": "Mynt"
+                    },
+                    {
+                      "en": "Fresh water",
+                      "sv": "Sötvatten"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-boat.webp",
+                  "alt": {
+                    "en": "A heavy steel ship floats on the sea",
+                    "sv": "Ett tungt stålfartyg flyter på havet"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Mass and volume",
+                "sv": "Massa och volym"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Mass tells how much matter a sample contains, measured here in grams (g). Volume tells how much space it takes up. A cube 1 cm on each side fills one cubic centimetre (cm³).",
+                "sv": "Massan visar hur mycket materia ett prov innehåller och mäts här i gram (g). Volymen visar hur stor plats det tar. En kub med sidan 1 cm tar upp en kubikcentimeter (cm³)."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-cylinder.webp",
+                  "alt": {
+                    "en": "A stone above water in a glass",
+                    "sv": "En sten över vatten i ett glas"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "mass",
+            "volume"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-boat.webp",
+              "alt": {
+                "en": "A heavy steel ship floats on the sea",
+                "sv": "Ett tungt stålfartyg flyter på havet"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mass ÷ volume",
+                  "sv": "Massa ÷ volym"
+                },
+                {
+                  "en": "12 ÷ 4 = 3 g/cm³",
+                  "sv": "12 ÷ 4 = 3 g/cm³"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Density describes how much mass fits in each unit of volume.",
+                "sv": "Densiteten säger hur stor massan är per volymenhet."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "To find density, divide mass by volume.",
+                "sv": "Dela massan med volymen för att få densiteten."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Density",
+                "sv": "Densitet"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Density describes how much mass fits in each unit of volume. To find density, divide mass by volume.",
+                "sv": "Densiteten säger hur stor massan är per volymenhet. Dela massan med volymen för att få densiteten."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-scale.webp",
+                  "alt": {
+                    "en": "A block on a digital scale",
+                    "sv": "En kloss på en digital våg"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Find mass or volume",
+                "sv": "Räkna ut massa eller volym"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Multiply density by volume to find mass. At 2 g/cm³, a block of 3 cm³ has mass 6 g. Divide 6 by 2 to get the volume back.",
+                "sv": "Multiplicera densiteten med volymen för att få massan. Vid 2 g/cm³ har ett block på 3 cm³ massan 6 g. Dela 6 med 2 för att få tillbaka volymen."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 grams per cm³",
+                      "sv": "2 gram per cm³"
+                    },
+                    {
+                      "en": "3 cubic centimetres",
+                      "sv": "3 kubikcentimeter"
+                    },
+                    {
+                      "en": "6 grams",
+                      "sv": "6 gram"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-blocks.webp",
+                  "alt": {
+                    "en": "Four blocks of different materials",
+                    "sv": "Fyra klossar av olika material"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "density"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-scale.webp",
+              "alt": {
+                "en": "A block on a digital scale",
+                "sv": "En kloss på en digital våg"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Below 1: floats",
+                  "sv": "Under 1: flyter"
+                },
+                {
+                  "en": "Above 1: sinks",
+                  "sv": "Över 1: sjunker"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "The virtual tank uses fresh water at 1 g/cm³.",
+                "sv": "Tanken på skärmen innehåller sötvatten med densiteten 1 g/cm³."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An object with lower average density floats. Higher average density makes it sink.",
+                "sv": "Ett föremål flyter om dess genomsnittliga densitet är lägre än vattnets. Är den högre sjunker föremålet."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Floating and sinking",
+                "sv": "Flyta och sjunka"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "The virtual tank uses fresh water at 1 g/cm³. An object with lower average density floats. Higher average density makes it sink.",
+                "sv": "Tanken på skärmen innehåller sötvatten med densiteten 1 g/cm³. Ett föremål flyter om dess genomsnittliga densitet är lägre än vattnets. Är den högre sjunker föremålet."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-float-sink.webp",
+                  "alt": {
+                    "en": "A block and a stone at different depths in water",
+                    "sv": "En kloss och en sten på olika djup i vatten"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Fair comparisons",
+                "sv": "Rättvisa jämförelser"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A prediction says what you expect. In a fair test keep one measure fixed, called a controlled variable. For equal volumes the heavier block is denser, and for equal masses the larger block is less dense.",
+                "sv": "En förutsägelse är vad du tror ska hända. I en rättvis jämförelse håller du ett mått lika, en kontrollerad variabel. Vid samma volym har den tyngre klossen högre densitet och vid samma massa har den större klossen lägre densitet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 g · 8 cm³",
+                      "sv": "4 g · 8 cm³"
+                    },
+                    {
+                      "en": "12 g · 8 cm³",
+                      "sv": "12 g · 8 cm³"
+                    },
+                    {
+                      "en": "12 g · 24 cm³",
+                      "sv": "12 g · 24 cm³"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-layers.webp",
+                  "alt": {
+                    "en": "Liquids stack in layers by density",
+                    "sv": "Vätskor lägger sig i lager efter densitet"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "buoyancy",
+            "prediction",
+            "fair-test",
+            "controlled-variable"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-float-sink.webp",
+              "alt": {
+                "en": "A block and a stone at different depths in water",
+                "sv": "En kloss och en sten på olika djup i vatten"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "6 g ÷ 12 cm³",
+                  "sv": "6 g ÷ 12 cm³"
+                },
+                {
+                  "en": "0.5 < 1",
+                  "sv": "0,5 < 1"
+                },
+                {
+                  "en": "Floats",
+                  "sv": "Flyter"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Divide 6 g by 12 cm³ to get 0.5 g/cm³. That is below 1 g/cm³, so the block floats.",
+                "sv": "Dela 6 g med 12 cm³ så får du 0,5 g/cm³. Det är mindre än 1 g/cm³, så klossen flyter."
+              },
+              "card": {
+                "heading": {
+                  "en": "A block in the tank",
+                  "sv": "En kloss i vattnet"
+                },
+                "quickCheck": "confirm",
+                "example": true,
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/density/de-blocks.webp",
+                    "alt": {
+                      "en": "Four blocks of different materials",
+                      "sv": "Fyra klossar av olika material"
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-blocks.webp",
+              "alt": {
+                "en": "Four blocks of different materials",
+                "sv": "Fyra klossar av olika material"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each card to inspect the clues.",
+            "sv": "Öppna varje kort och granska ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Drop A: 4 g, 8 cm³",
+                  "sv": "Släpp A: 4 g, 8 cm³"
+                },
+                {
+                  "en": "Drop B: 12 g, 8 cm³",
+                  "sv": "Släpp B: 12 g, 8 cm³"
+                },
+                {
+                  "en": "Drop C: 12 g, 24 cm³",
+                  "sv": "Släpp C: 12 g, 24 cm³"
+                },
+                {
+                  "en": "Drop D: 12 g, 6 cm³",
+                  "sv": "Släpp D: 12 g, 6 cm³"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Drop A: 4 g, 8 cm³",
+                "sv": "Släpp A: 4 g, 8 cm³"
+              },
+              "reveal": {
+                "en": "A floats. Its density is 0.5 g/cm³.",
+                "sv": "A flyter. Densiteten är 0,5 g/cm³."
+              },
+              "scene": {
+                "kit": "dataChart",
+                "props": {
+                  "chart": {
+                    "kind": "bar",
+                    "labels": [
+                      {
+                        "en": "Water",
+                        "sv": "Vatten"
+                      },
+                      {
+                        "en": "Sample",
+                        "sv": "Prov"
+                      }
+                    ],
+                    "values": [
+                      1,
+                      0.5
+                    ],
+                    "xLabel": {
+                      "en": "Tank comparison",
+                      "sv": "Jämförelse i tanken"
+                    },
+                    "yLabel": {
+                      "en": "Density (g/cm³)",
+                      "sv": "Densitet (g/cm³)"
+                    },
+                    "yMin": 0,
+                    "yMax": 2,
+                    "yStep": 0.5
+                  }
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-scale.webp",
+                  "alt": {
+                    "en": "A block on a digital scale",
+                    "sv": "En kloss på en digital våg"
+                  }
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Drop B: 12 g, 8 cm³",
+                "sv": "Släpp B: 12 g, 8 cm³"
+              },
+              "reveal": {
+                "en": "B sinks. Its density is 1.5 g/cm³.",
+                "sv": "B sjunker. Densiteten är 1,5 g/cm³."
+              },
+              "scene": {
+                "kit": "dataChart",
+                "props": {
+                  "chart": {
+                    "kind": "bar",
+                    "labels": [
+                      {
+                        "en": "Water",
+                        "sv": "Vatten"
+                      },
+                      {
+                        "en": "Sample",
+                        "sv": "Prov"
+                      }
+                    ],
+                    "values": [
+                      1,
+                      1.5
+                    ],
+                    "xLabel": {
+                      "en": "Tank comparison",
+                      "sv": "Jämförelse i tanken"
+                    },
+                    "yLabel": {
+                      "en": "Density (g/cm³)",
+                      "sv": "Densitet (g/cm³)"
+                    },
+                    "yMin": 0,
+                    "yMax": 2,
+                    "yStep": 0.5
+                  }
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-blocks.webp",
+                  "alt": {
+                    "en": "Four blocks of different materials",
+                    "sv": "Fyra klossar av olika material"
+                  }
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Drop C: 12 g, 24 cm³",
+                "sv": "Släpp C: 12 g, 24 cm³"
+              },
+              "reveal": {
+                "en": "C floats. Its density is 0.5 g/cm³.",
+                "sv": "C flyter. Densiteten är 0,5 g/cm³."
+              },
+              "scene": {
+                "kit": "dataChart",
+                "props": {
+                  "chart": {
+                    "kind": "bar",
+                    "labels": [
+                      {
+                        "en": "Water",
+                        "sv": "Vatten"
+                      },
+                      {
+                        "en": "Sample",
+                        "sv": "Prov"
+                      }
+                    ],
+                    "values": [
+                      1,
+                      0.5
+                    ],
+                    "xLabel": {
+                      "en": "Tank comparison",
+                      "sv": "Jämförelse i tanken"
+                    },
+                    "yLabel": {
+                      "en": "Density (g/cm³)",
+                      "sv": "Densitet (g/cm³)"
+                    },
+                    "yMin": 0,
+                    "yMax": 2,
+                    "yStep": 0.5
+                  }
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-boat.webp",
+                  "alt": {
+                    "en": "A heavy steel ship floats on the sea",
+                    "sv": "Ett tungt stålfartyg flyter på havet"
+                  }
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Drop D: 12 g, 6 cm³",
+                "sv": "Släpp D: 12 g, 6 cm³"
+              },
+              "reveal": {
+                "en": "D sinks. Its density is 2 g/cm³.",
+                "sv": "D sjunker. Densiteten är 2 g/cm³."
+              },
+              "scene": {
+                "kit": "dataChart",
+                "props": {
+                  "chart": {
+                    "kind": "bar",
+                    "labels": [
+                      {
+                        "en": "Water",
+                        "sv": "Vatten"
+                      },
+                      {
+                        "en": "Sample",
+                        "sv": "Prov"
+                      }
+                    ],
+                    "values": [
+                      1,
+                      2
+                    ],
+                    "xLabel": {
+                      "en": "Tank comparison",
+                      "sv": "Jämförelse i tanken"
+                    },
+                    "yLabel": {
+                      "en": "Density (g/cm³)",
+                      "sv": "Densitet (g/cm³)"
+                    },
+                    "yMin": 0,
+                    "yMax": 2,
+                    "yStep": 0.5
+                  }
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/density/de-cylinder.webp",
+                  "alt": {
+                    "en": "A stone above water in a glass",
+                    "sv": "En sten över vatten i ett glas"
+                  }
+                }
+              }
+            }
+          ],
+          "uses": [
+            "density",
+            "buoyancy"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-cylinder.webp",
+              "alt": {
+                "en": "A stone above water in a glass",
+                "sv": "En sten över vatten i ett glas"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Mass",
+                    "sv": "Massa"
+                  },
+                  {
+                    "en": "Volume",
+                    "sv": "Volym"
+                  },
+                  {
+                    "en": "Water density",
+                    "sv": "Vattnets densitet"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "A and B have equal volume. What changes?",
+                  "sv": "A och B har samma volym. Vad skiljer dem åt?"
+                },
+                "feedback": {
+                  "en": "B puts more mass into the same volume.",
+                  "sv": "B har större massa i samma volym."
+                },
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/density/de-blocks.webp",
+                    "alt": {
+                      "en": "Four blocks of different materials",
+                      "sv": "Fyra klossar av olika material"
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Smaller volume",
+                    "sv": "Mindre volym"
+                  },
+                  {
+                    "en": "Larger volume",
+                    "sv": "Större volym"
+                  },
+                  {
+                    "en": "Warmer water",
+                    "sv": "Varmare vatten"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "B and C have equal mass. What makes C less dense?",
+                  "sv": "B och C har samma massa. Vad ger C lägre densitet?"
+                },
+                "feedback": {
+                  "en": "The same mass fills more space.",
+                  "sv": "Samma massa tar upp mer plats."
+                },
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/density/de-scale.webp",
+                    "alt": {
+                      "en": "A block on a digital scale",
+                      "sv": "En kloss på en digital våg"
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Floats",
+                    "sv": "Flyter"
+                  },
+                  {
+                    "en": "Sinks",
+                    "sv": "Sjunker"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "Predict the result for 8 g and 4 cm³.",
+                  "sv": "Förutsäg vad som händer med 8 g och 4 cm³."
+                },
+                "feedback": {
+                  "en": "8 ÷ 4 = 2 g/cm³, above water’s density.",
+                  "sv": "8 ÷ 4 = 2 g/cm³, högre än vattnets densitet."
+                },
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/density/de-float-sink.webp",
+                    "alt": {
+                      "en": "A block and a stone at different depths in water",
+                      "sv": "En kloss och en sten på olika djup i vatten"
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Floats",
+                    "sv": "Flyter"
+                  },
+                  {
+                    "en": "Sinks",
+                    "sv": "Sjunker"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "Predict the result for 5 g and 10 cm³.",
+                  "sv": "Förutsäg vad som händer med 5 g och 10 cm³."
+                },
+                "feedback": {
+                  "en": "5 ÷ 10 = 0.5 g/cm³, below water’s density.",
+                  "sv": "5 ÷ 10 = 0,5 g/cm³, lägre än vattnets densitet."
+                },
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/density/de-blocks.webp",
+                    "alt": {
+                      "en": "Four blocks of different materials",
+                      "sv": "Fyra klossar av olika material"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass",
+            "prediction",
+            "buoyancy",
+            "fair-test",
+            "controlled-variable"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-blocks.webp",
+              "alt": {
+                "en": "Four blocks of different materials",
+                "sv": "Fyra klossar av olika material"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.practice-1",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has mass 4 g and volume 2 cm³. Find its density in g/cm³.",
+              "sv": "En kloss har massan 4 g och volymen 2 cm³. Vad är densiteten i g/cm³?"
+            },
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Divide mass by volume.",
+              "sv": "Dela massan med volymen."
+            },
+            {
+              "en": "4 ÷ 2 = 2 g/cm³",
+              "sv": "4 ÷ 2 = 2 g/cm³"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 4,
+              "steps": [
+                "÷2"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-2",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has mass 9 g and volume 3 cm³. Find its density in g/cm³.",
+              "sv": "En kloss har massan 9 g och volymen 3 cm³. Vad är densiteten i g/cm³?"
+            },
+            "answer": 3
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Divide mass by volume.",
+              "sv": "Dela massan med volymen."
+            },
+            {
+              "en": "9 ÷ 3 = 3 g/cm³",
+              "sv": "9 ÷ 3 = 3 g/cm³"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 9,
+              "steps": [
+                "÷3"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-3",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has mass 16 g and volume 4 cm³. Find its density in g/cm³.",
+              "sv": "En kloss har massan 16 g och volymen 4 cm³. Vad är densiteten i g/cm³?"
+            },
+            "answer": 4
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Divide mass by volume.",
+              "sv": "Dela massan med volymen."
+            },
+            {
+              "en": "16 ÷ 4 = 4 g/cm³",
+              "sv": "16 ÷ 4 = 4 g/cm³"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 16,
+              "steps": [
+                "÷4"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Volume",
+                "sv": "Volym"
+              },
+              {
+                "en": "Mass",
+                "sv": "Massa"
+              },
+              {
+                "en": "Temperature",
+                "sv": "Temperatur"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which measurement tells how much space a block takes up?",
+              "sv": "Vilket mått anger hur mycket plats ett block tar?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "Volume measures occupied space.",
+              "sv": "Volym mäter hur stor plats något tar."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-cylinder.webp",
+              "alt": {
+                "en": "A stone above water in a glass",
+                "sv": "En sten över vatten i ett glas"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The block with more mass",
+                "sv": "Blocket med större massa"
+              },
+              {
+                "en": "The block with less mass",
+                "sv": "Blocket med mindre massa"
+              },
+              {
+                "en": "Both must be equal",
+                "sv": "Båda har samma densitet"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which is denser when both blocks have the same volume?",
+              "sv": "Vilket har högst densitet när båda blocken har samma volym?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "More mass in the same volume means greater density.",
+              "sv": "Större massa i samma volym innebär högre densitet."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "density",
+            "volume",
+            "mass",
+            "fair-test",
+            "controlled-variable"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-blocks.webp",
+              "alt": {
+                "en": "Four blocks of different materials",
+                "sv": "Fyra klossar av olika material"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.practice-4",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has mass 25 g and volume 5 cm³. Find its density in g/cm³.",
+              "sv": "En kloss har massan 25 g och volymen 5 cm³. Vad är densiteten i g/cm³?"
+            },
+            "answer": 5
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Divide mass by volume.",
+              "sv": "Dela massan med volymen."
+            },
+            {
+              "en": "25 ÷ 5 = 5 g/cm³",
+              "sv": "25 ÷ 5 = 5 g/cm³"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 25,
+              "steps": [
+                "÷5"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-5",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has mass 36 g and volume 6 cm³. Find its density in g/cm³.",
+              "sv": "En kloss har massan 36 g och volymen 6 cm³. Vad är densiteten i g/cm³?"
+            },
+            "answer": 6
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Divide mass by volume.",
+              "sv": "Dela massan med volymen."
+            },
+            {
+              "en": "36 ÷ 6 = 6 g/cm³",
+              "sv": "36 ÷ 6 = 6 g/cm³"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 36,
+              "steps": [
+                "÷6"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-6",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has mass 14 g and volume 2 cm³. Find its density in g/cm³.",
+              "sv": "En kloss har massan 14 g och volymen 2 cm³. Vad är densiteten i g/cm³?"
+            },
+            "answer": 7
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Divide mass by volume.",
+              "sv": "Dela massan med volymen."
+            },
+            {
+              "en": "14 ÷ 2 = 7 g/cm³",
+              "sv": "14 ÷ 2 = 7 g/cm³"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 14,
+              "steps": [
+                "÷2"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-7",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has mass 24 g and volume 3 cm³. Find its density in g/cm³.",
+              "sv": "En kloss har massan 24 g och volymen 3 cm³. Vad är densiteten i g/cm³?"
+            },
+            "answer": 8
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Divide mass by volume.",
+              "sv": "Dela massan med volymen."
+            },
+            {
+              "en": "24 ÷ 3 = 8 g/cm³",
+              "sv": "24 ÷ 3 = 8 g/cm³"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 24,
+              "steps": [
+                "÷3"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-8",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has mass 36 g and volume 4 cm³. Find its density in g/cm³.",
+              "sv": "En kloss har massan 36 g och volymen 4 cm³. Vad är densiteten i g/cm³?"
+            },
+            "answer": 9
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Divide mass by volume.",
+              "sv": "Dela massan med volymen."
+            },
+            {
+              "en": "36 ÷ 4 = 9 g/cm³",
+              "sv": "36 ÷ 4 = 9 g/cm³"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 36,
+              "steps": [
+                "÷4"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.core-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 3,
+            "prompt": {
+              "en": "Find density for 15 g and 5 cm³. Give your answer in g/cm³.",
+              "sv": "Räkna ut densiteten för 15 g och 5 cm³. Svara i g/cm³."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "15 ÷ 5 = 3 g/cm³.",
+              "sv": "15 ÷ 5 = 3 g/cm³."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "density"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 15,
+              "steps": [
+                "÷5"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.core-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "It sinks",
+                "sv": "Det sjunker"
+              },
+              {
+                "en": "It floats",
+                "sv": "Det flyter"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "A block has density 0.8 g/cm³. What happens in the tank?",
+              "sv": "Ett block har densiteten 0,8 g/cm³. Vad händer i tanken?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "0.8 is below 1.",
+              "sv": "0,8 är mindre än 1."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "density",
+            "mass",
+            "volume",
+            "buoyancy"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-float-sink.webp",
+              "alt": {
+                "en": "A block and a stone at different depths in water",
+                "sv": "En kloss och en sten på olika djup i vatten"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.practice-9",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has density 10 g/cm³ and volume 5 cm³. Find its mass in grams.",
+              "sv": "En kloss har densiteten 10 g/cm³ och volymen 5 cm³. Hur många gram väger den?"
+            },
+            "answer": 50
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Multiply density by volume.",
+              "sv": "Multiplicera densiteten med volymen."
+            },
+            {
+              "en": "10 × 5 = 50 g",
+              "sv": "10 × 5 = 50 g"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 10,
+              "steps": [
+                "×5"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "mass",
+            "volume"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-10",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has density 11 g/cm³ and volume 6 cm³. Find its mass in grams.",
+              "sv": "En kloss har densiteten 11 g/cm³ och volymen 6 cm³. Hur många gram väger den?"
+            },
+            "answer": 66
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Multiply density by volume.",
+              "sv": "Multiplicera densiteten med volymen."
+            },
+            {
+              "en": "11 × 6 = 66 g",
+              "sv": "11 × 6 = 66 g"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 11,
+              "steps": [
+                "×6"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "mass",
+            "volume"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-11",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has density 12 g/cm³ and volume 2 cm³. Find its mass in grams.",
+              "sv": "En kloss har densiteten 12 g/cm³ och volymen 2 cm³. Hur många gram väger den?"
+            },
+            "answer": 24
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Multiply density by volume.",
+              "sv": "Multiplicera densiteten med volymen."
+            },
+            {
+              "en": "12 × 2 = 24 g",
+              "sv": "12 × 2 = 24 g"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 12,
+              "steps": [
+                "×2"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "mass",
+            "volume"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-12",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has density 13 g/cm³ and volume 3 cm³. Find its mass in grams.",
+              "sv": "En kloss har densiteten 13 g/cm³ och volymen 3 cm³. Hur många gram väger den?"
+            },
+            "answer": 39
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Multiply density by volume.",
+              "sv": "Multiplicera densiteten med volymen."
+            },
+            {
+              "en": "13 × 3 = 39 g",
+              "sv": "13 × 3 = 39 g"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 13,
+              "steps": [
+                "×3"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Average density falls",
+                "sv": "Medeldensiteten sjunker"
+              },
+              {
+                "en": "Average density rises",
+                "sv": "Medeldensiteten stiger"
+              },
+              {
+                "en": "Average density must stay fixed",
+                "sv": "Medeldensiteten är oförändrad"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "A hull encloses air. Mass barely changes and volume grows. What changes?",
+              "sv": "Ett skrov omsluter luft. Massan ändras knappt och volymen ökar. Vad händer?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "Nearly the same mass takes up more space.",
+              "sv": "Nästan samma massa upptar större volym."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-boat.webp",
+              "alt": {
+                "en": "A heavy steel ship floats on the sea",
+                "sv": "Ett tungt stålfartyg flyter på havet"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The one with greater volume",
+                "sv": "Det som har större volym"
+              },
+              {
+                "en": "The one with smaller volume",
+                "sv": "Det som har mindre volym"
+              },
+              {
+                "en": "Both must have equal density",
+                "sv": "Båda måste ha samma densitet"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "The blocks have equal mass. Which has lower density?",
+              "sv": "Blocken har samma massa. Vilket har lägre densitet?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "Dividing equal mass by a larger volume gives lower density.",
+              "sv": "Samma massa delad med en större volym ger lägre densitet."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "density",
+            "mass",
+            "volume",
+            "fair-test",
+            "controlled-variable"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-cylinder.webp",
+              "alt": {
+                "en": "A stone above water in a glass",
+                "sv": "En sten över vatten i ett glas"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.practice-13",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has density 14 g/cm³ and volume 4 cm³. Find its mass in grams.",
+              "sv": "En kloss har densiteten 14 g/cm³ och volymen 4 cm³. Hur många gram väger den?"
+            },
+            "answer": 56
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Multiply density by volume.",
+              "sv": "Multiplicera densiteten med volymen."
+            },
+            {
+              "en": "14 × 4 = 56 g",
+              "sv": "14 × 4 = 56 g"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 14,
+              "steps": [
+                "×4"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "mass",
+            "volume"
+          ]
+        },
+        {
+          "id": "day4.science.density.practice-14",
+          "type": "check",
+          "skill": "operations.division.share",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A block has density 15 g/cm³ and volume 5 cm³. Find its mass in grams.",
+              "sv": "En kloss har densiteten 15 g/cm³ och volymen 5 cm³. Hur många gram väger den?"
+            },
+            "answer": 75
+          },
+          "hints": [
+            {
+              "en": "Density is mass per unit of volume.",
+              "sv": "Densitet är massa per volymenhet."
+            },
+            {
+              "en": "Multiply density by volume.",
+              "sv": "Multiplicera densiteten med volymen."
+            },
+            {
+              "en": "15 × 5 = 75 g",
+              "sv": "15 × 5 = 75 g"
+            }
+          ],
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 15,
+              "steps": [
+                "×5"
+              ]
+            }
+          },
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ]
+        },
+        {
+          "id": "day4.science.density.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Mass",
+                "sv": "Massa"
+              },
+              {
+                "en": "Length",
+                "sv": "Längd"
+              },
+              {
+                "en": "Temperature",
+                "sv": "Temperatur"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "What do you divide by volume to find density?",
+              "sv": "Vad delar du med volymen för att få densiteten?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "Density is mass divided by volume.",
+              "sv": "Densitet är massa delad med volym."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "density",
+            "volume",
+            "mass"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-cylinder.webp",
+              "alt": {
+                "en": "A stone above water in a glass",
+                "sv": "En sten över vatten i ett glas"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 4,
+            "prompt": {
+              "en": "Find density for 24 g and 6 cm³. Give your answer in g/cm³.",
+              "sv": "Räkna ut densiteten för 24 g och 6 cm³. Svara i g/cm³."
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "24 ÷ 6 = 4 g/cm³.",
+              "sv": "24 ÷ 6 = 4 g/cm³."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "density"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 24,
+              "steps": [
+                "÷6"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "0.6 g/cm³",
+                "sv": "0,6 g/cm³"
+              },
+              {
+                "en": "1.4 g/cm³",
+                "sv": "1,4 g/cm³"
+              },
+              {
+                "en": "2 g/cm³",
+                "sv": "2 g/cm³"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which average density would float in fresh water?",
+              "sv": "Vilken medeldensitet får ett föremål att flyta i sötvatten?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "0.6 is below 1.",
+              "sv": "0,6 är mindre än 1."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "density",
+            "buoyancy"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-float-sink.webp",
+              "alt": {
+                "en": "A block and a stone at different depths in water",
+                "sv": "En kloss och en sten på olika djup i vatten"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "It goes down",
+                "sv": "Den sjunker"
+              },
+              {
+                "en": "It goes up",
+                "sv": "Den stiger"
+              },
+              {
+                "en": "It must stay the same",
+                "sv": "Den förblir densamma"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "A sealed shell gets wider with very little extra mass. What happens to average density?",
+              "sv": "Ett slutet skal blir bredare medan massan knappt ökar. Vad händer med medeldensiteten?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "The shell encloses more volume for nearly equal mass.",
+              "sv": "Skalet omsluter större volym med nästan samma massa."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "density",
+            "mass",
+            "fair-test",
+            "controlled-variable",
+            "volume"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-boat.webp",
+              "alt": {
+                "en": "A heavy steel ship floats on the sea",
+                "sv": "Ett tungt stålfartyg flyter på havet"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.science.density.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Floats",
+                "sv": "Flyter"
+              },
+              {
+                "en": "Sinks",
+                "sv": "Sjunker"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "A 6 g object occupies 4 cm³. What does it do in the tank?",
+              "sv": "Ett föremål på 6 g upptar 4 cm³. Vad händer i tanken?"
+            }
+          },
+          "why": "day4.science.density.example",
+          "hints": [
+            {
+              "en": "Find the mass and the volume.",
+              "sv": "Hitta massan och volymen."
+            },
+            {
+              "en": "Compare mass per unit of volume. Fresh water is 1 g/cm³.",
+              "sv": "Jämför massa per volymenhet. Sötvatten har densiteten 1 g/cm³."
+            },
+            {
+              "en": "6 ÷ 4 = 1.5 g/cm³. That exceeds water’s density.",
+              "sv": "6 ÷ 4 = 1,5 g/cm³. Det är högre än vattnets densitet."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "density",
+            "buoyancy"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/density/de-float-sink.webp",
+              "alt": {
+                "en": "A block and a stone at different depths in water",
+                "sv": "En kloss och en sten på olika djup i vatten"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
