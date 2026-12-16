@@ -1,0 +1,2301 @@
+{
+  "unit": "physics.electricity-ks3",
+  "lessons": [
+    {
+      "id": "physics.electricity.loop",
+      "subject": "physics",
+      "unit": "physics.electricity-ks3",
+      "level": 7,
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Sciences"
+      },
+      "minutes": 15,
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "read-comp.causes.connect"
+      ],
+      "title": {
+        "en": "Light a virtual scooter lamp",
+        "sv": "Tänd en virtuell sparkcykellampa"
+      },
+      "summary": {
+        "en": "Predict which paths let charge flow safely in a model.",
+        "sv": "Förutsäg vilka vägar som leder ström säkert i en modell."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "ks3s-electricity-loop-1",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "ks3s-electricity-loop-6",
+          "minutes": 3
+        },
+        {
+          "kind": "practice",
+          "startsAt": "ks3s-electricity-loop-8",
+          "minutes": 4
+        },
+        {
+          "kind": "boss",
+          "startsAt": "ks3s-electricity-loop-11",
+          "minutes": 2
+        }
+      ],
+      "beats": [
+        {
+          "id": "ks3s-electricity-loop-1",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Light a virtual scooter lamp",
+                  "sv": "Tänd en virtuell sparkcykellampa"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "loop-a-complete-circuit"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A complete circuit",
+                "sv": "En sluten krets"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Our simulator has a battery, two connecting wires and a lamp. A circuit needs a complete path from one battery terminal through the lamp to the other terminal. The battery supplies energy.",
+                "sv": "I simulatorn finns ett batteri, två sladdar och en lampa. Kretsen behöver en sammanhängande väg från batteriets ena pol genom lampan till den andra polen. Batteriet tillför energi."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A complete circuit",
+                "sv": "En sluten krets"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-loop-2",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 1,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Light a virtual scooter lamp",
+                  "sv": "Tänd en virtuell sparkcykellampa"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "loop-a-switch-makes-a-gap"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A switch makes a gap",
+                "sv": "En brytare skapar ett avbrott"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A switch opens or closes the path. An open switch leaves a gap so the lamp goes out. Closing it joins the contacts and the lamp lights in this working model.",
+                "sv": "En strömbrytare öppnar eller sluter kretsen. En öppen brytare ger ett avbrott så lampan slocknar. När kontakterna möts lyser lampan i den här modellen."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A switch makes a gap",
+                "sv": "En brytare skapar ett avbrott"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-loop-3",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Light a virtual scooter lamp",
+                  "sv": "Tänd en virtuell sparkcykellampa"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "loop-moving-charge"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Moving charge",
+                "sv": "Laddning i rörelse"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Electric current is the flow of electric charge. We measure current in amperes (A) with an ammeter placed in the path. The lamp transfers energy to light and heat without using up charge.",
+                "sv": "Elektrisk ström är laddning som rör sig. Ström mäts i ampere (A) med en amperemeter i strömmens väg. Lampan omvandlar energi till ljus och värme utan att förbruka laddning."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Moving charge",
+                "sv": "Laddning i rörelse"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-loop-4",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Light a virtual scooter lamp",
+                  "sv": "Tänd en virtuell sparkcykellampa"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "loop-keep-it-virtual"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Keep it virtual",
+                "sv": "Bara i simulatorn"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Use only the simulator with a low-voltage battery. Never use wall sockets or work near water. A wire directly joining battery terminals can overheat because it makes a short circuit.",
+                "sv": "Använd bara simulatorn med ett lågvoltsbatteri. Använd aldrig vägguttag och håll el borta från vatten. En sladd direkt mellan batteripolerna kan bli för varm eftersom den ger kortslutning."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Keep it virtual",
+                "sv": "Bara i simulatorn"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-loop-5",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 1,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Light a virtual scooter lamp",
+                  "sv": "Tänd en virtuell sparkcykellampa"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "loop-trace-a-fault"
+          ],
+          "steps": [
+            {
+              "show": {
+                "en": "Start at one battery terminal. The path stops at the open switch, so no current flows and the lamp stays dark.",
+                "sv": "Börja vid ena batteripolen. Vägen tar slut vid den öppna brytaren så ingen ström går och lampan är släckt."
+              },
+              "card": {
+                "heading": {
+                  "en": "Trace a fault",
+                  "sv": "Spåra ett fel"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-loop-6",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "uses": [
+            "loop-a-complete-circuit",
+            "loop-a-switch-makes-a-gap",
+            "loop-trace-a-fault"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Light a virtual scooter lamp",
+                  "sv": "Tänd en virtuell sparkcykellampa"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Now close the switch. Trace through the lamp and back to the other battery terminal.",
+                "sv": "Slut nu brytaren. Följ vägen genom lampan och tillbaka till den andra batteripolen."
+              },
+              "card": {
+                "heading": {
+                  "en": "One step left",
+                  "sv": "Ett steg kvar"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            },
+            {
+              "show": {
+                "en": "Finish the prediction.",
+                "sv": "Gör klart förutsägelsen."
+              },
+              "fadeInput": {
+                "prompt": {
+                  "en": "A battery powers a lamp in a complete loop. What happens to the lamp?",
+                  "sv": "Ett fungerande batteri och en lampa bildar en sluten krets. Vad händer när strömmen går?"
+                },
+                "scienceHint": {
+                  "en": "Trace the loop from the battery through the lamp and back. Is there a gap?",
+                  "sv": "Följ strömmens väg i en sluten krets. Finns det något avbrott?"
+                },
+                "visual": {
+                  "type": "science-diagram",
+                  "params": {
+                    "mode": "loop",
+                    "a": 0,
+                    "alt": {
+                      "en": "Battery, switch and lamp in a virtual circuit",
+                      "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+                    }
+                  }
+                },
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "The lamp stays dark",
+                    "sv": "Lampan förblir släckt"
+                  },
+                  {
+                    "en": "The lamp lights",
+                    "sv": "Lampan lyser"
+                  },
+                  {
+                    "en": "It flashes once and stops",
+                    "sv": "Den blinkar en gång och slocknar"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "A complete loop lets the battery transfer energy to the lamp.",
+                "sv": "En sluten krets gör att batteriet kan överföra energi till lampan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-loop-7",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "uses": [
+            "loop-a-complete-circuit",
+            "loop-a-switch-makes-a-gap",
+            "loop-moving-charge",
+            "loop-keep-it-virtual",
+            "loop-trace-a-fault"
+          ],
+          "text": {
+            "en": "Match each clue to its partner.",
+            "sv": "Para ihop det som hör ihop."
+          },
+          "hints": [
+            {
+              "en": "Separate the energy source from the part that controls the path.",
+              "sv": "Skilj energikällan från delen som styr vägen."
+            },
+            {
+              "en": "Separate the energy source from the part that controls the path.",
+              "sv": "Skilj energikällan från delen som styr vägen."
+            },
+            {
+              "en": "Separate the energy source from the part that controls the path.",
+              "sv": "Skilj energikällan från delen som styr vägen."
+            }
+          ],
+          "pairs": [
+            [
+              {
+                "en": "Battery",
+                "sv": "Batteri"
+              },
+              {
+                "en": "Supplies energy",
+                "sv": "Tillför energi"
+              }
+            ],
+            [
+              {
+                "en": "Switch",
+                "sv": "Strömbrytare"
+              },
+              {
+                "en": "Controls a gap",
+                "sv": "Styr ett avbrott"
+              }
+            ],
+            [
+              {
+                "en": "Lamp",
+                "sv": "Lampa"
+              },
+              {
+                "en": "Gives light",
+                "sv": "Ger ljus"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ks3s-electricity-loop-8",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 1,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "uses": [
+            "loop-a-complete-circuit",
+            "loop-a-switch-makes-a-gap"
+          ],
+          "question": {
+            "prompt": {
+              "en": "The only switch opens in a single loop. What happens to the current?",
+              "sv": "Den enda brytaren öppnas i en slinga. Vad händer med strömmen?"
+            },
+            "scienceHint": {
+              "en": "Look for another path for the current when the switch opens.",
+              "sv": "Kan strömmen ta en annan väg när brytaren öppnas?"
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "loop",
+                "a": 1,
+                "alt": {
+                  "en": "Battery, switch and lamp in a virtual circuit",
+                  "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "It stops only after the lamp",
+                "sv": "Den upphör bara efter lampan"
+              },
+              {
+                "en": "It doubles",
+                "sv": "Den fördubblas"
+              },
+              {
+                "en": "It stops everywhere",
+                "sv": "Den upphör överallt"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "A gap breaks the only route around the circuit.",
+            "sv": "Avbrottet bryter den enda vägen runt kretsen."
+          },
+          "why": "ks3s-electricity-loop-1"
+        },
+        {
+          "id": "ks3s-electricity-loop-9",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "uses": [
+            "loop-moving-charge"
+          ],
+          "question": {
+            "prompt": {
+              "en": "What flows around a circuit when there is an electric current?",
+              "sv": "Vad rör sig runt i kretsen när det går ström?"
+            },
+            "scienceHint": {
+              "en": "Separate what moves around the wires from what the lamp gives out.",
+              "sv": "Skilj det som rör sig i sladdarna från det lampan avger."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "loop",
+                "a": 0,
+                "alt": {
+                  "en": "Battery, switch and lamp in a virtual circuit",
+                  "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Electric charge",
+                "sv": "Elektrisk laddning"
+              },
+              {
+                "en": "Light from the lamp",
+                "sv": "Ljus från lampan"
+              },
+              {
+                "en": "Heat from the switch",
+                "sv": "Värme från brytaren"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Current describes the flow of charge.",
+            "sv": "Ström beskriver hur laddning rör sig."
+          },
+          "why": "ks3s-electricity-loop-3"
+        },
+        {
+          "id": "ks3s-electricity-loop-10",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "uses": [
+            "loop-moving-charge"
+          ],
+          "question": {
+            "prompt": {
+              "en": "Which unit belongs after a reading of electric current?",
+              "sv": "Vilken enhet hör till ett mätvärde för ström?"
+            },
+            "scienceHint": {
+              "en": "Think of the name of the meter that measures current.",
+              "sv": "Koppla det du mäter till mätarens namn."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "loop",
+                "a": 0,
+                "alt": {
+                  "en": "Battery, switch and lamp in a virtual circuit",
+                  "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Metres (m)",
+                "sv": "Meter (m)"
+              },
+              {
+                "en": "Amperes (A)",
+                "sv": "Ampere (A)"
+              },
+              {
+                "en": "Grams (g)",
+                "sv": "Gram (g)"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "An ammeter measures current in amperes.",
+            "sv": "En amperemeter mäter ström i ampere."
+          },
+          "why": "ks3s-electricity-loop-3"
+        },
+        {
+          "id": "ks3s-electricity-loop-11",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "uses": [
+            "loop-keep-it-virtual"
+          ],
+          "question": {
+            "prompt": {
+              "en": "Which setting is safe for this circuit challenge?",
+              "sv": "Vilken miljö är säker för uppgiften om kretsar?"
+            },
+            "scienceHint": {
+              "en": "Check the power source and the surroundings of the circuit.",
+              "sv": "Tänk på strömkällan och omgivningen när du väljer miljö för uppgiften."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "loop",
+                "a": 0,
+                "alt": {
+                  "en": "Battery, switch and lamp in a virtual circuit",
+                  "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "A wall socket",
+                "sv": "Ett vägguttag"
+              },
+              {
+                "en": "Wires beside a pool",
+                "sv": "Sladdar vid en pool"
+              },
+              {
+                "en": "A virtual battery circuit",
+                "sv": "En virtuell batterikrets"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "Keep this activity entirely on screen, away from water and sockets.",
+            "sv": "Gör hela övningen på skärmen, långt från vatten och vägguttag."
+          },
+          "why": "ks3s-electricity-loop-4"
+        },
+        {
+          "id": "ks3s-electricity-loop-12",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "uses": [
+            "loop-moving-charge",
+            "loop-keep-it-virtual"
+          ],
+          "question": {
+            "prompt": {
+              "en": "Why avoid a wire directly between battery terminals?",
+              "sv": "Varför ska man undvika en sladd direkt mellan batteripolerna?"
+            },
+            "scienceHint": {
+              "en": "Think about how much current can flow through a wire with very little resistance.",
+              "sv": "Tänk på hur stor strömmen kan bli i en sladd med mycket litet motstånd."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "loop",
+                "a": 0,
+                "alt": {
+                  "en": "Battery, switch and lamp in a virtual circuit",
+                  "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "It can overheat",
+                "sv": "Den kan bli för varm"
+              },
+              {
+                "en": "It always stops current",
+                "sv": "Den stoppar alltid strömmen"
+              },
+              {
+                "en": "It makes an open gap",
+                "sv": "Den skapar ett avbrott"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A short circuit can heat the wire dangerously.",
+            "sv": "Vid kortslutning kan sladden bli farligt varm."
+          },
+          "why": "ks3s-electricity-loop-3"
+        }
+      ]
+    },
+    {
+      "id": "physics.electricity.branches",
+      "subject": "physics",
+      "unit": "physics.electricity-ks3",
+      "level": 7,
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Sciences"
+      },
+      "minutes": 15,
+      "prerequisites": [
+        "physics.electricity.loop"
+      ],
+      "skillPrerequisites": [
+        "read-comp.causes.connect"
+      ],
+      "title": {
+        "en": "One loop or two routes?",
+        "sv": "En slinga eller två vägar?"
+      },
+      "summary": {
+        "en": "Compare series and parallel lamps and balance branch currents.",
+        "sv": "Jämför serie- och parallellkoppling och räkna på ström i grenar."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "ks3s-electricity-branches-1",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "ks3s-electricity-branches-6",
+          "minutes": 3
+        },
+        {
+          "kind": "practice",
+          "startsAt": "ks3s-electricity-branches-8",
+          "minutes": 4
+        },
+        {
+          "kind": "boss",
+          "startsAt": "ks3s-electricity-branches-11",
+          "minutes": 2
+        }
+      ],
+      "beats": [
+        {
+          "id": "ks3s-electricity-branches-1",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "series",
+              "a": 0,
+              "alt": {
+                "en": "Two lamps on one loop with a battery",
+                "sv": "Två lampor i en slinga med ett batteri"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One loop or two routes?",
+                  "sv": "En slinga eller två vägar?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "branches-one-route-in-series"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "One route in series",
+                "sv": "En väg i serie"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "In our battery simulation, current is charge flowing around a closed path, measured in amperes (A). Series lamps share one route. The current is the same everywhere on that route because charge is conserved.",
+                "sv": "I batterisimulatorn är ström laddning som rör sig i en sluten krets och mäts i ampere (A). Seriekopplade lampor delar en väg. Strömmen är lika stor överallt längs vägen eftersom laddningen bevaras."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "One route in series",
+                "sv": "En väg i serie"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-branches-2",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "series",
+              "a": 1,
+              "alt": {
+                "en": "Two lamps on one loop with a battery",
+                "sv": "Två lampor i en slinga med ett batteri"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One loop or two routes?",
+                  "sv": "En slinga eller två vägar?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "branches-a-broken-loop"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A broken loop",
+                "sv": "En bruten slinga"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A gap stops current on that path. If one series lamp breaks and makes a gap, both go out. A lamp transfers energy without using up current.",
+                "sv": "Ett avbrott stoppar strömmen längs vägen. Om en seriekopplad lampa går sönder och bryter kretsen slocknar båda. Lampan överför energi utan att förbruka ström."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A broken loop",
+                "sv": "En bruten slinga"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-branches-3",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "parallel",
+              "a": 0,
+              "alt": {
+                "en": "Two separate lamp branches between the same junctions",
+                "sv": "Två separata grenar med lampor mellan samma förgreningar"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One loop or two routes?",
+                  "sv": "En slinga eller två vägar?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "branches-separate-branches"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Separate branches",
+                "sv": "Olika grenar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "In parallel, branches connect the same two junctions, the points where paths meet. A gap on one branch leaves the other complete. Its lamp can still shine.",
+                "sv": "I en parallellkoppling är grenarna anslutna mellan samma två förgreningspunkter där vägarna möts. Ett avbrott i en gren lämnar den andra hel. Lampan där kan fortfarande lysa."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Separate branches",
+                "sv": "Olika grenar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-branches-4",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "parallel",
+              "a": 0,
+              "alt": {
+                "en": "Two separate lamp branches between the same junctions",
+                "sv": "Två separata grenar med lampor mellan samma förgreningar"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One loop or two routes?",
+                  "sv": "En slinga eller två vägar?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "branches-charge-at-a-junction"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Charge at a junction",
+                "sv": "Laddning vid en förgrening"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Current splits between branches and rejoins afterwards. Add branch currents to get the total before or after a split. Branch currents need not be equal.",
+                "sv": "Strömmen delar upp sig mellan grenarna och går sedan ihop igen. Addera grenarnas strömmar för att få den totala strömmen före eller efter förgreningen. Strömmarna i grenarna behöver inte vara lika stora."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Charge at a junction",
+                "sv": "Laddning vid en förgrening"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-branches-5",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "parallel",
+              "a": 0,
+              "alt": {
+                "en": "Two separate lamp branches between the same junctions",
+                "sv": "Två separata grenar med lampor mellan samma förgreningar"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One loop or two routes?",
+                  "sv": "En slinga eller två vägar?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "branches-two-model-lights"
+          ],
+          "steps": [
+            {
+              "show": {
+                "en": "One branch carries 1 A and another carries 2 A. After they join, the meter reads 1 + 2 = 3 A.",
+                "sv": "I ena grenen går 1 A och i den andra 2 A. Efter förgreningen visar mätaren 1 + 2 = 3 A."
+              },
+              "card": {
+                "heading": {
+                  "en": "Two model lights",
+                  "sv": "Två lampor i modellen"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-branches-6",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "parallel",
+              "a": 0,
+              "alt": {
+                "en": "Two separate lamp branches between the same junctions",
+                "sv": "Två separata grenar med lampor mellan samma förgreningar"
+              }
+            }
+          },
+          "uses": [
+            "branches-charge-at-a-junction",
+            "branches-two-model-lights"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One loop or two routes?",
+                  "sv": "En slinga eller två vägar?"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Now the total is 5 A. One branch carries 2 A, so start with 2 + □ = 5.",
+                "sv": "Nu är summan 5 A. I en gren går 2 A så börja med 2 + □ = 5."
+              },
+              "card": {
+                "heading": {
+                  "en": "One step left",
+                  "sv": "Ett steg kvar"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            },
+            {
+              "show": {
+                "en": "Finish the prediction.",
+                "sv": "Gör klart förutsägelsen."
+              },
+              "fadeInput": {
+                "prompt": {
+                  "en": "Two branches share 5 A. One carries 2 A. Enter the other current in A.",
+                  "sv": "Två grenar delar på 5 A. I en går 2 A. Ange den andra strömmen i A."
+                },
+                "scienceHint": {
+                  "en": "One number is already the total. Find the missing part.",
+                  "sv": "Det ena talet är redan summan. Hitta delen som fattas."
+                },
+                "visual": {
+                  "type": "science-diagram",
+                  "params": {
+                    "mode": "parallel",
+                    "a": 0,
+                    "alt": {
+                      "en": "Two separate lamp branches between the same junctions",
+                      "sv": "Två separata grenar med lampor mellan samma förgreningar"
+                    }
+                  }
+                },
+                "kind": "number",
+                "answer": 3
+              },
+              "feedback": {
+                "en": "Subtract the known branch from the total. That leaves 3 A.",
+                "sv": "Dra bort den kända grenens ström från summan. Då återstår 3 A."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-branches-7",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "parallel",
+              "a": 0,
+              "alt": {
+                "en": "Two separate lamp branches between the same junctions",
+                "sv": "Två separata grenar med lampor mellan samma förgreningar"
+              }
+            }
+          },
+          "uses": [
+            "branches-one-route-in-series",
+            "branches-a-broken-loop",
+            "branches-separate-branches",
+            "branches-charge-at-a-junction",
+            "branches-two-model-lights"
+          ],
+          "text": {
+            "en": "Match each clue to its partner.",
+            "sv": "Para ihop det som hör ihop."
+          },
+          "hints": [
+            {
+              "en": "Count paths before thinking about the lamps.",
+              "sv": "Räkna vägarna innan du tänker på lamporna."
+            },
+            {
+              "en": "Count paths before thinking about the lamps.",
+              "sv": "Räkna vägarna innan du tänker på lamporna."
+            },
+            {
+              "en": "Count paths before thinking about the lamps.",
+              "sv": "Räkna vägarna innan du tänker på lamporna."
+            }
+          ],
+          "pairs": [
+            [
+              {
+                "en": "Series",
+                "sv": "Seriekoppling"
+              },
+              {
+                "en": "Single route",
+                "sv": "En enda väg"
+              }
+            ],
+            [
+              {
+                "en": "Parallel",
+                "sv": "Parallellkoppling"
+              },
+              {
+                "en": "Separate branches",
+                "sv": "Skilda grenar"
+              }
+            ],
+            [
+              {
+                "en": "Junction",
+                "sv": "Förgreningspunkt"
+              },
+              {
+                "en": "Paths meet",
+                "sv": "Vägar möts"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ks3s-electricity-branches-8",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "series",
+              "a": 0,
+              "alt": {
+                "en": "Two lamps on one loop with a battery",
+                "sv": "Två lampor i en slinga med ett batteri"
+              }
+            }
+          },
+          "uses": [
+            "branches-one-route-in-series"
+          ],
+          "question": {
+            "prompt": {
+              "en": "Current before two series lamps is 2 A. Enter the current after both in A.",
+              "sv": "Strömmen före två seriekopplade lampor är 2 A. Ange strömmen efter båda i A."
+            },
+            "scienceHint": {
+              "en": "Think about whether charge gets used up.",
+              "sv": "Fundera på om någon laddning förbrukas när strömmen går genom lamporna."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "series",
+                "a": 0,
+                "alt": {
+                  "en": "Two lamps on one loop with a battery",
+                  "sv": "Två lampor i en slinga med ett batteri"
+                }
+              }
+            },
+            "kind": "number",
+            "answer": 2
+          },
+          "feedback": {
+            "en": "The same charge flows past each point every second.",
+            "sv": "Lika mycket laddning passerar varje punkt per sekund."
+          },
+          "why": "ks3s-electricity-branches-1"
+        },
+        {
+          "id": "ks3s-electricity-branches-9",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "series",
+              "a": 1,
+              "alt": {
+                "en": "Two lamps on one loop with a battery",
+                "sv": "Två lampor i en slinga med ett batteri"
+              }
+            }
+          },
+          "uses": [
+            "branches-one-route-in-series",
+            "branches-a-broken-loop"
+          ],
+          "question": {
+            "prompt": {
+              "en": "One of two series lamps creates a gap. How many still shine?",
+              "sv": "En av två seriekopplade lampor orsakar ett avbrott. Hur många lyser fortfarande?"
+            },
+            "scienceHint": {
+              "en": "Look for a complete route that avoids the gap.",
+              "sv": "Kan strömmen ta en annan väg när det blir ett avbrott?"
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "series",
+                "a": 1,
+                "alt": {
+                  "en": "Two lamps on one loop with a battery",
+                  "sv": "Två lampor i en slinga med ett batteri"
+                }
+              }
+            },
+            "kind": "number",
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The only route is broken, so both lamps go dark.",
+            "sv": "Den enda vägen är bruten så båda lamporna slocknar."
+          },
+          "why": "ks3s-electricity-branches-1"
+        },
+        {
+          "id": "ks3s-electricity-branches-10",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "parallel",
+              "a": 1,
+              "alt": {
+                "en": "Two separate lamp branches between the same junctions",
+                "sv": "Två separata grenar med lampor mellan samma förgreningar"
+              }
+            }
+          },
+          "uses": [
+            "branches-a-broken-loop",
+            "branches-separate-branches"
+          ],
+          "question": {
+            "prompt": {
+              "en": "Two lamps have separate parallel branches. One branch breaks. What happens to the other lamp?",
+              "sv": "Två lampor har varsin parallell gren. En gren bryts. Vad händer med den andra lampan?"
+            },
+            "scienceHint": {
+              "en": "Trace the second path without entering the first branch.",
+              "sv": "Följ den andra vägen utan att gå in i den första grenen."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "parallel",
+                "a": 1,
+                "alt": {
+                  "en": "Two separate lamp branches between the same junctions",
+                  "sv": "Två separata grenar med lampor mellan samma förgreningar"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "It must go out",
+                "sv": "Den måste slockna"
+              },
+              {
+                "en": "It stays lit",
+                "sv": "Den fortsätter lysa"
+              },
+              {
+                "en": "It loses its return wire",
+                "sv": "Den förlorar sin returledning"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The other branch still forms a complete loop with the battery.",
+            "sv": "Den andra grenen bildar fortfarande en sluten krets med batteriet."
+          },
+          "why": "ks3s-electricity-branches-2"
+        },
+        {
+          "id": "ks3s-electricity-branches-11",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "parallel",
+              "a": 0,
+              "alt": {
+                "en": "Two separate lamp branches between the same junctions",
+                "sv": "Två separata grenar med lampor mellan samma förgreningar"
+              }
+            }
+          },
+          "uses": [
+            "branches-charge-at-a-junction",
+            "branches-two-model-lights"
+          ],
+          "question": {
+            "prompt": {
+              "en": "Branch readings are 2 A and 4 A. Enter the current after they rejoin in A.",
+              "sv": "Grenarnas mätvärden är 2 A och 4 A. Ange strömmen i A efter sammanflödet."
+            },
+            "scienceHint": {
+              "en": "Think about how each branch contributes to the current when the paths rejoin.",
+              "sv": "Hur bidrar grenarnas strömmar till strömmen efter sammanflödet?"
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "parallel",
+                "a": 0,
+                "alt": {
+                  "en": "Two separate lamp branches between the same junctions",
+                  "sv": "Två separata grenar med lampor mellan samma förgreningar"
+                }
+              }
+            },
+            "kind": "number",
+            "answer": 6
+          },
+          "feedback": {
+            "en": "Adding 2 A and 4 A gives 6 A.",
+            "sv": "Summan av 2 A och 4 A är 6 A."
+          },
+          "why": "ks3s-electricity-branches-4"
+        },
+        {
+          "id": "ks3s-electricity-branches-12",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "parallel",
+              "a": 0,
+              "alt": {
+                "en": "Two separate lamp branches between the same junctions",
+                "sv": "Två separata grenar med lampor mellan samma förgreningar"
+              }
+            }
+          },
+          "uses": [
+            "branches-separate-branches",
+            "branches-charge-at-a-junction"
+          ],
+          "question": {
+            "prompt": {
+              "en": "One scooter light must stay on if the other breaks. Which layout works?",
+              "sv": "En sparkcykellampa ska fortsätta lysa om den andra går sönder. Vilken koppling fungerar?"
+            },
+            "scienceHint": {
+              "en": "Imagine a gap at either lamp. Trace what remains.",
+              "sv": "Tänk dig ett avbrott vid någon av lamporna. Följ vägen som återstår."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "parallel",
+                "a": 0,
+                "alt": {
+                  "en": "Two separate lamp branches between the same junctions",
+                  "sv": "Två separata grenar med lampor mellan samma förgreningar"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "One branch per lamp",
+                "sv": "En gren per lampa"
+              },
+              {
+                "en": "Both lamps in series",
+                "sv": "Båda lamporna i serie"
+              },
+              {
+                "en": "One shared open switch",
+                "sv": "En gemensam öppen brytare"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Separate paths allow either lamp to work independently.",
+            "sv": "Med skilda vägar kan lamporna fungera oberoende av varandra."
+          },
+          "why": "ks3s-electricity-branches-3"
+        }
+      ]
+    },
+    {
+      "id": "physics.electricity.resistance",
+      "subject": "physics",
+      "unit": "physics.electricity-ks3",
+      "level": 8,
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Sciences"
+      },
+      "minutes": 15,
+      "prerequisites": [
+        "physics.electricity.branches"
+      ],
+      "skillPrerequisites": [
+        "read-comp.causes.connect"
+      ],
+      "title": {
+        "en": "What limits the current?",
+        "sv": "Vad begränsar strömmen?"
+      },
+      "summary": {
+        "en": "Compare voltage and current readings to calculate resistance.",
+        "sv": "Jämför spänning och ström för att beräkna resistans."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "ks3s-electricity-resistance-1",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "ks3s-electricity-resistance-6",
+          "minutes": 3
+        },
+        {
+          "kind": "practice",
+          "startsAt": "ks3s-electricity-resistance-8",
+          "minutes": 4
+        },
+        {
+          "kind": "boss",
+          "startsAt": "ks3s-electricity-resistance-11",
+          "minutes": 2
+        }
+      ],
+      "beats": [
+        {
+          "id": "ks3s-electricity-resistance-1",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "meters",
+              "a": 0,
+              "alt": {
+                "en": "An ammeter in the loop and a voltmeter across a resistor",
+                "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What limits the current?",
+                  "sv": "Vad begränsar strömmen?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "resistance-energy-per-charge"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Energy per charge",
+                "sv": "Energi per laddning"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Voltage, also called potential difference, tells us how much energy is transferred per unit of charge. A voltmeter measures it in volts (V) across two points. Use only our virtual circuit.",
+                "sv": "Spänning kallas också potentialskillnad och anger hur mycket energi som överförs per laddningsenhet. En voltmeter mäter spänningen i volt (V) mellan två punkter. Använd bara vår virtuella krets."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Energy per charge",
+                "sv": "Energi per laddning"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-resistance-2",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "meters",
+              "a": 0,
+              "alt": {
+                "en": "An ammeter in the loop and a voltmeter across a resistor",
+                "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What limits the current?",
+                  "sv": "Vad begränsar strömmen?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "resistance-different-meters"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Different meters",
+                "sv": "Olika mätare"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Current measures charge flow in amperes (A). Place an ammeter in series, in the path through the part. Connect the voltmeter in parallel, across the part, to compare its two ends.",
+                "sv": "Ström mäts i ampere (A) och anger hur mycket laddning som passerar per sekund. En amperemeter sitter i serie i strömmens väg. En voltmeter kopplas parallellt över delen för att jämföra dess båda ändar."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Different meters",
+                "sv": "Olika mätare"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-resistance-3",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What limits the current?",
+                  "sv": "Vad begränsar strömmen?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "resistance-read-the-ratings"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read the ratings",
+                "sv": "Läs märkningen"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A battery rating gives its nominal voltage. A lamp rating gives the voltage it is designed for. In the simulator, match a single 3 V lamp to a 3 V battery to avoid overloading it.",
+                "sv": "Batteriets märkning anger dess nominella spänning. Lampans märkning visar vilken spänning den är gjord för. I simulatorn passar en ensam 3 V-lampa till ett 3 V-batteri så att lampan inte överbelastas."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Read the ratings",
+                "sv": "Läs märkningen"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-resistance-4",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "resistor",
+              "a": 0,
+              "alt": {
+                "en": "Virtual resistors with different resistance values",
+                "sv": "Virtuella motstånd med olika resistans"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What limits the current?",
+                  "sv": "Vad begränsar strömmen?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "resistance-resistance-in-ohms"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Resistance in ohms",
+                "sv": "Resistans i ohm"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Resistance limits current. Divide voltage by current to get resistance in ohms (Ω). At equal voltage, a 1000 Ω resistor passes much less current than a 10 Ω resistor.",
+                "sv": "Resistans begränsar strömmen. Dela spänningen med strömmen för att få resistansen i ohm (Ω). Vid samma spänning ger ett motstånd på 1000 Ω mycket lägre ström än ett på 10 Ω."
+              }
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Resistance in ohms",
+                "sv": "Resistans i ohm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-resistance-5",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "meters",
+              "a": 0,
+              "alt": {
+                "en": "An ammeter in the loop and a voltmeter across a resistor",
+                "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+              }
+            }
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What limits the current?",
+                  "sv": "Vad begränsar strömmen?"
+                }
+              ]
+            }
+          },
+          "teaches": [
+            "resistance-read-a-resistor"
+          ],
+          "steps": [
+            {
+              "show": {
+                "en": "A resistor is a part that limits current. At 6 V and 2 A its resistance is 6 ÷ 2 = 3 Ω.",
+                "sv": "Ett motstånd är en del som begränsar strömmen. Vid 6 V och 2 A blir resistansen 6 ÷ 2 = 3 Ω."
+              },
+              "card": {
+                "heading": {
+                  "en": "Read a resistor",
+                  "sv": "Mät ett motstånd"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-resistance-6",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "meters",
+              "a": 0,
+              "alt": {
+                "en": "An ammeter in the loop and a voltmeter across a resistor",
+                "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+              }
+            }
+          },
+          "uses": [
+            "resistance-resistance-in-ohms",
+            "resistance-read-a-resistor"
+          ],
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "What limits the current?",
+                  "sv": "Vad begränsar strömmen?"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For a new reading of 8 V and 2 A, put voltage first. Set up 8 ÷ 2.",
+                "sv": "Vid 8 V och 2 A börjar du med spänningen. Ställ upp 8 ÷ 2."
+              },
+              "card": {
+                "heading": {
+                  "en": "One step left",
+                  "sv": "Ett steg kvar"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            },
+            {
+              "show": {
+                "en": "Finish the prediction.",
+                "sv": "Gör klart förutsägelsen."
+              },
+              "fadeInput": {
+                "prompt": {
+                  "en": "A virtual resistor has 8 V across it and carries 2 A. Enter resistance in Ω.",
+                  "sv": "Ett virtuellt motstånd har 8 V över sig. Strömmen är 2 A. Ange resistansen i Ω."
+                },
+                "scienceHint": {
+                  "en": "Use the units to choose the order of division for resistance.",
+                  "sv": "Kontrollera divisionens ordning. Mätvärdena har olika enheter."
+                },
+                "visual": {
+                  "type": "science-diagram",
+                  "params": {
+                    "mode": "meters",
+                    "a": 0,
+                    "alt": {
+                      "en": "An ammeter in the loop and a voltmeter across a resistor",
+                      "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+                    }
+                  }
+                },
+                "kind": "number",
+                "answer": 4
+              },
+              "feedback": {
+                "en": "Voltage divided by current gives 8 ÷ 2 = 4 Ω.",
+                "sv": "Spänningen delad med strömmen ger 8 ÷ 2 = 4 Ω."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ks3s-electricity-resistance-7",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "meters",
+              "a": 0,
+              "alt": {
+                "en": "An ammeter in the loop and a voltmeter across a resistor",
+                "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+              }
+            }
+          },
+          "uses": [
+            "resistance-energy-per-charge",
+            "resistance-different-meters",
+            "resistance-read-the-ratings",
+            "resistance-resistance-in-ohms",
+            "resistance-read-a-resistor"
+          ],
+          "text": {
+            "en": "Match each clue to its partner.",
+            "sv": "Para ihop det som hör ihop."
+          },
+          "hints": [
+            {
+              "en": "Pair each quantity with its unit, not its measuring device.",
+              "sv": "Para ihop varje storhet med dess enhet, inte med mätaren."
+            },
+            {
+              "en": "Pair each quantity with its unit, not its measuring device.",
+              "sv": "Para ihop varje storhet med dess enhet, inte med mätaren."
+            },
+            {
+              "en": "Pair each quantity with its unit, not its measuring device.",
+              "sv": "Para ihop varje storhet med dess enhet, inte med mätaren."
+            }
+          ],
+          "pairs": [
+            [
+              {
+                "en": "Voltage",
+                "sv": "Spänning"
+              },
+              {
+                "en": "Volts",
+                "sv": "Volt"
+              }
+            ],
+            [
+              {
+                "en": "Current",
+                "sv": "Ström"
+              },
+              {
+                "en": "Amperes",
+                "sv": "Ampere"
+              }
+            ],
+            [
+              {
+                "en": "Resistance",
+                "sv": "Resistans"
+              },
+              {
+                "en": "Ohms",
+                "sv": "Ohm"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ks3s-electricity-resistance-8",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "meters",
+              "a": 0,
+              "alt": {
+                "en": "An ammeter in the loop and a voltmeter across a resistor",
+                "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+              }
+            }
+          },
+          "uses": [
+            "resistance-energy-per-charge",
+            "resistance-different-meters"
+          ],
+          "question": {
+            "prompt": {
+              "en": "Where does a voltmeter go to measure voltage across a lamp?",
+              "sv": "Var kopplas voltmetern för att mäta spänningen över en lampa?"
+            },
+            "scienceHint": {
+              "en": "Think about what a difference compares.",
+              "sv": "Vilka två punkter behöver du jämföra för att mäta spänningen över en lampa?"
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "meters",
+                "a": 0,
+                "alt": {
+                  "en": "An ammeter in the loop and a voltmeter across a resistor",
+                  "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Across its two ends",
+                "sv": "Mellan lampans båda ändar"
+              },
+              {
+                "en": "In series with it",
+                "sv": "I serie med lampan"
+              },
+              {
+                "en": "At just one point",
+                "sv": "Bara i en punkt"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A parallel connection compares the two ends of the lamp.",
+            "sv": "En parallellkoppling låter dig jämföra lampans båda ändar."
+          },
+          "why": "ks3s-electricity-resistance-1"
+        },
+        {
+          "id": "ks3s-electricity-resistance-9",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "loop",
+              "a": 0,
+              "alt": {
+                "en": "Battery, switch and lamp in a virtual circuit",
+                "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+              }
+            }
+          },
+          "uses": [
+            "resistance-read-the-ratings"
+          ],
+          "question": {
+            "prompt": {
+              "en": "Which virtual battery matches a single lamp rated 6 V?",
+              "sv": "Vilket virtuellt batteri passar en ensam lampa märkt 6 V?"
+            },
+            "scienceHint": {
+              "en": "Compare the battery voltage with the voltage marked on the lamp.",
+              "sv": "Jämför batteriets spänning med den spänning som står på lampan."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "loop",
+                "a": 0,
+                "alt": {
+                  "en": "Battery, switch and lamp in a virtual circuit",
+                  "sv": "Batteri, strömbrytare och lampa i en virtuell krets"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "3 V",
+                "sv": "3 V"
+              },
+              {
+                "en": "6 V",
+                "sv": "6 V"
+              },
+              {
+                "en": "12 V",
+                "sv": "12 V"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "The lamp is designed for the stated voltage.",
+            "sv": "Lampan är gjord för den angivna spänningen."
+          },
+          "why": "ks3s-electricity-resistance-3"
+        },
+        {
+          "id": "ks3s-electricity-resistance-10",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "resistor",
+              "a": 0,
+              "alt": {
+                "en": "Virtual resistors with different resistance values",
+                "sv": "Virtuella motstånd med olika resistans"
+              }
+            }
+          },
+          "uses": [
+            "resistance-resistance-in-ohms"
+          ],
+          "question": {
+            "prompt": {
+              "en": "At equal voltage, which model passes less current?",
+              "sv": "Vilken modell släpper igenom mindre ström vid samma spänning?"
+            },
+            "scienceHint": {
+              "en": "Separate a large resistance from a large current.",
+              "sv": "Skilj på hög resistans och hög ström."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "resistor",
+                "a": 0,
+                "alt": {
+                  "en": "Virtual resistors with different resistance values",
+                  "sv": "Virtuella motstånd med olika resistans"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "10 Ω resistor",
+                "sv": "Motstånd på 10 Ω"
+              },
+              {
+                "en": "Both equally",
+                "sv": "Båda lika mycket"
+              },
+              {
+                "en": "1000 Ω resistor",
+                "sv": "Motstånd på 1000 Ω"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "Greater resistance limits current more at the same voltage.",
+            "sv": "Högre resistans begränsar strömmen mer vid samma spänning."
+          },
+          "why": "ks3s-electricity-resistance-4"
+        },
+        {
+          "id": "ks3s-electricity-resistance-11",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "meters",
+              "a": 0,
+              "alt": {
+                "en": "An ammeter in the loop and a voltmeter across a resistor",
+                "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+              }
+            }
+          },
+          "uses": [
+            "resistance-energy-per-charge",
+            "resistance-different-meters"
+          ],
+          "question": {
+            "prompt": {
+              "en": "Which reading describes charge flow through a lamp?",
+              "sv": "Vilket mätvärde beskriver laddningsflödet genom en lampa?"
+            },
+            "scienceHint": {
+              "en": "Energy per charge and charge per second describe different things.",
+              "sv": "Energi per laddning och laddning per sekund beskriver olika saker."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "meters",
+                "a": 0,
+                "alt": {
+                  "en": "An ammeter in the loop and a voltmeter across a resistor",
+                  "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+                }
+              }
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Ammeter reading in A",
+                "sv": "Amperemeterns värde i A"
+              },
+              {
+                "en": "Voltmeter reading in V",
+                "sv": "Voltmeterns värde i V"
+              },
+              {
+                "en": "Resistance in Ω",
+                "sv": "Resistansen i Ω"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Current tells us how much charge passes each second.",
+            "sv": "Strömmen anger hur mycket laddning som passerar varje sekund."
+          },
+          "why": "ks3s-electricity-resistance-1"
+        },
+        {
+          "id": "ks3s-electricity-resistance-12",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "visual": {
+            "type": "science-diagram",
+            "params": {
+              "mode": "meters",
+              "a": 0,
+              "alt": {
+                "en": "An ammeter in the loop and a voltmeter across a resistor",
+                "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+              }
+            }
+          },
+          "uses": [
+            "resistance-resistance-in-ohms",
+            "resistance-read-a-resistor"
+          ],
+          "question": {
+            "prompt": {
+              "en": "A resistor carries 3 A at 9 V. Calculate its resistance in Ω.",
+              "sv": "Genom ett motstånd går 3 A vid 9 V. Beräkna resistansen i Ω."
+            },
+            "scienceHint": {
+              "en": "Choose the numerator by its unit, not its position in the question.",
+              "sv": "När du beräknar resistansen väljer du täljare efter enheten, inte efter ordningen i frågan."
+            },
+            "visual": {
+              "type": "science-diagram",
+              "params": {
+                "mode": "meters",
+                "a": 0,
+                "alt": {
+                  "en": "An ammeter in the loop and a voltmeter across a resistor",
+                  "sv": "En amperemeter i slingan och en voltmeter över ett motstånd"
+                }
+              }
+            },
+            "kind": "number",
+            "answer": 3
+          },
+          "feedback": {
+            "en": "Divide 9 V by 3 A to get 3 Ω.",
+            "sv": "Dela 9 V med 3 A så får du 3 Ω."
+          },
+          "why": "ks3s-electricity-resistance-4"
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}
