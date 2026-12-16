@@ -1,0 +1,212 @@
+{
+  "id": "maths.y8.estimation-and-rounding.005",
+  "subject": "maths",
+  "year": 8,
+  "unit": "estimation-and-rounding",
+  "order": 5,
+  "title": [
+    "Round integers to one significant figure",
+    "Avrunda heltal till en värdesiffra"
+  ],
+  "prerequisites": [
+    "maths.y8.estimation-and-rounding.001",
+    "maths.y8.estimation-and-rounding.002",
+    "maths.y8.estimation-and-rounding.003",
+    "maths.y8.estimation-and-rounding.004"
+  ],
+  "oakLessonSlug": "rounding-integers-to-one-significant-figure",
+  "status": "live",
+  "built": "2026-12-16",
+  "live": "2026-12-16",
+  "file": "y8/5.json",
+  "age": "12-13",
+  "keyStage": "ks3",
+  "unitTitle": "Estimation and rounding",
+  "unitOrder": 1,
+  "lessonOrder": 5,
+  "version": 1,
+  "difficulty": 8,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "rounding-integers-to-one-significant-figure",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/rounding-integers-to-one-significant-figure",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "7f853f6e472d568b6abd7f4b2b303fc45fe24c9d5a067c5a402e8b3022316148"
+  },
+  "content": {
+    "slug": "rounding-integers-to-one-significant-figure",
+    "title": [
+      "Round integers to one significant figure",
+      "Avrunda heltal till en värdesiffra"
+    ],
+    "term": [
+      "First significant figure",
+      "Första värdesiffran"
+    ],
+    "definition": [
+      "The first significant figure is the first digit other than zero when reading from the left.",
+      "Den första värdesiffran är den första siffran från vänster som inte är noll."
+    ],
+    "idea": [
+      "For a positive integer, find the place of the first significant figure. Mark neighbouring multiples of that place on a number line. Choose the closer one. A next digit of 5 or more means round up. Fill all later places with zeros. Single digits stay unchanged.",
+      "För ett positivt heltal hittar du först den första värdesiffrans position. Markera närmaste multiplar av positionsvärdet på tallinjen. Välj den som ligger närmast. Om nästa siffra är minst 5 avrundar du uppåt. Fyll följande platser med nollor. Ensiffriga tal ändras inte."
+    ],
+    "example": [
+      "9650 lies between 9000 and 10000. The 6 rounds 9 thousands up to 10 thousands. Carry into the next place to get 10000. In 42167 the 2 keeps 4, giving 40000. Test candidates for 7000 by rounding each to one significant figure. 6812 gives 7000 but 6412 gives 6000.",
+      "9650 ligger mellan 9000 och 10000. Sexan gör att 9 tusental avrundas till 10 tusental. Växla till ett tiotusental, alltså 10000. I 42167 gör tvåan att fyran står kvar och ger 40000. Testa vilka tal som ger 7000 med en värdesiffra. 6812 ger 7000 men 6412 ger 6000."
+    ],
+    "questions": [
+      [
+        "What is the first significant figure in 40702?",
+        "Vilken är den första värdesiffran i 40702?",
+        "4",
+        "4",
+        "7",
+        "7",
+        "2",
+        "2",
+        "Start at the left edge.",
+        "Börja längst till vänster."
+      ],
+      [
+        "What is the first significant figure worth in 6381?",
+        "Vilket värde har den första värdesiffran i 6381?",
+        "6000",
+        "6000",
+        "6",
+        "6",
+        "600",
+        "600",
+        "The 6 occupies the thousands place.",
+        "Sexan står på tusentalsplatsen."
+      ],
+      [
+        "Which neighbours bracket 732 on a number line marked in hundreds?",
+        "Vilka grannvärden omger 732 på en tallinje graderad i hundratal?",
+        "700 and 800",
+        "700 och 800",
+        "730 and 740",
+        "730 och 740",
+        "600 and 700",
+        "600 och 700",
+        "Seven hundreds start the interval and eight hundreds end it.",
+        "Intervallet börjar vid sju hundratal och slutar vid åtta."
+      ],
+      [
+        "What is 85 rounded to one significant figure?",
+        "Vad blir 85 avrundat till en värdesiffra?",
+        "90",
+        "90",
+        "80",
+        "80",
+        "100",
+        "100",
+        "The 5 puts 85 halfway, so choose the higher ten.",
+        "Femman placerar 85 mitt emellan, så välj det högre tiotalet."
+      ],
+      [
+        "Which estimate gives 34192 visitors to one significant figure?",
+        "Vad blir 34192 besökare avrundat till en värdesiffra?",
+        "30000",
+        "30000",
+        "34000",
+        "34000",
+        "40000",
+        "40000",
+        "The next digit is 4. Keep 3 and write four zeros.",
+        "Nästa siffra är 4. Behåll 3 och skriv fyra nollor."
+      ],
+      [
+        "What does 983 become to one significant figure?",
+        "Vad blir 983 med en värdesiffra?",
+        "1000",
+        "1000",
+        "900",
+        "900",
+        "980",
+        "980",
+        "Nine hundreds round up to ten hundreds because 8 exceeds 5.",
+        "Nio hundratal avrundas till tio hundratal eftersom 8 är större än 5."
+      ],
+      [
+        "Which integer rounds to 5000 at one significant figure?",
+        "Vilket heltal avrundas till 5000 med en värdesiffra?",
+        "4512",
+        "4512",
+        "4499",
+        "4499",
+        "5500",
+        "5500",
+        "The 5 after the 4 raises four thousands to five.",
+        "Femman efter fyran höjer fyra tusental till fem."
+      ],
+      [
+        "What is 7 rounded to one significant figure?",
+        "Vad blir 7 avrundat till en värdesiffra?",
+        "7",
+        "7",
+        "10",
+        "10",
+        "0",
+        "0",
+        "Seven already has just one digit.",
+        "Sju har redan bara en siffra."
+      ]
+    ],
+    "uses": [
+      [
+        "first significant figure"
+      ],
+      [
+        "place of the first significant figure"
+      ],
+      [
+        "neighbouring multiples"
+      ],
+      [
+        "round up",
+        "fill all later places with zeros",
+        "place of the first significant figure",
+        "next digit"
+      ],
+      [
+        "place of the first significant figure",
+        "next digit",
+        "later places"
+      ],
+      [
+        "round up",
+        "fill all later places with zeros",
+        "place of the first significant figure",
+        "next digit",
+        "carry into the next place"
+      ],
+      [
+        "test candidates",
+        "one significant figure",
+        "place of the first significant figure",
+        "next digit",
+        "fill all later places with zeros"
+      ],
+      [
+        "single digits"
+      ]
+    ]
+  }
+}

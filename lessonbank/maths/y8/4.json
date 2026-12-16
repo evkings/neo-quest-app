@@ -1,0 +1,213 @@
+{
+  "id": "maths.y8.estimation-and-rounding.004",
+  "subject": "maths",
+  "year": 8,
+  "unit": "estimation-and-rounding",
+  "order": 4,
+  "title": [
+    "Choose decimal precision",
+    "Välj antal decimaler"
+  ],
+  "prerequisites": [
+    "maths.y8.estimation-and-rounding.001",
+    "maths.y8.estimation-and-rounding.002",
+    "maths.y8.estimation-and-rounding.003"
+  ],
+  "oakLessonSlug": "rounding-to-any-number-of-decimal-places",
+  "status": "live",
+  "built": "2026-12-16",
+  "live": "2026-12-16",
+  "file": "y8/4.json",
+  "age": "12-13",
+  "keyStage": "ks3",
+  "unitTitle": "Estimation and rounding",
+  "unitOrder": 1,
+  "lessonOrder": 4,
+  "version": 1,
+  "difficulty": 8,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "rounding-to-any-number-of-decimal-places",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/rounding-to-any-number-of-decimal-places",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "6cb86a5aee99af40ca79ec131490978fe3cd0eb4c0297338ccd22d62c02003aa"
+  },
+  "content": {
+    "slug": "rounding-to-any-number-of-decimal-places",
+    "title": [
+      "Choose decimal precision",
+      "Välj antal decimaler"
+    ],
+    "term": [
+      "Rounding unit",
+      "Avrundningsenhet"
+    ],
+    "definition": [
+      "The rounding unit is the value of one step at the last place kept. Count decimal places up to and including the 1 in the rounding unit.",
+      "Avrundningsenheten är värdet av ett steg på den sista plats du behåller. Räkna decimalerna till och med ettan i avrundningsenheten."
+    ],
+    "idea": [
+      "Keep the requested digits after the point, including final zeros. Check the next original digit directly. Never round in stages. For 5 or more, raise the last kept digit by one. Carry through nines. Positive results cover half a unit each way, including only the lower endpoint.",
+      "Behåll önskat antal decimaler, även slutnollor. Läs nästa ursprungliga siffra direkt. Avrunda aldrig i flera steg. Vid minst 5 höjer du sista behållna siffran med ett. Växla vid nior. För positiva resultat går intervallet en halv enhet åt varje håll. Bara den nedre gränsen ingår."
+    ],
+    "example": [
+      "In 0.01 the 1 is two places after the point. In 1.2949 the third digit 4 gives 1.29. Subtract half the step for the lower endpoint. 1.29 − 0.005 = 1.285. Add half for the upper endpoint. 1.29 + 0.005 = 1.295. To four places, the fifth digit 5 in 3.199956 carries through three nines to give 3.2000.",
+      "I 0,01 står ettan som andra decimal. I 1,2949 ger fyran 1,29. Dra bort halva steget för nedre gränsen. 1,29 − 0,005 = 1,285. Lägg till halva steget för övre gränsen. 1,29 + 0,005 = 1,295. I 3,199956 gör femte decimalen 5 att tre nior växlas. Med fyra decimaler blir det 3,2000."
+    ],
+    "questions": [
+      [
+        "What is 5.649 rounded to 1 decimal place?",
+        "Vad blir 5,649 avrundat till 1 decimal?",
+        "5.6",
+        "5,6",
+        "5.7",
+        "5,7",
+        "5.5",
+        "5,5",
+        "The next digit is 4. Choose the lower neighbour, 5.6.",
+        "Nästa siffra är 4. Välj det lägre grannvärdet, 5,6."
+      ],
+      [
+        "Which digit decides the rounding of 0.0948 to two decimal places?",
+        "Vilken siffra avgör avrundningen av 0,0948 till två decimaler?",
+        "4",
+        "4",
+        "8",
+        "8",
+        "9",
+        "9",
+        "Read the original third digit, 4. Rounding in stages could wrongly turn that 4 into a 5.",
+        "Läs den ursprungliga tredje decimalen 4. Avrundning i flera steg kan felaktigt göra fyran till en femma."
+      ],
+      [
+        "What is 2.309957 rounded to 4 decimal places?",
+        "Vad blir 2,309957 avrundat till 4 decimaler?",
+        "2.3100",
+        "2,3100",
+        "2.3099",
+        "2,3099",
+        "2.3101",
+        "2,3101",
+        "The fifth digit is 5. Carry through both nines and keep four decimal places.",
+        "Femte decimalen är 5. Växla båda niorna och behåll fyra decimaler."
+      ],
+      [
+        "A sensor records 8.127643 m. Which display in metres correctly keeps five decimal places after rounding?",
+        "En givare visar 8,127643 m. Vilket värde i meter är rätt avrundat till fem decimaler?",
+        "8.12764",
+        "8,12764",
+        "8.12765",
+        "8,12765",
+        "8.12763",
+        "8,12763",
+        "The sixth digit 3 leaves the fifth digit 4 unchanged.",
+        "Sjätte decimalen 3 lämnar femte decimalen 4 oförändrad."
+      ],
+      [
+        "Which original rounds to 1.0000 at four decimal places?",
+        "Vilket ursprungligt tal avrundas till 1,0000 med fyra decimaler?",
+        "0.99999",
+        "0,99999",
+        "0.99994",
+        "0,99994",
+        "1.00006",
+        "1,00006",
+        "The fifth 9 carries through four nines. The other results are 0.9999 and 1.0001.",
+        "Den femte nian gör att fyra nior växlas. De andra resultaten är 0,9999 och 1,0001."
+      ],
+      [
+        "How many decimal places in metres show steps of 0.001 m?",
+        "Hur många decimaler i meter visar steg på 0,001 m?",
+        "3",
+        "3",
+        "2",
+        "2",
+        "4",
+        "4",
+        "The 1 occupies the third place after the point.",
+        "Ettan står på tredje platsen efter kommat."
+      ],
+      [
+        "What is the smallest positive length rounding to 4.6 m at one decimal place?",
+        "Vilken är den minsta positiva längd som avrundas till 4,6 m med en decimal?",
+        "4.55 m",
+        "4,55 m",
+        "4.50 m",
+        "4,50 m",
+        "4.59 m",
+        "4,59 m",
+        "Go half a step of 0.1 m down from 4.6 m.",
+        "Gå ett halvt steg på 0,1 m nedåt från 4,6 m."
+      ],
+      [
+        "Which reading rounds to 6.24 at two decimal places?",
+        "Vilket mätvärde avrundas till 6,24 med två decimaler?",
+        "6.2449",
+        "6,2449",
+        "6.245",
+        "6,245",
+        "6.2349",
+        "6,2349",
+        "Include 6.235 and exclude 6.245. The reading 6.2449 lies inside that interval, so it rounds to 6.24.",
+        "Ta med 6,235 men uteslut 6,245. Värdet 6,2449 ligger i intervallet och avrundas därför till 6,24."
+      ]
+    ],
+    "uses": [
+      [
+        "requested digits",
+        "next original digit"
+      ],
+      [
+        "requested digits",
+        "next original digit"
+      ],
+      [
+        "requested digits",
+        "next original digit",
+        "carry through nines",
+        "final zeros"
+      ],
+      [
+        "requested digits",
+        "next original digit"
+      ],
+      [
+        "requested digits",
+        "next original digit",
+        "carry through nines",
+        "final zeros"
+      ],
+      [
+        "count decimal places up to and including the 1 in the rounding unit"
+      ],
+      [
+        "lower endpoint",
+        "rounding unit",
+        "subtract half the step"
+      ],
+      [
+        "rounding unit",
+        "subtract half the step for the lower endpoint",
+        "add half for the upper endpoint",
+        "including only the lower endpoint",
+        "next original digit"
+      ]
+    ]
+  }
+}
