@@ -1,0 +1,766 @@
+{
+  "unit": "maths.geometry-ks3.polygon-decks",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.polygon-decks.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.polygon-decks",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "geometry.angles.polygon"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "geometry.angles.line180"
+      ],
+      "title": {
+        "en": "Corners of a deck",
+        "sv": "Plattformens hörn"
+      },
+      "summary": {
+        "en": "Use triangles to find angle sums and equal corners in regular polygons.",
+        "sv": "Använd trianglar för att hitta vinkelsummor och vinklar i regelbundna månghörningar."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.polygon-decks-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.polygon-decks-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.polygon-decks-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.polygon-decks-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.polygon-decks-card0",
+          "skill": "geometry.angles.polygon",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "triangle-sum"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Three corners, one line",
+                "sv": "Tre hörn på en linje"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "polygon",
+                  "values": [
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Imagine tearing off the three corners of a paper triangle. Fit them side by side along the dashed line. They fill a straight angle, so the angles inside total 180°.",
+                "sv": "Tänk dig att du river av de tre hörnen på en papperstriangel. Lägg dem bredvid varandra längs den streckade linjen. De bildar en rak vinkel, så vinkelsumman är 180°."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.polygon-decks-card1",
+          "skill": "geometry.angles.polygon",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                4
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "interior"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Split a deck",
+                "sv": "Dela en plattform"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "polygon",
+                  "values": [
+                    4
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A polygon is a closed shape with straight sides. Its interior angles are the corners inside. A diagonal joins two corners that are not neighbours, splitting this four-sided deck into two triangles.",
+                "sv": "En månghörning är en sluten figur med raka sidor. De inre vinklarna finns i hörnen på insidan. En diagonal går mellan två hörn som inte ligger intill varandra och delar fyrhörningen i två trianglar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.polygon-decks-card2",
+          "skill": "geometry.angles.polygon",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                5
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "triangulation"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A fan of triangles",
+                "sv": "En solfjäder av trianglar"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "polygon",
+                  "values": [
+                    5
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "For a polygon with n sides, draw diagonals inside without crossing. You get n − 2 triangles, so the sum is (n − 2) × 180°. A pentagon has five sides and a hexagon has six.",
+                "sv": "Dra diagonaler inuti en månghörning med n sidor utan att de korsar varandra. Det blir n − 2 trianglar, så vinkelsumman är (n − 2) × 180°. En femhörning har fem sidor och en sexhörning har sex."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.polygon-decks-card3",
+          "skill": "geometry.angles.polygon",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                6
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "regular"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Share the sum",
+                "sv": "Dela summan"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "polygon",
+                  "values": [
+                    6
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A regular polygon has equal sides and equal interior angles. Divide the angle sum by the number of corners to find one angle. For unequal angles, subtract all known angles to find a missing one.",
+                "sv": "I en regelbunden månghörning är alla sidor lika långa och alla vinklar lika stora. Dela vinkelsumman med antalet hörn för att hitta en vinkel. Om vinklarna är olika kan du dra bort alla kända vinklar för att hitta den sista."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.polygon-decks-card4",
+          "skill": "geometry.angles.polygon",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                5
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "A regular pentagon splits into 5 − 2 = 3 triangles. The sum is 3 × 180° = 540°. Each angle is 540° ÷ 5 = 108°.",
+                "sv": "En regelbunden femhörning delas i 5 − 2 = 3 trianglar. Summan är 3 × 180° = 540°. Varje vinkel är 540° ÷ 5 = 108°."
+              },
+              "card": {
+                "heading": {
+                  "en": "Five equal corners",
+                  "sv": "Fem lika stora vinklar"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "polygon",
+                    "values": [
+                      5
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.polygon-decks-card5",
+          "skill": "geometry.angles.polygon",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                6
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "A regular hexagon has 6 − 2 = 4 triangles. Each angle is (4 × 180°) ÷ 6 = …",
+                "sv": "En regelbunden sexhörning delas i 6 − 2 = 4 trianglar. Varje vinkel är (4 × 180°) ÷ 6 = …"
+              },
+              "card": {
+                "heading": {
+                  "en": "Six sides this time",
+                  "sv": "Nu har vi sex sidor"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "polygon",
+                    "values": [
+                      6
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.polygon-decks-explore",
+          "type": "tapReveal",
+          "skill": "geometry.angles.polygon",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                3
+              ]
+            }
+          },
+          "uses": [
+            "triangle-sum",
+            "interior",
+            "triangulation",
+            "regular"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Four sides",
+                "sv": "Fyra sidor"
+              },
+              "reveal": {
+                "en": "Two triangles give 360° altogether.",
+                "sv": "Två trianglar ger sammanlagt 360°."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "polygon",
+                  "values": [
+                    4
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Seven sides",
+                "sv": "Sju sidor"
+              },
+              "reveal": {
+                "en": "Adding three sides adds three triangles and another 540°.",
+                "sv": "Tre extra sidor ger tre extra trianglar och ytterligare 540°."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "polygon",
+                  "values": [
+                    7
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.polygon-decks-q1",
+          "skill": "geometry.angles.polygon",
+          "type": "check",
+          "uses": [
+            "triangle-sum",
+            "interior",
+            "triangulation",
+            "regular"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                6
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A regular deck has 6 sides. How many degrees is one interior angle?",
+              "sv": "En regelbunden plattform har 6 sidor. Hur många grader är en inre vinkel?"
+            },
+            "kind": "number",
+            "answer": 120
+          },
+          "hints": [
+            {
+              "en": "You need one corner, not the whole sum.",
+              "sv": "Du söker ett hörn i stället för hela summan."
+            },
+            {
+              "en": "Find the sum using triangles, then share it equally among all corners.",
+              "sv": "Hitta summan med trianglar och fördela den lika mellan alla hörn."
+            },
+            {
+              "en": "Share the sum of 720° between 6 corners to get 120° each.",
+              "sv": "Fördela summan 720° på 6 hörn. Varje vinkel blir 120°."
+            }
+          ],
+          "feedback": {
+            "en": "Share the sum of 720° between 6 corners to get 120° each.",
+            "sv": "Fördela summan 720° på 6 hörn. Varje vinkel blir 120°."
+          }
+        },
+        {
+          "id": "geom.polygon-decks-q2",
+          "skill": "geometry.angles.polygon",
+          "type": "check",
+          "uses": [
+            "triangle-sum",
+            "interior",
+            "triangulation",
+            "regular"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                3,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A triangular sail has angles of 45° and 45°. How many degrees is the third angle?",
+              "sv": "Ett triangelformat segel har vinklarna 45° och 45°. Hur många grader är den tredje vinkeln?"
+            },
+            "kind": "number",
+            "answer": 90
+          },
+          "hints": [
+            {
+              "en": "Start with the two known corners.",
+              "sv": "Börja med de två kända vinklarna."
+            },
+            {
+              "en": "Remove both from a straight angle.",
+              "sv": "Dra bort båda från en rak vinkel."
+            },
+            {
+              "en": "The third angle is 180° − 45° − 45° = 90°.",
+              "sv": "Den tredje vinkeln är 180° − 45° − 45° = 90°."
+            }
+          ],
+          "feedback": {
+            "en": "The third angle is 180° − 45° − 45° = 90°.",
+            "sv": "Den tredje vinkeln är 180° − 45° − 45° = 90°."
+          }
+        },
+        {
+          "id": "geom.polygon-decks-q3",
+          "skill": "geometry.angles.polygon",
+          "type": "check",
+          "uses": [
+            "triangle-sum",
+            "interior",
+            "triangulation",
+            "regular"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                7
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Draw all diagonals from one corner of a regular seven-sided deck. How many triangles do you get?",
+              "sv": "Dra alla diagonaler från ett hörn i en regelbunden sjuhörning. Hur många trianglar får du?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "options": [
+              {
+                "en": "Seven triangles",
+                "sv": "Sju trianglar"
+              },
+              {
+                "en": "Five triangles",
+                "sv": "Fem trianglar"
+              },
+              {
+                "en": "Four triangles",
+                "sv": "Fyra trianglar"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Separate the regions from their dividing lines.",
+              "sv": "Skilj delarna från linjerna som delar upp dem."
+            },
+            {
+              "en": "Use the side count and the triangle rule.",
+              "sv": "Utgå från antalet sidor och regeln för trianglar."
+            },
+            {
+              "en": "Two fewer than seven gives five triangles.",
+              "sv": "Två färre än sju ger fem trianglar."
+            }
+          ],
+          "feedback": {
+            "en": "Two fewer than seven gives five triangles.",
+            "sv": "Två färre än sju ger fem trianglar."
+          }
+        },
+        {
+          "id": "geom.polygon-decks-q4",
+          "skill": "geometry.angles.polygon",
+          "type": "check",
+          "uses": [
+            "triangle-sum",
+            "interior",
+            "triangulation",
+            "regular"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                4
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A polygon has 4 sides. What is its interior angle sum in degrees?",
+              "sv": "En fyrhörning har 4 sidor. Hur många grader är vinkelsumman?"
+            },
+            "kind": "number",
+            "answer": 360
+          },
+          "hints": [
+            {
+              "en": "Count triangles, not corners.",
+              "sv": "Räkna trianglar i stället för hörn."
+            },
+            {
+              "en": "Use two fewer triangles than sides.",
+              "sv": "Antalet trianglar är två mindre än antalet sidor."
+            },
+            {
+              "en": "Each triangle adds a straight angle, giving 360° altogether.",
+              "sv": "Varje triangel bidrar med en rak vinkel. Totalt blir det 360°."
+            }
+          ],
+          "feedback": {
+            "en": "Each triangle adds a straight angle, giving 360° altogether.",
+            "sv": "Varje triangel bidrar med en rak vinkel. Totalt blir det 360°."
+          }
+        },
+        {
+          "id": "geom.polygon-decks-q5",
+          "skill": "geometry.angles.polygon",
+          "type": "check",
+          "uses": [
+            "triangle-sum",
+            "interior",
+            "triangulation",
+            "regular"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                7
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A polygon has 7 sides. What is its interior angle sum in degrees?",
+              "sv": "En sjuhörning har 7 sidor. Hur många grader är vinkelsumman?"
+            },
+            "kind": "number",
+            "answer": 900
+          },
+          "hints": [
+            {
+              "en": "Count triangles, not corners.",
+              "sv": "Räkna trianglar i stället för hörn."
+            },
+            {
+              "en": "Use two fewer triangles than sides.",
+              "sv": "Antalet trianglar är två mindre än antalet sidor."
+            },
+            {
+              "en": "Each triangle adds a straight angle, giving 900° altogether.",
+              "sv": "Varje triangel bidrar med en rak vinkel. Totalt blir det 900°."
+            }
+          ],
+          "feedback": {
+            "en": "Each triangle adds a straight angle, giving 900° altogether.",
+            "sv": "Varje triangel bidrar med en rak vinkel. Totalt blir det 900°."
+          }
+        },
+        {
+          "id": "geom.polygon-decks-q6",
+          "skill": "geometry.angles.polygon",
+          "type": "check",
+          "uses": [
+            "triangle-sum",
+            "interior",
+            "triangulation",
+            "regular"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                8
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A regular deck has eight sides. Why divide the angle sum by eight to find each angle?",
+              "sv": "Plattformen är en regelbunden åttahörning. Varför kan du dela vinkelsumman med åtta för att få varje vinkel?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "options": [
+              {
+                "en": "It has eight diagonals",
+                "sv": "Den har åtta diagonaler"
+              },
+              {
+                "en": "It splits into eight triangles from one corner",
+                "sv": "Den delas i åtta trianglar från ett hörn"
+              },
+              {
+                "en": "All its angles are equal",
+                "sv": "Alla vinklar är lika stora"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Think about what sharing equally assumes.",
+              "sv": "Tänk på vad som krävs för att dela lika."
+            },
+            {
+              "en": "Compare the corners, not the diagonal count.",
+              "sv": "Jämför hörnen i stället för att räkna diagonaler."
+            },
+            {
+              "en": "Regular polygons have equal angles, so every corner gets the same share.",
+              "sv": "I en regelbunden månghörning är vinklarna lika stora. Varje hörn får samma andel."
+            }
+          ],
+          "feedback": {
+            "en": "Regular polygons have equal angles, so every corner gets the same share.",
+            "sv": "I en regelbunden månghörning är vinklarna lika stora. Varje hörn får samma andel."
+          }
+        },
+        {
+          "id": "geom.polygon-decks-q7",
+          "skill": "geometry.angles.polygon",
+          "type": "check",
+          "uses": [
+            "triangle-sum",
+            "interior",
+            "triangulation",
+            "regular"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "polygon",
+              "values": [
+                8
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A regular deck has 8 sides. How many degrees is one interior angle?",
+              "sv": "En regelbunden plattform har 8 sidor. Hur många grader är en inre vinkel?"
+            },
+            "kind": "number",
+            "answer": 135
+          },
+          "hints": [
+            {
+              "en": "You need one corner, not the whole sum.",
+              "sv": "Du söker ett hörn i stället för hela summan."
+            },
+            {
+              "en": "Find the sum using triangles, then share it equally among all corners.",
+              "sv": "Hitta summan med trianglar och fördela den lika mellan alla hörn."
+            },
+            {
+              "en": "Share the sum of 1080° between 8 corners to get 135° each.",
+              "sv": "Fördela summan 1080° på 8 hörn. Varje vinkel blir 135°."
+            }
+          ],
+          "feedback": {
+            "en": "Share the sum of 1080° between 8 corners to get 135° each.",
+            "sv": "Fördela summan 1080° på 8 hörn. Varje vinkel blir 135°."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-2",
+      "lessons": [
+        "maths.geometry-ks3.polygon-decks.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

@@ -1,0 +1,863 @@
+{
+  "unit": "maths.geometry-ks3.panel-area",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.panel-area.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.panel-area",
+      "level": 7,
+      "minutes": 16,
+      "skills": [
+        "measurement.area.panels"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "measurement.perimeter.calculate"
+      ],
+      "title": {
+        "en": "Cut panels to fit",
+        "sv": "Skär till skivor"
+      },
+      "summary": {
+        "en": "Calculate areas of sloping panels and decks with a corner missing.",
+        "sv": "Beräkna arean av sneda skivor och plattformar där ett hörn saknas."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.panel-area-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.panel-area-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.panel-area-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.panel-area-q7",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.panel-area-card0",
+          "skill": "measurement.area.panels",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                6,
+                3,
+                6
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "parallelogram"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Slide the end across",
+                "sv": "Flytta änden"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "panel",
+                  "values": [
+                    6,
+                    3,
+                    6
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Area counts the square metres (m²) covering a panel. A parallelogram has two pairs of parallel sides. Move the end triangle across to make a rectangle, so area = base × perpendicular height, measured at 90° to the base.",
+                "sv": "Arean anger hur många kvadratmeter (m²) som täcker skivan. En parallellogram har två par parallella sidor. Flytta triangeln i änden så får du en rektangel med arean bas × höjd, där höjden mäts i 90° mot basen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.panel-area-card1",
+          "skill": "measurement.area.panels",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                6,
+                3,
+                0
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "triangle-area"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Half a panel",
+                "sv": "En halv skiva"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "panel",
+                  "values": [
+                    6,
+                    3,
+                    0
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Two matching triangles fit together to make a parallelogram. One triangle has area base × height ÷ 2. Use the dashed height, even when the edge slopes.",
+                "sv": "Två likadana trianglar kan bilda en parallellogram. En triangel har arean bas × höjd ÷ 2. Använd den streckade höjden även när kanten lutar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.panel-area-card2",
+          "skill": "measurement.area.panels",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                8,
+                3,
+                4
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "trapezium"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Two different widths",
+                "sv": "Två olika bredder"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "panel",
+                  "values": [
+                    8,
+                    3,
+                    4
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A trapezium has a pair of parallel sides. Turn a copy halfway round and join the sloping edges to make a parallelogram. One copy has area (top + bottom) ÷ 2 × height, using the average width.",
+                "sv": "En parallelltrapets har ett par parallella sidor. Vrid en kopia ett halvt varv och lägg ihop de sneda kanterna så får du en parallellogram. En trapets har arean (övre bas + undre bas) ÷ 2 × höjd, alltså medelbredden gånger höjden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.panel-area-card3",
+          "skill": "measurement.area.panels",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "notch",
+              "values": [
+                8,
+                5,
+                3,
+                2
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "compound"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A missing corner",
+                "sv": "Ett hörn saknas"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "notch",
+                  "values": [
+                    8,
+                    5,
+                    3,
+                    2
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A compound shape combines simpler shapes. Add areas of parts that do not overlap. For this L-shaped deck, take the whole rectangle and subtract the missing rectangle.",
+                "sv": "En sammansatt figur består av enklare figurer. Lägg ihop areorna av delar som inte överlappar. För den L-formade plattformen kan du ta hela rektangelns area minus arean av hörnet som saknas."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.panel-area-card4",
+          "skill": "measurement.area.panels",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "notch",
+              "values": [
+                8,
+                5,
+                3,
+                2
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The full deck covers 8 × 5 = 40 m². The gap takes 3 × 2 = 6 m². That leaves 40 − 6 = 34 m².",
+                "sv": "Hela plattformen täcker 8 × 5 = 40 m². Öppningen tar 3 × 2 = 6 m². Kvar blir 40 − 6 = 34 m²."
+              },
+              "card": {
+                "heading": {
+                  "en": "Room for a ramp",
+                  "sv": "Plats för en ramp"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "notch",
+                    "values": [
+                      8,
+                      5,
+                      3,
+                      2
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.panel-area-card5",
+          "skill": "measurement.area.panels",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                10,
+                4,
+                6
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The average width is (10 + 6) ÷ 2 = 8 m. The trapezium covers 8 × 4 = … m².",
+                "sv": "Medelbredden är (10 + 6) ÷ 2 = 8 m. Parallelltrapetsens area är 8 × 4 = … m²."
+              },
+              "card": {
+                "heading": {
+                  "en": "Average the bases",
+                  "sv": "Ta basernas medelvärde"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "panel",
+                    "values": [
+                      10,
+                      4,
+                      6
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.panel-area-explore",
+          "type": "tapReveal",
+          "skill": "measurement.area.panels",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                6,
+                3,
+                6
+              ]
+            }
+          },
+          "uses": [
+            "parallelogram",
+            "triangle-area",
+            "trapezium",
+            "compound"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Keep the top",
+                "sv": "Behåll överkanten"
+              },
+              "reveal": {
+                "en": "With equal bases the panel covers 8 × 4 = 32 m².",
+                "sv": "Med lika långa baser täcker skivan 8 × 4 = 32 m²."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "panel",
+                  "values": [
+                    8,
+                    4,
+                    8
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Shrink it to a point",
+                "sv": "Gör överkanten till en punkt"
+              },
+              "reveal": {
+                "en": "The triangle keeps the height but covers only 16 m².",
+                "sv": "Triangeln har samma höjd men täcker bara 16 m²."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "panel",
+                  "values": [
+                    8,
+                    4,
+                    0
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.panel-area-q1",
+          "skill": "measurement.area.panels",
+          "type": "check",
+          "uses": [
+            "parallelogram",
+            "triangle-area",
+            "trapezium",
+            "compound"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                10,
+                4,
+                6
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A trapezium has parallel sides 10 m and 6 m and height 4 m. What is its area in m²?",
+              "sv": "En parallelltrapets har parallella sidor på 10 m och 6 m och höjden 4 m. Hur stor är arean i m²?"
+            },
+            "kind": "number",
+            "answer": 32
+          },
+          "hints": [
+            {
+              "en": "Both parallel sides matter.",
+              "sv": "Båda parallella sidorna behövs."
+            },
+            {
+              "en": "Find their average before multiplying by the height.",
+              "sv": "Ta medelvärdet av längderna innan du multiplicerar med höjden."
+            },
+            {
+              "en": "The average width is 8 m, giving 8 × 4 = 32 m².",
+              "sv": "Medelbredden är 8 m, så arean är 8 × 4 = 32 m²."
+            }
+          ],
+          "feedback": {
+            "en": "The average width is 8 m, giving 8 × 4 = 32 m².",
+            "sv": "Medelbredden är 8 m, så arean är 8 × 4 = 32 m²."
+          }
+        },
+        {
+          "id": "geom.panel-area-q2",
+          "skill": "measurement.area.panels",
+          "type": "check",
+          "uses": [
+            "parallelogram",
+            "triangle-area",
+            "trapezium",
+            "compound"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                8,
+                5,
+                0
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A triangular sail has base 8 m and perpendicular height 5 m. What is its area in m²?",
+              "sv": "Ett triangelformat segel har basen 8 m och höjden 5 m vinkelrätt mot basen. Hur stor är arean i m²?"
+            },
+            "kind": "number",
+            "answer": 20
+          },
+          "hints": [
+            {
+              "en": "Think about two matching sails.",
+              "sv": "Tänk på två likadana segel."
+            },
+            {
+              "en": "The product of base and height covers both.",
+              "sv": "Basen gånger höjden täcker båda."
+            },
+            {
+              "en": "One sail covers half of 8 × 5, which is 20 m².",
+              "sv": "Ett segel täcker hälften av 8 × 5, alltså 20 m²."
+            }
+          ],
+          "feedback": {
+            "en": "One sail covers half of 8 × 5, which is 20 m².",
+            "sv": "Ett segel täcker hälften av 8 × 5, alltså 20 m²."
+          }
+        },
+        {
+          "id": "geom.panel-area-q3",
+          "skill": "measurement.area.panels",
+          "type": "check",
+          "uses": [
+            "parallelogram",
+            "triangle-area",
+            "trapezium",
+            "compound"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                9,
+                4,
+                9
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which length is the height for the horizontal base of a parallelogram?",
+              "sv": "Vilken längd är höjden till en vågrät bas i en parallellogram?"
+            },
+            "kind": "mcq",
+            "answer": 0,
+            "options": [
+              {
+                "en": "The perpendicular gap",
+                "sv": "Det vinkelräta avståndet"
+              },
+              {
+                "en": "A sloping side",
+                "sv": "En sned sida"
+              },
+              {
+                "en": "The top edge",
+                "sv": "Överkanten"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Find the small square in the diagram.",
+              "sv": "Leta efter den lilla kvadraten i bilden."
+            },
+            {
+              "en": "Check the angle where the length meets the base.",
+              "sv": "Kontrollera vinkeln där sträckan möter basen."
+            },
+            {
+              "en": "Height meets the base at a right angle, so it spans the perpendicular gap.",
+              "sv": "Höjden möter basen i rät vinkel och visar det vinkelräta avståndet."
+            }
+          ],
+          "feedback": {
+            "en": "Height meets the base at a right angle, so it spans the perpendicular gap.",
+            "sv": "Höjden möter basen i rät vinkel och visar det vinkelräta avståndet."
+          }
+        },
+        {
+          "id": "geom.panel-area-q4",
+          "skill": "measurement.area.panels",
+          "type": "check",
+          "uses": [
+            "parallelogram",
+            "triangle-area",
+            "trapezium",
+            "compound"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                9,
+                4,
+                9
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A parallelogram has base 9 m and height 4 m. What is its area in m²?",
+              "sv": "En parallellogram har basen 9 m och höjden 4 m. Hur stor är arean i m²?"
+            },
+            "kind": "number",
+            "answer": 36
+          },
+          "hints": [
+            {
+              "en": "Imagine sliding the end triangle across.",
+              "sv": "Tänk dig att du flyttar triangeln till andra änden."
+            },
+            {
+              "en": "Use the entire rectangle you made.",
+              "sv": "Använd hela rektangeln du fick."
+            },
+            {
+              "en": "The rectangle covers 9 × 4 = 36 m².",
+              "sv": "Rektangeln täcker 9 × 4 = 36 m²."
+            }
+          ],
+          "feedback": {
+            "en": "The rectangle covers 9 × 4 = 36 m².",
+            "sv": "Rektangeln täcker 9 × 4 = 36 m²."
+          }
+        },
+        {
+          "id": "geom.panel-area-q5",
+          "skill": "measurement.area.panels",
+          "type": "check",
+          "uses": [
+            "parallelogram",
+            "triangle-area",
+            "trapezium",
+            "compound"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "notch",
+              "values": [
+                9,
+                6,
+                3,
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A 9 m by 6 m deck loses a rectangular corner measuring 3 m by 2 m. What area remains in m²?",
+              "sv": "En plattform mäter 9 m × 6 m. Ett hörn på 3 m × 2 m tas bort. Hur stor area återstår i m²?"
+            },
+            "kind": "number",
+            "answer": 48
+          },
+          "hints": [
+            {
+              "en": "The dashed corner is missing.",
+              "sv": "Det streckade hörnet saknas."
+            },
+            {
+              "en": "Calculate both areas before subtracting.",
+              "sv": "Beräkna båda areorna innan du subtraherar."
+            },
+            {
+              "en": "The remaining area is 54 − 6 = 48 m².",
+              "sv": "Arean som är kvar är 54 − 6 = 48 m²."
+            }
+          ],
+          "feedback": {
+            "en": "The remaining area is 54 − 6 = 48 m².",
+            "sv": "Arean som är kvar är 54 − 6 = 48 m²."
+          }
+        },
+        {
+          "id": "geom.panel-area-q6",
+          "skill": "measurement.area.panels",
+          "type": "check",
+          "uses": [
+            "parallelogram",
+            "triangle-area",
+            "trapezium",
+            "compound"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                10,
+                5,
+                4
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A trapezium has parallel sides of 10 m and 4 m. Which width should you multiply by the height?",
+              "sv": "En parallelltrapets har parallella sidor på 10 m och 4 m. Vilken bredd multiplicerar du med höjden?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "options": [
+              {
+                "en": "The sum, 14 m",
+                "sv": "Summan, 14 m"
+              },
+              {
+                "en": "The average, 7 m",
+                "sv": "Medelvärdet, 7 m"
+              },
+              {
+                "en": "The difference, 6 m",
+                "sv": "Skillnaden, 6 m"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Picture two matching trapezia joined together.",
+              "sv": "Tänk dig två likadana trapetser intill varandra."
+            },
+            {
+              "en": "Share the combined base between both pieces.",
+              "sv": "Fördela den sammanlagda basen på båda delarna."
+            },
+            {
+              "en": "Half the sum of the widths is 7 m.",
+              "sv": "Hälften av summan av bredderna är 7 m."
+            }
+          ],
+          "feedback": {
+            "en": "Half the sum of the widths is 7 m.",
+            "sv": "Hälften av summan av bredderna är 7 m."
+          }
+        },
+        {
+          "id": "geom.panel-area-q7",
+          "skill": "measurement.area.panels",
+          "type": "check",
+          "uses": [
+            "parallelogram",
+            "triangle-area",
+            "trapezium",
+            "compound"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "panel",
+              "values": [
+                12,
+                5,
+                8
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A trapezium has parallel sides 12 m and 8 m and height 5 m. What is its area in m²?",
+              "sv": "En parallelltrapets har parallella sidor på 12 m och 8 m och höjden 5 m. Hur stor är arean i m²?"
+            },
+            "kind": "number",
+            "answer": 50
+          },
+          "hints": [
+            {
+              "en": "Both parallel sides matter.",
+              "sv": "Båda parallella sidorna behövs."
+            },
+            {
+              "en": "Find their average before multiplying by the height.",
+              "sv": "Ta medelvärdet av längderna innan du multiplicerar med höjden."
+            },
+            {
+              "en": "The average width is 10 m, giving 10 × 5 = 50 m².",
+              "sv": "Medelbredden är 10 m, så arean är 10 × 5 = 50 m²."
+            }
+          ],
+          "feedback": {
+            "en": "The average width is 10 m, giving 10 × 5 = 50 m².",
+            "sv": "Medelbredden är 10 m, så arean är 10 × 5 = 50 m²."
+          }
+        },
+        {
+          "id": "geom.panel-area-q8",
+          "skill": "measurement.area.panels",
+          "type": "check",
+          "uses": [
+            "parallelogram",
+            "triangle-area",
+            "trapezium",
+            "compound"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "notch",
+              "values": [
+                12,
+                7,
+                4,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A 12 m by 7 m deck loses a rectangular corner measuring 4 m by 3 m. What area remains in m²?",
+              "sv": "En plattform mäter 12 m × 7 m. Ett hörn på 4 m × 3 m tas bort. Hur stor area återstår i m²?"
+            },
+            "kind": "number",
+            "answer": 72
+          },
+          "hints": [
+            {
+              "en": "The dashed corner is missing.",
+              "sv": "Det streckade hörnet saknas."
+            },
+            {
+              "en": "Calculate both areas before subtracting.",
+              "sv": "Beräkna båda areorna innan du subtraherar."
+            },
+            {
+              "en": "The remaining area is 84 − 12 = 72 m².",
+              "sv": "Arean som är kvar är 84 − 12 = 72 m²."
+            }
+          ],
+          "feedback": {
+            "en": "The remaining area is 84 − 12 = 72 m².",
+            "sv": "Arean som är kvar är 84 − 12 = 72 m²."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-3",
+      "lessons": [
+        "maths.geometry-ks3.panel-area.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}
