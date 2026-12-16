@@ -1,0 +1,840 @@
+{
+  "unit": "maths.geometry-ks3.prism",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.prism.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.prism",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "measurement.volume.prisms"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "measurement.area.calculate"
+      ],
+      "title": {
+        "en": "Inside a ramp",
+        "sv": "Inuti en ramp"
+      },
+      "summary": {
+        "en": "Find the volume and surface area of boxes and triangular ramps.",
+        "sv": "Beräkna volym och begränsningsarea för lådor och triangelformade ramper."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.prism-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.prism-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.prism-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.prism-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.prism-card0",
+          "skill": "measurement.volume.prisms",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "box",
+              "values": [
+                4,
+                3,
+                6
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "cuboid"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Fill a box",
+                "sv": "Fyll en låda"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "box",
+                  "values": [
+                    4,
+                    3,
+                    6
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Volume counts the cubic metres (m³) inside a solid. A cuboid has six rectangular faces and becomes a cube with equal edges. Multiply width × height × length to count the cubes in all layers.",
+                "sv": "Volymen anger hur många kubikmeter (m³) som ryms i en kropp. Ett rätblock har sex rektangulära sidoytor och blir en kub om alla kanter är lika långa. Multiplicera bredd × höjd × längd för att räkna kuberna i alla lager."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.prism-card1",
+          "skill": "measurement.volume.prisms",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "prism",
+              "values": [
+                4,
+                3,
+                6,
+                5
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "section"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Slice the ramp",
+                "sv": "Skär genom rampen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "prism",
+                  "values": [
+                    4,
+                    3,
+                    6,
+                    5
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A straight prism has identical ends and the same cross-section all the way along. Here the cross-section is a triangle with area base × height ÷ 2. Multiply this area by the prism length for volume.",
+                "sv": "Ett rakt prisma har likadana ändytor och samma tvärsnitt hela vägen. Här är tvärsnittet en triangel med arean bas × höjd ÷ 2. Multiplicera arean med prismats längd för att få volymen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.prism-card2",
+          "skill": "measurement.volume.prisms",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "box",
+              "values": [
+                4,
+                3,
+                6
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "surface"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Wrap every face",
+                "sv": "Täck alla sidoytor"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "box",
+                  "values": [
+                    4,
+                    3,
+                    6
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Surface area counts all the outside faces in square metres (m²), including the bottom. A cuboid has three matching pairs. Find the front, side and top areas, then double their sum.",
+                "sv": "Begränsningsarean är den sammanlagda arean av alla ytor, även undersidan, i kvadratmeter (m²). Rätblocket har tre par lika stora ytor. Lägg ihop framsidans, sidans och ovansidans areor och dubbla summan."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.prism-card3",
+          "skill": "measurement.volume.prisms",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "prism",
+              "values": [
+                4,
+                3,
+                6,
+                5
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "triangular-prism"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Wrap the ramp",
+                "sv": "Klä in rampen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "prism",
+                  "values": [
+                    4,
+                    3,
+                    6,
+                    5
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A triangular prism has two triangular ends and three rectangular faces. Perimeter means distance around the triangle. For total surface area, add both end areas to perimeter × length.",
+                "sv": "Ett triangulärt prisma har två triangelformade ändytor och tre rektanglar. Omkretsen är sträckan runt triangeln. För att få begränsningsarean lägger du ihop båda ändytornas areor med omkretsen gånger längden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.prism-card4",
+          "skill": "measurement.volume.prisms",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "prism",
+              "values": [
+                4,
+                3,
+                6,
+                5
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Each end covers 4 × 3 ÷ 2 = 6 m². Volume is 6 × 6 = 36 m³. Surface area is 12 + (4 + 3 + 5) × 6 = 84 m².",
+                "sv": "Varje ändyta är 4 × 3 ÷ 2 = 6 m². Volymen är 6 × 6 = 36 m³. Begränsningsarean är 12 + (4 + 3 + 5) × 6 = 84 m²."
+              },
+              "card": {
+                "heading": {
+                  "en": "Inside and outside",
+                  "sv": "Inuti och utanpå"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "prism",
+                    "values": [
+                      4,
+                      3,
+                      6,
+                      5
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.prism-card5",
+          "skill": "measurement.volume.prisms",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "box",
+              "values": [
+                4,
+                3,
+                5
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "A closed box has face areas of 12, 15 and 20 m² in pairs. Total surface area is twice (12 + 15 + 20) = … m².",
+                "sv": "En stängd låda har sidoytor på 12, 15 och 20 m² i par. Begränsningsarean är dubbla summan (12 + 15 + 20) = … m²."
+              },
+              "card": {
+                "heading": {
+                  "en": "Three pairs",
+                  "sv": "Tre par"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "box",
+                    "values": [
+                      4,
+                      3,
+                      5
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.prism-explore",
+          "type": "tapReveal",
+          "skill": "measurement.volume.prisms",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "box",
+              "values": [
+                4,
+                3,
+                6
+              ]
+            }
+          },
+          "uses": [
+            "cuboid",
+            "section",
+            "surface",
+            "triangular-prism"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Full box",
+                "sv": "Hel låda"
+              },
+              "reveal": {
+                "en": "The rectangular end covers 12 m². Six layers give 72 m³.",
+                "sv": "Den rektangulära ändytan är 12 m². Sex lager ger 72 m³."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "box",
+                  "values": [
+                    4,
+                    3,
+                    6
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Slice diagonally",
+                "sv": "Dela diagonalt"
+              },
+              "reveal": {
+                "en": "A diagonal cut along the box gives two identical ramps of 36 m³ each.",
+                "sv": "Ett diagonalt snitt längs lådan ger två likadana ramper på 36 m³ var."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "prism",
+                  "values": [
+                    4,
+                    3,
+                    6,
+                    5
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.prism-q1",
+          "skill": "measurement.volume.prisms",
+          "type": "check",
+          "uses": [
+            "cuboid",
+            "section",
+            "surface",
+            "triangular-prism"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "box",
+              "values": [
+                4,
+                3,
+                5
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A closed cuboid measures 4 m × 3 m × 5 m. What is its total surface area in m²?",
+              "sv": "Ett slutet rätblock mäter 4 m × 3 m × 5 m. Hur stor är begränsningsarean i m²?"
+            },
+            "kind": "number",
+            "answer": 94,
+            "hint": {
+              "en": "A closed cuboid has hidden faces too.",
+              "sv": "Ett slutet rätblock har också dolda ytor."
+            }
+          },
+          "hints": [
+            {
+              "en": "A closed cuboid has hidden faces too.",
+              "sv": "Ett slutet rätblock har också dolda ytor."
+            },
+            {
+              "en": "Pair the front with the back and repeat for the other faces.",
+              "sv": "Para ihop framsidan med baksidan och gör likadant med resten."
+            },
+            {
+              "en": "Double the sum of the three different face areas to get 94 m².",
+              "sv": "Dubbla summan av de tre olika sidoytornas areor så får du 94 m²."
+            }
+          ],
+          "feedback": {
+            "en": "Double the sum of the three different face areas to get 94 m².",
+            "sv": "Dubbla summan av de tre olika sidoytornas areor så får du 94 m²."
+          }
+        },
+        {
+          "id": "geom.prism-q2",
+          "skill": "measurement.volume.prisms",
+          "type": "check",
+          "uses": [
+            "cuboid",
+            "section",
+            "surface",
+            "triangular-prism"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "box",
+              "values": [
+                4,
+                3,
+                5
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A cuboid measures 4 m × 3 m × 5 m. What is its volume in m³?",
+              "sv": "Ett rätblock mäter 4 m × 3 m × 5 m. Hur stor är volymen i m³?"
+            },
+            "kind": "number",
+            "answer": 60,
+            "hint": {
+              "en": "Think of filling the cuboid one layer at a time.",
+              "sv": "Tänk dig att du fyller ett rätblock lager för lager."
+            }
+          },
+          "hints": [
+            {
+              "en": "Think of filling the cuboid one layer at a time.",
+              "sv": "Tänk dig att du fyller ett rätblock lager för lager."
+            },
+            {
+              "en": "Multiply the end area by the length.",
+              "sv": "Multiplicera ändytans area med längden."
+            },
+            {
+              "en": "The box holds 4 × 3 × 5 = 60 m³.",
+              "sv": "Lådan rymmer 4 × 3 × 5 = 60 m³."
+            }
+          ],
+          "feedback": {
+            "en": "The box holds 4 × 3 × 5 = 60 m³.",
+            "sv": "Lådan rymmer 4 × 3 × 5 = 60 m³."
+          }
+        },
+        {
+          "id": "geom.prism-q3",
+          "skill": "measurement.volume.prisms",
+          "type": "check",
+          "uses": [
+            "cuboid",
+            "section",
+            "surface",
+            "triangular-prism"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "prism",
+              "values": [
+                4,
+                3,
+                8,
+                5
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which faces form the complete surface of a closed triangular prism?",
+              "sv": "Vilka ytor bildar hela ytan på ett slutet triangulärt prisma?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "options": [
+              {
+                "en": "Three triangles and two rectangles",
+                "sv": "Tre trianglar och två rektanglar"
+              },
+              {
+                "en": "Two triangles and two rectangles",
+                "sv": "Två trianglar och två rektanglar"
+              },
+              {
+                "en": "Two triangles and three rectangles",
+                "sv": "Två trianglar och tre rektanglar"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Include the face resting on the ground.",
+              "sv": "Ta med ytan som ligger mot marken."
+            },
+            {
+              "en": "Each edge of the triangular end leads to a long face.",
+              "sv": "Varje kant på den triangelformade ändytan hör till en lång sidoyta."
+            },
+            {
+              "en": "Each end is a triangle and each of its three edges borders a rectangle.",
+              "sv": "Ändytorna är trianglar. Varje kant på triangeln gränsar till en rektangel."
+            }
+          ],
+          "feedback": {
+            "en": "Each end is a triangle and each of its three edges borders a rectangle.",
+            "sv": "Ändytorna är trianglar. Varje kant på triangeln gränsar till en rektangel."
+          }
+        },
+        {
+          "id": "geom.prism-q4",
+          "skill": "measurement.volume.prisms",
+          "type": "check",
+          "uses": [
+            "cuboid",
+            "section",
+            "surface",
+            "triangular-prism"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "prism",
+              "values": [
+                4,
+                3,
+                8,
+                5
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A ramp has triangular ends with base 4 m and height 3 m. Its length is 8 m. What is its volume in m³?",
+              "sv": "En ramp har triangelformade ändytor med basen 4 m och höjden 3 m. Längden är 8 m. Hur stor är volymen i m³?"
+            },
+            "kind": "number",
+            "answer": 48,
+            "hint": {
+              "en": "Use the perpendicular height of the ramp end.",
+              "sv": "Använd höjden vinkelrätt mot basen på rampens ändyta."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use the perpendicular height of the ramp end.",
+              "sv": "Använd höjden vinkelrätt mot basen på rampens ändyta."
+            },
+            {
+              "en": "Find half the rectangular end area before multiplying by length.",
+              "sv": "Halvera rektangelns area innan du multiplicerar med längden."
+            },
+            {
+              "en": "Half the matching box volume gives 48 m³.",
+              "sv": "Halva rätblockets volym ger 48 m³."
+            }
+          ],
+          "feedback": {
+            "en": "Half the matching box volume gives 48 m³.",
+            "sv": "Halva rätblockets volym ger 48 m³."
+          }
+        },
+        {
+          "id": "geom.prism-q5",
+          "skill": "measurement.volume.prisms",
+          "type": "check",
+          "uses": [
+            "cuboid",
+            "section",
+            "surface",
+            "triangular-prism"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "box",
+              "values": [
+                3,
+                3,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A cube has edges of 3 m. What is its volume in m³?",
+              "sv": "En kub har kanten 3 m. Hur stor är volymen i m³?"
+            },
+            "kind": "number",
+            "answer": 27,
+            "hint": {
+              "en": "A cube has equal edges in all directions.",
+              "sv": "En kub har lika långa kanter i alla riktningar."
+            }
+          },
+          "hints": [
+            {
+              "en": "A cube has equal edges in all directions.",
+              "sv": "En kub har lika långa kanter i alla riktningar."
+            },
+            {
+              "en": "Count the layers as well as the squares in one layer.",
+              "sv": "Räkna både lagren och rutorna i varje lager."
+            },
+            {
+              "en": "The volume is 3 × 3 × 3 = 27 m³.",
+              "sv": "Volymen är 3 × 3 × 3 = 27 m³."
+            }
+          ],
+          "feedback": {
+            "en": "The volume is 3 × 3 × 3 = 27 m³.",
+            "sv": "Volymen är 3 × 3 × 3 = 27 m³."
+          }
+        },
+        {
+          "id": "geom.prism-q6",
+          "skill": "measurement.volume.prisms",
+          "type": "check",
+          "uses": [
+            "cuboid",
+            "section",
+            "surface",
+            "triangular-prism"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "prism",
+              "values": [
+                4,
+                3,
+                7,
+                5
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A triangular prism has end perimeter 12 m and length 7 m. Which calculation covers only the rectangular faces in m²?",
+              "sv": "Ett triangulärt prisma har längden 7 m. Ändytans omkrets är 12 m. Vilken beräkning ger enbart rektanglarnas sammanlagda area i m²?"
+            },
+            "kind": "mcq",
+            "answer": 0,
+            "options": [
+              {
+                "en": "12 times 7",
+                "sv": "12 gånger 7"
+              },
+              {
+                "en": "The sum of 12 and 7",
+                "sv": "Summan av 12 och 7"
+              },
+              {
+                "en": "Half of 12 times 7",
+                "sv": "Hälften av 12 gånger 7"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Imagine opening the three rectangles into one strip.",
+              "sv": "Tänk dig att du viker ut rektanglarna till en remsa."
+            },
+            {
+              "en": "The strip wraps once around the end.",
+              "sv": "Remsan når ett varv runt ändytan."
+            },
+            {
+              "en": "Perimeter times length covers all three rectangles.",
+              "sv": "Omkretsen gånger längden ger alla tre rektanglarnas area."
+            }
+          ],
+          "feedback": {
+            "en": "Perimeter times length covers all three rectangles.",
+            "sv": "Omkretsen gånger längden ger alla tre rektanglarnas area."
+          }
+        },
+        {
+          "id": "geom.prism-q7",
+          "skill": "measurement.volume.prisms",
+          "type": "check",
+          "uses": [
+            "cuboid",
+            "section",
+            "surface",
+            "triangular-prism"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "prism",
+              "values": [
+                4,
+                3,
+                7,
+                5
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A triangular prism is 7 m long. Each end has area 6 m² and perimeter 12 m. What is its total surface area in m²?",
+              "sv": "Ett triangulärt prisma är 7 m långt. Varje ändyta har arean 6 m² och omkretsen 12 m. Hur stor är begränsningsarean i m²?"
+            },
+            "kind": "number",
+            "answer": 96,
+            "hint": {
+              "en": "Include both ends in the surface area of the prism.",
+              "sv": "Båda ändytorna ingår i begränsningsarean."
+            }
+          },
+          "hints": [
+            {
+              "en": "Include both ends in the surface area of the prism.",
+              "sv": "Båda ändytorna ingår i begränsningsarean."
+            },
+            {
+              "en": "Add two end areas to the product of perimeter and length.",
+              "sv": "Lägg till båda ändytornas areor till omkretsen gånger längden."
+            },
+            {
+              "en": "The complete surface covers 6 + 6 + 12 × 7 = 96 m².",
+              "sv": "Hela ytan täcker 6 + 6 + 12 × 7 = 96 m²."
+            }
+          ],
+          "feedback": {
+            "en": "The complete surface covers 6 + 6 + 12 × 7 = 96 m².",
+            "sv": "Hela ytan täcker 6 + 6 + 12 × 7 = 96 m²."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-5",
+      "lessons": [
+        "maths.geometry-ks3.prism.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

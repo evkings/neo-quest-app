@@ -1,0 +1,815 @@
+{
+  "unit": "maths.geometry-ks3.wheel",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.wheel.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.wheel",
+      "level": 7,
+      "minutes": 16,
+      "skills": [
+        "measurement.circle.measures"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "measurement.perimeter.calculate"
+      ],
+      "title": {
+        "en": "One turn of a wheel",
+        "sv": "Ett varv med hjulet"
+      },
+      "summary": {
+        "en": "Calculate circumference and area using radius, diameter and pi.",
+        "sv": "Beräkna omkrets och area med radie, diameter och pi."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.wheel-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.wheel-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.wheel-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.wheel-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.wheel-card0",
+          "skill": "measurement.circle.measures",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                5,
+                0
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "radius"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Centre to rim",
+                "sv": "Från mitten till kanten"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "wheel",
+                  "values": [
+                    5,
+                    0
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Every point on a circle is equally far from its centre. That distance is the radius, r. A scooter wheel with a radius of 5 cm reaches 5 cm in every direction.",
+                "sv": "Alla punkter på cirkeln ligger lika långt från mitten. Avståndet kallas radie, r. På ett sparkcykelhjul med radien 5 cm är det 5 cm ut till kanten åt alla håll."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.wheel-card1",
+          "skill": "measurement.circle.measures",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                10,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "diameter"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Straight across",
+                "sv": "Rakt över"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "wheel",
+                  "values": [
+                    10,
+                    1
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The diameter, d, crosses the centre from rim to rim. It spans two radii, so d = 2 × r. Halve the diameter to get the radius.",
+                "sv": "Diametern, d, går från kant till kant genom mitten. Det är två radier, så d = 2 × r. Halvera diametern för att få radien."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.wheel-card2",
+          "skill": "measurement.circle.measures",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                10,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "circumference"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Unroll the rim",
+                "sv": "Rulla ut kanten"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "wheel",
+                  "values": [
+                    10,
+                    1
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The circumference is the distance around a circle, or one roll without slipping. Dividing it by the diameter always gives pi (π), about 3.14. So circumference = π × d.",
+                "sv": "Omkretsen är sträckan runt cirkeln, lika långt som hjulet rullar på ett varv utan att slira. Omkretsen delad med diametern ger alltid pi (π), ungefär 3,14. Alltså är omkretsen π × d."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.wheel-card3",
+          "skill": "measurement.circle.measures",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                5,
+                0,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "circle-area"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Cover the wheel",
+                "sv": "Täck hela hjulet"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "wheel",
+                  "values": [
+                    5,
+                    0,
+                    1
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Area measures the whole disc inside the rim. Use π × r², where r² means r × r. A radius in cm gives area in cm².",
+                "sv": "Arean mäter hela ytan innanför kanten. Använd π × r², där r² betyder r × r. Om radien anges i cm blir arean i cm²."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.wheel-card4",
+          "skill": "measurement.circle.measures",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                5,
+                0,
+                1
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Radius 5 cm gives diameter 10 cm. Circumference ≈ 3.14 × 10 = 31.4 cm. Area is 3.14 × 25 = 78.5 cm².",
+                "sv": "Radien 5 cm ger diametern 10 cm. Omkretsen ≈ 3,14 × 10 = 31,4 cm. Arean blir 3,14 × 25 = 78,5 cm²."
+              },
+              "card": {
+                "heading": {
+                  "en": "Two measures",
+                  "sv": "Två mått"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "wheel",
+                    "values": [
+                      5,
+                      0,
+                      1
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.wheel-card5",
+          "skill": "measurement.circle.measures",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                8,
+                1,
+                1
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "A diameter of 8 cm gives a radius of 4 cm. Using 3.14 for π, area is 3.14 × 16 = … cm².",
+                "sv": "En diameter på 8 cm ger radien 4 cm. Med π ≈ 3,14 blir arean 3,14 × 16 = … cm²."
+              },
+              "card": {
+                "heading": {
+                  "en": "Start across the middle",
+                  "sv": "Börja med diametern"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "wheel",
+                    "values": [
+                      8,
+                      1,
+                      1
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.wheel-explore",
+          "type": "tapReveal",
+          "skill": "measurement.circle.measures",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                5,
+                0
+              ]
+            }
+          },
+          "uses": [
+            "radius",
+            "diameter",
+            "circumference",
+            "circle-area"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Stretch a spoke",
+                "sv": "Förläng en eker"
+              },
+              "reveal": {
+                "en": "A spoke reaches 6 cm from the centre to the rim.",
+                "sv": "En eker går 6 cm från mitten till kanten."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "wheel",
+                  "values": [
+                    6,
+                    0
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Cross the wheel",
+                "sv": "Tvärs över hjulet"
+              },
+              "reveal": {
+                "en": "Two opposite spokes span a diameter of 12 cm.",
+                "sv": "Två ekrar mitt emot varandra ger diametern 12 cm."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "wheel",
+                  "values": [
+                    12,
+                    1
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.wheel-q1",
+          "skill": "measurement.circle.measures",
+          "type": "check",
+          "uses": [
+            "radius",
+            "diameter",
+            "circumference",
+            "circle-area"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                8,
+                1,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A disc has diameter 8 cm. Use 3.14 for π. What is its area in cm²?",
+              "sv": "En skiva har diametern 8 cm. Använd 3,14 för π. Hur stor är arean i cm²?"
+            },
+            "kind": "number",
+            "answer": 50.24,
+            "hint": {
+              "en": "Check which length gets squared for the area of a disc.",
+              "sv": "Tänk på vilken längd som ska kvadreras för att få arean."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check which length gets squared for the area of a disc.",
+              "sv": "Tänk på vilken längd som ska kvadreras för att få arean."
+            },
+            {
+              "en": "Halve the full width before multiplying the radius by itself.",
+              "sv": "Halvera hela bredden innan du multiplicerar radien med sig själv."
+            },
+            {
+              "en": "Pi times the radius squared gives 50.24 cm².",
+              "sv": "Pi gånger radien i kvadrat ger 50,24 cm²."
+            }
+          ],
+          "feedback": {
+            "en": "Pi times the radius squared gives 50.24 cm².",
+            "sv": "Pi gånger radien i kvadrat ger 50,24 cm²."
+          }
+        },
+        {
+          "id": "geom.wheel-q2",
+          "skill": "measurement.circle.measures",
+          "type": "check",
+          "uses": [
+            "radius",
+            "diameter",
+            "circumference",
+            "circle-area"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                7,
+                0
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A wheel has radius 7 cm. What is its diameter in cm?",
+              "sv": "Ett hjul har radien 7 cm. Hur lång är diametern i cm?"
+            },
+            "kind": "number",
+            "answer": 14,
+            "hint": {
+              "en": "Trace the diameter through the wheel centre.",
+              "sv": "Följ diametern genom hjulets mitt."
+            }
+          },
+          "hints": [
+            {
+              "en": "Trace the diameter through the wheel centre.",
+              "sv": "Följ diametern genom hjulets mitt."
+            },
+            {
+              "en": "Count the lengths from centre to rim along that line.",
+              "sv": "Räkna sträckorna från mitten till kanten längs linjen."
+            },
+            {
+              "en": "Two radii give 7 + 7 = 14 cm.",
+              "sv": "Två radier ger 7 + 7 = 14 cm."
+            }
+          ],
+          "feedback": {
+            "en": "Two radii give 7 + 7 = 14 cm.",
+            "sv": "Två radier ger 7 + 7 = 14 cm."
+          }
+        },
+        {
+          "id": "geom.wheel-q3",
+          "skill": "measurement.circle.measures",
+          "type": "check",
+          "uses": [
+            "radius",
+            "diameter",
+            "circumference",
+            "circle-area"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                18,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A round hatch measures 18 cm across its centre. What is the radius in cm?",
+              "sv": "En rund lucka mäter 18 cm tvärs över mitten. Hur lång är radien i cm?"
+            },
+            "kind": "number",
+            "answer": 9,
+            "hint": {
+              "en": "The hatch measurement runs all the way across.",
+              "sv": "Den givna sträckan går tvärs över hela luckan."
+            }
+          },
+          "hints": [
+            {
+              "en": "The hatch measurement runs all the way across.",
+              "sv": "Den givna sträckan går tvärs över hela luckan."
+            },
+            {
+              "en": "Stop at the midpoint.",
+              "sv": "Stanna halvvägs."
+            },
+            {
+              "en": "Half the diameter gives a radius of 9 cm.",
+              "sv": "Halva diametern ger radien 9 cm."
+            }
+          ],
+          "feedback": {
+            "en": "Half the diameter gives a radius of 9 cm.",
+            "sv": "Halva diametern ger radien 9 cm."
+          }
+        },
+        {
+          "id": "geom.wheel-q4",
+          "skill": "measurement.circle.measures",
+          "type": "check",
+          "uses": [
+            "radius",
+            "diameter",
+            "circumference",
+            "circle-area"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                20,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which measure tells you how far a wheel rolls in one turn without slipping?",
+              "sv": "Vilket mått visar hur långt ett hjul rullar på ett varv utan att slira?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "options": [
+              {
+                "en": "The area",
+                "sv": "Arean"
+              },
+              {
+                "en": "The circumference",
+                "sv": "Omkretsen"
+              },
+              {
+                "en": "The diameter",
+                "sv": "Diametern"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Follow the part touching the ground.",
+              "sv": "Följ delen som rör vid marken."
+            },
+            {
+              "en": "Imagine unwrapping a strip from the rim.",
+              "sv": "Tänk dig att du lossar ett band runt kanten."
+            },
+            {
+              "en": "One turn lays out the circumference along the ground.",
+              "sv": "På ett varv rullar hjulet en sträcka som är lika lång som omkretsen."
+            }
+          ],
+          "feedback": {
+            "en": "One turn lays out the circumference along the ground.",
+            "sv": "På ett varv rullar hjulet en sträcka som är lika lång som omkretsen."
+          }
+        },
+        {
+          "id": "geom.wheel-q5",
+          "skill": "measurement.circle.measures",
+          "type": "check",
+          "uses": [
+            "radius",
+            "diameter",
+            "circumference",
+            "circle-area"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                20,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A wheel has diameter 20 cm. Use 3.14 for π. What is its circumference in cm?",
+              "sv": "Ett hjul har diametern 20 cm. Använd 3,14 för π. Hur stor är omkretsen i cm?"
+            },
+            "kind": "number",
+            "answer": 62.8,
+            "hint": {
+              "en": "Circumference measures the distance around the rim.",
+              "sv": "Omkretsen mäter sträckan runt kanten."
+            }
+          },
+          "hints": [
+            {
+              "en": "Circumference measures the distance around the rim.",
+              "sv": "Omkretsen mäter sträckan runt kanten."
+            },
+            {
+              "en": "Use the full width with pi.",
+              "sv": "Använd hela bredden tillsammans med pi."
+            },
+            {
+              "en": "Multiply 3.14 × 20 to get 62.8 cm.",
+              "sv": "Beräkna 3,14 × 20 så får du 62,8 cm."
+            }
+          ],
+          "feedback": {
+            "en": "Multiply 3.14 × 20 to get 62.8 cm.",
+            "sv": "Beräkna 3,14 × 20 så får du 62,8 cm."
+          }
+        },
+        {
+          "id": "geom.wheel-q6",
+          "skill": "measurement.circle.measures",
+          "type": "check",
+          "uses": [
+            "radius",
+            "diameter",
+            "circumference",
+            "circle-area"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                3,
+                0,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A sticker has radius 3 cm. Which calculation gives its area in cm²?",
+              "sv": "Ett runt klistermärke har radien 3 cm. Vilken beräkning ger arean i cm²?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "options": [
+              {
+                "en": "Pi times 3",
+                "sv": "Pi gånger 3"
+              },
+              {
+                "en": "Pi times 6",
+                "sv": "Pi gånger 6"
+              },
+              {
+                "en": "Pi times 3 times 3",
+                "sv": "Pi gånger 3 gånger 3"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Check the square in the unit.",
+              "sv": "Lägg märke till tvåan i enheten."
+            },
+            {
+              "en": "Which calculation uses the radius twice as a factor?",
+              "sv": "I vilken beräkning är radien en faktor två gånger?"
+            },
+            {
+              "en": "Area uses the radius squared, so multiply pi by 3 × 3.",
+              "sv": "Arean bygger på radien i kvadrat, så multiplicera pi med 3 × 3."
+            }
+          ],
+          "feedback": {
+            "en": "Area uses the radius squared, so multiply pi by 3 × 3.",
+            "sv": "Arean bygger på radien i kvadrat, så multiplicera pi med 3 × 3."
+          }
+        },
+        {
+          "id": "geom.wheel-q7",
+          "skill": "measurement.circle.measures",
+          "type": "check",
+          "uses": [
+            "radius",
+            "diameter",
+            "circumference",
+            "circle-area"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "wheel",
+              "values": [
+                5,
+                0
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A wheel has radius 5 cm. Use 3.14 for π. How far in cm does it roll in three turns without slipping?",
+              "sv": "Ett hjul har radien 5 cm. Använd 3,14 för π. Hur långt i cm rullar hjulet på tre varv utan att slira?"
+            },
+            "kind": "number",
+            "answer": 94.2,
+            "hint": {
+              "en": "Use the radius to find the full width of the wheel.",
+              "sv": "Använd hjulets radie för att hitta hela bredden."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use the radius to find the full width of the wheel.",
+              "sv": "Använd hjulets radie för att hitta hela bredden."
+            },
+            {
+              "en": "Find the distance for one turn, then triple it.",
+              "sv": "Beräkna sträckan för ett varv och tredubbla den sedan."
+            },
+            {
+              "en": "Three turns give three times the circumference, or 94.2 cm.",
+              "sv": "Tre varv ger tre gånger omkretsen, alltså 94,2 cm."
+            }
+          ],
+          "feedback": {
+            "en": "Three turns give three times the circumference, or 94.2 cm.",
+            "sv": "Tre varv ger tre gånger omkretsen, alltså 94,2 cm."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-4",
+      "lessons": [
+        "maths.geometry-ks3.wheel.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

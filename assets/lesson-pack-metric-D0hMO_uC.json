@@ -1,0 +1,807 @@
+{
+  "unit": "maths.geometry-ks3.metric",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.metric.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.metric",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "measurement.units.dimensions"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "measurement.units.convert"
+      ],
+      "title": {
+        "en": "From tiles to tanks",
+        "sv": "Från plattor till tankar"
+      },
+      "summary": {
+        "en": "Convert lengths, areas, volumes and capacity using metric units.",
+        "sv": "Omvandla längd, area och volym mellan olika enheter."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.metric-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.metric-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.metric-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.metric-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.metric-card0",
+          "skill": "measurement.units.dimensions",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                1,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "metric-length"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Count the gaps",
+                "sv": "Räkna mellanrummen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "metric",
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A metre (m) has 10 decimetres (dm) or 100 centimetres (cm). One centimetre has 10 millimetres (mm). Multiply to count smaller units and divide to go back.",
+                "sv": "En meter (m) är 10 decimeter (dm) eller 100 centimeter (cm). En centimeter är 10 millimeter (mm). Multiplicera när du byter till mindre enheter och dividera när du byter tillbaka."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.metric-card1",
+          "skill": "measurement.units.dimensions",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "square-units"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Across and up",
+                "sv": "På bredden och höjden"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "metric",
+                  "values": [
+                    2,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A square metre is a square with sides of one metre. Count 100 rows of 100 centimetre squares. That gives 1 m² = 10 000 cm² because both directions change units.",
+                "sv": "En kvadratmeter är en kvadrat med sidan en meter. Den har 100 rader med 100 kvadratcentimeter i varje. Alltså är 1 m² = 10 000 cm² eftersom båda längderna byter enhet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.metric-card2",
+          "skill": "measurement.units.dimensions",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                3,
+                2
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "cubic-units"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Stack the layers",
+                "sv": "Stapla lagren"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "metric",
+                  "values": [
+                    3,
+                    2
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A cubic decimetre has edges of 10 cm. Each layer holds 10 × 10 cubes with edges of 1 cm. Ten layers give 1 dm³ = 1 000 cm³.",
+                "sv": "En kubikdecimeter har kanter på 10 cm. Varje lager rymmer 10 × 10 kuber med kanten 1 cm. Tio lager ger 1 dm³ = 1 000 cm³."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.metric-card3",
+          "skill": "measurement.units.dimensions",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                3,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "capacity"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Water in a tank",
+                "sv": "Vatten i en tank"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "metric",
+                  "values": [
+                    3,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Capacity tells you how much liquid fits inside. One litre (L) equals 1 dm³ or 1 000 millilitres (mL), and 1 mL equals 1 cm³. A cubic metre holds 10 × 10 × 10 = 1 000 L.",
+                "sv": "Volymen visar hur mycket vätska som ryms. En liter (L) är 1 dm³ eller 1 000 milliliter (mL), och 1 mL är 1 cm³. En kubikmeter rymmer 10 × 10 × 10 = 1 000 L."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.metric-card4",
+          "skill": "measurement.units.dimensions",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "One square metre needs 10 000 centimetre squares. So 3 m² = 3 × 10 000 = 30 000 cm².",
+                "sv": "En kvadratmeter rymmer 10 000 rutor på en kvadratcentimeter. Därför är 3 m² = 3 × 10 000 = 30 000 cm²."
+              },
+              "card": {
+                "heading": {
+                  "en": "Tile the pool deck",
+                  "sv": "Plattor vid poolen"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "metric",
+                    "values": [
+                      2,
+                      3
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.metric-card5",
+          "skill": "measurement.units.dimensions",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                3,
+                3
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Each tank holds one cubic metre. In litres the pair holds 2 × 1 000 = … L.",
+                "sv": "Varje tank rymmer en kubikmeter. Tillsammans rymmer de 2 × 1 000 = … L."
+              },
+              "card": {
+                "heading": {
+                  "en": "Fill two tanks",
+                  "sv": "Fyll två tankar"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "metric",
+                    "values": [
+                      3,
+                      3
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.metric-explore",
+          "type": "tapReveal",
+          "skill": "measurement.units.dimensions",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                1,
+                3
+              ]
+            }
+          },
+          "uses": [
+            "metric-length",
+            "square-units",
+            "cubic-units",
+            "capacity"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Along one edge",
+                "sv": "Längs en kant"
+              },
+              "reveal": {
+                "en": "A decimetre contains ten centimetres.",
+                "sv": "En decimeter är tio centimeter."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "metric",
+                  "values": [
+                    1,
+                    2
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Across one face",
+                "sv": "Över en hel sida"
+              },
+              "reveal": {
+                "en": "The square has ten rows of ten centimetre squares, making a hundred.",
+                "sv": "Kvadraten har tio rader med tio kvadratcentimeter i varje, alltså hundra."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "metric",
+                  "values": [
+                    2,
+                    2
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.metric-q1",
+          "skill": "measurement.units.dimensions",
+          "type": "check",
+          "uses": [
+            "metric-length",
+            "square-units",
+            "cubic-units",
+            "capacity"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                3,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A tank holds 2 m³. How many litres is that?",
+              "sv": "En tank rymmer 2 m³. Hur många liter är det?"
+            },
+            "kind": "number",
+            "answer": 2000,
+            "hint": {
+              "en": "Picture the tank filled with cubes holding one litre each.",
+              "sv": "Tänk dig att varje kub i tanken rymmer en liter."
+            }
+          },
+          "hints": [
+            {
+              "en": "Picture the tank filled with cubes holding one litre each.",
+              "sv": "Tänk dig att varje kub i tanken rymmer en liter."
+            },
+            {
+              "en": "Count the layers in each cubic metre.",
+              "sv": "Räkna lagren i varje kubikmeter."
+            },
+            {
+              "en": "Each cubic metre holds a thousand litres, giving 2000 L.",
+              "sv": "Varje kubikmeter rymmer tusen liter, så det blir 2000 L."
+            }
+          ],
+          "feedback": {
+            "en": "Each cubic metre holds a thousand litres, giving 2000 L.",
+            "sv": "Varje kubikmeter rymmer tusen liter, så det blir 2000 L."
+          }
+        },
+        {
+          "id": "geom.metric-q2",
+          "skill": "measurement.units.dimensions",
+          "type": "check",
+          "uses": [
+            "metric-length",
+            "square-units",
+            "cubic-units",
+            "capacity"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                1,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A rope is 4 m long. How long is it in cm?",
+              "sv": "Ett rep är 4 m långt. Hur långt är det i cm?"
+            },
+            "kind": "number",
+            "answer": 400,
+            "hint": {
+              "en": "Each metre of rope contains a hundred centimetres.",
+              "sv": "Varje meter rep är hundra centimeter."
+            }
+          },
+          "hints": [
+            {
+              "en": "Each metre of rope contains a hundred centimetres.",
+              "sv": "Varje meter rep är hundra centimeter."
+            },
+            {
+              "en": "Only one direction changes units.",
+              "sv": "Bara en längd byter enhet."
+            },
+            {
+              "en": "Each metre contains a hundred centimetres, giving 400 cm.",
+              "sv": "Varje meter är hundra centimeter, så det blir 400 cm."
+            }
+          ],
+          "feedback": {
+            "en": "Each metre contains a hundred centimetres, giving 400 cm.",
+            "sv": "Varje meter är hundra centimeter, så det blir 400 cm."
+          }
+        },
+        {
+          "id": "geom.metric-q3",
+          "skill": "measurement.units.dimensions",
+          "type": "check",
+          "uses": [
+            "metric-length",
+            "square-units",
+            "cubic-units",
+            "capacity"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                1,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A scooter grip measures 160 mm. How long is it in cm?",
+              "sv": "Ett handtag på en sparkcykel är 160 mm långt. Hur långt är det i cm?"
+            },
+            "kind": "number",
+            "answer": 16,
+            "hint": {
+              "en": "Think about how many millimetres make a centimetre on the grip.",
+              "sv": "Tänk på hur många millimeter som ryms i en centimeter på ett handtag."
+            }
+          },
+          "hints": [
+            {
+              "en": "Think about how many millimetres make a centimetre on the grip.",
+              "sv": "Tänk på hur många millimeter som ryms i en centimeter på ett handtag."
+            },
+            {
+              "en": "Group millimetres in tens.",
+              "sv": "Gruppera millimetrarna tio i taget."
+            },
+            {
+              "en": "Grouping by tens gives 16 cm.",
+              "sv": "Grupper om tio ger 16 cm."
+            }
+          ],
+          "feedback": {
+            "en": "Grouping by tens gives 16 cm.",
+            "sv": "Grupper om tio ger 16 cm."
+          }
+        },
+        {
+          "id": "geom.metric-q4",
+          "skill": "measurement.units.dimensions",
+          "type": "check",
+          "uses": [
+            "metric-length",
+            "square-units",
+            "cubic-units",
+            "capacity"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Why does the conversion from m² to cm² use two factors of 100?",
+              "sv": "Varför använder du faktorn 100 två gånger när du omvandlar m² till cm²?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "options": [
+              {
+                "en": "Only two corners are equal",
+                "sv": "Kvadraten har bara två lika stora vinklar"
+              },
+              {
+                "en": "Both lengths change units",
+                "sv": "Båda längderna byter enhet"
+              },
+              {
+                "en": "There are two layers",
+                "sv": "Det finns två lager"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Think about rows of tiles.",
+              "sv": "Tänk på rader med plattor."
+            },
+            {
+              "en": "Count rows as well as tiles in each row.",
+              "sv": "Räkna både raderna och plattorna i varje rad."
+            },
+            {
+              "en": "Width and height each need the length conversion.",
+              "sv": "Både bredden och höjden behöver räknas om."
+            }
+          ],
+          "feedback": {
+            "en": "Width and height each need the length conversion.",
+            "sv": "Både bredden och höjden behöver räknas om."
+          }
+        },
+        {
+          "id": "geom.metric-q5",
+          "skill": "measurement.units.dimensions",
+          "type": "check",
+          "uses": [
+            "metric-length",
+            "square-units",
+            "cubic-units",
+            "capacity"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A deck covers 5 m². What is its area in cm²?",
+              "sv": "En plattform täcker 5 m². Hur stor är arean i cm²?"
+            },
+            "kind": "number",
+            "answer": 50000,
+            "hint": {
+              "en": "The area changes units in two directions.",
+              "sv": "Både längd och bredd på en plattform behöver räknas om."
+            }
+          },
+          "hints": [
+            {
+              "en": "The area changes units in two directions.",
+              "sv": "Både längd och bredd på en plattform behöver räknas om."
+            },
+            {
+              "en": "Multiply by a hundred for each direction.",
+              "sv": "Multiplicera med hundra för varje riktning."
+            },
+            {
+              "en": "Five groups of ten thousand give 50000 cm².",
+              "sv": "Fem grupper med tiotusen ger 50000 cm²."
+            }
+          ],
+          "feedback": {
+            "en": "Five groups of ten thousand give 50000 cm².",
+            "sv": "Fem grupper med tiotusen ger 50000 cm²."
+          }
+        },
+        {
+          "id": "geom.metric-q6",
+          "skill": "measurement.units.dimensions",
+          "type": "check",
+          "uses": [
+            "metric-length",
+            "square-units",
+            "cubic-units",
+            "capacity"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                3,
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which volume is equal to one litre?",
+              "sv": "Vilken volym är lika med en liter?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "options": [
+              {
+                "en": "One cubic centimetre",
+                "sv": "En kubikcentimeter"
+              },
+              {
+                "en": "One cubic metre",
+                "sv": "En kubikmeter"
+              },
+              {
+                "en": "One cubic decimetre",
+                "sv": "En kubikdecimeter"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Picture a small drink carton.",
+              "sv": "Tänk på en liten mjölkförpackning."
+            },
+            {
+              "en": "Imagine a cube with edges of ten centimetres.",
+              "sv": "Föreställ dig en kub med kanter på tio centimeter."
+            },
+            {
+              "en": "A cube with decimetre edges holds one litre.",
+              "sv": "En kub med en decimeter långa kanter rymmer en liter."
+            }
+          ],
+          "feedback": {
+            "en": "A cube with decimetre edges holds one litre.",
+            "sv": "En kub med en decimeter långa kanter rymmer en liter."
+          }
+        },
+        {
+          "id": "geom.metric-q7",
+          "skill": "measurement.units.dimensions",
+          "type": "check",
+          "uses": [
+            "metric-length",
+            "square-units",
+            "cubic-units",
+            "capacity"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "metric",
+              "values": [
+                3,
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A jug holds 2500 cm³. How many litres is that?",
+              "sv": "En kanna rymmer 2500 cm³. Hur många liter är det?"
+            },
+            "kind": "number",
+            "answer": 2.5,
+            "hint": {
+              "en": "Think about the number of millilitres in a litre before measuring the jug.",
+              "sv": "Tänk på hur många milliliter som går på en liter."
+            }
+          },
+          "hints": [
+            {
+              "en": "Think about the number of millilitres in a litre before measuring the jug.",
+              "sv": "Tänk på hur många milliliter som går på en liter."
+            },
+            {
+              "en": "Divide by the number of millilitres in a litre.",
+              "sv": "Dela med antalet milliliter i en liter."
+            },
+            {
+              "en": "The jug holds 2500 mL, or 2.5 L.",
+              "sv": "Kannan rymmer 2500 mL, alltså 2,5 L."
+            }
+          ],
+          "feedback": {
+            "en": "The jug holds 2500 mL, or 2.5 L.",
+            "sv": "Kannan rymmer 2500 mL, alltså 2,5 L."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-6",
+      "lessons": [
+        "maths.geometry-ks3.metric.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}
