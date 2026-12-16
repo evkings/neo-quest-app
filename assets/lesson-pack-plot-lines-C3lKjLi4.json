@@ -1,0 +1,980 @@
+{
+  "unit": "maths.algebra.plot-lines",
+  "lessons": [
+    {
+      "id": "maths.algebra.plot-lines.lesson",
+      "subject": "maths",
+      "unit": "maths.algebra.plot-lines",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "measurement.functions.lines"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "geometry.coordinates.plot"
+      ],
+      "title": {
+        "en": "Plot a straight line",
+        "sv": "Rita en rät linje"
+      },
+      "summary": {
+        "en": "Build a table, plot points in four quadrants and read a straight line.",
+        "sv": "Gör en tabell, markera punkter i fyra kvadranter och läs av en rät linje."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "algebra.plot-lines-idea-0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "algebra.plot-lines-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "algebra.plot-lines-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "algebra.plot-lines-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "algebra.plot-lines-idea-0",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  2,
+                  3
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "coordinates"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Across, then up",
+                "sv": "Först i sidled, sedan uppåt"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Coordinates (x, y) locate a point. From the origin (0, 0), move along the horizontal x-axis, then vertically for y. Each square here is one unit.",
+                "sv": "Koordinaterna (x, y) anger en punkt. Börja i origo (0, 0), gå längs den vågräta x-axeln och sedan lodrätt för y. Varje ruta är en enhet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.plot-lines-idea-1",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -3,
+                  2
+                ],
+                [
+                  -2,
+                  -3
+                ],
+                [
+                  3,
+                  -2
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "quadrant"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Four regions",
+                "sv": "Fyra områden"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      -3,
+                      2
+                    ],
+                    [
+                      -2,
+                      -3
+                    ],
+                    [
+                      3,
+                      -2
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The axes divide the grid into four quadrants. Negative x means left and negative y means down. Point B at (−2, −3) has both coordinates negative.",
+                "sv": "Axlarna delar planet i fyra kvadranter. Negativt x betyder vänster och negativt y betyder nedåt. Punkten B i (−2, −3) har två negativa koordinater."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.plot-lines-idea-2",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "y = 2x + 1"
+                ],
+                [
+                  "x",
+                  "−1",
+                  "0",
+                  "1"
+                ],
+                [
+                  "y",
+                  "−1",
+                  "1",
+                  "3"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "table"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Build a table",
+                "sv": "Gör en tabell"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "y = 2x + 1"
+                    ],
+                    [
+                      "x",
+                      "−1",
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "y",
+                      "−1",
+                      "1",
+                      "3"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A function gives one y for each x. For y = 2x + 1, double each x and add one. Each column gives a point (x, y).",
+                "sv": "En funktion ger ett y för varje x. För y = 2x + 1 fördubblar du varje x och lägger till ett. Varje kolumn ger en punkt (x, y)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.plot-lines-idea-3",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "line": [
+                2,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "plot"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Join the points",
+                "sv": "Dra linjen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      3
+                    ]
+                  ],
+                  "line": [
+                    2,
+                    1
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Plot the pairs and draw a straight line through them in both directions. Read y by going vertically from x to the line, then across. Reverse these moves to read x.",
+                "sv": "Markera talparen och dra en rät linje genom dem åt båda håll. Läs av y genom att gå lodrätt från x till linjen och sedan i sidled. Gör tvärtom för att hitta x."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.plot-lines-idea-4",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -2,
+                  3
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  -1
+                ]
+              ],
+              "line": [
+                -1,
+                1
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "For y = 1 − x, use x = 2. Then y = −1, so plot (2, −1) two right and one down.",
+                "sv": "Sätt in x = 2 i y = 1 − x. Då är y = −1. Markera (2, −1) två steg åt höger och ett nedåt."
+              },
+              "card": {
+                "heading": {
+                  "en": "A falling line",
+                  "sv": "En fallande linje"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "mirror-grid",
+                  "params": {
+                    "points": [
+                      [
+                        -2,
+                        3
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        2,
+                        -1
+                      ]
+                    ],
+                    "line": [
+                      -1,
+                      1
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.plot-lines-idea-5",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "y = x + 1"
+                ],
+                [
+                  "x = −3"
+                ],
+                [
+                  "y = −3 + 1 = ?"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "For y = x + 1, substitute −3 for x. Start three squares left of the origin and use the sum for y.",
+                "sv": "Sätt in −3 i stället för x i y = x + 1. Börja tre rutor till vänster om origo och använd summan som y."
+              },
+              "card": {
+                "heading": {
+                  "en": "One point left",
+                  "sv": "En punkt kvar"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "y = x + 1"
+                      ],
+                      [
+                        "x = −3"
+                      ],
+                      [
+                        "y = −3 + 1 = ?"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.plot-lines-explore",
+          "type": "tapReveal",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "line": [
+                1,
+                1
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "quadrant",
+            "table",
+            "plot"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "x = −2",
+                "sv": "x = −2"
+              },
+              "reveal": {
+                "en": "The line is below the horizontal axis here.",
+                "sv": "Här ligger linjen under den vågräta axeln."
+              },
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      -2,
+                      -1
+                    ]
+                  ],
+                  "line": [
+                    1,
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "x = 2",
+                "sv": "x = 2"
+              },
+              "reveal": {
+                "en": "The same line now sits above the horizontal axis.",
+                "sv": "Nu ligger samma linje över den vågräta axeln."
+              },
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      2,
+                      3
+                    ]
+                  ],
+                  "line": [
+                    1,
+                    1
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.plot-lines-q1",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "coordinates",
+            "quadrant",
+            "table",
+            "plot"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "y = x + 1"
+                ],
+                [
+                  "x = −3"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Tap the point on y = x + 1 where x = −3.",
+              "sv": "Tryck på punkten på y = x + 1 där x = −3."
+            },
+            "kind": "gridTap",
+            "scene": {
+              "kit": "coordGrid",
+              "props": {
+                "max": 3,
+                "negatives": true
+              }
+            },
+            "answer": {
+              "x": -3,
+              "y": -2
+            }
+          },
+          "hints": [
+            {
+              "en": "Find x to the left of zero.",
+              "sv": "Hitta x till vänster om noll."
+            },
+            {
+              "en": "Add one to the negative input before choosing the height.",
+              "sv": "Addera ett till det negativa talet innan du väljer höjd."
+            },
+            {
+              "en": "−3 + 1 = −2, so the point is (−3, −2).",
+              "sv": "−3 + 1 = −2, så punkten är (−3, −2)."
+            }
+          ],
+          "feedback": {
+            "en": "−3 + 1 = −2, so the point is (−3, −2).",
+            "sv": "−3 + 1 = −2, så punkten är (−3, −2)."
+          }
+        },
+        {
+          "id": "algebra.plot-lines-q2",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "coordinates",
+            "quadrant",
+            "table",
+            "plot"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "(−2, 3)"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Tap the point (−2, 3) on the grid.",
+              "sv": "Markera punkten (−2, 3) i koordinatsystemet."
+            },
+            "kind": "gridTap",
+            "scene": {
+              "kit": "coordGrid",
+              "props": {
+                "max": 3,
+                "negatives": true
+              }
+            },
+            "answer": {
+              "x": -2,
+              "y": 3
+            }
+          },
+          "hints": [
+            {
+              "en": "Read x first.",
+              "sv": "Läs x först."
+            },
+            {
+              "en": "Use the sign of each coordinate to choose direction.",
+              "sv": "Använd tecknet på varje koordinat för att välja riktning."
+            },
+            {
+              "en": "From the origin move two left and three up.",
+              "sv": "Gå två steg åt vänster och tre uppåt från origo."
+            }
+          ],
+          "feedback": {
+            "en": "From the origin move two left and three up.",
+            "sv": "Gå två steg åt vänster och tre uppåt från origo."
+          }
+        },
+        {
+          "id": "algebra.plot-lines-q3",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "coordinates",
+            "quadrant",
+            "table",
+            "plot"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "(3, 2)"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Tap the point (3, 2) on the grid.",
+              "sv": "Markera punkten (3, 2) i koordinatsystemet."
+            },
+            "kind": "gridTap",
+            "scene": {
+              "kit": "coordGrid",
+              "props": {
+                "max": 3,
+                "negatives": true
+              }
+            },
+            "answer": {
+              "x": 3,
+              "y": 2
+            }
+          },
+          "hints": [
+            {
+              "en": "The order of the pair matters.",
+              "sv": "Ordningen i talparet spelar roll."
+            },
+            {
+              "en": "The first number is the horizontal move.",
+              "sv": "Det första talet anger stegen i sidled."
+            },
+            {
+              "en": "Move three right and two up from the origin.",
+              "sv": "Gå tre steg åt höger och två uppåt från origo."
+            }
+          ],
+          "feedback": {
+            "en": "Move three right and two up from the origin.",
+            "sv": "Gå tre steg åt höger och två uppåt från origo."
+          }
+        },
+        {
+          "id": "algebra.plot-lines-q4",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "coordinates",
+            "quadrant",
+            "table",
+            "plot"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "y = 1 − x"
+                ],
+                [
+                  "x = 3"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Tap the point on y = 1 − x where x = 3.",
+              "sv": "Tryck på punkten på y = 1 − x där x = 3."
+            },
+            "kind": "gridTap",
+            "scene": {
+              "kit": "coordGrid",
+              "props": {
+                "max": 3,
+                "negatives": true
+              }
+            },
+            "answer": {
+              "x": 3,
+              "y": -2
+            }
+          },
+          "hints": [
+            {
+              "en": "Keep the subtraction in order.",
+              "sv": "Behåll ordningen i subtraktionen."
+            },
+            {
+              "en": "Start at one and subtract the x value.",
+              "sv": "Börja på ett och dra bort x-värdet."
+            },
+            {
+              "en": "1 − 3 = −2, so plot (3, −2).",
+              "sv": "1 − 3 = −2, så markera (3, −2)."
+            }
+          ],
+          "feedback": {
+            "en": "1 − 3 = −2, so plot (3, −2).",
+            "sv": "1 − 3 = −2, så markera (3, −2)."
+          }
+        },
+        {
+          "id": "algebra.plot-lines-q5",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "coordinates",
+            "quadrant",
+            "table",
+            "plot"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -1,
+                  -3
+                ],
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "line": [
+                2,
+                -1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Read the straight line on the grid. What is y when x = 2?",
+              "sv": "Läs av den räta linjen. Vilket värde har y när x = 2?"
+            },
+            "kind": "number",
+            "answer": 3
+          },
+          "hints": [
+            {
+              "en": "Start on the horizontal axis.",
+              "sv": "Börja på den vågräta axeln."
+            },
+            {
+              "en": "Trace vertically to the line, then across to the y-axis.",
+              "sv": "Följ rutnätet lodrätt till linjen och sedan i sidled till y-axeln."
+            },
+            {
+              "en": "The line passes through (2, 3), three squares above the x-axis.",
+              "sv": "Linjen går genom (2, 3), tre rutor över x-axeln."
+            }
+          ],
+          "feedback": {
+            "en": "The line passes through (2, 3), three squares above the x-axis.",
+            "sv": "Linjen går genom (2, 3), tre rutor över x-axeln."
+          }
+        },
+        {
+          "id": "algebra.plot-lines-q6",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "coordinates",
+            "quadrant",
+            "table",
+            "plot"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "y = 2x − 1"
+                ],
+                [
+                  "x",
+                  "−1",
+                  "0",
+                  "1"
+                ],
+                [
+                  "y",
+                  "?",
+                  "?",
+                  "?"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Use y = 2x − 1. Which y values match x = −1, 0, 1 in order?",
+              "sv": "Använd y = 2x − 1. Vilka y-värden ger x = −1, 0, 1 i den ordningen?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "−1, 1, 3",
+                "sv": "−1, 1, 3"
+              },
+              {
+                "en": "−2, 0, 2",
+                "sv": "−2, 0, 2"
+              },
+              {
+                "en": "−3, −1, 1",
+                "sv": "−3, −1, 1"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Keep the columns in order.",
+              "sv": "Behåll kolumnernas ordning."
+            },
+            {
+              "en": "Double each input before subtracting one.",
+              "sv": "Fördubbla varje värde innan du drar bort ett."
+            },
+            {
+              "en": "Doubling gives −2, 0, 2 and subtracting one gives −3, −1, 1.",
+              "sv": "Dubblering ger −2, 0, 2 och efter subtraktionen får du −3, −1, 1."
+            }
+          ],
+          "feedback": {
+            "en": "Doubling gives −2, 0, 2 and subtracting one gives −3, −1, 1.",
+            "sv": "Dubblering ger −2, 0, 2 och efter subtraktionen får du −3, −1, 1."
+          }
+        },
+        {
+          "id": "algebra.plot-lines-q7",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "coordinates",
+            "quadrant",
+            "table",
+            "plot"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "line": [
+                -1,
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Read the line on the grid. What is x when y = 4?",
+              "sv": "Läs av linjen i koordinatsystemet. Vilket värde har x när y = 4?"
+            },
+            "kind": "number",
+            "answer": -2
+          },
+          "hints": [
+            {
+              "en": "This time the height is known.",
+              "sv": "Den här gången är höjden känd."
+            },
+            {
+              "en": "Start on the y-axis and trace horizontally to the line.",
+              "sv": "Börja på y-axeln och gå vågrätt till linjen."
+            },
+            {
+              "en": "At (−2, 4) the line is two units left of the y-axis.",
+              "sv": "Punkten (−2, 4) ligger två steg till vänster om y-axeln."
+            }
+          ],
+          "feedback": {
+            "en": "At (−2, 4) the line is two units left of the y-axis.",
+            "sv": "Punkten (−2, 4) ligger två steg till vänster om y-axeln."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "175-9",
+      "lessons": [
+        "maths.algebra.plot-lines.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}
