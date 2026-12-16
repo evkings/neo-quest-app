@@ -1,0 +1,470 @@
+{
+  "unit": "maths.geometry.name-solid-shapes",
+  "lessons": [
+    {
+      "id": "maths.geometry.name-solid-shapes.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry.name-solid-shapes",
+      "skills": [
+        "geometry.shape.name"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "geometry"
+      },
+      "level": 1,
+      "prerequisites": [],
+      "title": {
+        "en": "Find solid shapes",
+        "sv": "Hitta tredimensionella former"
+      },
+      "summary": {
+        "en": "Recognise cubes, spheres and cylinders in familiar objects.",
+        "sv": "Känn igen kuber, klot och cylindrar i vanliga föremål."
+      },
+      "beats": [
+        {
+          "id": "name-solid-shapes-model",
+          "type": "explainer",
+          "skill": "geometry.shape.name",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "🧊",
+                  "sv": "🧊"
+                },
+                {
+                  "en": "Cube",
+                  "sv": "Kub"
+                },
+                {
+                  "en": "⚽",
+                  "sv": "⚽"
+                },
+                {
+                  "en": "Sphere",
+                  "sv": "Klot"
+                },
+                {
+                  "en": "🥫",
+                  "sv": "🥫"
+                },
+                {
+                  "en": "Cylinder",
+                  "sv": "Cylinder"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An ice cube has flat square faces. A ball is round all over.",
+                "sv": "En kubformad isbit har kvadratiska sidoytor. En boll är rund åt alla håll."
+              },
+              "duration": 7
+            },
+            {
+              "at": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A can has two flat circular ends and a curved side. That shape is a cylinder.",
+                "sv": "Burken har en rund, platt botten och en likadan ovansida. Mellan dem går en böjd sidoyta. Formen kallas cylinder."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find solid shapes",
+                "sv": "Hitta tredimensionella former"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the surfaces of everyday objects to work out which ones can roll or stack.",
+                "sv": "Titta på ytorna på vanliga saker för att lista ut vilka som kan rulla eller staplas."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Flat faces",
+                "sv": "Plana sidoytor"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A cube has six square faces. A ball has a curved surface and no flat faces.",
+                "sv": "En kub har sex kvadratiska sidoytor. En boll har en rundad yta och inga plana sidoytor."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Cube ↔ ball",
+                      "sv": "Kub ↔ boll"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "geometry.shape.name",
+            "solid"
+          ]
+        },
+        {
+          "id": "name-solid-shapes-model-check",
+          "type": "check",
+          "skill": "geometry.shape.name",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which pictured object is shaped like a sphere?",
+              "sv": "Vilket föremål på bilden är format som ett klot?"
+            },
+            "options": [
+              {
+                "en": "Ice cube",
+                "sv": "Isbit"
+              },
+              {
+                "en": "Ball",
+                "sv": "Boll"
+              },
+              {
+                "en": "Can",
+                "sv": "Konservburk"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "name-solid-shapes-model",
+          "feedback": {
+            "en": "Look for the object that is round all over.",
+            "sv": "Leta efter föremålet som är runt åt alla håll."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "🧊",
+                  "sv": "🧊"
+                },
+                {
+                  "en": "Cube",
+                  "sv": "Kub"
+                },
+                {
+                  "en": "⚽",
+                  "sv": "⚽"
+                },
+                {
+                  "en": "Sphere",
+                  "sv": "Klot"
+                },
+                {
+                  "en": "🥫",
+                  "sv": "🥫"
+                },
+                {
+                  "en": "Cylinder",
+                  "sv": "Cylinder"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "geometry.shape.name"
+          ]
+        },
+        {
+          "id": "name-solid-shapes-try",
+          "skill": "geometry.shape.name",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "⚽",
+                "sv": "⚽"
+              },
+              {
+                "en": "Sphere",
+                "sv": "Klot"
+              }
+            ],
+            [
+              {
+                "en": "🥫",
+                "sv": "🥫"
+              },
+              {
+                "en": "Cylinder",
+                "sv": "Cylinder"
+              }
+            ],
+            [
+              {
+                "en": "🧊",
+                "sv": "🧊"
+              },
+              {
+                "en": "Cube",
+                "sv": "Kub"
+              }
+            ]
+          ],
+          "uses": [
+            "geometry.shape.name"
+          ]
+        },
+        {
+          "id": "name-solid-shapes-worked",
+          "type": "worked",
+          "skill": "geometry.shape.name",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "🥫",
+                  "sv": "🥫"
+                },
+                {
+                  "en": "Cylinder",
+                  "sv": "Cylinder"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The can is shaped like a cylinder.",
+            "sv": "Burken är formad som en cylinder."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "🧊",
+                      "sv": "🧊"
+                    },
+                    {
+                      "en": "🥫",
+                      "sv": "🥫"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "The ice cube and the can can both rest on a flat face. Look at the shape of that face.",
+                "sv": "Både isbiten och burken kan stå på en platt sida. Titta på vilken form den sidan har."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "🥫",
+                      "sv": "🥫"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Look at the top of the can. Its flat end is a circle.",
+                "sv": "Titta på burkens ovansida. Den är cirkelformad."
+              }
+            }
+          ]
+        },
+        {
+          "id": "name-solid-shapes-worked-check",
+          "type": "check",
+          "skill": "geometry.shape.name",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the solid shape of the whole can?",
+              "sv": "Vilken tredimensionell form har hela burken?"
+            },
+            "options": [
+              {
+                "en": "Sphere",
+                "sv": "Klot"
+              },
+              {
+                "en": "Cube",
+                "sv": "Kub"
+              },
+              {
+                "en": "Cylinder",
+                "sv": "Cylinder"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "name-solid-shapes-worked",
+          "feedback": {
+            "en": "The can has a curved side joining its two circular ends.",
+            "sv": "Den böjda sidan går från den runda botten till den runda ovansidan."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "🥫",
+                  "sv": "🥫"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "geometry.shape.name",
+            "solid"
+          ]
+        },
+        {
+          "id": "name-solid-shapes-worked-2",
+          "type": "worked",
+          "skill": "geometry.shape.name",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "🥫",
+                  "sv": "🥫"
+                },
+                {
+                  "en": "Cylinder",
+                  "sv": "Cylinder"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The can is shaped like a cylinder.",
+            "sv": "Burken är formad som en cylinder."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The can is shaped like a cylinder.",
+                "sv": "Burken är formad som en cylinder."
+              }
+            }
+          ]
+        },
+        {
+          "id": "name-solid-shapes-check",
+          "type": "check",
+          "skill": "geometry.shape.name",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "🎲",
+                  "sv": "🎲"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Find solid shapes — What is the solid shape of this die?",
+              "sv": "Hitta tredimensionella former – Vilken tredimensionell form har tärningen?"
+            },
+            "options": [
+              {
+                "en": "Cylinder",
+                "sv": "Cylinder"
+              },
+              {
+                "en": "Cube",
+                "sv": "Kub"
+              },
+              {
+                "en": "Sphere",
+                "sv": "Klot"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Look for flat square faces on the die.",
+            "sv": "Leta efter platta, kvadratiska ytor på tärningen."
+          },
+          "uses": [
+            "geometry.shape.name",
+            "solid"
+          ]
+        },
+        {
+          "id": "name-solid-shapes-reflect",
+          "type": "reflect",
+          "skill": "geometry.shape.name",
+          "prompt": {
+            "en": "How sure do you feel about naming a solid shape you see?",
+            "sv": "Hur säker känner du dig på att kunna säga vad en tredimensionell form heter?"
+          },
+          "mode": "confidence",
+          "uses": [
+            "geometry.shape.name",
+            "solid"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-25",
+      "lessons": [
+        "maths.geometry.name-solid-shapes.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

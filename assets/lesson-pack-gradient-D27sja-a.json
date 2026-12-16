@@ -1,0 +1,991 @@
+{
+  "unit": "maths.algebra.gradient",
+  "lessons": [
+    {
+      "id": "maths.algebra.gradient.lesson",
+      "subject": "maths",
+      "unit": "maths.algebra.gradient",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "measurement.functions.lines"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "geometry.coordinates.plot"
+      ],
+      "title": {
+        "en": "Read a line’s rule",
+        "sv": "Läs av linjens regel"
+      },
+      "summary": {
+        "en": "Find the gradient and intercept, then write the equation of a straight line.",
+        "sv": "Hitta lutningen och skärningen med y-axeln och skriv linjens ekvation."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "algebra.gradient-idea-0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "algebra.gradient-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "algebra.gradient-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "algebra.gradient-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "algebra.gradient-idea-0",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "line": [
+                2,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "gradient"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Start on the y-axis",
+                "sv": "Börja på y-axeln"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      3
+                    ]
+                  ],
+                  "line": [
+                    2,
+                    1
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "In y = mx + c, the intercept c is the y value where x = 0. Read coordinates as (x, y), across then up or down. This line crosses the vertical axis at (0, 1).",
+                "sv": "I y = mx + c är c värdet på y där x = 0. Läs (x, y) i sidled och sedan uppåt eller nedåt. Linjen skär y-axeln i (0, 1)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.gradient-idea-1",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "line": [
+                2,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "intercept"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Gradient measures change",
+                "sv": "Lutning visar förändring"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      1,
+                      3
+                    ]
+                  ],
+                  "line": [
+                    2,
+                    1
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The gradient m is the change in y divided by the change in x. From (−1, −1) to (1, 3) go up 4 and right 2. That gives m = 4/2 = 2.",
+                "sv": "Lutningen m är ändringen i y delad med ändringen i x. Från (−1, −1) till (1, 3) går du 4 upp och 2 åt höger. Då är m = 4/2 = 2."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.gradient-idea-2",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  2,
+                  -1
+                ]
+              ],
+              "line": [
+                -2,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "standard-form"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A negative gradient",
+                "sv": "Negativ lutning"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      2,
+                      -1
+                    ]
+                  ],
+                  "line": [
+                    -2,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "If y falls as x increases, the gradient is negative. Here y drops four over two steps right, giving m = −2. The intercept is 3, so y = −2x + 3.",
+                "sv": "Om y minskar när x ökar är lutningen negativ. Här minskar y med fyra på två steg åt höger, så m = −2. Linjen skär y-axeln vid 3, alltså är y = −2x + 3."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.gradient-idea-3",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2y − 4x = 6"
+                ],
+                [
+                  "2y = 4x + 6"
+                ],
+                [
+                  "y = 2x + 3"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "linear-model"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Leave y alone",
+                "sv": "Lös ut y"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2y − 4x = 6"
+                    ],
+                    [
+                      "2y = 4x + 6"
+                    ],
+                    [
+                      "y = 2x + 3"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "To reach y = mx + c, add 4x on both sides here. Divide every term by 2. For x rides, pay €2 per ride plus €3 once.",
+                "sv": "Addera här 4x i båda leden för att få formen y = mx + c. Dela varje term med 2. För x åk kostar det 2 euro per åk plus 3 euro i engångsavgift."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.gradient-idea-4",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  0,
+                  -2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "line": [
+                1,
+                -2
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "From (0, −2) to (3, 1) the gradient is 3/3 = 1. With intercept −2 and 1x = x, write y = x − 2.",
+                "sv": "Från (0, −2) till (3, 1) är lutningen 3/3 = 1. Med 1x = x och skärning vid −2 blir det y = x − 2."
+              },
+              "card": {
+                "heading": {
+                  "en": "Read two points",
+                  "sv": "Läs av två punkter"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "mirror-grid",
+                  "params": {
+                    "points": [
+                      [
+                        0,
+                        -2
+                      ],
+                      [
+                        3,
+                        1
+                      ]
+                    ],
+                    "line": [
+                      1,
+                      -2
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.gradient-idea-5",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  -4
+                ]
+              ],
+              "line": [
+                -3,
+                2
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "From (0, 2) to (2, −4) the change in y is −6. The change in x is 2, so divide to find m.",
+                "sv": "Från (0, 2) till (2, −4) är ändringen i y lika med −6. Ändringen i x är 2. Division ger m."
+              },
+              "card": {
+                "heading": {
+                  "en": "A drop over two squares",
+                  "sv": "En minskning på två rutor"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "mirror-grid",
+                  "params": {
+                    "points": [
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        2,
+                        -4
+                      ]
+                    ],
+                    "line": [
+                      -3,
+                      2
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.gradient-explore",
+          "type": "tapReveal",
+          "skill": "measurement.functions.lines",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "y = 2x + 1"
+                ]
+              ]
+            }
+          },
+          "uses": [
+            "gradient",
+            "intercept",
+            "standard-form",
+            "linear-model"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Change m",
+                "sv": "Ändra m"
+              },
+              "reveal": {
+                "en": "Switching the gradient to −2 makes the line fall.",
+                "sv": "När lutningen ändras till −2 lutar linjen nedåt."
+              },
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      -1
+                    ]
+                  ],
+                  "line": [
+                    -2,
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Change c",
+                "sv": "Ändra c"
+              },
+              "reveal": {
+                "en": "Changing only the intercept moves the line without changing its slope.",
+                "sv": "Ändrar du bara c flyttas linjen utan att lutningen ändras."
+              },
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "line": [
+                    2,
+                    -2
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.gradient-q1",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "gradient",
+            "intercept",
+            "standard-form",
+            "linear-model"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  -4
+                ]
+              ],
+              "line": [
+                -3,
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "What is the gradient from (0, 2) to (2, −4)?",
+              "sv": "Vilken är lutningen från (0, 2) till (2, −4)?"
+            },
+            "kind": "number",
+            "answer": -3,
+            "hint": {
+              "en": "For the gradient, divide the change in y by the change in x. Keep the signs.",
+              "sv": "Beräkna lutningen genom att dela ändringen i y med ändringen i x. Behåll tecknen."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check whether the line rises or falls.",
+              "sv": "Se om linjen stiger eller faller."
+            },
+            {
+              "en": "Divide the signed vertical change by the horizontal change.",
+              "sv": "Dela höjdändringen med ändringen i sidled. Behåll tecknet."
+            },
+            {
+              "en": "−6 divided by 2 gives a gradient of −3.",
+              "sv": "−6 delat med 2 ger lutningen −3."
+            }
+          ],
+          "feedback": {
+            "en": "−6 divided by 2 gives a gradient of −3.",
+            "sv": "−6 delat med 2 ger lutningen −3."
+          }
+        },
+        {
+          "id": "algebra.gradient-q2",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "gradient",
+            "intercept",
+            "standard-form",
+            "linear-model"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -1,
+                  -3
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "line": [
+                2,
+                -1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Read the graph. What is the y-intercept c in y = mx + c?",
+              "sv": "Läs av grafen. Vilket värde har c i y = mx + c?"
+            },
+            "kind": "number",
+            "answer": -1,
+            "hint": {
+              "en": "Read the y-intercept where the line crosses the vertical axis.",
+              "sv": "Läs av grafen där linjen skär den lodräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "Ignore the crossing on the horizontal axis.",
+              "sv": "Bortse från skärningen med den vågräta axeln."
+            },
+            {
+              "en": "Look where x is zero.",
+              "sv": "Titta där x är noll."
+            },
+            {
+              "en": "The line crosses the vertical axis one unit below zero.",
+              "sv": "Linjen skär den lodräta axeln en enhet under noll."
+            }
+          ],
+          "feedback": {
+            "en": "The line crosses the vertical axis one unit below zero.",
+            "sv": "Linjen skär den lodräta axeln en enhet under noll."
+          }
+        },
+        {
+          "id": "algebra.gradient-q3",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "gradient",
+            "intercept",
+            "standard-form",
+            "linear-model"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "line": [
+                -1,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which equation describes the line through (0, 3) and (3, 0)?",
+              "sv": "Vilken ekvation beskriver linjen genom (0, 3) och (3, 0)?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "y = x + 3",
+                "sv": "y = x + 3"
+              },
+              {
+                "en": "y = 3x − 1",
+                "sv": "y = 3x − 1"
+              },
+              {
+                "en": "y = −x + 3",
+                "sv": "y = −x + 3"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Check the direction as you move right.",
+              "sv": "Kontrollera riktningen när du går åt höger."
+            },
+            {
+              "en": "Compare the vertical drop with the horizontal distance.",
+              "sv": "Jämför minskningen i höjd med avståndet i sidled."
+            },
+            {
+              "en": "The line falls one unit per step right and crosses the y-axis at three.",
+              "sv": "Linjen sjunker en enhet per steg åt höger och skär y-axeln vid tre."
+            }
+          ],
+          "feedback": {
+            "en": "The line falls one unit per step right and crosses the y-axis at three.",
+            "sv": "Linjen sjunker en enhet per steg åt höger och skär y-axeln vid tre."
+          }
+        },
+        {
+          "id": "algebra.gradient-q4",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "gradient",
+            "intercept",
+            "standard-form",
+            "linear-model"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3y − 6x = 12"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Write 3y − 6x = 12 in the form y = mx + c.",
+              "sv": "Skriv 3y − 6x = 12 på formen y = mx + c."
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "y = 2x + 12",
+                "sv": "y = 2x + 12"
+              },
+              {
+                "en": "y = −2x + 4",
+                "sv": "y = −2x + 4"
+              },
+              {
+                "en": "y = 2x + 4",
+                "sv": "y = 2x + 4"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Keep both sides balanced.",
+              "sv": "Behåll balansen mellan leden."
+            },
+            {
+              "en": "Undo the subtraction, then divide every term.",
+              "sv": "Ångra subtraktionen och dela sedan varje term."
+            },
+            {
+              "en": "3y = 6x + 12 gives y = 2x + 4 after division by 3.",
+              "sv": "3y = 6x + 12 ger y = 2x + 4 efter division med 3."
+            }
+          ],
+          "feedback": {
+            "en": "3y = 6x + 12 gives y = 2x + 4 after division by 3.",
+            "sv": "3y = 6x + 12 ger y = 2x + 4 efter division med 3."
+          }
+        },
+        {
+          "id": "algebra.gradient-q5",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "gradient",
+            "intercept",
+            "standard-form",
+            "linear-model"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  5
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "The plotted pairs show (rides, euros) for a fixed fee plus equal ride prices. How many euros per ride?",
+              "sv": "Punkterna visar (antal åk, euro) med en engångsavgift och samma pris per åk. Hur många euro kostar varje åk?"
+            },
+            "kind": "number",
+            "answer": 2,
+            "hint": {
+              "en": "Compare the change in euros with the change in rides.",
+              "sv": "Dela ökningen i euro med antalet extra åk."
+            }
+          },
+          "hints": [
+            {
+              "en": "The starting cost is separate.",
+              "sv": "Startkostnaden är separat."
+            },
+            {
+              "en": "Compare the costs one ride apart.",
+              "sv": "Jämför priset för ett åk med priset för två åk."
+            },
+            {
+              "en": "One extra ride raises the cost by two euros.",
+              "sv": "Ett extra åk ökar kostnaden med två euro."
+            }
+          ],
+          "feedback": {
+            "en": "One extra ride raises the cost by two euros.",
+            "sv": "Ett extra åk ökar kostnaden med två euro."
+          }
+        },
+        {
+          "id": "algebra.gradient-q6",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "gradient",
+            "intercept",
+            "standard-form",
+            "linear-model"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "The graph shows (visits, euros) with equal cost increases. Which rule gives total euros y for x visits?",
+              "sv": "Grafen visar (besök, euro) med lika stora prisökningar. Vilken regel ger totalkostnaden y i euro för x besök?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "y = x + 2",
+                "sv": "y = x + 2"
+              },
+              {
+                "en": "y = 2x + 1",
+                "sv": "y = 2x + 1"
+              },
+              {
+                "en": "y = x − 2",
+                "sv": "y = x − 2"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Look at zero visits first.",
+              "sv": "Titta först på noll besök."
+            },
+            {
+              "en": "Then compare the costs at neighbouring visit counts.",
+              "sv": "Jämför sedan kostnaden för ett och två besök."
+            },
+            {
+              "en": "The initial cost is two euros and each visit adds one euro.",
+              "sv": "Startkostnaden är två euro och varje besök kostar en euro till."
+            }
+          ],
+          "feedback": {
+            "en": "The initial cost is two euros and each visit adds one euro.",
+            "sv": "Startkostnaden är två euro och varje besök kostar en euro till."
+          }
+        },
+        {
+          "id": "algebra.gradient-q7",
+          "skill": "measurement.functions.lines",
+          "type": "check",
+          "uses": [
+            "gradient",
+            "intercept",
+            "standard-form",
+            "linear-model"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -2,
+                  -3
+                ],
+                [
+                  2,
+                  5
+                ]
+              ],
+              "line": [
+                2,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Find the gradient of the line through (−2, −3) and (2, 5).",
+              "sv": "Bestäm lutningen för linjen genom (−2, −3) och (2, 5)."
+            },
+            "kind": "number",
+            "answer": 2,
+            "hint": {
+              "en": "For the gradient, track both changes across zero.",
+              "sv": "Följ linjen från vänster till höger. Jämför ändringen i höjd med ändringen i sidled."
+            }
+          },
+          "hints": [
+            {
+              "en": "Both changes cross zero.",
+              "sv": "Båda förändringarna går förbi noll."
+            },
+            {
+              "en": "Count all squares across before dividing the rise.",
+              "sv": "Räkna alla rutor i sidled innan du delar höjdändringen."
+            },
+            {
+              "en": "The rise is 8 over 4 squares to the right, giving 2.",
+              "sv": "Linjen stiger 8 på 4 rutor åt höger, så lutningen är 2."
+            }
+          ],
+          "feedback": {
+            "en": "The rise is 8 over 4 squares to the right, giving 2.",
+            "sv": "Linjen stiger 8 på 4 rutor åt höger, så lutningen är 2."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "175-10",
+      "lessons": [
+        "maths.algebra.gradient.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

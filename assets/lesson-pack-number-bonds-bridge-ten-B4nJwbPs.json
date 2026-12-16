@@ -1,0 +1,409 @@
+{
+  "unit": "maths.operations.number-bonds-bridge-ten",
+  "lessons": [
+    {
+      "id": "maths.operations.number-bonds-bridge-ten.lesson",
+      "subject": "maths",
+      "unit": "maths.operations.number-bonds-bridge-ten",
+      "skills": [
+        "operations.subtraction.regroup"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "operations"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Use number bonds to cross ten",
+        "sv": "Ta hjälp av tiokompisar"
+      },
+      "summary": {
+        "en": "Find the missing part of ten, then use ten as a bridge in subtraction.",
+        "sv": "Hitta talet som saknas för att få tio. Ta sedan hjälp av tio när du subtraherar."
+      },
+      "beats": [
+        {
+          "id": "number-bonds-bridge-ten-model",
+          "type": "explainer",
+          "skill": "operations.subtraction.regroup",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 10,
+              "filled": 6
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "These tiles make ten. Six are green. The blue tiles show what you add to six to make ten.",
+                "sv": "Det finns tio brickor sammanlagt. Sex är gröna. De blå visar hur många du behöver lägga till för att komma från sex till tio."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Use number bonds to cross ten",
+                "sv": "Ta hjälp av tiokompisar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Count in groups when a row gets long. A full group of ten helps you see how many are left.",
+                "sv": "Räkna i grupper när raden blir lång. Med en hel tiogrupp ser du lättare hur många som blir över."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Number partners",
+                "sv": "Talkompisar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Six and four make ten. That also tells you what is left when you take four from ten.",
+                "sv": "Sex och fyra är tiokompisar. Då vet du också vad som blir kvar när du tar bort fyra från tio."
+              },
+              "scene": {
+                "kit": "barModel",
+                "props": {
+                  "parts": [
+                    6,
+                    4
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Stop at ten",
+                "sv": "Stanna vid tio"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "For 12 − 5, split 5 into 2 and 3. Take away 2 to reach 10, then 3 more to reach 7.",
+                "sv": "När du räknar 12 − 5 kan du dela upp 5 i 2 och 3. Ta bort 2 för att nå 10 och sedan 3 till för att nå 7."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "12 → 10 → 7",
+                      "sv": "12 → 10 → 7"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.subtraction.regroup"
+          ]
+        },
+        {
+          "id": "number-bonds-bridge-ten-model-check",
+          "type": "check",
+          "skill": "operations.subtraction.regroup",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What goes with six to make ten?",
+              "sv": "Vilket tal ska du lägga till sex för att få tio?"
+            },
+            "options": [
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "5",
+                "sv": "5"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "number-bonds-bridge-ten-model",
+          "feedback": {
+            "en": "Count the blue tiles to find the missing part.",
+            "sv": "Räkna de blå brickorna för att hitta delen som saknas."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 10,
+              "filled": 6
+            }
+          },
+          "uses": [
+            "operations.subtraction.regroup"
+          ]
+        },
+        {
+          "id": "number-bonds-bridge-ten-try",
+          "skill": "operations.subtraction.regroup",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "10 − 2",
+                "sv": "10 − 2"
+              },
+              {
+                "en": "8",
+                "sv": "8"
+              }
+            ],
+            [
+              {
+                "en": "10 − 3",
+                "sv": "10 − 3"
+              },
+              {
+                "en": "7",
+                "sv": "7"
+              }
+            ],
+            [
+              {
+                "en": "10 − 4",
+                "sv": "10 − 4"
+              },
+              {
+                "en": "6",
+                "sv": "6"
+              }
+            ]
+          ],
+          "uses": [
+            "operations.subtraction.regroup"
+          ]
+        },
+        {
+          "id": "number-bonds-bridge-ten-worked",
+          "type": "worked",
+          "skill": "operations.subtraction.regroup",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "13 − 5",
+                  "sv": "13 − 5"
+                },
+                {
+                  "en": "10 − 2",
+                  "sv": "10 − 2"
+                },
+                {
+                  "en": "= 8",
+                  "sv": "= 8"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Taking away three and then two takes away five in all.",
+            "sv": "Ta först bort tre och sedan två. Då har du tagit bort fem sammanlagt."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "13 − 5",
+                      "sv": "13 − 5"
+                    },
+                    {
+                      "en": "13 − 3 = 10",
+                      "sv": "13 − 3 = 10"
+                    },
+                    {
+                      "en": "5 = 3 + 2",
+                      "sv": "5 = 3 + 2"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "To take away five from thirteen, take away three to land on ten. Two still need to go.",
+                "sv": "Du ska ta bort fem från tretton. Ta först bort tre så att du kommer till tio. Sedan tar du bort två till."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 10,
+                  "filled": 8
+                }
+              },
+              "show": {
+                "en": "Take away two more. The green tiles show what is left.",
+                "sv": "Ta bort två till. De gröna brickorna visar vad som är kvar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "number-bonds-bridge-ten-worked-check",
+          "type": "check",
+          "skill": "operations.subtraction.regroup",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 10 − 2?",
+              "sv": "Vad är 10 − 2?"
+            },
+            "answer": 8,
+            "hint": {
+              "en": "Count only the green tiles left after taking two away.",
+              "sv": "Räkna bara de gröna plattorna som är kvar när du tagit bort två."
+            }
+          },
+          "why": "number-bonds-bridge-ten-worked",
+          "feedback": {
+            "en": "Count the green tiles that remain.",
+            "sv": "Räkna de gröna brickorna som är kvar."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 10,
+              "filled": 8
+            }
+          },
+          "uses": [
+            "operations.subtraction.regroup"
+          ]
+        },
+        {
+          "id": "number-bonds-bridge-ten-worked-2",
+          "type": "worked",
+          "skill": "operations.subtraction.regroup",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "13 − 5",
+                  "sv": "13 − 5"
+                },
+                {
+                  "en": "10 − 2",
+                  "sv": "10 − 2"
+                },
+                {
+                  "en": "= 8",
+                  "sv": "= 8"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Taking away three and then two takes away five in all.",
+            "sv": "Ta först bort tre och sedan två. Då har du tagit bort fem sammanlagt."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Taking away three and then two takes away five in all.",
+                "sv": "Ta först bort tre och sedan två. Då har du tagit bort fem sammanlagt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "number-bonds-bridge-ten-check",
+          "type": "check",
+          "skill": "operations.subtraction.regroup",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "12 − 6",
+                  "sv": "12 − 6"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 12 − 6?",
+              "sv": "Vad är 12 − 6?"
+            },
+            "answer": 6,
+            "hint": {
+              "en": "Take away enough to reach ten first. How much more must you remove?",
+              "sv": "Ta först bort så mycket att du kommer till tio. Hur mycket återstår att ta bort?"
+            }
+          },
+          "feedback": {
+            "en": "Take away two to reach ten. Then take away four more.",
+            "sv": "Ta bort två för att komma till tio. Ta sedan bort fyra till."
+          },
+          "uses": [
+            "operations.subtraction.regroup"
+          ]
+        },
+        {
+          "id": "number-bonds-bridge-ten-reflect",
+          "type": "reflect",
+          "skill": "operations.subtraction.regroup",
+          "prompt": {
+            "en": "How sure do you feel about using ten as a stop along the way?",
+            "sv": "Hur säker känner du dig på att räkna via tio?"
+          },
+          "mode": "confidence",
+          "uses": [
+            "operations.subtraction.regroup"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-22",
+      "lessons": [
+        "maths.operations.number-bonds-bridge-ten.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

@@ -1,0 +1,1192 @@
+{
+  "unit": "physics.world.measure-your-ramp",
+  "lessons": [
+    {
+      "id": "physics.world.measure-your-ramp.ramp-measurements",
+      "subject": "physics",
+      "unit": "physics.world.measure-your-ramp",
+      "skills": [
+        "measurement.length.metric",
+        "measurement.rates.gradient",
+        "measurement.units.convert"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 3,
+      "prerequisites": [],
+      "title": {
+        "en": "Measure length and height",
+        "sv": "Mät längd och höjd"
+      },
+      "summary": {
+        "en": "Ramp length follows the board. Height goes straight up from the floor.",
+        "sv": "Mät längden längs brädan. Mät höjden rakt upp från golvet."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Along board: length",
+                  "sv": "Längs brädan: längd"
+                },
+                {
+                  "en": "Straight up: height",
+                  "sv": "Rakt upp: höjd"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Ramp length follows the board.",
+                "sv": "Mät längden längs brädan."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Height goes straight up from the floor.",
+                "sv": "Mät höjden rakt upp från golvet."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide height by board length in the same units. A larger share means a steeper board.",
+                "sv": "Mät höjden och brädans längd i samma enhet. Dela sedan höjden med längden. Ju större tal du får, desto brantare är rampen."
+              }
+            }
+          ],
+          "id": "measure-your-ramp-ramp-measurements-explainer",
+          "skill": "measurement.length.metric",
+          "cards": [
+            {
+              "heading": {
+                "en": "Measure length and height",
+                "sv": "Mät längd och höjd"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A ramp can be long and gentle or short and steep. Compare its height with another length to describe the slope.",
+                "sv": "En ramp kan vara lång och flack eller kort och brant. Jämför höjden med en annan längd för att beskriva lutningen."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A board is 80 cm long and rises 20 cm. Its height is 20 divided by 80, or one quarter of its length.",
+                "sv": "En bräda är 80 cm lång och når 20 cm upp. Höjden är 20 delat med 80, alltså en fjärdedel av längden."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "20/80 = ¼",
+                      "sv": "20/80 = ¼"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "measurement.length.metric",
+            "measure-length-and-height"
+          ]
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Height",
+                "sv": "Höjd"
+              },
+              {
+                "en": "Measure vertically at the raised end.",
+                "sv": "Mät lodrätt där brädan är som högst."
+              }
+            ],
+            [
+              {
+                "en": "Board length",
+                "sv": "Brädans längd"
+              },
+              {
+                "en": "Measure along the slope.",
+                "sv": "Mät längs den lutande brädan."
+              }
+            ],
+            [
+              {
+                "en": "Centimetres to metres",
+                "sv": "Centimeter till meter"
+              },
+              {
+                "en": "Divide by 100.",
+                "sv": "Dela med 100."
+              }
+            ]
+          ],
+          "id": "measure-your-ramp-ramp-measurements-match",
+          "uses": [
+            "measurement.length.metric",
+            "measure-length-and-height"
+          ]
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Board: 60 cm",
+                  "sv": "Brädlängd: 60 cm"
+                },
+                {
+                  "en": "Height: 15 cm",
+                  "sv": "Höjd: 15 cm"
+                },
+                {
+                  "en": "15 ÷ 60 = 0.25",
+                  "sv": "15 ÷ 60 = 0,25"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Height is one quarter of board length. The decimal for one quarter is 0.25.",
+            "sv": "Höjden är en fjärdedel av brädans längd. En fjärdedel skrivs 0,25 i decimalform."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Height is one quarter of board length. The decimal for one quarter is 0.25.",
+                "sv": "Höjden är en fjärdedel av brädans längd. En fjärdedel skrivs 0,25 i decimalform."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Compare height with the full board length.",
+                "sv": "Jämför höjden med brädans hela längd."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Board length: 40 cm",
+                      "sv": "Brädlängd: 40 cm"
+                    },
+                    {
+                      "en": "Height: 8 cm",
+                      "sv": "Höjd: 8 cm"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is height divided by board length?",
+                  "sv": "Vad får du om du delar höjden med brädans längd?"
+                },
+                "options": [
+                  {
+                    "en": "5",
+                    "sv": "5"
+                  },
+                  {
+                    "en": "0.2",
+                    "sv": "0,2"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Eight is one fifth of forty. One fifth is 0.2.",
+                "sv": "Åtta är en femtedel av fyrtio. En femtedel är 0,2."
+              }
+            }
+          ],
+          "id": "measure-your-ramp-ramp-measurements-worked",
+          "skill": "measurement.length.metric",
+          "uses": [
+            "measurement.length.metric",
+            "measure-length-and-height"
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A roll measures 145 cm. How many metres is that?",
+              "sv": "Bilen rullar 145 cm. Hur många meter är det?"
+            },
+            "options": [
+              {
+                "en": "1.45 m",
+                "sv": "1,45 m"
+              },
+              {
+                "en": "14.5 m",
+                "sv": "14,5 m"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "measure-your-ramp-ramp-measurements-worked",
+          "feedback": {
+            "en": "100 cm makes one metre. The other 45 cm makes 0.45 m.",
+            "sv": "100 cm är en meter. De 45 cm som är kvar är 0,45 m."
+          },
+          "id": "measure-your-ramp-ramp-measurements-check",
+          "skill": "measurement.length.metric",
+          "uses": [
+            "measurement.length.metric",
+            "measure-length-and-height"
+          ]
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "What changes when you lift one end of the same board?",
+            "sv": "Vad ändras när du höjer ena änden av samma bräda?"
+          },
+          "mode": "text",
+          "id": "measure-your-ramp-ramp-measurements-reflect",
+          "uses": [
+            "measurement.length.metric",
+            "measure-length-and-height"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.world.measure-your-ramp.fair-height-test",
+      "subject": "physics",
+      "unit": "physics.world.measure-your-ramp",
+      "skills": [
+        "data.samples.compare",
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Change one thing",
+        "sv": "Ändra en sak"
+      },
+      "summary": {
+        "en": "Change only the ramp height. Measure how far the car rolls to see what difference the height makes.",
+        "sv": "Ändra bara höjden. Mät rullsträckan för att se vilken skillnad höjden gör."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Change: height",
+                  "sv": "Ändra: höjd"
+                },
+                {
+                  "en": "Keep: release mark",
+                  "sv": "Behåll: släppunkt"
+                },
+                {
+                  "en": "Roll distance",
+                  "sv": "Rullsträcka"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Change only the ramp height.",
+                "sv": "Ändra bara höjden."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Measure how far the car rolls to see what difference the height makes.",
+                "sv": "Mät rullsträckan för att se vilken skillnad höjden gör."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Keep the floor surface the same. A rug may resist rolling more than a smooth floor.",
+                "sv": "Använd samma underlag. En matta kan bromsa bilen mer än ett slätt golv."
+              }
+            }
+          ],
+          "id": "measure-your-ramp-fair-height-test-explainer",
+          "skill": "data.samples.compare",
+          "cards": [
+            {
+              "heading": {
+                "en": "Change one thing",
+                "sv": "Ändra en sak"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "To find out what made a difference, compare two tests where you changed just one thing.",
+                "sv": "Jämför två försök där du bara ändrade en sak. Då är det lättare att se vad som gjorde skillnad."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "A fair test",
+                "sv": "Ett rättvist test"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "A controlled variable is something you keep the same in a fair test. To test wheel size, change the wheels, keep the track the same and measure how far the car rolls.",
+                "sv": "En kontrollvariabel är något som är likadant i varje försök i ett rättvist test. För att testa hjulstorleken byter du hjul, använder samma bana och mäter hur långt bilen rullar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Change wheels",
+                      "sv": "Byt hjul"
+                    },
+                    {
+                      "en": "Same track",
+                      "sv": "Samma bana"
+                    },
+                    {
+                      "en": "Measure distance",
+                      "sv": "Mät sträckan"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Two jobs for variables",
+                "sv": "Variablernas roller"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "You choose what to change, the independent variable. The result you measure is the dependent variable. For example, change the load and measure distance.",
+                "sv": "Du väljer vad du ska ändra, den oberoende variabeln. Resultatet du mäter är den beroende variabeln. Du kan till exempel ändra lasten och mäta sträckan."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Change the load",
+                      "sv": "Ändra lasten"
+                    },
+                    {
+                      "en": "Measure the distance",
+                      "sv": "Mät sträckan"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "To test height, raise the ramp but keep the car and starting mark the same. Now measure how far the car rolls.",
+                "sv": "Höj rampen men behåll samma bil och startmarkering för att testa höjden. Mät sedan hur långt bilen rullar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Height → distance",
+                      "sv": "Höjd → sträcka"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "data.samples.compare",
+            "change-one-thing",
+            "independent-variable",
+            "dependent-variable",
+            "fair-test"
+          ]
+        },
+        {
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Independent variable",
+                  "sv": "Oberoende variabel"
+                },
+                {
+                  "en": "Dependent variable",
+                  "sv": "Beroende variabel"
+                },
+                {
+                  "en": "Controlled conditions",
+                  "sv": "Det som är lika"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Independent variable",
+                "sv": "Oberoende variabel"
+              },
+              "reveal": {
+                "en": "The height you choose",
+                "sv": "Höjden du väljer"
+              }
+            },
+            {
+              "label": {
+                "en": "Dependent variable",
+                "sv": "Beroende variabel"
+              },
+              "reveal": {
+                "en": "The distance you measure",
+                "sv": "Sträckan du mäter"
+              }
+            },
+            {
+              "label": {
+                "en": "Controlled conditions",
+                "sv": "Det som är lika"
+              },
+              "reveal": {
+                "en": "Same car, release mark and surface",
+                "sv": "Samma bil, släppunkt och underlag"
+              }
+            }
+          ],
+          "id": "measure-your-ramp-fair-height-test-tapReveal",
+          "uses": [
+            "data.samples.compare",
+            "change-one-thing",
+            "independent-variable",
+            "dependent-variable"
+          ]
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Height: 12 cm",
+                  "sv": "Höjd: 12 cm"
+                },
+                {
+                  "en": "62, 65, 68 cm",
+                  "sv": "62, 65, 68 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Label a row with the height. List every distance from the ramp base and include units.",
+            "sv": "Skriv höjden på raden. Skriv sedan upp varje sträcka från rampens fot och ange enheten."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Label a row with the height. List every distance from the ramp base and include units.",
+                "sv": "Skriv höjden på raden. Skriv sedan upp varje sträcka från rampens fot och ange enheten."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Someone raises the ramp and adds a rug in the same trial.",
+                "sv": "Någon höjer rampen och lägger ut en matta i samma försök."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Higher ramp",
+                      "sv": "Högre ramp"
+                    },
+                    {
+                      "en": "Same car",
+                      "sv": "Samma bil"
+                    },
+                    {
+                      "en": "Rug added",
+                      "sv": "Matta på golvet"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What would make it a fair test of height?",
+                  "sv": "Hur kan du testa höjden på ett rättvist sätt?"
+                },
+                "options": [
+                  {
+                    "en": "Use the original surface.",
+                    "sv": "Använd samma underlag som förut."
+                  },
+                  {
+                    "en": "Switch to a different car too.",
+                    "sv": "Byt leksaksbil också."
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Changing only height lets you link the distance change to height.",
+                "sv": "Ändra bara höjden. Då kan du koppla en förändring i rullsträckan till höjden."
+              }
+            }
+          ],
+          "id": "measure-your-ramp-fair-height-test-worked",
+          "skill": "data.samples.compare",
+          "uses": [
+            "data.samples.compare",
+            "change-one-thing",
+            "fair-test"
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which two points mark the roll distance you record on your lab sheet?",
+              "sv": "Vilka två punkter mäter du mellan när du skriver upp rullsträckan?"
+            },
+            "options": [
+              {
+                "en": "Top of the board and ruler tip",
+                "sv": "Brädans överkant och linjalens ände"
+              },
+              {
+                "en": "Ramp base and stopping point",
+                "sv": "Rampens fot och punkten där bilen stannar"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "measure-your-ramp-fair-height-test-worked",
+          "feedback": {
+            "en": "Measure the distance beyond the ramp from the same reference on every roll.",
+            "sv": "Mät sträckan efter rampen från samma punkt vid varje försök."
+          },
+          "id": "measure-your-ramp-fair-height-test-check",
+          "skill": "data.samples.compare",
+          "uses": [
+            "data.samples.compare",
+            "change-one-thing"
+          ]
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "What could happen if you push the car on some trials?",
+            "sv": "Vad kan hända om du knuffar bilen i några av försöken?"
+          },
+          "mode": "text",
+          "id": "measure-your-ramp-fair-height-test-reflect",
+          "uses": [
+            "data.samples.compare",
+            "change-one-thing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.world.measure-your-ramp.summarise-runs",
+      "subject": "physics",
+      "unit": "physics.world.measure-your-ramp",
+      "skills": [
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Scientific investigation"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Make sense of repeated rolls",
+        "sv": "Tolka upprepade försök"
+      },
+      "summary": {
+        "en": "The mean shares the total equally across the runs. The range shows how spread out they are.",
+        "sv": "För att få medelvärdet delar du summan med antalet försök. Variationsbredden visar hur mycket resultaten skiljer sig."
+      },
+      "beats": [
+        {
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mean: total ÷ count",
+                  "sv": "Medelvärde: summa ÷ antal"
+                },
+                {
+                  "en": "Range: high − low",
+                  "sv": "Variationsbredd: största − minsta"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The mean shares the total equally across the runs.",
+                "sv": "För att få medelvärdet delar du summan med antalet försök."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The range shows how spread out they are.",
+                "sv": "Variationsbredden visar hur mycket resultaten skiljer sig."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "One odd result is an anomaly. Check your notes for a cause before deciding how to handle it.",
+                "sv": "Ett resultat som sticker ut kallas en avvikelse. Läs dina anteckningar och se om du hittar en förklaring innan du bestämmer vad du ska göra med resultatet."
+              }
+            }
+          ],
+          "id": "measure-your-ramp-summarise-runs-explainer",
+          "skill": "data.summary.centre",
+          "cards": [
+            {
+              "heading": {
+                "en": "Make sense of repeated rolls",
+                "sv": "Tolka upprepade försök"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A list of results can hide a pattern. Pick out numbers that show what is typical and how much the results vary.",
+                "sv": "Det kan vara svårt att se ett mönster i en lång lista. Välj tal som visar vad som är vanligt och hur mycket resultaten varierar."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "The runs were 8, 9 and 13 metres. Divide the total of 30 by three for a mean of 10 metres. The range is 13 − 8 = 5 metres.",
+                "sv": "Försöken gav 8, 9 och 13 meter. Dela summan 30 med tre så får du medelvärdet 10 meter. Variationsbredden är 13 − 8 = 5 meter."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "30 ÷ 3 = 10",
+                      "sv": "30 ÷ 3 = 10"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "data.summary.centre",
+            "make-sense-of-repeated-rolls",
+            "mean",
+            "range"
+          ]
+        },
+        {
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Multiple rolls",
+                "sv": "Flera försök"
+              },
+              {
+                "en": "More ordinary rolls reduce one unusual roll’s effect on the mean.",
+                "sv": "Fler vanliga resultat gör att en ovanlig rullsträcka påverkar medelvärdet mindre."
+              }
+            ],
+            [
+              {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              {
+                "en": "Add all, then divide by the count.",
+                "sv": "Lägg ihop alla värden och dela med antalet värden."
+              }
+            ],
+            [
+              {
+                "en": "Range",
+                "sv": "Variationsbredd"
+              },
+              {
+                "en": "Subtract the smallest from the largest.",
+                "sv": "Dra bort det minsta värdet från det största."
+              }
+            ]
+          ],
+          "id": "measure-your-ramp-summarise-runs-match",
+          "uses": [
+            "data.summary.centre",
+            "make-sense-of-repeated-rolls",
+            "mean",
+            "range"
+          ]
+        },
+        {
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "55, 60, 65 cm",
+                  "sv": "55, 60, 65 cm"
+                },
+                {
+                  "en": "Total: 180 cm",
+                  "sv": "Summa: 180 cm"
+                },
+                {
+                  "en": "Mean: 60 cm",
+                  "sv": "Medelvärde: 60 cm"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Three runs give 180 cm altogether. Divide by three for a mean of 60 cm.",
+            "sv": "Sträckorna från de tre försöken blir sammanlagt 180 cm. Dela med tre så får du medelvärdet 60 cm."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Three runs give 180 cm altogether. Divide by three for a mean of 60 cm.",
+                "sv": "Sträckorna från de tre försöken blir sammanlagt 180 cm. Dela med tre så får du medelvärdet 60 cm."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Use the total and count how many runs were included.",
+                "sv": "Utgå från summan och räkna hur många försök du har."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "90, 100, 110, 120 cm",
+                      "sv": "90, 100, 110, 120 cm"
+                    },
+                    {
+                      "en": "Total: 420 cm",
+                      "sv": "Summa: 420 cm"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "4 distances total 420 cm. What is the mean distance in cm?",
+                  "sv": "4 sträckor är sammanlagt 420 cm. Vad är medelvärdet i cm?"
+                },
+                "options": [
+                  {
+                    "en": "140 cm",
+                    "sv": "140 cm"
+                  },
+                  {
+                    "en": "105 cm",
+                    "sv": "105 cm"
+                  }
+                ],
+                "answer": 1,
+                "hint": {
+                  "en": "To find the mean, share the total equally across the results.",
+                  "sv": "Dela summan med antalet resultat för att hitta medelvärdet."
+                }
+              },
+              "feedback": {
+                "en": "There are four rolls. Divide 420 by four.",
+                "sv": "Det är fyra försök. Dela 420 med fyra."
+              }
+            }
+          ],
+          "id": "measure-your-ramp-summarise-runs-worked",
+          "skill": "data.summary.centre",
+          "uses": [
+            "data.summary.centre",
+            "make-sense-of-repeated-rolls",
+            "mean"
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the range of 35, 38 and 45 cm?",
+              "sv": "Vad är variationsbredden för 35, 38 och 45 cm?"
+            },
+            "options": [
+              {
+                "en": "10 cm",
+                "sv": "10 cm"
+              },
+              {
+                "en": "3 cm",
+                "sv": "3 cm"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "measure-your-ramp-summarise-runs-worked",
+          "feedback": {
+            "en": "Use the two extremes, 45 cm and 35 cm.",
+            "sv": "Använd det största och det minsta värdet, 45 cm och 35 cm."
+          },
+          "id": "measure-your-ramp-summarise-runs-check",
+          "skill": "data.summary.centre",
+          "uses": [
+            "data.summary.centre",
+            "make-sense-of-repeated-rolls",
+            "range"
+          ]
+        },
+        {
+          "type": "realWorld",
+          "place": {
+            "en": "Clear hallway",
+            "sv": "En fri golvyta i hallen"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "Tray and books",
+              "sv": "Bricka och böcker"
+            },
+            {
+              "en": "Toy car and ruler",
+              "sv": "Leksaksbil och linjal"
+            },
+            {
+              "en": "Paper and pencil",
+              "sv": "Papper och penna"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Work with an adult to brace a low tray in a clear area.",
+              "sv": "Ta hjälp av en vuxen för att stötta upp brickan i låg höjd. Se till att ytan är fri."
+            },
+            {
+              "en": "Measure length and vertical height. Release the car three times from a marked spot.",
+              "sv": "Mät längden längs brickan och höjden rakt upp från golvet. Släpp bilen tre gånger från en markerad punkt."
+            },
+            {
+              "en": "Measure each roll from the ramp’s base. Repeat after raising the tray.",
+              "sv": "Mät varje rullsträcka från rampens fot. Upprepa efter att du har höjt brickan."
+            },
+            {
+              "en": "Record the dimensions, roll distances and mean for each height.",
+              "sv": "Skriv upp måtten, rullsträckorna och medelvärdet för varje höjd."
+            }
+          ],
+          "evidence": "note",
+          "id": "measure-your-ramp-summarise-runs-realWorld",
+          "notePrompt": {
+            "en": "Which ramp height gave the larger average distance? (e.g. the higher ramp)",
+            "sv": "Vilken ramphöjd gav störst rullsträcka i genomsnitt? (t.ex. den högre rampen)"
+          },
+          "uses": [
+            "data.summary.centre",
+            "make-sense-of-repeated-rolls"
+          ]
+        },
+        {
+          "type": "reflect",
+          "prompt": {
+            "en": "When would you take a closer look at an unusual result?",
+            "sv": "När skulle du undersöka ett avvikande resultat närmare?"
+          },
+          "mode": "text",
+          "id": "measure-your-ramp-summarise-runs-reflect",
+          "uses": [
+            "data.summary.centre",
+            "make-sense-of-repeated-rolls"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "2-6",
+      "lessons": [
+        "physics.world.measure-your-ramp.ramp-measurements",
+        "physics.world.measure-your-ramp.fair-height-test",
+        "physics.world.measure-your-ramp.summarise-runs"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "2-6",
+      "q": 0,
+      "beat": "measure-your-ramp-fair-height-test-worked",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "2-6",
+      "q": 1,
+      "beat": "measure-your-ramp-ramp-measurements-worked",
+      "skill": "measurement.rates.gradient"
+    },
+    {
+      "mission": "2-6",
+      "q": 2,
+      "beat": "measure-your-ramp-ramp-measurements-explainer",
+      "skill": "measurement.length.metric"
+    },
+    {
+      "mission": "2-6",
+      "q": 3,
+      "beat": "measure-your-ramp-summarise-runs-explainer",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "2-6",
+      "q": 4,
+      "beat": "measure-your-ramp-summarise-runs-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "2-6",
+      "q": 5,
+      "beat": "measure-your-ramp-summarise-runs-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "2-6",
+      "q": 6,
+      "beat": "measure-your-ramp-summarise-runs-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "2-6",
+      "q": 7,
+      "beat": "measure-your-ramp-fair-height-test-explainer",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "2-6",
+      "q": 8,
+      "beat": "measure-your-ramp-fair-height-test-explainer",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "2-6",
+      "q": 9,
+      "beat": "measure-your-ramp-fair-height-test-explainer",
+      "skill": "data.samples.compare"
+    },
+    {
+      "mission": "2-6",
+      "q": 10,
+      "beat": "measure-your-ramp-summarise-runs-worked",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "2-6",
+      "q": 11,
+      "beat": "measure-your-ramp-ramp-measurements-worked",
+      "skill": "measurement.units.convert"
+    },
+    {
+      "mission": "2-6",
+      "q": 12,
+      "beat": "measure-your-ramp-fair-height-test-explainer",
+      "skill": "read-comp.causes.connect"
+    }
+  ]
+}

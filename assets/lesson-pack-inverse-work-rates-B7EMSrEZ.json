@@ -1,0 +1,514 @@
+{
+  "unit": "maths.fractions.inverse-work-rates",
+  "lessons": [
+    {
+      "id": "maths.fractions.inverse-work-rates.lesson",
+      "subject": "maths",
+      "unit": "maths.fractions.inverse-work-rates",
+      "skills": [
+        "fractions.ratios.inverse"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Number"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Inverse proportion at work",
+        "sv": "Omvänd proportionalitet i arbete"
+      },
+      "summary": {
+        "en": "Use a constant product to model a fixed job shared by equally productive workers.",
+        "sv": "Alla gör lika mycket per dag. För samma jobb är antalet personer gånger antalet dagar alltid detsamma."
+      },
+      "beats": [
+        {
+          "id": "inverse-work-rates-model",
+          "type": "explainer",
+          "skill": "fractions.ratios.inverse",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3 workers",
+                  "sv": "3 personer"
+                },
+                {
+                  "en": "8 days",
+                  "sv": "8 dagar"
+                },
+                {
+                  "en": "× → 24",
+                  "sv": "× → 24"
+                },
+                {
+                  "en": "·",
+                  "sv": "·"
+                },
+                {
+                  "en": "6 workers",
+                  "sv": "6 personer"
+                },
+                {
+                  "en": "? days",
+                  "sv": "? dagar"
+                },
+                {
+                  "en": "× → 24",
+                  "sv": "× → 24"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A crew builds a set. Three equally productive workers need eight days.",
+                "sv": "Tre personer bygger en kuliss på åtta dagar. Var och en gör lika mycket per dag."
+              },
+              "duration": 7
+            },
+            {
+              "at": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "For the same job, doubling the crew halves the days. The product stays at 24 worker-days.",
+                "sv": "Dubbelt så många personer behöver hälften så många dagar för samma jobb. Multiplicerar du antalet personer med antalet dagar får du fortfarande 24 arbetsdagar."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Inverse proportion at work",
+                "sv": "Omvänd proportionalitet i arbete"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "When you share or scale a recipe, the amounts are linked. Find what one part is worth to work out the others.",
+                "sv": "När du delar upp något eller ändrar ett recept hänger mängderna ihop. Räkna ut hur mycket en del är för att hitta resten."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Same total",
+                "sv": "Samma mängd"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Share 12 cards between two people and each gets 6. Double the people to four and each gets half as many, just 3.",
+                "sv": "Dela 12 kort mellan två personer så får de 6 var. Dubbla antalet personer till fyra så får alla hälften så många, alltså 3 var."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "12 ÷ 2 → 12 ÷ 4",
+                      "sv": "12 ÷ 2 → 12 ÷ 4"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "fractions.ratios.inverse"
+          ]
+        },
+        {
+          "id": "inverse-work-rates-model-check",
+          "type": "check",
+          "skill": "fractions.ratios.inverse",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many days does the crew of six need?",
+              "sv": "Hur många dagar tar jobbet för sex personer?"
+            },
+            "options": [
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              },
+              {
+                "en": "16",
+                "sv": "16"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "inverse-work-rates-model",
+          "feedback": {
+            "en": "Divide 24 worker-days by six workers.",
+            "sv": "Dela de 24 arbetsdagarna med antalet personer, alltså sex."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3 workers",
+                  "sv": "3 personer"
+                },
+                {
+                  "en": "8 days",
+                  "sv": "8 dagar"
+                },
+                {
+                  "en": "× → 24",
+                  "sv": "× → 24"
+                },
+                {
+                  "en": "·",
+                  "sv": "·"
+                },
+                {
+                  "en": "6 workers",
+                  "sv": "6 personer"
+                },
+                {
+                  "en": "? days",
+                  "sv": "? dagar"
+                },
+                {
+                  "en": "× → 24",
+                  "sv": "× → 24"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.ratios.inverse"
+          ]
+        },
+        {
+          "id": "inverse-work-rates-try",
+          "skill": "fractions.ratios.inverse",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Double the crew",
+                "sv": "Dubbelt så många personer"
+              },
+              {
+                "en": "Halve the days",
+                "sv": "Halvera antalet dagar"
+              }
+            ],
+            [
+              {
+                "en": "Triple the crew",
+                "sv": "Tre gånger så många personer"
+              },
+              {
+                "en": "Divide days by three",
+                "sv": "Dela antalet dagar med tre"
+              }
+            ],
+            [
+              {
+                "en": "Halve the crew",
+                "sv": "Hälften så många personer"
+              },
+              {
+                "en": "Double the days",
+                "sv": "Fördubbla antalet dagar"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.ratios.inverse"
+          ]
+        },
+        {
+          "id": "inverse-work-rates-worked",
+          "type": "worked",
+          "skill": "fractions.ratios.inverse",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "12 workers",
+                  "sv": "12 personer"
+                },
+                {
+                  "en": "3 days",
+                  "sv": "3 dagar"
+                },
+                {
+                  "en": "12 × 3",
+                  "sv": "12 × 3"
+                },
+                {
+                  "en": "= 36",
+                  "sv": "= 36"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Twelve workers need three days if everyone keeps the same output per day.",
+            "sv": "Tolv personer behöver tre dagar. Det gäller om varje person hinner lika mycket per dag som förut."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 workers",
+                      "sv": "4 personer"
+                    },
+                    {
+                      "en": "9 days",
+                      "sv": "9 dagar"
+                    },
+                    {
+                      "en": "4 × 9",
+                      "sv": "4 × 9"
+                    },
+                    {
+                      "en": "= 36",
+                      "sv": "= 36"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Four workers need nine days. That makes 36 worker-days for the job.",
+                "sv": "Fyra personer behöver nio dagar var. Det blir 36 arbetsdagar sammanlagt."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "12 workers",
+                      "sv": "12 personer"
+                    },
+                    {
+                      "en": "? days",
+                      "sv": "? dagar"
+                    },
+                    {
+                      "en": "12 × ?",
+                      "sv": "12 × ?"
+                    },
+                    {
+                      "en": "= 36",
+                      "sv": "= 36"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Keep the total amount of work fixed.",
+                "sv": "Den totala arbetsmängden är densamma."
+              }
+            }
+          ]
+        },
+        {
+          "id": "inverse-work-rates-worked-check",
+          "type": "check",
+          "skill": "fractions.ratios.inverse",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A job takes 36 days for one worker. How many days would 12 workers need at the same pace?",
+              "sv": "En person behöver 36 dagar för jobbet. Hur många dagar behöver 12 personer som arbetar i samma takt?"
+            },
+            "answer": 3,
+            "hint": {
+              "en": "The total number of worker-days stays the same. More workers need fewer days.",
+              "sv": "Arbetet är lika stort. Fler personer behöver färre dagar."
+            }
+          },
+          "why": "inverse-work-rates-worked",
+          "feedback": {
+            "en": "Divide the fixed product by 12.",
+            "sv": "Dividera det totala antalet arbetsdagar med 12."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "12 workers",
+                  "sv": "12 personer"
+                },
+                {
+                  "en": "? days",
+                  "sv": "? dagar"
+                },
+                {
+                  "en": "12 × ?",
+                  "sv": "12 × ?"
+                },
+                {
+                  "en": "= 36",
+                  "sv": "= 36"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.ratios.inverse"
+          ]
+        },
+        {
+          "id": "inverse-work-rates-worked-2",
+          "type": "worked",
+          "skill": "fractions.ratios.inverse",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "12 workers",
+                  "sv": "12 personer"
+                },
+                {
+                  "en": "3 days",
+                  "sv": "3 dagar"
+                },
+                {
+                  "en": "12 × 3",
+                  "sv": "12 × 3"
+                },
+                {
+                  "en": "= 36",
+                  "sv": "= 36"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Twelve workers need three days if everyone keeps the same output per day.",
+            "sv": "Tolv personer behöver tre dagar. Det gäller om varje person hinner lika mycket per dag som förut."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Twelve workers need three days if everyone keeps the same output per day.",
+                "sv": "Tolv personer behöver tre dagar. Det gäller om varje person hinner lika mycket per dag som förut."
+              }
+            }
+          ]
+        },
+        {
+          "id": "inverse-work-rates-check",
+          "type": "check",
+          "skill": "fractions.ratios.inverse",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "5 workers",
+                  "sv": "5 personer"
+                },
+                {
+                  "en": "12 days",
+                  "sv": "12 dagar"
+                },
+                {
+                  "en": "10 workers",
+                  "sv": "10 personer"
+                },
+                {
+                  "en": "? days",
+                  "sv": "? dagar"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Five workers finish a job in 12 days. How many days would 10 workers need at the same pace?",
+              "sv": "Fem personer gör ett jobb på 12 dagar. Hur många dagar behöver 10 personer som arbetar i samma takt?"
+            },
+            "answer": 6,
+            "hint": {
+              "en": "The total number of worker-days stays the same. More workers need fewer days.",
+              "sv": "Arbetet är lika stort. Fler personer behöver färre dagar."
+            }
+          },
+          "feedback": {
+            "en": "Multiply five by twelve to find the total. Divide by ten.",
+            "sv": "Multiplicera fem med tolv för att få det totala antalet arbetsdagar. Dela sedan med tio."
+          },
+          "uses": [
+            "fractions.ratios.inverse"
+          ]
+        },
+        {
+          "id": "inverse-work-rates-reflect",
+          "type": "reflect",
+          "skill": "fractions.ratios.inverse",
+          "prompt": {
+            "en": "What assumption about the crew makes the constant-product model work?",
+            "sv": "Produkten ska vara densamma. Vad måste då stämma om hur mycket varje person hinner per dag?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.ratios.inverse"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-15",
+      "lessons": [
+        "maths.fractions.inverse-work-rates.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

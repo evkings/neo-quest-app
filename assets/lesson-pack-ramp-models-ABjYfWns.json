@@ -1,0 +1,915 @@
+{
+  "unit": "maths.algebra.ramp-models",
+  "lessons": [
+    {
+      "id": "maths.algebra.ramp-models.lesson",
+      "subject": "maths",
+      "unit": "maths.algebra.ramp-models",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "operations.algebra.linear"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "operations.inverse.oneStep"
+      ],
+      "title": {
+        "en": "Model a skate park",
+        "sv": "Bygg en modell av skateparken"
+      },
+      "summary": {
+        "en": "Turn building plans into equations and undo two operations.",
+        "sv": "Skriv ekvationer för bygget och lös dem i två steg."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "algebra.ramp-models-idea-0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "algebra.ramp-models-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "algebra.ramp-models-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "algebra.ramp-models-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "algebra.ramp-models-idea-0",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x",
+                  "x",
+                  "x",
+                  "+ 4"
+                ],
+                [
+                  "3x + 4"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "model"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Count repeated parts",
+                "sv": "Räkna delarna som upprepas"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "x",
+                      "x",
+                      "x",
+                      "+ 4"
+                    ],
+                    [
+                      "3x + 4"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each of three ramps needs x bolts, plus four spares for the whole park. The expression 3x + 4 counts every bolt. Only x repeats.",
+                "sv": "Tre ramper behöver x bultar var och parken har fyra extra bultar totalt. Uttrycket 3x + 4 visar hela antalet. Bara x upprepas."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.ramp-models-idea-1",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3x + 4",
+                  "=",
+                  "22"
+                ],
+                [
+                  "3x",
+                  "=",
+                  "18"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "equation"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Set a total",
+                "sv": "Sätt in totalen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "3x + 4",
+                      "=",
+                      "22"
+                    ],
+                    [
+                      "3x",
+                      "=",
+                      "18"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An equation says two expressions have equal value. With 22 bolts altogether, 3x + 4 = 22. Subtract 4 from both sides to keep them equal.",
+                "sv": "En ekvation säger att två uttryck har samma värde. Med totalt 22 bultar gäller 3x + 4 = 22. Dra bort 4 från båda leden så att de förblir lika."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.ramp-models-idea-2",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3x = 18"
+                ],
+                [
+                  "x = 18 ÷ 3"
+                ],
+                [
+                  "3 × 6 + 4 = 22"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "inverse"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Undo, then check",
+                "sv": "Räkna baklänges och kontrollera"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "3x = 18"
+                    ],
+                    [
+                      "x = 18 ÷ 3"
+                    ],
+                    [
+                      "3 × 6 + 4 = 22"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide both sides by 3 to undo multiplication. The solution x = 6 makes the original equation true. Check by putting 6 back in place of x.",
+                "sv": "Dela båda leden med 3 för att ta bort multiplikationen. Lösningen x = 6 gör att ekvationen stämmer. Kontrollera genom att sätta in 6 i stället för x."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.ramp-models-idea-3",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2(x + 3) = 20"
+                ],
+                [
+                  "x + 3 = 10"
+                ],
+                [
+                  "x = 7"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "check-solution"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A change in each kit",
+                "sv": "En ändring i varje paket"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2(x + 3) = 20"
+                    ],
+                    [
+                      "x + 3 = 10"
+                    ],
+                    [
+                      "x = 7"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "If each kit has three extras, brackets repeat those too. Divide both sides by the number of kits first. To undo a subtraction, add the same amount to both sides.",
+                "sv": "Om varje paket har tre extra bultar upprepas även de i parentesen. Dela först båda leden med antalet paket. Ångra en subtraktion genom att lägga till lika mycket i båda leden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.ramp-models-idea-4",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4x − 5 = 23"
+                ],
+                [
+                  "4x = 28"
+                ],
+                [
+                  "x = 7"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Four packs lose five bolts in total, leaving 23. Add 5 to both sides, then divide 28 by 4, giving 7 per pack.",
+                "sv": "Efter att fem bultar tagits bort återstår 23 i fyra paket. Addera 5 i båda leden. 28 delat med 4 ger 7 per paket."
+              },
+              "card": {
+                "heading": {
+                  "en": "Five bolts removed",
+                  "sv": "Fem bultar tas bort"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "4x − 5 = 23"
+                      ],
+                      [
+                        "4x = 28"
+                      ],
+                      [
+                        "x = 7"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.ramp-models-idea-5",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "5x + 6 = 46"
+                ],
+                [
+                  "5x = 40"
+                ],
+                [
+                  "x = ?"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Five ramps and six spare bolts use 46 bolts. Subtract 6 on both sides to leave 40 bolts for five ramps.",
+                "sv": "Fem ramper och sex reservbultar kräver 46 bultar. Dra bort 6 från båda leden så återstår 40 bultar till fem ramper."
+              },
+              "card": {
+                "heading": {
+                  "en": "Just the ramps",
+                  "sv": "Bara ramperna"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "5x + 6 = 46"
+                      ],
+                      [
+                        "5x = 40"
+                      ],
+                      [
+                        "x = ?"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.ramp-models-explore",
+          "type": "tapReveal",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3x + 2",
+                  "3(x + 2)"
+                ]
+              ]
+            }
+          },
+          "uses": [
+            "model",
+            "equation",
+            "inverse",
+            "check-solution"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Two spares altogether",
+                "sv": "Två extra totalt"
+              },
+              "reveal": {
+                "en": "The extra pair appears once.",
+                "sv": "Det extra paret räknas en gång."
+              },
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "x",
+                      "x",
+                      "x",
+                      "+ 2"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Two per ramp",
+                "sv": "Två per ramp"
+              },
+              "reveal": {
+                "en": "Each ramp has an extra pair.",
+                "sv": "Varje ramp har ett extra par."
+              },
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "x + 2",
+                      "x + 2",
+                      "x + 2"
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.ramp-models-q1",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "model",
+            "equation",
+            "inverse",
+            "check-solution"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "5x + 6 = 46"
+                ],
+                [
+                  "5x = 40"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Five ramps use x bolts each, plus six spares in total. Solve 5x + 6 = 46 for x in bolts.",
+              "sv": "Fem ramper kräver x bultar var plus sex reservbultar totalt. Lös 5x + 6 = 46 och ange x i bultar."
+            },
+            "kind": "number",
+            "answer": 8,
+            "hint": {
+              "en": "Set the six spares aside. Share the remaining bolts equally among the ramps.",
+              "sv": "Lägg undan sex reservbultar. Dela resten lika mellan de fem ramperna."
+            }
+          },
+          "hints": [
+            {
+              "en": "The spares are already set aside in the last row.",
+              "sv": "På sista raden är reservbultarna redan borttagna."
+            },
+            {
+              "en": "Share the remaining bolts equally.",
+              "sv": "Fördela de återstående bultarna jämnt."
+            },
+            {
+              "en": "40 divided by 5 gives 8 bolts per ramp.",
+              "sv": "40 delat med 5 ger 8 bultar per ramp."
+            }
+          ],
+          "feedback": {
+            "en": "40 divided by 5 gives 8 bolts per ramp.",
+            "sv": "40 delat med 5 ger 8 bultar per ramp."
+          }
+        },
+        {
+          "id": "algebra.ramp-models-q2",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "model",
+            "equation",
+            "inverse",
+            "check-solution"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x",
+                  "x",
+                  "x",
+                  "x",
+                  "+ 3"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Four rails need x bolts each. Which expression includes three more bolts for the whole park?",
+              "sv": "Fyra räcken behöver x bultar var. Vilket uttryck räknar även med tre extra bultar totalt?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "4(x + 3)",
+                "sv": "4(x + 3)"
+              },
+              {
+                "en": "4x + 3",
+                "sv": "4x + 3"
+              },
+              {
+                "en": "3x + 4",
+                "sv": "3x + 4"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Check how often the extras occur.",
+              "sv": "Kontrollera hur ofta de extra bultarna tillkommer."
+            },
+            {
+              "en": "Count rails separately from loose bolts.",
+              "sv": "Räkna räcken och lösa bultar var för sig."
+            },
+            {
+              "en": "Four lots of x plus a single group of three give 4x + 3.",
+              "sv": "Fyra grupper med x och tre lösa bultar ger 4x + 3."
+            }
+          ],
+          "feedback": {
+            "en": "Four lots of x plus a single group of three give 4x + 3.",
+            "sv": "Fyra grupper med x och tre lösa bultar ger 4x + 3."
+          }
+        },
+        {
+          "id": "algebra.ramp-models-q3",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "model",
+            "equation",
+            "inverse",
+            "check-solution"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x + 2",
+                  "x + 2",
+                  "x + 2"
+                ],
+                [
+                  "= 27"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Three packs each contain x bolts and two clips. Which equation gives 27 parts altogether?",
+              "sv": "Tre paket innehåller vardera x bultar och två clips. Vilken ekvation ger totalt 27 delar?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "3(x + 2) = 27",
+                "sv": "3(x + 2) = 27"
+              },
+              {
+                "en": "3x + 2 = 27",
+                "sv": "3x + 2 = 27"
+              },
+              {
+                "en": "2(x + 3) = 27",
+                "sv": "2(x + 3) = 27"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Read the word each carefully.",
+              "sv": "Lägg märke till ordet vardera."
+            },
+            {
+              "en": "Group everything in one pack before multiplying.",
+              "sv": "Samla allt i ett paket innan du multiplicerar."
+            },
+            {
+              "en": "Repeat both parts of x + 2 three times.",
+              "sv": "Upprepa båda delarna av x + 2 tre gånger."
+            }
+          ],
+          "feedback": {
+            "en": "Repeat both parts of x + 2 three times.",
+            "sv": "Upprepa båda delarna av x + 2 tre gånger."
+          }
+        },
+        {
+          "id": "algebra.ramp-models-q4",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "model",
+            "equation",
+            "inverse",
+            "check-solution"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3(x + 2) = 27"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Solve 3(x + 2) = 27 for x.",
+              "sv": "Lös ekvationen 3(x + 2) = 27. Ange x."
+            },
+            "kind": "number",
+            "answer": 7,
+            "hint": {
+              "en": "Divide both sides by 3 to find the value inside the brackets.",
+              "sv": "Dela båda leden i ekvationen med 3 för att få fram värdet i parentesen."
+            }
+          },
+          "hints": [
+            {
+              "en": "The multiplier covers the entire group.",
+              "sv": "Faktorn gäller hela parentesen."
+            },
+            {
+              "en": "Find the value of one group before subtracting.",
+              "sv": "Hitta värdet på en grupp före subtraktionen."
+            },
+            {
+              "en": "Divide by 3 to get x + 2 = 9, then subtract 2 to get 7.",
+              "sv": "Dela med 3 så får du x + 2 = 9. Dra bort 2 så får du 7."
+            }
+          ],
+          "feedback": {
+            "en": "Divide by 3 to get x + 2 = 9, then subtract 2 to get 7.",
+            "sv": "Dela med 3 så får du x + 2 = 9. Dra bort 2 så får du 7."
+          }
+        },
+        {
+          "id": "algebra.ramp-models-q5",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "model",
+            "equation",
+            "inverse",
+            "check-solution"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "6x − 4 = 32"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which equation follows from adding 4 to both sides of 6x − 4 = 32?",
+              "sv": "Utgå från 6x − 4 = 32. Vilken ekvation får du när du adderar 4 i båda leden?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "6x = 28",
+                "sv": "6x = 28"
+              },
+              {
+                "en": "10x = 36",
+                "sv": "10x = 36"
+              },
+              {
+                "en": "6x = 36",
+                "sv": "6x = 36"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Keep the multiplier separate.",
+              "sv": "Håll isär faktorn och det som läggs till."
+            },
+            {
+              "en": "Watch what cancels on the left.",
+              "sv": "Se vilka tal som tar ut varandra i vänsterledet."
+            },
+            {
+              "en": "Adding 4 cancels −4 and raises 32 to 36.",
+              "sv": "När du adderar 4 försvinner −4 och 32 ökar till 36."
+            }
+          ],
+          "feedback": {
+            "en": "Adding 4 cancels −4 and raises 32 to 36.",
+            "sv": "När du adderar 4 försvinner −4 och 32 ökar till 36."
+          }
+        },
+        {
+          "id": "algebra.ramp-models-q6",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "model",
+            "equation",
+            "inverse",
+            "check-solution"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4x + 3 = 31"
+                ],
+                [
+                  "x = 6"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Test x = 6 in 4x + 3 = 31. What number does the left side give?",
+              "sv": "Pröva x = 6 i 4x + 3 = 31. Vilket värde får vänsterledet?"
+            },
+            "kind": "number",
+            "answer": 27,
+            "hint": {
+              "en": "Replace x with 6 on the left side. Multiply first, then add 3.",
+              "sv": "Sätt in 6 i stället för x i vänsterledet. Multiplicera först och lägg sedan till 3."
+            }
+          },
+          "hints": [
+            {
+              "en": "The proposed solution might be wrong.",
+              "sv": "Den föreslagna lösningen kan vara fel."
+            },
+            {
+              "en": "Multiply before adding the loose parts.",
+              "sv": "Multiplicera innan du lägger till de lösa delarna."
+            },
+            {
+              "en": "4 × 6 + 3 = 27, so 6 is not a solution.",
+              "sv": "4 × 6 + 3 = 27, så 6 är ingen lösning."
+            }
+          ],
+          "feedback": {
+            "en": "4 × 6 + 3 = 27, so 6 is not a solution.",
+            "sv": "4 × 6 + 3 = 27, så 6 är ingen lösning."
+          }
+        },
+        {
+          "id": "algebra.ramp-models-q7",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "model",
+            "equation",
+            "inverse",
+            "check-solution"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "8x",
+                  "− 6",
+                  "=",
+                  "50"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Eight equal packs lose six bolts altogether. If 50 remain, how many bolts were in each pack originally?",
+              "sv": "Sex bultar tas bort från åtta lika stora paket. Det finns 50 kvar. Hur många bultar fanns först i varje paket?"
+            },
+            "kind": "number",
+            "answer": 7,
+            "hint": {
+              "en": "Add the lost bolts back to the 50 before sharing them among the packs.",
+              "sv": "Börja med de 50 bultar som är kvar. Lägg tillbaka de sex som togs bort och dela lika mellan åtta paket."
+            }
+          },
+          "hints": [
+            {
+              "en": "The missing bolts came out after packing.",
+              "sv": "Bultarna togs bort efter packningen."
+            },
+            {
+              "en": "Restore the total before sharing.",
+              "sv": "Återställ totalen innan du delar."
+            },
+            {
+              "en": "Put back the six bolts, then divide equally among eight packs.",
+              "sv": "Lägg tillbaka de sex bultarna och dela sedan lika mellan åtta paket."
+            }
+          ],
+          "feedback": {
+            "en": "Put back the six bolts, then divide equally among eight packs.",
+            "sv": "Lägg tillbaka de sex bultarna och dela sedan lika mellan åtta paket."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "175-5",
+      "lessons": [
+        "maths.algebra.ramp-models.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

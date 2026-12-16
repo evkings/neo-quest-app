@@ -1,0 +1,382 @@
+{
+  "unit": "reading.read-vocab.read-loaded-language",
+  "lessons": [
+    {
+      "id": "reading.read-vocab.read-loaded-language.lesson",
+      "subject": "reading",
+      "unit": "reading.read-vocab.read-loaded-language",
+      "skills": [
+        "read-vocab.rhetoric.connotation"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "phaseOrYear": "MYP4",
+        "strand": "Reading vocabulary"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Spot loaded wording",
+        "sv": "Upptäck värdeladdade ord"
+      },
+      "summary": {
+        "en": "Connotations are associations a word carries. They can reveal a writer’s attitude.",
+        "sv": "Ord kan väcka känslor och tankar utöver sin grundbetydelse. Sådana associationer kan visa vad skribenten tycker."
+      },
+      "beats": [
+        {
+          "id": "read-loaded-language-explainer",
+          "type": "explainer",
+          "skill": "read-vocab.rhetoric.connotation",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Questioned the proposal",
+                  "sv": "Ifrågasatte förslaget"
+                },
+                {
+                  "en": "Attacked the proposal",
+                  "sv": "Gick till angrepp mot förslaget"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Connotations are associations a word carries. They can reveal a writer’s attitude.",
+                "sv": "Ord kan väcka känslor och tankar utöver sin grundbetydelse. Sådana associationer kan visa vad skribenten tycker."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Both tiles describe disagreement. “Attacked” frames the response as more aggressive.",
+                "sv": "Båda rutorna visar att någon kritiserade förslaget. ”Gick till angrepp” får kritiken att låta mer aggressiv."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Spot loaded wording",
+                "sv": "Upptäck värdeladdade ord"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Picture the scene as you read. Nearby words help you choose the meaning that fits.",
+                "sv": "Tänk dig hur det ser ut när du läser. Orden runt omkring hjälper dig att välja rätt betydelse."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Word choice",
+                "sv": "Ordval"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“Moved” tells you little about the movement. “Crawled” suggests slow movement, while “raced” suggests a rush.",
+                "sv": "”Moved” säger lite om rörelsen. ”Crawled” får dig att tänka på någon som kryper och ”raced” på någon som rusar."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "crawled → raced",
+                      "sv": "crawled → raced"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-vocab.rhetoric.connotation",
+            "observation",
+            "main-idea"
+          ]
+        },
+        {
+          "id": "read-loaded-language-model-check",
+          "type": "check",
+          "skill": "read-vocab.rhetoric.connotation",
+          "why": "read-loaded-language-explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Questioned the proposal",
+                  "sv": "Ifrågasatte förslaget"
+                },
+                {
+                  "en": "Attacked the proposal",
+                  "sv": "Gick till angrepp mot förslaget"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The audience questioned the proposal. The audience attacked the proposal.\nWhich wording implies greater hostility?",
+              "sv": "Publiken ifrågasatte förslaget. Publiken gick till angrepp mot förslaget.\nVilket ordval får publiken att låta mer fientlig?"
+            },
+            "options": [
+              {
+                "en": "Questioned",
+                "sv": "Ifrågasatte"
+              },
+              {
+                "en": "Attacked",
+                "sv": "Gick till angrepp"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-vocab.read-loaded-language.lesson.text"
+          },
+          "feedback": {
+            "en": "“Attacked” portrays the criticism as aggressive.",
+            "sv": "”Gick till angrepp” får kritiken att låta aggressiv."
+          },
+          "uses": [
+            "read-vocab.rhetoric.connotation"
+          ],
+          "passageId": "reading.read-vocab.read-loaded-language.lesson.text"
+        },
+        {
+          "id": "read-loaded-language-match",
+          "type": "match",
+          "skill": "read-vocab.rhetoric.connotation",
+          "pairs": [
+            [
+              {
+                "en": "Neutral observation",
+                "sv": "Neutral iakttagelse"
+              },
+              {
+                "en": "Residents gathered.",
+                "sv": "Boende samlades."
+              }
+            ],
+            [
+              {
+                "en": "Approval",
+                "sv": "Uppskattning"
+              },
+              {
+                "en": "Residents rallied together.",
+                "sv": "Boende slöt upp."
+              }
+            ],
+            [
+              {
+                "en": "Disapproval",
+                "sv": "Ogillande"
+              },
+              {
+                "en": "A mob blocked the entrance.",
+                "sv": "En uppretad folkmassa spärrade ingången."
+              }
+            ]
+          ],
+          "uses": [
+            "read-vocab.rhetoric.connotation",
+            "observation"
+          ],
+          "passageId": "reading.read-vocab.read-loaded-language.lesson.text"
+        },
+        {
+          "id": "read-loaded-language-worked",
+          "type": "worked",
+          "skill": "read-vocab.rhetoric.connotation",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One account says the panel “examined” the plan. Another says it “picked apart” the plan.",
+                  "sv": "En artikel säger att panelen ”granskade” planen. En annan säger att panelen ”plockade sönder” den."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Compare how the verbs describe the same action. Look for an implied judgment.",
+            "sv": "Jämför hur verben beskriver samma handling. Leta efter ordet som visar vad skribenten tycker."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "One account says the panel “examined” the plan. Another says it “picked apart” the plan.",
+                "sv": "En artikel säger att panelen ”granskade” planen. En annan säger att panelen ”plockade sönder” den."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Compare how the verbs describe the same action. Look for an implied judgment.",
+                "sv": "Jämför hur verben beskriver samma handling. Leta efter ordet som visar vad skribenten tycker."
+              }
+            }
+          ]
+        },
+        {
+          "id": "read-loaded-language-worked-check",
+          "type": "check",
+          "skill": "read-vocab.rhetoric.connotation",
+          "why": "read-loaded-language-worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One account says the panel “examined” the plan. Another says it “picked apart” the plan.",
+                  "sv": "En artikel säger att panelen ”granskade” planen. En annan säger att panelen ”plockade sönder” den."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the passage. Which wording is more neutral?",
+              "sv": "Läs i texten. Vilket ordval är mer neutralt?"
+            },
+            "options": [
+              {
+                "en": "Picked apart",
+                "sv": "Plockade sönder"
+              },
+              {
+                "en": "Examined",
+                "sv": "Granskade"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-vocab.read-loaded-language.lesson.text"
+          },
+          "feedback": {
+            "en": "“Examined” says the panel looked closely. It leaves the reader to judge its approach.",
+            "sv": "”Granskade” betyder att panelen undersökte planen noga. Du får själv bedöma panelens sätt att arbeta."
+          },
+          "uses": [
+            "read-vocab.rhetoric.connotation"
+          ],
+          "passageId": "reading.read-vocab.read-loaded-language.lesson.text"
+        },
+        {
+          "id": "read-loaded-language-check",
+          "type": "check",
+          "skill": "read-vocab.rhetoric.connotation",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Two reviews call the same film “restrained” and “lifeless”.",
+                  "sv": "Två recensioner beskriver samma film. Den ena kallar den ”återhållsam”, den andra ”livlös”."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two reviews call the same film “restrained” and “lifeless”.\nWhat does “lifeless” imply about the film?",
+              "sv": "Två recensioner beskriver samma film. Den ena kallar den ”återhållsam”, den andra ”livlös”.\nVad antyder ordet ”livlös” om filmen?"
+            },
+            "options": [
+              {
+                "en": "It makes good use of restraint",
+                "sv": "Den lyckas bra med att hålla igen"
+              },
+              {
+                "en": "It lacks energy",
+                "sv": "Den saknar energi"
+              },
+              {
+                "en": "It has an unnamed director",
+                "sv": "Regissörens namn nämns inte"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-vocab.read-loaded-language.lesson.text"
+          },
+          "feedback": {
+            "en": "“Lifeless” treats the lack of energy as a flaw.",
+            "sv": "Med ”livlös” kritiserar recensenten filmen för att den saknar energi."
+          },
+          "uses": [
+            "read-vocab.rhetoric.connotation"
+          ],
+          "passageId": "reading.read-vocab.read-loaded-language.lesson.text"
+        },
+        {
+          "id": "read-loaded-language-reflect",
+          "type": "reflect",
+          "skill": "read-vocab.rhetoric.connotation",
+          "prompt": {
+            "en": "How could a headline change your impression without changing its basic facts?",
+            "sv": "Hur kan en rubrik påverka ditt intryck även när fakta är desamma?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-vocab.rhetoric.connotation",
+            "main-idea"
+          ],
+          "passageId": "reading.read-vocab.read-loaded-language.lesson.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-vocab.read-loaded-language.lesson.text",
+        "en": "The audience questioned the proposal. The audience attacked the proposal.\n\nOne account says the panel “examined” the plan. Another says it “picked apart” the plan.\n\nTwo reviews call the same film “restrained” and “lifeless”.",
+        "sv": "Publiken ifrågasatte förslaget. Publiken gick till angrepp mot förslaget.\n\nEn artikel säger att panelen ”granskade” planen. En annan säger att panelen ”plockade sönder” den.\n\nTvå recensioner beskriver samma film. Den ena kallar den ”återhållsam”, den andra ”livlös”."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "102-3",
+      "lessons": [
+        "reading.read-vocab.read-loaded-language.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

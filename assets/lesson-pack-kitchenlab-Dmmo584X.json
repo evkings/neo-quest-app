@@ -1,0 +1,692 @@
+{
+  "unit": "week2.science.kitchen",
+  "lessons": [
+    {
+      "id": "day2.science.kitchenlab",
+      "subject": "science",
+      "unit": "week2.science.kitchen",
+      "level": 6,
+      "minutes": 25,
+      "skills": [
+        "read-vocab.context.simple",
+        "read-comp.causes.connect",
+        "read-comp.evidence.support",
+        "data.count.tally"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "science"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Kitchen Lab: Melt, Freeze, Dissolve",
+        "sv": "Kökslabbet: Smälta, frysa, lösa upp"
+      },
+      "summary": {
+        "en": "Test how water temperature affects dissolving.",
+        "sv": "Testa hur vattnets temperatur påverkar upplösning."
+      },
+      "beats": [
+        {
+          "id": "day2.science.kitchenlab.states",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Ice",
+                  "sv": "Is"
+                },
+                {
+                  "en": "Liquid water",
+                  "sv": "Flytande vatten"
+                },
+                {
+                  "en": "Water vapour",
+                  "sv": "Vattenånga"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Ice holds its shape. Liquid water takes the shape of its container. Water vapour spreads as a gas.",
+                "sv": "Is behåller sin form. Flytande vatten formas efter kärlet. Vattenånga sprider sig som en gas."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Melting turns ice into liquid water. Freezing turns liquid water into ice. Each can undo the other.",
+                "sv": "När is smälter blir den flytande vatten. När vatten fryser blir det is. De två förändringarna går att vända."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Kitchen Lab: Melt, Freeze, Dissolve",
+                "sv": "Kökslabbet: Smälta, frysa, lösa upp"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Watch what happens to water and sugar. You can use what you see to tell melting from dissolving.",
+                "sv": "Följ vad som händer med vatten och socker. Det du ser hjälper dig att skilja på att smälta och att lösa sig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Water and ice",
+                "sv": "Vatten och is"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Solid ice keeps its shape, liquid water flows and water vapour spreads as a gas. Melting turns ice into water and freezing reverses the change.",
+                "sv": "Fast is behåller formen, flytande vatten rinner och vattenånga sprids som gas. Is smälter till vatten och när vattnet fryser blir det is igen."
+              }
+            }
+          ],
+          "teaches": [
+            "state",
+            "liquid",
+            "conclusion"
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.changes",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Dissolve",
+                  "sv": "Lös upp"
+                },
+                {
+                  "en": "Evaporate",
+                  "sv": "Avdunsta"
+                },
+                {
+                  "en": "Recover crystals",
+                  "sv": "Få tillbaka kristaller"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Sugar dissolves when it spreads through water in particles too small to see. The sugar is still there.",
+                "sv": "Socker löses upp när det sprids i vattnet som partiklar vi inte ser. Sockret finns kvar."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Water can evaporate and leave sugar crystals. A cooked egg cannot turn back into a raw egg.",
+                "sv": "Vattnet kan avdunsta och lämna sockerkristaller. Ett kokt ägg kan inte bli rått igen."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Dissolving sugar",
+                "sv": "Socker som löser sig"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Dissolved sugar spreads through water in tiny particles. Let the water evaporate to get sugar crystals back. Cooking an egg cannot be undone.",
+                "sv": "Upplöst socker sprids i vattnet i små partiklar. Låt vattnet avdunsta så får du tillbaka sockerkristaller. Ett kokt ägg kan inte bli rått igen."
+              }
+            }
+          ],
+          "teaches": [
+            "dissolving",
+            "evaporation"
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.fair-test",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Change temperature",
+                  "sv": "Ändra temperatur"
+                },
+                {
+                  "en": "Keep the amounts",
+                  "sv": "Behåll mängderna"
+                },
+                {
+                  "en": "Compare",
+                  "sv": "Jämför"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "In a fair test, change one thing. Keep other conditions the same.",
+                "sv": "Ändra en sak i ett rättvist test. Håll de andra villkoren lika."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare cold and lukewarm water. Use matching cups, amounts and stirring.",
+                "sv": "Jämför kallt och ljummet vatten med likadana koppar. Använd lika mycket vatten och socker och rör om likadant."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A fair test",
+                "sv": "Ett rättvist test"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In a fair test, change one thing, like how warm the water is. Keep the cups, amounts and stirring the same so you can explain the result.",
+                "sv": "I ett rättvist test ändrar du en sak, som hur varmt vattnet är. Använd likadana muggar, lika stora mängder och rör om likadant så att du kan förklara resultatet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Change wheels",
+                      "sv": "Byt hjul"
+                    },
+                    {
+                      "en": "Same track",
+                      "sv": "Samma bana"
+                    },
+                    {
+                      "en": "Measure distance",
+                      "sv": "Mät sträckan"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "From prediction to conclusion",
+                "sv": "Från gissning till slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A prediction says what you expect before a test. A conclusion tells what the results show afterwards.",
+                "sv": "En förutsägelse berättar vad du tror före ett test. En slutsats berättar vad resultaten visar efteråt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Before · prediction",
+                      "sv": "Före · förutsägelse"
+                    },
+                    {
+                      "en": "After · conclusion",
+                      "sv": "Efter · slutsats"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "fair-test"
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Predict",
+                  "sv": "Förutsäg"
+                },
+                {
+                  "en": "Observe",
+                  "sv": "Observera"
+                },
+                {
+                  "en": "Explain",
+                  "sv": "Förklara"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Predict: I think sugar will dissolve sooner in lukewarm water.",
+                "sv": "Förutsäg: Jag tror att sockret löser sig först i ljummet vatten."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Ett löst exempel"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            },
+            {
+              "show": {
+                "en": "Example observation: After ten stirs, grains remain in cold water. I see none in the other cup.",
+                "sv": "Exempel: Efter tio varv finns korn kvar i kallt vatten. Jag ser inga i den andra koppen."
+              }
+            },
+            {
+              "show": {
+                "en": "Explain: That supports my prediction. Warmer water particles move more and mix with the sugar sooner.",
+                "sv": "Förklara: Det stöder gissningen. Partiklarna i det varmare vattnet rör sig mer och blandas tidigare med sockret."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.melt",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Ice becomes liquid water. Which change happened?",
+              "sv": "Is blir flytande vatten. Vilken förändring har hänt?"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "Freezing",
+                "sv": "Frysning"
+              },
+              {
+                "en": "Melting",
+                "sv": "Smältning"
+              },
+              {
+                "en": "Dissolving",
+                "sv": "Upplösning"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Name the change from solid to liquid.",
+              "sv": "Vad kallas förändringen från is till vätska?"
+            },
+            {
+              "en": "Think of an ice cube left on a plate.",
+              "sv": "Tänk på en isbit som ligger på en tallrik."
+            },
+            {
+              "en": "Melting changes solid ice to liquid water.",
+              "sv": "När is smälter blir den flytande vatten."
+            }
+          ],
+          "why": "day2.science.kitchenlab.example",
+          "placement": {
+            "zone": "science",
+            "band": 1
+          },
+          "uses": [
+            "state",
+            "liquid",
+            "dissolving"
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.experiment",
+          "notePrompt": {
+            "en": "What did you see change in the two cups? (e.g. one cup had more bubbles)",
+            "sv": "Vad såg du förändras i de två muggarna? (t.ex. den ena muggen hade fler bubblor)"
+          },
+          "type": "realWorld",
+          "place": {
+            "en": "Kitchen test with an adult",
+            "sv": "Kökstest med en vuxen"
+          },
+          "steps": [
+            {
+              "en": "Work with an adult. The adult handles the lukewarm cup. Use no hot water.",
+              "sv": "Gör testet med en vuxen. Den vuxna hanterar koppen med ljummet vatten. Använd inget hett vatten."
+            },
+            {
+              "en": "Use the same amount of cold and lukewarm tap water in two clear cups. Label each cup.",
+              "sv": "Häll lika mycket kallt och ljummet kranvatten i två genomskinliga koppar. Märk kopparna."
+            },
+            {
+              "en": "Predict which cup will have fewer grains after ten stirs. Write your prediction on paper.",
+              "sv": "Gissa vilken kopp som har färre korn efter tio varv. Skriv din gissning på papper."
+            },
+            {
+              "en": "Add one level teaspoon of sugar to each cup. Stir each cup ten times in the same way.",
+              "sv": "Tillsätt en struken tesked socker i varje kopp. Rör om tio varv i varje kopp på samma sätt."
+            },
+            {
+              "en": "Look at both bottoms. Record which cup has grains left, or write “tie”. Then explain your result.",
+              "sv": "Titta på bottnarna. Skriv var det finns korn kvar, eller skriv ”lika”. Förklara sedan ditt resultat."
+            },
+            {
+              "en": "Record your prediction, both observations and one reason here or on paper.",
+              "sv": "Skriv din gissning, båda observationerna och en förklaring här eller på papper."
+            }
+          ],
+          "kit": [
+            {
+              "en": "Two clear cups",
+              "sv": "Två genomskinliga koppar"
+            },
+            {
+              "en": "Tap water and sugar",
+              "sv": "Kranvatten och socker"
+            },
+            {
+              "en": "Spoon and paper",
+              "sv": "Sked och papper"
+            }
+          ],
+          "adult": true,
+          "evidence": "note",
+          "uses": [
+            "state",
+            "fair-test"
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.fair",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "To test water temperature, which setup keeps the test fair?",
+              "sv": "Vilken uppställning ger ett rättvist test av vattnets temperatur?"
+            },
+            "answer": 2,
+            "options": [
+              {
+                "en": "More sugar in the cold cup",
+                "sv": "Mer socker i den kalla koppen"
+              },
+              {
+                "en": "More stirs in the warm cup",
+                "sv": "Fler varv i den varma koppen"
+              },
+              {
+                "en": "Equal sugar and equal stirs",
+                "sv": "Lika mycket socker och lika många varv"
+              }
+            ],
+            "hint": {
+              "en": "Only the temperature should differ.",
+              "sv": "Bara temperaturen ska skilja sig."
+            }
+          },
+          "hints": [
+            {
+              "en": "Choose one thing to change.",
+              "sv": "Välj en sak att ändra."
+            },
+            {
+              "en": "Only the temperature should differ.",
+              "sv": "Bara temperaturen ska skilja sig."
+            },
+            {
+              "en": "Equal amounts and stirring let you compare temperature.",
+              "sv": "Lika mängder och lika många varv gör att du kan jämföra temperaturen."
+            }
+          ],
+          "why": "day2.science.kitchenlab.example",
+          "placement": {
+            "zone": "science",
+            "band": 2
+          },
+          "uses": [
+            "state",
+            "fair-test"
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.tie",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You see equal grains in both cups. Which conclusion fits this result?",
+              "sv": "Du ser lika många korn i båda kopparna. Vilken slutsats passar resultatet?"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "Cold water always dissolves sugar first.",
+                "sv": "Kallt vatten löser alltid upp socker först."
+              },
+              {
+                "en": "This trial showed no clear difference.",
+                "sv": "Det här försöket visade ingen tydlig skillnad."
+              },
+              {
+                "en": "All the sugar turned into water.",
+                "sv": "Allt socker blev vatten."
+              }
+            ],
+            "hint": {
+              "en": "Each cup gets the same number of counters. Try equal groups.",
+              "sv": "Varje mugg får lika många markörer. Prova att dela upp dem i lika stora grupper."
+            }
+          },
+          "hints": [
+            {
+              "en": "Report what these two cups showed.",
+              "sv": "Berätta vad de två kopparna visade."
+            },
+            {
+              "en": "A tie gives you no winner in this trial.",
+              "sv": "Om resultatet blev lika har försöket ingen vinnare."
+            },
+            {
+              "en": "This trial showed no clear difference. You can try it again.",
+              "sv": "Det här försöket visade ingen tydlig skillnad. Du kan testa igen."
+            }
+          ],
+          "why": "day2.science.kitchenlab.example",
+          "placement": {
+            "zone": "science",
+            "band": 3
+          },
+          "uses": [
+            "state",
+            "conclusion",
+            "dissolving",
+            "fair-test"
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.recover",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How could you recover sugar crystals from sugar water?",
+              "sv": "Hur kan du få tillbaka sockerkristaller från sockervatten?"
+            },
+            "answer": 2,
+            "options": [
+              {
+                "en": "Add more water.",
+                "sv": "Tillsätt mer vatten."
+              },
+              {
+                "en": "Stir in a larger cup.",
+                "sv": "Rör om i en större kopp."
+              },
+              {
+                "en": "Let the water evaporate.",
+                "sv": "Låt vattnet avdunsta."
+              }
+            ],
+            "hint": {
+              "en": "Think about removing the water.",
+              "sv": "Tänk på hur du kan ta bort vattnet."
+            }
+          },
+          "hints": [
+            {
+              "en": "Think about removing the water.",
+              "sv": "Tänk på hur du kan ta bort vattnet."
+            },
+            {
+              "en": "Water can leave as vapour.",
+              "sv": "Vatten kan försvinna som vattenånga."
+            },
+            {
+              "en": "Water can evaporate and leave sugar crystals behind.",
+              "sv": "Vattnet kan avdunsta och lämna sockerkristaller kvar."
+            }
+          ],
+          "why": "day2.science.kitchenlab.example",
+          "uses": [
+            "state",
+            "evaporation"
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.freeze",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Name the change from liquid water to ice.",
+              "sv": "Vad heter det när flytande vatten blir is?"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "Melting",
+                "sv": "Smältning"
+              },
+              {
+                "en": "Freezing",
+                "sv": "Frysning"
+              },
+              {
+                "en": "Dissolving",
+                "sv": "Upplösning"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Think of making ice cubes.",
+              "sv": "Tänk på hur isbitar bildas."
+            },
+            {
+              "en": "The English word starts with fr.",
+              "sv": "Det svenska ordet börjar med fr."
+            },
+            {
+              "en": "Water becomes ice by freezing.",
+              "sv": "Vatten blir till is genom frysning."
+            }
+          ],
+          "why": "day2.science.kitchenlab.example",
+          "uses": [
+            "state",
+            "liquid",
+            "dissolving"
+          ]
+        },
+        {
+          "id": "day2.science.kitchenlab.irreversible",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which change cannot be reversed in the kitchen?",
+              "sv": "Vilken förändring kan du inte vända i köket?"
+            },
+            "answer": 0,
+            "options": [
+              {
+                "en": "Cooking an egg",
+                "sv": "Koka ett ägg"
+              },
+              {
+                "en": "Melting ice",
+                "sv": "Smälta is"
+              },
+              {
+                "en": "Freezing water",
+                "sv": "Frysa vatten"
+              }
+            ],
+            "hint": {
+              "en": "Ask which starting material you could get back.",
+              "sv": "Fråga dig vilket ursprungsmaterial du kan få tillbaka."
+            }
+          },
+          "hints": [
+            {
+              "en": "Ask which starting material you could get back.",
+              "sv": "Fråga dig vilket ursprungsmaterial du kan få tillbaka."
+            },
+            {
+              "en": "Water and ice can change into each other.",
+              "sv": "Vatten och is kan omvandlas till varandra."
+            },
+            {
+              "en": "A cooked egg cannot turn back into a raw egg.",
+              "sv": "Ett kokt ägg kan inte bli rått igen."
+            }
+          ],
+          "why": "day2.science.kitchenlab.example",
+          "uses": [
+            "state"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}

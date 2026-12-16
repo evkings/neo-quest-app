@@ -1,0 +1,1000 @@
+{
+  "unit": "maths.algebra.signed-terms",
+  "lessons": [
+    {
+      "id": "maths.algebra.signed-terms.lesson",
+      "subject": "maths",
+      "unit": "maths.algebra.signed-terms",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "operations.algebra.linear"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "operations.expressions.substitute"
+      ],
+      "title": {
+        "en": "Collect like terms",
+        "sv": "Förenkla uttryck"
+      },
+      "summary": {
+        "en": "Read algebra and combine terms with matching letters and powers.",
+        "sv": "Läs algebraiska uttryck och slå ihop termer med samma bokstäver och exponenter."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "algebra.signed-terms-idea-0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "algebra.signed-terms-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "algebra.signed-terms-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "algebra.signed-terms-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "algebra.signed-terms-idea-0",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "a × b",
+                  "=",
+                  "ab"
+                ],
+                [
+                  "3 × x",
+                  "=",
+                  "3x"
+                ],
+                [
+                  "3x",
+                  "+ 4"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "expression"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Letters as numbers",
+                "sv": "Bokstäver som tal"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "a × b",
+                      "=",
+                      "ab"
+                    ],
+                    [
+                      "3 × x",
+                      "=",
+                      "3x"
+                    ],
+                    [
+                      "3x",
+                      "+ 4"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An expression like 3x + 4 describes a number. Its terms are 3x and 4, and the factors multiplied in 3x are 3 and x. We write ab for a × b.",
+                "sv": "Ett uttryck som 3x + 4 beskriver ett tal. Termerna är 3x och 4, och faktorerna som multipliceras i 3x är 3 och x. Vi skriver ab för a × b."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.signed-terms-idea-1",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x + x + x",
+                  "=",
+                  "3x"
+                ],
+                [
+                  "x ÷ 2",
+                  "=",
+                  "x/2"
+                ],
+                [
+                  "½x",
+                  "=",
+                  "(1/2)x"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "coefficient"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Count the copies",
+                "sv": "Räkna hur många"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "x + x + x",
+                      "=",
+                      "3x"
+                    ],
+                    [
+                      "x ÷ 2",
+                      "=",
+                      "x/2"
+                    ],
+                    [
+                      "½x",
+                      "=",
+                      "(1/2)x"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The coefficient tells how many copies of x you have, so x alone means 1x. A slash means division. Write half of x as (1/2)x using a fraction instead of a decimal.",
+                "sv": "Koefficienten anger hur många x du har, så x ensamt betyder 1x. Snedstreck betyder division. Skriv ett halvt x som (1/2)x med ett bråk i stället för ett decimaltal."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.signed-terms-idea-2",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "a × a",
+                  "=",
+                  "a²"
+                ],
+                [
+                  "a × a × a",
+                  "=",
+                  "a³"
+                ],
+                [
+                  "a × a × b",
+                  "=",
+                  "a²b"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "power"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Powers count factors",
+                "sv": "Potenser visar antalet faktorer"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "a × a",
+                      "=",
+                      "a²"
+                    ],
+                    [
+                      "a × a × a",
+                      "=",
+                      "a³"
+                    ],
+                    [
+                      "a × a × b",
+                      "=",
+                      "a²b"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "In a² the small 2 counts repeated factors. In a³ there are three factors of a. In a²b only a is squared.",
+                "sv": "I a² visar den lilla tvåan att a är en faktor två gånger. I a³ är a en faktor tre gånger. I a²b är bara a i kvadrat."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.signed-terms-idea-3",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2x",
+                  "− 5x",
+                  "+ x²"
+                ],
+                [
+                  "−3x",
+                  "+ x²"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "like-terms"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Keep the sign",
+                "sv": "Behåll tecknet"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2x",
+                      "− 5x",
+                      "+ x²"
+                    ],
+                    [
+                      "−3x",
+                      "+ x²"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Like terms have exactly the same letters and powers. Combine their coefficients with their signs, keeping x² separate from x. Plain numbers combine with each other.",
+                "sv": "Likformiga termer har exakt samma bokstäver och exponenter. Räkna ihop koefficienterna med rätt tecken och håll isär x² och x. Tal utan bokstäver räknas ihop för sig."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.signed-terms-idea-4",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4x",
+                  "+ 7",
+                  "− x",
+                  "− 2"
+                ],
+                [
+                  "4x",
+                  "− x",
+                  "+ 7",
+                  "− 2"
+                ],
+                [
+                  "3x",
+                  "+ 5"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "For 4x + 7 − x − 2, the x terms give (4 − 1)x = 3x. The numbers give 7 − 2 = 5, so the result is 3x + 5.",
+                "sv": "I 4x + 7 − x − 2 ger x-termerna (4 − 1)x = 3x. Talen ger 7 − 2 = 5, så uttrycket blir 3x + 5."
+              },
+              "card": {
+                "heading": {
+                  "en": "Sort before adding",
+                  "sv": "Sortera före additionen"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "4x",
+                        "+ 7",
+                        "− x",
+                        "− 2"
+                      ],
+                      [
+                        "4x",
+                        "− x",
+                        "+ 7",
+                        "− 2"
+                      ],
+                      [
+                        "3x",
+                        "+ 5"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.signed-terms-idea-5",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2a²",
+                  "+ 5a",
+                  "− 4a²"
+                ],
+                [
+                  "2a²",
+                  "− 4a²",
+                  "+ 5a"
+                ],
+                [
+                  "?a²",
+                  "+ 5a"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "In 2a² + 5a − 4a², set 5a aside. The coefficient of a² starts at 2 and drops by 4, past zero.",
+                "sv": "I 2a² + 5a − 4a² får 5a stå kvar. Koefficienten framför a² börjar på 2 och minskar med 4, förbi noll."
+              },
+              "card": {
+                "heading": {
+                  "en": "One group left",
+                  "sv": "En grupp kvar"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "2a²",
+                        "+ 5a",
+                        "− 4a²"
+                      ],
+                      [
+                        "2a²",
+                        "− 4a²",
+                        "+ 5a"
+                      ],
+                      [
+                        "?a²",
+                        "+ 5a"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.signed-terms-explore",
+          "type": "tapReveal",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3a",
+                  "+ a²",
+                  "− a"
+                ]
+              ]
+            }
+          },
+          "uses": [
+            "expression",
+            "coefficient",
+            "power",
+            "like-terms"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "3a − a",
+                "sv": "3a − a"
+              },
+              "reveal": {
+                "en": "Take one copy away from three.",
+                "sv": "Tre a minus ett a ger två a."
+              },
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "3a",
+                      "− a"
+                    ],
+                    [
+                      "2a"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "a²",
+                "sv": "a²"
+              },
+              "reveal": {
+                "en": "This power belongs in its own group.",
+                "sv": "Den här potensen hör till en egen grupp."
+              },
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "a²",
+                      "=",
+                      "a × a"
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.signed-terms-q1",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "expression",
+            "coefficient",
+            "power",
+            "like-terms"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2a²",
+                  "− 4a²",
+                  "+ 5a"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "In 2a² + 5a − 4a², what is the coefficient of a² after collecting?",
+              "sv": "Vilken koefficient får a² när du förenklar 2a² + 5a − 4a²?"
+            },
+            "kind": "number",
+            "answer": -2,
+            "hint": {
+              "en": "Use only the terms with a². Keep the minus sign on the coefficient of the last term.",
+              "sv": "Använd bara termerna med a². Behåll minustecknet när du räknar ut deras gemensamma koefficient."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check the powers first.",
+              "sv": "Kontrollera exponenterna först."
+            },
+            {
+              "en": "Subtract in the original order.",
+              "sv": "Subtrahera i den ursprungliga ordningen."
+            },
+            {
+              "en": "2 − 4 = −2, so the result is −2a² + 5a.",
+              "sv": "2 − 4 = −2, så uttrycket blir −2a² + 5a."
+            }
+          ],
+          "feedback": {
+            "en": "2 − 4 = −2, so the result is −2a² + 5a.",
+            "sv": "2 − 4 = −2, så uttrycket blir −2a² + 5a."
+          }
+        },
+        {
+          "id": "algebra.signed-terms-q2",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "expression",
+            "coefficient",
+            "power",
+            "like-terms"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "a",
+                  "× a",
+                  "× b"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Write a × a × b using a power.",
+              "sv": "Skriv a × a × b med en potens."
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "a²b",
+                "sv": "a²b"
+              },
+              {
+                "en": "2ab",
+                "sv": "2ab"
+              },
+              {
+                "en": "ab²",
+                "sv": "ab²"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Count factors, not added terms.",
+              "sv": "Räkna faktorerna som multipliceras."
+            },
+            {
+              "en": "Only one letter repeats.",
+              "sv": "Bara en bokstav upprepas."
+            },
+            {
+              "en": "The two a factors give a², then multiply by b.",
+              "sv": "Två a-faktorer ger a² som sedan multipliceras med b."
+            }
+          ],
+          "feedback": {
+            "en": "The two a factors give a², then multiply by b.",
+            "sv": "Två a-faktorer ger a² som sedan multipliceras med b."
+          }
+        },
+        {
+          "id": "algebra.signed-terms-q3",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "expression",
+            "coefficient",
+            "power",
+            "like-terms"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "y",
+                  "+ y",
+                  "+ y",
+                  "+ y"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which product equals y + y + y + y?",
+              "sv": "Vilken produkt är lika med y + y + y + y?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "y⁴",
+                "sv": "y⁴"
+              },
+              {
+                "en": "4 + y",
+                "sv": "4 + y"
+              },
+              {
+                "en": "4y",
+                "sv": "4y"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "The symbols between the letters matter.",
+              "sv": "Titta på tecknen mellan bokstäverna."
+            },
+            {
+              "en": "Count copies for the coefficient.",
+              "sv": "Räkna antalet y för att få koefficienten."
+            },
+            {
+              "en": "Four copies added together give 4y.",
+              "sv": "Fyra y som adderas ger 4y."
+            }
+          ],
+          "feedback": {
+            "en": "Four copies added together give 4y.",
+            "sv": "Fyra y som adderas ger 4y."
+          }
+        },
+        {
+          "id": "algebra.signed-terms-q4",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "expression",
+            "coefficient",
+            "power",
+            "like-terms"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "a ÷ 2",
+                  "+ b"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Write 0.5a + b with a fraction as the coefficient of a.",
+              "sv": "Skriv 0,5a + b med ett bråk som koefficient framför a."
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "2a + b",
+                "sv": "2a + b"
+              },
+              {
+                "en": "(1/2)ab",
+                "sv": "(1/2)ab"
+              },
+              {
+                "en": "(1/2)a + b",
+                "sv": "(1/2)a + b"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Keep the separate term.",
+              "sv": "Låt den fristående termen stå kvar."
+            },
+            {
+              "en": "Convert only the decimal.",
+              "sv": "Skriv bara om decimaltalet."
+            },
+            {
+              "en": "Half of a is a divided by 2, with b added separately.",
+              "sv": "Hälften av a är a delat med 2 och sedan läggs b till."
+            }
+          ],
+          "feedback": {
+            "en": "Half of a is a divided by 2, with b added separately.",
+            "sv": "Hälften av a är a delat med 2 och sedan läggs b till."
+          }
+        },
+        {
+          "id": "algebra.signed-terms-q5",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "expression",
+            "coefficient",
+            "power",
+            "like-terms"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "b",
+                  "÷ a"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which expression means b divided by a, where a is non-zero?",
+              "sv": "Vilket uttryck betyder b delat med a om a inte är noll?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "a/b",
+                "sv": "a/b"
+              },
+              {
+                "en": "b/a",
+                "sv": "b/a"
+              },
+              {
+                "en": "ab",
+                "sv": "ab"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Division has a direction.",
+              "sv": "Ordningen spelar roll vid division."
+            },
+            {
+              "en": "Keep the number being shared first.",
+              "sv": "Skriv talet som delas först."
+            },
+            {
+              "en": "The slash in b/a replaces the division sign.",
+              "sv": "Snedstrecket i b/a ersätter divisionstecknet."
+            }
+          ],
+          "feedback": {
+            "en": "The slash in b/a replaces the division sign.",
+            "sv": "Snedstrecket i b/a ersätter divisionstecknet."
+          }
+        },
+        {
+          "id": "algebra.signed-terms-q6",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "expression",
+            "coefficient",
+            "power",
+            "like-terms"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "7x",
+                  "− 3",
+                  "− 2x",
+                  "− 5"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Simplify 7x − 3 − 2x − 5.",
+              "sv": "Förenkla 7x − 3 − 2x − 5."
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "5x − 8",
+                "sv": "5x − 8"
+              },
+              {
+                "en": "5x + 2",
+                "sv": "5x + 2"
+              },
+              {
+                "en": "9x − 8",
+                "sv": "9x − 8"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Both minus signs matter.",
+              "sv": "Båda minustecknen behövs."
+            },
+            {
+              "en": "Group the two plain numbers with their signs.",
+              "sv": "Samla talen utan x och behåll tecknen."
+            },
+            {
+              "en": "The x terms give 5x. The two negative numbers stay negative when combined.",
+              "sv": "Termerna med x ger 5x. De två negativa talen ger en negativ summa."
+            }
+          ],
+          "feedback": {
+            "en": "The x terms give 5x. The two negative numbers stay negative when combined.",
+            "sv": "Termerna med x ger 5x. De två negativa talen ger en negativ summa."
+          }
+        },
+        {
+          "id": "algebra.signed-terms-q7",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "expression",
+            "coefficient",
+            "power",
+            "like-terms"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "a³",
+                  "+ 2a",
+                  "+ 4a³",
+                  "− a"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Simplify a³ + 2a + 4a³ − a.",
+              "sv": "Förenkla a³ + 2a + 4a³ − a."
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "5a³ + a",
+                "sv": "5a³ + a"
+              },
+              {
+                "en": "6a³",
+                "sv": "6a³"
+              },
+              {
+                "en": "5a³ + 2a",
+                "sv": "5a³ + 2a"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Check which letters are cubed.",
+              "sv": "Se vilka a som är upphöjda till tre."
+            },
+            {
+              "en": "A lone letter has a hidden coefficient.",
+              "sv": "En ensam bokstav har en dold koefficient."
+            },
+            {
+              "en": "The cubes give (1 + 4)a³ and the single letters give (2 − 1)a.",
+              "sv": "Kuberna ger (1 + 4)a³ och de enskilda bokstäverna ger (2 − 1)a."
+            }
+          ],
+          "feedback": {
+            "en": "The cubes give (1 + 4)a³ and the single letters give (2 − 1)a.",
+            "sv": "Kuberna ger (1 + 4)a³ och de enskilda bokstäverna ger (2 − 1)a."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "175-1",
+      "lessons": [
+        "maths.algebra.signed-terms.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

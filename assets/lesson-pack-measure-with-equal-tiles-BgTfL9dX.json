@@ -1,0 +1,380 @@
+{
+  "unit": "maths.measurement.measure-with-equal-tiles",
+  "lessons": [
+    {
+      "id": "maths.measurement.measure-with-equal-tiles.lesson",
+      "subject": "maths",
+      "unit": "maths.measurement.measure-with-equal-tiles",
+      "skills": [
+        "measurement.length.units"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "measurement"
+      },
+      "level": 2,
+      "prerequisites": [],
+      "title": {
+        "en": "Measure with equal tiles",
+        "sv": "Mät med brickor"
+      },
+      "summary": {
+        "en": "Measure a length by counting equal units laid end to end.",
+        "sv": "Lägg lika stora brickor kant i kant. Räkna dem för att mäta längden."
+      },
+      "beats": [
+        {
+          "id": "measure-with-equal-tiles-model",
+          "type": "explainer",
+          "skill": "measurement.length.units",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 5,
+              "filled": 5
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine this row fits along a strip of paper. Every tile is the same length.",
+                "sv": "Tänk dig att raden med brickor passar precis längs en pappersremsa. Alla brickor är lika långa."
+              },
+              "duration": 7
+            },
+            {
+              "at": 7,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Start at one end. Let the tiles touch edge to edge, with no gaps or overlaps.",
+                "sv": "Börja i ena änden. Lägg brickorna kant i kant utan glipor och utan att de hamnar ovanpå varandra."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Measure with equal tiles",
+                "sv": "Mät med brickor"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Imagine covering a shape with tiles and putting a strip around the edge. Each job needs a different measurement.",
+                "sv": "Tänk dig att du ska täcka en figur med plattor och sätta en list runt kanten. Du behöver olika mått för de två jobben."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Inside or around?",
+                "sv": "Ytan eller kanten?"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Four square tiles in a row cover four squares. To trace the edge, follow only the outside of the row.",
+                "sv": "Fyra kvadratiska plattor i rad täcker fyra rutor. Följ bara utsidan av raden när du mäter kanten."
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Touch each tile once as you count from the left. The last number is five, so there are five tiles.",
+                "sv": "Peka på varje ruta en gång och räkna från vänster. Sista talet är fem, så det finns fem rutor."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "□ □ □ □ □",
+                      "sv": "□ □ □ □ □"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "measurement.length.units"
+          ]
+        },
+        {
+          "id": "measure-with-equal-tiles-model-check",
+          "type": "check",
+          "skill": "measurement.length.units",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How long is the strip in tiles?",
+              "sv": "Hur många brickor lång är remsan?"
+            },
+            "options": [
+              {
+                "en": "4 tiles",
+                "sv": "4 brickor"
+              },
+              {
+                "en": "5 tiles",
+                "sv": "5 brickor"
+              },
+              {
+                "en": "6 tiles",
+                "sv": "6 brickor"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "measure-with-equal-tiles-model",
+          "feedback": {
+            "en": "Count the equal spaces between the lines, one for each tile.",
+            "sv": "Räkna de lika stora fälten mellan strecken. Varje fält motsvarar en bricka."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 5,
+              "filled": 5
+            }
+          },
+          "uses": [
+            "measurement.length.units"
+          ]
+        },
+        {
+          "id": "measure-with-equal-tiles-try",
+          "skill": "measurement.length.units",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Tiles touch edge to edge",
+              "sv": "Brickorna ligger kant i kant"
+            },
+            {
+              "en": "Tiles overlap",
+              "sv": "Brickorna överlappar"
+            },
+            {
+              "en": "Tiles are equal in length",
+              "sv": "Brickorna är lika långa"
+            },
+            {
+              "en": "There are gaps",
+              "sv": "Det finns glipor"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Good for measuring",
+              "sv": "Fungerar när du mäter"
+            },
+            {
+              "en": "Change the setup",
+              "sv": "Behöver rättas till"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "feedback": {
+            "en": "Use equal tiles that touch without covering one another.",
+            "sv": "Lägg lika stora brickor kant i kant utan att de täcker varandra."
+          },
+          "uses": [
+            "measurement.length.units"
+          ]
+        },
+        {
+          "id": "measure-with-equal-tiles-worked",
+          "type": "worked",
+          "skill": "measurement.length.units",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 7,
+              "filled": 7
+            }
+          },
+          "previewText": {
+            "en": "Four tiles and three more cover the strip. It is seven tiles long.",
+            "sv": "Fyra brickor och tre till täcker remsan. Den är sju brickor lång."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 7,
+                  "filled": 4
+                }
+              },
+              "show": {
+                "en": "This strip has room for seven tiles. Four green tiles are already in place.",
+                "sv": "Den här remsan rymmer sju brickor. Fyra gröna brickor ligger redan på plats."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 7,
+                  "filled": 4
+                }
+              },
+              "show": {
+                "en": "Each blue space fits one more tile of the same size.",
+                "sv": "I varje blått fält får det plats en bricka till av samma storlek."
+              }
+            }
+          ]
+        },
+        {
+          "id": "measure-with-equal-tiles-worked-check",
+          "type": "check",
+          "skill": "measurement.length.units",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "The strip holds 7 tiles and 4 are in place. How many more tiles fit?",
+              "sv": "På remsan finns plats för 7 plattor. Där ligger redan 4. Hur många fler får plats?"
+            },
+            "answer": 3,
+            "hint": {
+              "en": "Count the empty spaces on the strip, skipping the tiles already in place.",
+              "sv": "Räkna tomma platser på remsan. Hoppa över plattorna som redan ligger där."
+            }
+          },
+          "why": "measure-with-equal-tiles-worked",
+          "feedback": {
+            "en": "Count one tile for each blue space.",
+            "sv": "Räkna en bricka för varje blått fält."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 7,
+              "filled": 4
+            }
+          },
+          "uses": [
+            "measurement.length.units"
+          ]
+        },
+        {
+          "id": "measure-with-equal-tiles-worked-2",
+          "type": "worked",
+          "skill": "measurement.length.units",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 7,
+              "filled": 7
+            }
+          },
+          "previewText": {
+            "en": "Four tiles and three more cover the strip. It is seven tiles long.",
+            "sv": "Fyra brickor och tre till täcker remsan. Den är sju brickor lång."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Four tiles and three more cover the strip. It is seven tiles long.",
+                "sv": "Fyra brickor och tre till täcker remsan. Den är sju brickor lång."
+              }
+            }
+          ]
+        },
+        {
+          "id": "measure-with-equal-tiles-check",
+          "type": "check",
+          "skill": "measurement.length.units",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 9,
+              "filled": 9
+            }
+          },
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A new strip is covered with these tiles. How many tiles long is it?",
+              "sv": "En ny remsa är täckt med de här brickorna. Hur många brickor lång är den?"
+            },
+            "answer": 9,
+            "hint": {
+              "en": "Point to each tile as you count the tiles along the strip.",
+              "sv": "Peka på varje platta medan du räknar alla plattor i raden."
+            }
+          },
+          "feedback": {
+            "en": "Count each tile along the strip once.",
+            "sv": "Räkna varje bricka längs remsan en gång."
+          },
+          "uses": [
+            "measurement.length.units"
+          ]
+        },
+        {
+          "id": "measure-with-equal-tiles-reflect",
+          "type": "reflect",
+          "skill": "measurement.length.units",
+          "prompt": {
+            "en": "How sure do you feel about laying out tiles to measure a length?",
+            "sv": "Hur säker känner du dig på att mäta en längd med brickor?"
+          },
+          "mode": "confidence",
+          "uses": [
+            "measurement.length.units"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-24",
+      "lessons": [
+        "maths.measurement.measure-with-equal-tiles.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

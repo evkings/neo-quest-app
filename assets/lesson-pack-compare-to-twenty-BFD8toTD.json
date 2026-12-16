@@ -1,0 +1,373 @@
+{
+  "unit": "maths.number.compare-to-twenty",
+  "lessons": [
+    {
+      "id": "maths.number.compare-to-twenty.lesson",
+      "subject": "maths",
+      "unit": "maths.number.compare-to-twenty",
+      "skills": [
+        "number.order.numbers"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "number"
+      },
+      "level": 2,
+      "prerequisites": [],
+      "title": {
+        "en": "Compare numbers to twenty",
+        "sv": "Jämför tal upp till tjugo"
+      },
+      "summary": {
+        "en": "Use a number line to put numbers up to twenty in order.",
+        "sv": "Använd en tallinje för att ordna tal upp till tjugo."
+      },
+      "beats": [
+        {
+          "id": "compare-to-twenty-model",
+          "type": "explainer",
+          "skill": "number.order.numbers",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 20,
+              "value": 14
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "marker",
+              "caption": {
+                "en": "On this number line, numbers get bigger as you move right. The green dot marks 14.",
+                "sv": "Talen på tallinjen blir större ju längre åt höger du går. Den gröna punkten visar 14."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Compare numbers to twenty",
+                "sv": "Jämför tal upp till tjugo"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Count in groups when a row gets long. A full group of ten helps you see how many are left.",
+                "sv": "Räkna i grupper när raden blir lång. Med en hel tiogrupp ser du lättare hur många som blir över."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Tens and ones",
+                "sv": "Tiotal och ental"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "In 15 the first digit means one ten. The last digit means five ones, so 15 is 10 + 5.",
+                "sv": "I 15 betyder den första siffran ett tiotal. Den sista betyder fem ental, så 15 är 10 + 5."
+              }
+            },
+            {
+              "heading": {
+                "en": "Neighbours",
+                "sv": "Granntal"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "One step left takes you to the number just before. The neighbours of 12 are 11 and 13.",
+                "sv": "Ett steg åt vänster tar dig till talet precis före. Granntalen till 12 är 11 och 13."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": 9,
+                  "max": 15,
+                  "value": 12
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "number.order.numbers"
+          ]
+        },
+        {
+          "id": "compare-to-twenty-model-check",
+          "type": "check",
+          "skill": "number.order.numbers",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which marked number is bigger than 14?",
+              "sv": "Vilket tal på tallinjen är större än 14?"
+            },
+            "options": [
+              {
+                "en": "10",
+                "sv": "10"
+              },
+              {
+                "en": "12",
+                "sv": "12"
+              },
+              {
+                "en": "16",
+                "sv": "16"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "compare-to-twenty-model",
+          "feedback": {
+            "en": "Look to the right of the green dot.",
+            "sv": "Titta till höger om den gröna punkten."
+          },
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 20,
+              "value": 14
+            }
+          },
+          "uses": [
+            "number.order.numbers"
+          ]
+        },
+        {
+          "id": "compare-to-twenty-try",
+          "skill": "number.order.numbers",
+          "type": "guidedTry",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 20,
+              "value": 12
+            }
+          },
+          "task": {
+            "en": "Move the dot right to show 18.",
+            "sv": "Flytta punkten åt höger till 18."
+          },
+          "controls": [
+            {
+              "prop": "value",
+              "label": {
+                "en": "Number",
+                "sv": "Tal"
+              },
+              "min": 0,
+              "max": 20,
+              "step": 2
+            }
+          ],
+          "checks": [
+            {
+              "prop": "value",
+              "value": 18,
+              "feedback": {
+                "en": "Find 18 between 16 and 20.",
+                "sv": "Hitta 18 mellan 16 och 20."
+              }
+            }
+          ],
+          "uses": [
+            "number.order.numbers"
+          ]
+        },
+        {
+          "id": "compare-to-twenty-worked",
+          "type": "worked",
+          "skill": "number.order.numbers",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 10,
+              "value": 6
+            }
+          },
+          "previewText": {
+            "en": "Six is smaller than nine. The dot now shows 6.",
+            "sv": "Sex är mindre än nio. Nu visar punkten 6."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": 0,
+                  "max": 10,
+                  "value": 9
+                }
+              },
+              "show": {
+                "en": "To compare 6 and 9, find both on the line. The dot shows 9.",
+                "sv": "Hitta 6 och 9 på tallinjen och jämför dem. Punkten visar 9."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": 0,
+                  "max": 10,
+                  "value": 9
+                }
+              },
+              "show": {
+                "en": "The smaller number is farther left.",
+                "sv": "Det mindre talet ligger längre åt vänster."
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare-to-twenty-worked-check",
+          "type": "check",
+          "skill": "number.order.numbers",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Which is smaller, 6 or 9?",
+              "sv": "Vilket tal är minst, 6 eller 9?"
+            },
+            "answer": 6,
+            "hint": {
+              "en": "The smaller number lies farther left on the number line.",
+              "sv": "Det tal som är minst ligger längst till vänster på tallinjen."
+            }
+          },
+          "why": "compare-to-twenty-worked",
+          "feedback": {
+            "en": "Look left from 9 to find 6.",
+            "sv": "Du hittar 6 till vänster om 9."
+          },
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 10,
+              "value": 9
+            }
+          },
+          "uses": [
+            "number.order.numbers"
+          ]
+        },
+        {
+          "id": "compare-to-twenty-worked-2",
+          "type": "worked",
+          "skill": "number.order.numbers",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 10,
+              "value": 6
+            }
+          },
+          "previewText": {
+            "en": "Six is smaller than nine. The dot now shows 6.",
+            "sv": "Sex är mindre än nio. Nu visar punkten 6."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Six is smaller than nine. The dot now shows 6.",
+                "sv": "Sex är mindre än nio. Nu visar punkten 6."
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare-to-twenty-check",
+          "type": "check",
+          "skill": "number.order.numbers",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 20,
+              "value": 16
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which number goes between 16 and 20?",
+              "sv": "Vilket tal ligger mellan 16 och 20?"
+            },
+            "options": [
+              {
+                "en": "14",
+                "sv": "14"
+              },
+              {
+                "en": "18",
+                "sv": "18"
+              },
+              {
+                "en": "12",
+                "sv": "12"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Look just to the right of 16.",
+            "sv": "Titta strax till höger om 16."
+          },
+          "uses": [
+            "number.order.numbers"
+          ]
+        },
+        {
+          "id": "compare-to-twenty-reflect",
+          "type": "reflect",
+          "skill": "number.order.numbers",
+          "prompt": {
+            "en": "How sure do you feel about finding the bigger number on a line?",
+            "sv": "Hur säker är du på att hitta det större talet på tallinjen?"
+          },
+          "mode": "confidence",
+          "uses": [
+            "number.order.numbers"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-21",
+      "lessons": [
+        "maths.number.compare-to-twenty.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

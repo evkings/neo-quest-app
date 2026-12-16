@@ -1,0 +1,1163 @@
+{
+  "unit": "maths.fractions.ramp-recipe",
+  "lessons": [
+    {
+      "id": "maths.fractions.ramp-recipe.fraction-amount",
+      "subject": "maths",
+      "unit": "maths.fractions.ramp-recipe",
+      "skills": [
+        "fractions.amount.find"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Fractions and percentages"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Take a share of a whole",
+        "sv": "Andel av helheten"
+      },
+      "summary": {
+        "en": "Divide by the denominator to find one share. Multiply by the numerator to count the shares you need.",
+        "sv": "Dividera med nämnaren för att få värdet av en del. Multiplicera det värdet med täljaren för att få värdet av alla delar du behöver."
+      },
+      "beats": [
+        {
+          "id": "ramp-recipe-fraction-amount-model",
+          "type": "explainer",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 8
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Picture a mixing tray with eight equal spaces. Three spaces are filled.",
+                "sv": "Tänk dig att du blandar färg på en bricka med åtta lika stora fack. Tre av facken är fyllda."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Divide by the denominator to find one share. Multiply by the numerator to count the shares you need.",
+                "sv": "Dividera med nämnaren för att få värdet av en del. Multiplicera det värdet med täljaren för att få värdet av alla delar du behöver."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Take a share of a whole",
+                "sv": "Andel av helheten"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal pieces let you describe a share exactly. First decide what counts as one whole.",
+                "sv": "Med lika stora delar kan du beskriva en andel exakt. Börja med att bestämma vad som är en hel."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Equal shares",
+                "sv": "Lika stora delar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Cut a strip into four equal pieces. Two quarters cover the same length as one half.",
+                "sv": "Dela en remsa i fyra lika stora delar. Två fjärdedelar är lika långa tillsammans som en halv remsa."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 4,
+                  "filled": 2
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "To find two thirds of 18, share 18 into three groups of six. Take two groups to get 12.",
+                "sv": "För att hitta två tredjedelar av 18 delar du 18 i tre grupper med sex i varje. Ta två grupper så får du 12."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "18 ÷ 3 × 2 = 12",
+                      "sv": "18 ÷ 3 × 2 = 12"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "fractions.amount.find"
+          ]
+        },
+        {
+          "id": "ramp-recipe-fraction-amount-model-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What fraction of the whole bar is filled in?",
+              "sv": "Hur stor del av hela stapeln är ifylld? Svara i bråkform."
+            },
+            "options": [
+              {
+                "en": "3/8",
+                "sv": "3/8"
+              },
+              {
+                "en": "3/5",
+                "sv": "3/5"
+              },
+              {
+                "en": "8/3",
+                "sv": "8/3"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "ramp-recipe-fraction-amount-model",
+          "feedback": {
+            "en": "Divide by the denominator to find one share. Multiply by the numerator to count the shares you need.",
+            "sv": "Dividera med nämnaren för att få värdet av en del. Multiplicera det värdet med täljaren för att få värdet av alla delar du behöver."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 8
+            }
+          },
+          "uses": [
+            "fractions.amount.find"
+          ]
+        },
+        {
+          "id": "ramp-recipe-fraction-amount-try",
+          "type": "guidedTry",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 8
+            }
+          },
+          "task": {
+            "en": "Show one half by filling eighths.",
+            "sv": "Färglägg åttondelar så att du får en halv."
+          },
+          "controls": [
+            {
+              "prop": "filled",
+              "min": 0,
+              "max": 8,
+              "step": 1,
+              "label": {
+                "en": "Filled eighths",
+                "sv": "Färgade åttondelar"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "prop": "filled",
+              "value": 4,
+              "feedback": {
+                "en": "Divide by the denominator to find one share. Multiply by the numerator to count the shares you need.",
+                "sv": "Dividera med nämnaren för att få värdet av en del. Multiplicera det värdet med täljaren för att få värdet av alla delar du behöver."
+              }
+            }
+          ],
+          "uses": [
+            "fractions.amount.find"
+          ]
+        },
+        {
+          "id": "ramp-recipe-fraction-amount-worked",
+          "type": "worked",
+          "skill": "fractions.amount.find",
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ],
+              "filled": 2
+            }
+          },
+          "previewText": {
+            "en": "Divide 60 into five equal shares. Each share is 12. Take two shares for two fifths.",
+            "sv": "Dela 60 i fem lika stora delar. Varje del är 12. Ta två delar för att få två femtedelar."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Divide 60 into five equal shares. Each share is 12. Take two shares for two fifths.",
+                "sv": "Dela 60 i fem lika stora delar. Varje del är 12. Ta två delar för att få två femtedelar."
+              },
+              "highlight": "bar",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-recipe-fraction-amount-worked-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 2/5 of 60?",
+              "sv": "Vad är 2/5 av 60?"
+            },
+            "answer": 24,
+            "hint": {
+              "en": "Divide by the bottom number first. Then take the groups shown by the top number.",
+              "sv": "Dela först med nämnaren. Ta sedan så många grupper som täljaren visar."
+            }
+          },
+          "why": "ramp-recipe-fraction-amount-worked",
+          "feedback": {
+            "en": "Divide 60 into five equal shares. Each share is 12. Take two shares for two fifths.",
+            "sv": "Dela 60 i fem lika stora delar. Varje del är 12. Ta två delar för att få två femtedelar."
+          },
+          "scene": {
+            "kit": "barModel",
+            "props": {
+              "parts": [
+                12,
+                12,
+                12,
+                12,
+                12
+              ],
+              "filled": 2
+            }
+          },
+          "uses": [
+            "fractions.amount.find"
+          ]
+        },
+        {
+          "id": "ramp-recipe-fraction-amount-check",
+          "type": "check",
+          "skill": "fractions.amount.find",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "What is 3/8 of 80?",
+              "sv": "Vad är 3/8 av 80?"
+            },
+            "answer": 30,
+            "hint": {
+              "en": "Divide by the bottom number first. Then take the groups shown by the top number.",
+              "sv": "Dela först med nämnaren. Ta sedan så många grupper som täljaren visar."
+            }
+          },
+          "why": "ramp-recipe-fraction-amount-worked",
+          "feedback": {
+            "en": "Divide by the denominator to find one share. Multiply by the numerator to count the shares you need.",
+            "sv": "Dividera med nämnaren för att få värdet av en del. Multiplicera det värdet med täljaren för att få värdet av alla delar du behöver."
+          },
+          "uses": [
+            "fractions.amount.find"
+          ]
+        },
+        {
+          "id": "ramp-recipe-fraction-amount-reflect",
+          "type": "reflect",
+          "skill": "fractions.amount.find",
+          "prompt": {
+            "en": "Why do you divide before counting the shares?",
+            "sv": "Varför delar du upp helheten innan du räknar delarna du behöver?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.amount.find"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.ramp-recipe.scale-recipe",
+      "subject": "maths",
+      "unit": "maths.fractions.ramp-recipe",
+      "skills": [
+        "fractions.operations.multiply"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Fractions and percentages"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.fractions.ramp-recipe.fraction-amount"
+      ],
+      "title": {
+        "en": "Multiply and scale fractions",
+        "sv": "Skala med bråk"
+      },
+      "summary": {
+        "en": "Multiply numerators and denominators. Write mixed numbers as fractions before multiplying. Simplify the result.",
+        "sv": "Om ett tal står i blandad form, skriv det först som ett bråk. Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta svaret."
+      },
+      "beats": [
+        {
+          "id": "ramp-recipe-scale-recipe-model",
+          "type": "explainer",
+          "skill": "fractions.operations.multiply",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 8
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Imagine a bar with three quarters shaded. Split each quarter in two and keep half the shaded share.",
+                "sv": "Tänk dig att tre fjärdedelar av en remsa är färgade. Dela varje fjärdedel i två lika stora delar och behåll hälften av det färgade området."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Multiply numerators and denominators. Write mixed numbers as fractions before multiplying. Simplify the result.",
+                "sv": "Om ett tal står i blandad form, skriv det först som ett bråk. Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta svaret."
+              },
+              "duration": 7
+            },
+            {
+              "at": 13,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "Multiplying by one half halves an amount. For six identical coats, multiply the amount for one coat by six.",
+                "sv": "När du multiplicerar med en halv får du hälften så mycket. För sex likadana lager tar du mängden för ett lager gånger sex."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Multiply and scale fractions",
+                "sv": "Skala med bråk"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal pieces let you describe a share exactly. First decide what counts as one whole.",
+                "sv": "Med lika stora delar kan du beskriva en andel exakt. Börja med att bestämma vad som är en hel."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Half of three quarters means splitting each quarter in two. You get three eighths.",
+                "sv": "Hälften av tre fjärdedelar får du genom att dela varje fjärdedel i två. Det blir tre åttondelar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "½ × ¾ = ⅜",
+                      "sv": "½ × ¾ = ⅜"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "fractions.operations.multiply"
+          ]
+        },
+        {
+          "id": "ramp-recipe-scale-recipe-model-check",
+          "type": "check",
+          "skill": "fractions.operations.multiply",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is half of three quarters?",
+              "sv": "Vad är hälften av tre fjärdedelar?"
+            },
+            "options": [
+              {
+                "en": "3/8",
+                "sv": "3/8"
+              },
+              {
+                "en": "3/4",
+                "sv": "3/4"
+              },
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "ramp-recipe-scale-recipe-model",
+          "feedback": {
+            "en": "Multiply numerators and denominators. Write mixed numbers as fractions before multiplying. Simplify the result.",
+            "sv": "Om ett tal står i blandad form, skriv det först som ett bråk. Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta svaret."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 8
+            }
+          },
+          "uses": [
+            "fractions.operations.multiply"
+          ]
+        },
+        {
+          "id": "ramp-recipe-scale-recipe-try",
+          "type": "match",
+          "skill": "fractions.operations.multiply",
+          "pairs": [
+            [
+              {
+                "en": "1 1/2",
+                "sv": "1 1/2"
+              },
+              {
+                "en": "3/2",
+                "sv": "3/2"
+              }
+            ],
+            [
+              {
+                "en": "2 1/2",
+                "sv": "2 1/2"
+              },
+              {
+                "en": "5/2",
+                "sv": "5/2"
+              }
+            ],
+            [
+              {
+                "en": "1 3/4",
+                "sv": "1 3/4"
+              },
+              {
+                "en": "7/4",
+                "sv": "7/4"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.operations.multiply"
+          ]
+        },
+        {
+          "id": "ramp-recipe-scale-recipe-worked",
+          "type": "worked",
+          "skill": "fractions.operations.multiply",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 1/2 = 3/2",
+                  "sv": "1 1/2 = 3/2"
+                },
+                {
+                  "en": "3/2 × 4/5",
+                  "sv": "3/2 × 4/5"
+                },
+                {
+                  "en": "12/10",
+                  "sv": "12/10"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A ramp needs four fifths of a litre per coat. For one and a half coats, multiply by 3/2.",
+            "sv": "Ett lager på rampen kräver fyra femtedels liter färg. För ett och ett halvt lager multiplicerar du mängden med 3/2."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A ramp needs four fifths of a litre per coat. For one and a half coats, multiply by 3/2.",
+                "sv": "Ett lager på rampen kräver fyra femtedels liter färg. För ett och ett halvt lager multiplicerar du mängden med 3/2."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-recipe-scale-recipe-worked-check",
+          "type": "check",
+          "skill": "fractions.operations.multiply",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Simplify 12/10.",
+              "sv": "Förkorta 12/10."
+            },
+            "options": [
+              {
+                "en": "6/5",
+                "sv": "6/5"
+              },
+              {
+                "en": "6/10",
+                "sv": "6/10"
+              },
+              {
+                "en": "5/6",
+                "sv": "5/6"
+              }
+            ],
+            "answer": 0
+          },
+          "why": "ramp-recipe-scale-recipe-worked",
+          "feedback": {
+            "en": "A ramp needs four fifths of a litre per coat. For one and a half coats, multiply by 3/2.",
+            "sv": "Ett lager på rampen kräver fyra femtedels liter färg. För ett och ett halvt lager multiplicerar du mängden med 3/2."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 1/2 = 3/2",
+                  "sv": "1 1/2 = 3/2"
+                },
+                {
+                  "en": "3/2 × 4/5",
+                  "sv": "3/2 × 4/5"
+                },
+                {
+                  "en": "12/10",
+                  "sv": "12/10"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.operations.multiply"
+          ]
+        },
+        {
+          "id": "ramp-recipe-scale-recipe-check",
+          "type": "check",
+          "skill": "fractions.operations.multiply",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A full recipe uses 2/3 cup of paint. How many cups does half the recipe use?",
+              "sv": "En hel sats kräver 2/3 kopp färg. Hur många koppar behövs till en halv sats?"
+            },
+            "options": [
+              {
+                "en": "2/3",
+                "sv": "2/3"
+              },
+              {
+                "en": "1/6",
+                "sv": "1/6"
+              },
+              {
+                "en": "1/3",
+                "sv": "1/3"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "ramp-recipe-scale-recipe-worked",
+          "feedback": {
+            "en": "Multiply numerators and denominators. Write mixed numbers as fractions before multiplying. Simplify the result.",
+            "sv": "Om ett tal står i blandad form, skriv det först som ett bråk. Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta svaret."
+          },
+          "uses": [
+            "fractions.operations.multiply"
+          ]
+        },
+        {
+          "id": "ramp-recipe-scale-recipe-reflect",
+          "type": "reflect",
+          "skill": "fractions.operations.multiply",
+          "prompt": {
+            "en": "Why does multiplying by one half make a positive amount smaller?",
+            "sv": "Varför blir ett positivt tal mindre när du multiplicerar det med en halv?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.operations.multiply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths.fractions.ramp-recipe.divide-shares",
+      "subject": "maths",
+      "unit": "maths.fractions.ramp-recipe",
+      "skills": [
+        "fractions.operations.multiply"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Fractions and percentages"
+      },
+      "level": 9,
+      "prerequisites": [
+        "maths.fractions.ramp-recipe.scale-recipe"
+      ],
+      "title": {
+        "en": "Divide by shares",
+        "sv": "Dividera med bråk"
+      },
+      "summary": {
+        "en": "Ask how many times the divisor fits into the amount. To divide by a fraction, multiply by its reciprocal.",
+        "sv": "För att räkna ut hur många gånger bråket ryms i mängden byter du plats på täljaren och nämnaren. Multiplicera sedan med det nya bråket."
+      },
+      "beats": [
+        {
+          "id": "ramp-recipe-divide-shares-model",
+          "type": "explainer",
+          "skill": "fractions.operations.multiply",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 4
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "bar",
+              "caption": {
+                "en": "A cup holds three quarter-cup scoops. Two quarter-cup scoops make one half-cup scoop.",
+                "sv": "I koppen ryms tre mått på en fjärdedels kopp var. Två sådana mått blir en halv kopp."
+              },
+              "duration": 6
+            },
+            {
+              "at": 6,
+              "action": "pulse",
+              "target": "bar",
+              "caption": {
+                "en": "Ask how many times the divisor fits into the amount. To divide by a fraction, multiply by its reciprocal.",
+                "sv": "För att räkna ut hur många gånger bråket ryms i mängden byter du plats på täljaren och nämnaren. Multiplicera sedan med det nya bråket."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Divide by shares",
+                "sv": "Dividera med bråk"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal pieces let you describe a share exactly. First decide what counts as one whole.",
+                "sv": "Med lika stora delar kan du beskriva en andel exakt. Börja med att bestämma vad som är en hel."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Part of a part",
+                "sv": "En del av en del"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Fold a strip in half, then fold it in half again. Half of a half covers one quarter of the strip.",
+                "sv": "Vik en remsa på mitten och sedan på mitten igen. Hälften av en halv är en fjärdedel av remsan."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 4,
+                  "filled": 1
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "How many quarters fit into two whole bars? Each bar holds four, so two bars hold eight.",
+                "sv": "Hur många fjärdedelar ryms i två hela staplar? Varje stapel rymmer fyra, så två staplar rymmer åtta."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 ÷ ¼ = 8",
+                      "sv": "2 ÷ ¼ = 8"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "fractions.operations.multiply",
+            "fraction"
+          ]
+        },
+        {
+          "id": "ramp-recipe-divide-shares-model-check",
+          "type": "check",
+          "skill": "fractions.operations.multiply",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many quarter-cup scoops fit in three quarters of a cup?",
+              "sv": "Hur många mått på en fjärdedels kopp ryms i tre fjärdedels kopp?"
+            },
+            "options": [
+              {
+                "en": "2",
+                "sv": "2"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "ramp-recipe-divide-shares-model",
+          "feedback": {
+            "en": "Ask how many times the divisor fits into the amount. To divide by a fraction, multiply by its reciprocal.",
+            "sv": "För att räkna ut hur många gånger bråket ryms i mängden byter du plats på täljaren och nämnaren. Multiplicera sedan med det nya bråket."
+          },
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "filled": 3,
+              "total": 4
+            }
+          },
+          "uses": [
+            "fractions.operations.multiply"
+          ]
+        },
+        {
+          "id": "ramp-recipe-divide-shares-try",
+          "type": "match",
+          "skill": "fractions.operations.multiply",
+          "pairs": [
+            [
+              {
+                "en": "Divide by 1/4",
+                "sv": "Dividera med 1/4"
+              },
+              {
+                "en": "Multiply by 4",
+                "sv": "Multiplicera med 4"
+              }
+            ],
+            [
+              {
+                "en": "Divide by 3/4",
+                "sv": "Dividera med 3/4"
+              },
+              {
+                "en": "Multiply by 4/3",
+                "sv": "Multiplicera med 4/3"
+              }
+            ],
+            [
+              {
+                "en": "Divide by 5",
+                "sv": "Dividera med 5"
+              },
+              {
+                "en": "Multiply by 1/5",
+                "sv": "Multiplicera med 1/5"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.operations.multiply"
+          ]
+        },
+        {
+          "id": "ramp-recipe-divide-shares-worked",
+          "type": "worked",
+          "skill": "fractions.operations.multiply",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2 1/2 = 5/2",
+                  "sv": "2 1/2 = 5/2"
+                },
+                {
+                  "en": "5/2 ÷ 1/4",
+                  "sv": "5/2 ÷ 1/4"
+                },
+                {
+                  "en": "5/2 × 4",
+                  "sv": "5/2 × 4"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A plank is two and a half metres long. There are four quarter-metre lengths in each metre.",
+            "sv": "En bräda är två och en halv meter lång. Varje meter rymmer fyra bitar på en fjärdedels meter."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A plank is two and a half metres long. There are four quarter-metre lengths in each metre.",
+                "sv": "En bräda är två och en halv meter lång. Varje meter rymmer fyra bitar på en fjärdedels meter."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramp-recipe-divide-shares-worked-check",
+          "type": "check",
+          "skill": "fractions.operations.multiply",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "How many quarter-metre lengths fit in a plank that is 2½ metres long?",
+              "sv": "En planka är 2½ meter lång. Hur många bitar på en kvarts meter får du?"
+            },
+            "answer": 10,
+            "hint": {
+              "en": "Count how many quarter-metre lengths make a metre. Remember the extra half metre.",
+              "sv": "Räkna hur många kvartar som ryms på en meter. Glöm inte den halva metern."
+            }
+          },
+          "why": "ramp-recipe-divide-shares-worked",
+          "feedback": {
+            "en": "A plank is two and a half metres long. There are four quarter-metre lengths in each metre.",
+            "sv": "En bräda är två och en halv meter lång. Varje meter rymmer fyra bitar på en fjärdedels meter."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2 1/2 = 5/2",
+                  "sv": "2 1/2 = 5/2"
+                },
+                {
+                  "en": "5/2 ÷ 1/4",
+                  "sv": "5/2 ÷ 1/4"
+                },
+                {
+                  "en": "5/2 × 4",
+                  "sv": "5/2 × 4"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.operations.multiply"
+          ]
+        },
+        {
+          "id": "ramp-recipe-divide-shares-check",
+          "type": "check",
+          "skill": "fractions.operations.multiply",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Share 4/5 of a pizza equally among four friends. What fraction does each get?",
+              "sv": "Fyra vänner delar lika på 4/5 av en pizza. Hur stor andel av hela pizzan får var och en?"
+            },
+            "options": [
+              {
+                "en": "1/4",
+                "sv": "1/4"
+              },
+              {
+                "en": "1/5",
+                "sv": "1/5"
+              },
+              {
+                "en": "4/9",
+                "sv": "4/9"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "ramp-recipe-divide-shares-worked",
+          "feedback": {
+            "en": "Ask how many times the divisor fits into the amount. To divide by a fraction, multiply by its reciprocal.",
+            "sv": "För att räkna ut hur många gånger bråket ryms i mängden byter du plats på täljaren och nämnaren. Multiplicera sedan med det nya bråket."
+          },
+          "uses": [
+            "fractions.operations.multiply",
+            "fraction"
+          ]
+        },
+        {
+          "id": "ramp-recipe-divide-shares-reflect",
+          "type": "reflect",
+          "skill": "fractions.operations.multiply",
+          "prompt": {
+            "en": "How does the number of pieces change when their size gets smaller?",
+            "sv": "Hur ändras antalet bitar när bitarna blir mindre?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.operations.multiply"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "8-2",
+      "lessons": [
+        "maths.fractions.ramp-recipe.fraction-amount",
+        "maths.fractions.ramp-recipe.scale-recipe",
+        "maths.fractions.ramp-recipe.divide-shares"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "8-2",
+      "q": 0,
+      "beat": "ramp-recipe-fraction-amount-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "8-2",
+      "q": 1,
+      "beat": "ramp-recipe-fraction-amount-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "8-2",
+      "q": 4,
+      "beat": "ramp-recipe-fraction-amount-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "8-2",
+      "q": 5,
+      "beat": "ramp-recipe-fraction-amount-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "8-2",
+      "q": 13,
+      "beat": "ramp-recipe-fraction-amount-model",
+      "skill": "fractions.amount.find"
+    },
+    {
+      "mission": "8-2",
+      "q": 2,
+      "beat": "ramp-recipe-scale-recipe-worked",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 3,
+      "beat": "ramp-recipe-scale-recipe-worked",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 10,
+      "beat": "ramp-recipe-scale-recipe-worked",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 11,
+      "beat": "ramp-recipe-scale-recipe-worked",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 12,
+      "beat": "ramp-recipe-scale-recipe-worked",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 14,
+      "beat": "ramp-recipe-scale-recipe-worked",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 6,
+      "beat": "ramp-recipe-divide-shares-worked",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 7,
+      "beat": "ramp-recipe-divide-shares-model",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 8,
+      "beat": "ramp-recipe-divide-shares-model",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 9,
+      "beat": "ramp-recipe-divide-shares-model",
+      "skill": "fractions.operations.multiply"
+    },
+    {
+      "mission": "8-2",
+      "q": 15,
+      "beat": "ramp-recipe-divide-shares-worked",
+      "skill": "fractions.operations.multiply"
+    }
+  ]
+}

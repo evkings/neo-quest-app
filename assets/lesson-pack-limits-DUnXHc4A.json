@@ -1,0 +1,907 @@
+{
+  "unit": "maths.algebra.limits",
+  "lessons": [
+    {
+      "id": "maths.algebra.limits.lesson",
+      "subject": "maths",
+      "unit": "maths.algebra.limits",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "operations.algebra.linear"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "operations.inverse.oneStep"
+      ],
+      "title": {
+        "en": "Read a limit",
+        "sv": "Tolka en gräns"
+      },
+      "summary": {
+        "en": "Show which values fit a limit and solve simple inequalities.",
+        "sv": "Visa vilka värden som passar och lös enkla olikheter."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "algebra.limits-idea-0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "algebra.limits-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "algebra.limits-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "algebra.limits-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "algebra.limits-idea-0",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x < 5",
+                  "x > 5"
+                ],
+                [
+                  "4 < 5",
+                  "6 > 5"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "inequality"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Which side is larger?",
+                "sv": "Vilken sida är störst?"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "x < 5",
+                      "x > 5"
+                    ],
+                    [
+                      "4 < 5",
+                      "6 > 5"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An inequality compares values. The narrow end points to the smaller value, so x < 5 means less than five. Read x > 5 as greater than five.",
+                "sv": "En olikhet jämför värden. Spetsen pekar på det mindre värdet, så x < 5 betyder mindre än fem. Läs x > 5 som större än fem."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.limits-idea-1",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x ≤ 5",
+                  "x ≥ 5"
+                ],
+                [
+                  "5 ≤ 5",
+                  "5 ≥ 5"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "endpoint"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Include the boundary",
+                "sv": "Ta med gränsen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "x ≤ 5",
+                      "x ≥ 5"
+                    ],
+                    [
+                      "5 ≤ 5",
+                      "5 ≥ 5"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The extra line allows equality. At most five means x ≤ 5 and at least five means x ≥ 5. Without the line, the boundary itself is excluded.",
+                "sv": "Strecket under tecknet betyder att värdena får vara lika. Högst fem betyder x ≤ 5 och minst fem betyder x ≥ 5. Utan streck räknas inte själva gränsen med."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.limits-idea-2",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x < 3"
+                ],
+                [
+                  "← ━━━━━ ○ 3"
+                ],
+                [
+                  "x ≤ 3",
+                  "← ━━━ ● 3"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "number-line"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Open or filled?",
+                "sv": "Öppen eller fylld?"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "x < 3"
+                    ],
+                    [
+                      "← ━━━━━ ○ 3"
+                    ],
+                    [
+                      "x ≤ 3",
+                      "← ━━━ ● 3"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "On a number line an open circle leaves the boundary out. A filled circle includes it. Shade left for smaller values and right for larger values.",
+                "sv": "På en tallinje utesluter en öppen ring gränsvärdet. En fylld punkt tar med det. Markera åt vänster för mindre värden och åt höger för större."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.limits-idea-3",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2x + 1 ≤ 9"
+                ],
+                [
+                  "2x ≤ 8"
+                ],
+                [
+                  "x ≤ 4"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "solve-bound"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Keep the comparison",
+                "sv": "Behåll riktningen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2x + 1 ≤ 9"
+                    ],
+                    [
+                      "2x ≤ 8"
+                    ],
+                    [
+                      "x ≤ 4"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Do the same to both sides to find all possible values. Adding, subtracting or dividing by a positive number keeps the sign pointing the same way. Here 2x means twice x.",
+                "sv": "Gör samma sak i båda leden för att hitta alla möjliga värden. När du adderar, subtraherar eller delar med ett positivt tal behåller tecknet sin riktning. Här betyder 2x dubbelt så mycket som x."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.limits-idea-4",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3x + 2 < 14"
+                ],
+                [
+                  "3x < 12"
+                ],
+                [
+                  "x < 4"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Subtract 2, then divide by 3. The result is x < 4, so the greatest whole number allowed is 3.",
+                "sv": "Dra bort 2 och dela sedan med 3. Resultatet är x < 4, så största tillåtna heltal är 3."
+              },
+              "card": {
+                "heading": {
+                  "en": "A strict limit",
+                  "sv": "En strikt gräns"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "3x + 2 < 14"
+                      ],
+                      [
+                        "3x < 12"
+                      ],
+                      [
+                        "x < 4"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.limits-idea-5",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2x + 3 ≤ 13"
+                ],
+                [
+                  "2x ≤ 10"
+                ],
+                [
+                  "x ≤ ?"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Subtracting 3 leaves 2x ≤ 10. Divide both sides by the positive factor and keep the boundary included.",
+                "sv": "När du drar bort 3 återstår 2x ≤ 10. Dela båda leden med den positiva faktorn och låt gränsen ingå."
+              },
+              "card": {
+                "heading": {
+                  "en": "One step left",
+                  "sv": "Ett steg kvar"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "2x + 3 ≤ 13"
+                      ],
+                      [
+                        "2x ≤ 10"
+                      ],
+                      [
+                        "x ≤ ?"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.limits-explore",
+          "type": "tapReveal",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x > 2",
+                  "x ≥ 2"
+                ]
+              ]
+            }
+          },
+          "uses": [
+            "inequality",
+            "endpoint",
+            "number-line",
+            "solve-bound"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "x > 2",
+                "sv": "x > 2"
+              },
+              "reveal": {
+                "en": "Start just above two and continue right.",
+                "sv": "Börja strax över två och fortsätt åt höger."
+              },
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2 ○ ━━━━━ →"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "x ≥ 2",
+                "sv": "x ≥ 2"
+              },
+              "reveal": {
+                "en": "Include two and continue right.",
+                "sv": "Ta med två och fortsätt åt höger."
+              },
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2 ● ━━━━━ →"
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.limits-q1",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "inequality",
+            "endpoint",
+            "number-line",
+            "solve-bound"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2x + 3 ≤ 13"
+                ],
+                [
+                  "2x ≤ 10"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "What is the greatest whole number x satisfying 2x + 3 ≤ 13?",
+              "sv": "Vilket är det största heltalet x som uppfyller 2x + 3 ≤ 13?"
+            },
+            "kind": "number",
+            "answer": 5,
+            "hint": {
+              "en": "Check whether the whole number at the boundary is allowed by ≤.",
+              "sv": "Kontrollera om heltalet vid gränsen är tillåtet när tecknet är ≤."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check whether equality is allowed.",
+              "sv": "Kontrollera om likhet är tillåten."
+            },
+            {
+              "en": "Divide both sides of the shorter inequality by the factor beside x.",
+              "sv": "Dela båda leden i den kortare olikheten med faktorn framför x."
+            },
+            {
+              "en": "2x ≤ 10 gives x ≤ 5, so 5 is allowed.",
+              "sv": "2x ≤ 10 ger x ≤ 5, så 5 är tillåtet."
+            }
+          ],
+          "feedback": {
+            "en": "2x ≤ 10 gives x ≤ 5, so 5 is allowed.",
+            "sv": "2x ≤ 10 ger x ≤ 5, så 5 är tillåtet."
+          }
+        },
+        {
+          "id": "algebra.limits-q2",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "inequality",
+            "endpoint",
+            "number-line",
+            "solve-bound"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x",
+                  "?",
+                  "8"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A ramp holds at most 8 riders. Which inequality describes the rider count x?",
+              "sv": "En ramp rymmer högst 8 åkare. Vilken olikhet beskriver antalet åkare x?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "x ≤ 8",
+                "sv": "x ≤ 8"
+              },
+              {
+                "en": "x < 8",
+                "sv": "x < 8"
+              },
+              {
+                "en": "x ≥ 8",
+                "sv": "x ≥ 8"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Consider a completely full ramp.",
+              "sv": "Tänk på en helt full ramp."
+            },
+            {
+              "en": "Test the boundary and one value below it.",
+              "sv": "Pröva gränsvärdet och ett värde under det."
+            },
+            {
+              "en": "Eight riders fit, as do smaller groups.",
+              "sv": "Åtta åkare får plats och det gör även mindre grupper."
+            }
+          ],
+          "feedback": {
+            "en": "Eight riders fit, as do smaller groups.",
+            "sv": "Åtta åkare får plats och det gör även mindre grupper."
+          }
+        },
+        {
+          "id": "algebra.limits-q3",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "inequality",
+            "endpoint",
+            "number-line",
+            "solve-bound"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x",
+                  "?",
+                  "12"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A sailing group needs at least 12 people. Which inequality describes its size x?",
+              "sv": "En seglargrupp behöver minst 12 personer. Vilken olikhet beskriver antalet personer x?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "x > 12",
+                "sv": "x > 12"
+              },
+              {
+                "en": "x ≤ 12",
+                "sv": "x ≤ 12"
+              },
+              {
+                "en": "x ≥ 12",
+                "sv": "x ≥ 12"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Think about a larger group.",
+              "sv": "Tänk på en större grupp."
+            },
+            {
+              "en": "Check whether the minimum itself qualifies.",
+              "sv": "Kontrollera om själva minimivärdet är tillåtet."
+            },
+            {
+              "en": "Twelve is enough and larger groups qualify too.",
+              "sv": "Tolv räcker och större grupper fungerar också."
+            }
+          ],
+          "feedback": {
+            "en": "Twelve is enough and larger groups qualify too.",
+            "sv": "Tolv räcker och större grupper fungerar också."
+          }
+        },
+        {
+          "id": "algebra.limits-q4",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "inequality",
+            "endpoint",
+            "number-line",
+            "solve-bound"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "← ━━━━━ ○ 6"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "On a number line, an open circle at 6 has shading to the left. Which inequality matches?",
+              "sv": "En tallinje har en öppen ring vid 6 och markering åt vänster. Vilken olikhet passar?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "x ≤ 6",
+                "sv": "x ≤ 6"
+              },
+              {
+                "en": "x > 6",
+                "sv": "x > 6"
+              },
+              {
+                "en": "x < 6",
+                "sv": "x < 6"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Read direction and endpoint separately.",
+              "sv": "Läs av riktning och gränspunkt var för sig."
+            },
+            {
+              "en": "An open ring leaves a gap at the boundary.",
+              "sv": "En öppen ring lämnar en lucka vid gränsen."
+            },
+            {
+              "en": "Values below six are shaded, excluding six itself.",
+              "sv": "Värden under sex är markerade men sex ingår inte."
+            }
+          ],
+          "feedback": {
+            "en": "Values below six are shaded, excluding six itself.",
+            "sv": "Värden under sex är markerade men sex ingår inte."
+          }
+        },
+        {
+          "id": "algebra.limits-q5",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "inequality",
+            "endpoint",
+            "number-line",
+            "solve-bound"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x − 4 > 3"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Solve x − 4 > 3. Choose the full set of solutions.",
+              "sv": "Lös x − 4 > 3. Välj alla lösningar i ett uttryck."
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "x ≥ 7",
+                "sv": "x ≥ 7"
+              },
+              {
+                "en": "x > 7",
+                "sv": "x > 7"
+              },
+              {
+                "en": "x > −1",
+                "sv": "x > −1"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Use the inverse of subtraction.",
+              "sv": "Gör motsatsen till subtraktion."
+            },
+            {
+              "en": "Apply the same addition on both sides.",
+              "sv": "Addera lika mycket i båda leden."
+            },
+            {
+              "en": "Adding four gives x > 7 and excludes the boundary.",
+              "sv": "När du adderar fyra får du x > 7 och gränsen ingår inte."
+            }
+          ],
+          "feedback": {
+            "en": "Adding four gives x > 7 and excludes the boundary.",
+            "sv": "När du adderar fyra får du x > 7 och gränsen ingår inte."
+          }
+        },
+        {
+          "id": "algebra.limits-q6",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "inequality",
+            "endpoint",
+            "number-line",
+            "solve-bound"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3x + 1 < 16"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "What is the largest whole number x satisfying 3x + 1 < 16?",
+              "sv": "Vilket är det största heltalet x som uppfyller 3x + 1 < 16?"
+            },
+            "kind": "number",
+            "answer": 4,
+            "hint": {
+              "en": "The largest allowed number must stay strictly below the boundary.",
+              "sv": "Pröva heltalet precis under gränsen eftersom tecknet är <."
+            }
+          },
+          "hints": [
+            {
+              "en": "The sign is strict.",
+              "sv": "Olikheten är strikt."
+            },
+            {
+              "en": "After dividing, test whether the boundary works.",
+              "sv": "Efter divisionen kan du pröva om gränsvärdet fungerar."
+            },
+            {
+              "en": "3x < 15 means x < 5, so 4 is the greatest whole number.",
+              "sv": "3x < 15 betyder x < 5, så 4 är det största heltalet."
+            }
+          ],
+          "feedback": {
+            "en": "3x < 15 means x < 5, so 4 is the greatest whole number.",
+            "sv": "3x < 15 betyder x < 5, så 4 är det största heltalet."
+          }
+        },
+        {
+          "id": "algebra.limits-q7",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "inequality",
+            "endpoint",
+            "number-line",
+            "solve-bound"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4x + 2",
+                  "≤",
+                  "22"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A park charges €2 once and €4 per ride. With €22, how many rides can you afford at most?",
+              "sv": "Parken tar 2 euro i engångsavgift och 4 euro per åk. Hur många åk räcker 22 euro till som mest?"
+            },
+            "kind": "number",
+            "answer": 5,
+            "hint": {
+              "en": "Subtract the fixed charge before counting rides.",
+              "sv": "Dra först bort parkens engångsavgift. Hur mycket finns kvar till åk?"
+            }
+          },
+          "hints": [
+            {
+              "en": "Include the one-off cost only once.",
+              "sv": "Räkna engångsavgiften en enda gång."
+            },
+            {
+              "en": "Subtract the fee before finding how many rides fit.",
+              "sv": "Dra bort avgiften innan du räknar antalet åk."
+            },
+            {
+              "en": "4x + 2 ≤ 22 gives 4x ≤ 20, allowing five rides.",
+              "sv": "4x + 2 ≤ 22 ger 4x ≤ 20, så pengarna räcker till fem åk."
+            }
+          ],
+          "feedback": {
+            "en": "4x + 2 ≤ 22 gives 4x ≤ 20, allowing five rides.",
+            "sv": "4x + 2 ≤ 22 ger 4x ≤ 20, så pengarna räcker till fem åk."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "175-7",
+      "lessons": [
+        "maths.algebra.limits.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

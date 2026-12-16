@@ -1,0 +1,510 @@
+{
+  "unit": "maths.number.repeated-percent-change",
+  "lessons": [
+    {
+      "id": "maths.number.repeated-percent-change.lesson",
+      "subject": "maths",
+      "unit": "maths.number.repeated-percent-change",
+      "skills": [
+        "number.growth.exponential"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Number"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "Repeated growth and decay",
+        "sv": "Upprepad ökning och minskning"
+      },
+      "summary": {
+        "en": "Model repeated percentage changes with a multiplier raised to a power.",
+        "sv": "Använd en potens av förändringsfaktorn för att beskriva upprepade procentuella förändringar."
+      },
+      "beats": [
+        {
+          "id": "repeated-percent-change-model",
+          "type": "explainer",
+          "skill": "number.growth.exponential",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "200",
+                  "sv": "200"
+                },
+                {
+                  "en": "× 1.10",
+                  "sv": "× 1,10"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "220",
+                  "sv": "220"
+                },
+                {
+                  "en": "220",
+                  "sv": "220"
+                },
+                {
+                  "en": "× 1.10",
+                  "sv": "× 1,10"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "242",
+                  "sv": "242"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A game token balance grows by 10% per round. Each round keeps 100% and adds 10%.",
+                "sv": "Ditt saldo i spelet ökar med 10 % per omgång. I varje omgång behåller du 100 % av saldot och lägger till 10 %."
+              },
+              "duration": 7
+            },
+            {
+              "at": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The balance goes from 200 to 220 to 242. The factor 1.10 stays the same.",
+                "sv": "Saldot ökar från 200 till 220 och sedan till 242. Faktorn 1,10 är densamma."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Repeated growth and decay",
+                "sv": "Upprepad ökning och minskning"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A percentage compares a part with a whole. Find the starting amount so you know what counts as 100%.",
+                "sv": "Procent jämför en del med en helhet. Hitta startvärdet så att du vet vad som är 100 %."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Repeated change",
+                "sv": "Upprepad förändring"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An increase of 10% turns 100 into 110. Next time, take 10% of 110, so you add 11.",
+                "sv": "En ökning med 10 % gör att 100 blir 110. Nästa gång tar du 10 % av 110, så då lägger du till 11."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "100 → 110 → 121",
+                      "sv": "100 → 110 → 121"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "number.growth.exponential",
+            "percent"
+          ]
+        },
+        {
+          "id": "repeated-percent-change-model-check",
+          "type": "check",
+          "skill": "number.growth.exponential",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which expression gives the balance after both rounds?",
+              "sv": "Vilket uttryck ger saldot efter båda omgångarna?"
+            },
+            "options": [
+              {
+                "en": "200 × 1.20",
+                "sv": "200 × 1,20"
+              },
+              {
+                "en": "200 × 1.10²",
+                "sv": "200 × 1,10²"
+              },
+              {
+                "en": "200 × 1.10",
+                "sv": "200 × 1,10"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "repeated-percent-change-model",
+          "feedback": {
+            "en": "Apply the factor to the updated balance in each round.",
+            "sv": "Multiplicera saldot du har vid början av varje omgång med förändringsfaktorn."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "200",
+                  "sv": "200"
+                },
+                {
+                  "en": "× 1.10",
+                  "sv": "× 1,10"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "220",
+                  "sv": "220"
+                },
+                {
+                  "en": "220",
+                  "sv": "220"
+                },
+                {
+                  "en": "× 1.10",
+                  "sv": "× 1,10"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "242",
+                  "sv": "242"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "number.growth.exponential"
+          ]
+        },
+        {
+          "id": "repeated-percent-change-try",
+          "skill": "number.growth.exponential",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Gain 5%",
+                "sv": "Öka med 5 %"
+              },
+              {
+                "en": "× 1.05",
+                "sv": "× 1,05"
+              }
+            ],
+            [
+              {
+                "en": "Lose 5%",
+                "sv": "Minska med 5 %"
+              },
+              {
+                "en": "× 0.95",
+                "sv": "× 0,95"
+              }
+            ],
+            [
+              {
+                "en": "Lose 20%",
+                "sv": "Minska med 20 %"
+              },
+              {
+                "en": "× 0.80",
+                "sv": "× 0,80"
+              }
+            ]
+          ],
+          "uses": [
+            "number.growth.exponential",
+            "percent"
+          ]
+        },
+        {
+          "id": "repeated-percent-change-worked",
+          "type": "worked",
+          "skill": "number.growth.exponential",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "500",
+                  "sv": "500"
+                },
+                {
+                  "en": "× 0.80²",
+                  "sv": "× 0,80²"
+                },
+                {
+                  "en": "= 320",
+                  "sv": "= 320"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "After two decreases, 320 credits remain. The exponent tells you how many times to use the factor.",
+            "sv": "Efter två minskningar återstår 320 krediter. Exponenten anger hur många gånger faktorn används."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "500",
+                      "sv": "500"
+                    },
+                    {
+                      "en": "−20%",
+                      "sv": "−20 %"
+                    },
+                    {
+                      "en": "× 0.80",
+                      "sv": "× 0,80"
+                    },
+                    {
+                      "en": "400",
+                      "sv": "400"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Start with 500 credits. A 20% loss leaves 80%, so 500 becomes 400.",
+                "sv": "Börja med 500 krediter. Vid en minskning med 20 % återstår 80 %, alltså 400."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "400",
+                      "sv": "400"
+                    },
+                    {
+                      "en": "× 0.80",
+                      "sv": "× 0,80"
+                    },
+                    {
+                      "en": "?",
+                      "sv": "?"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Apply the same factor to 400.",
+                "sv": "Multiplicera 400 med samma faktor."
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeated-percent-change-worked-check",
+          "type": "check",
+          "skill": "number.growth.exponential",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "You have 400 credits and spend 20%. How many credits remain?",
+              "sv": "Du har 400 poäng och använder 20 %. Hur många poäng återstår?"
+            },
+            "answer": 320,
+            "hint": {
+              "en": "Find the credits you spend first. Subtract them from your starting amount.",
+              "sv": "Räkna först ut hur många poäng du använder. Dra bort dem från dina poäng."
+            }
+          },
+          "why": "repeated-percent-change-worked",
+          "feedback": {
+            "en": "Take 80% of 400.",
+            "sv": "Beräkna 80 % av 400."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "400",
+                  "sv": "400"
+                },
+                {
+                  "en": "× 0.80",
+                  "sv": "× 0,80"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "number.growth.exponential"
+          ]
+        },
+        {
+          "id": "repeated-percent-change-worked-2",
+          "type": "worked",
+          "skill": "number.growth.exponential",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "500",
+                  "sv": "500"
+                },
+                {
+                  "en": "× 0.80²",
+                  "sv": "× 0,80²"
+                },
+                {
+                  "en": "= 320",
+                  "sv": "= 320"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "After two decreases, 320 credits remain. The exponent tells you how many times to use the factor.",
+            "sv": "Efter två minskningar återstår 320 krediter. Exponenten anger hur många gånger faktorn används."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "After two decreases, 320 credits remain. The exponent tells you how many times to use the factor.",
+                "sv": "Efter två minskningar återstår 320 krediter. Exponenten anger hur många gånger faktorn används."
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeated-percent-change-check",
+          "type": "check",
+          "skill": "number.growth.exponential",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "64",
+                  "sv": "64"
+                },
+                {
+                  "en": "+25%",
+                  "sv": "+25 %"
+                },
+                {
+                  "en": "+25%",
+                  "sv": "+25 %"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A balance of 64 grows by 25% per round. What is the balance after both rounds?",
+              "sv": "Ett saldo på 64 ökar med 25 % per omgång. Vad är saldot efter båda omgångarna?"
+            },
+            "answer": 100,
+            "hint": {
+              "en": "Use the new balance as your starting point for the next round.",
+              "sv": "Använd det nya saldot när nästa omgång börjar."
+            }
+          },
+          "feedback": {
+            "en": "Multiply 64 by 1.25, then multiply the result by 1.25 again.",
+            "sv": "Multiplicera 64 med 1,25 och multiplicera sedan resultatet med 1,25 igen."
+          },
+          "uses": [
+            "number.growth.exponential",
+            "percent"
+          ]
+        },
+        {
+          "id": "repeated-percent-change-reflect",
+          "type": "reflect",
+          "skill": "number.growth.exponential",
+          "prompt": {
+            "en": "Why can the same percentage change give a different amount each round?",
+            "sv": "Varför kan saldot ändras olika mycket för varje omgång trots att procentsatsen är densamma?"
+          },
+          "mode": "text",
+          "uses": [
+            "number.growth.exponential",
+            "percent"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-14",
+      "lessons": [
+        "maths.number.repeated-percent-change.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

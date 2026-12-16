@@ -1,0 +1,1129 @@
+{
+  "unit": "english.english-lang.careful-evaluation",
+  "lessons": [
+    {
+      "id": "english.english-lang.careful-evaluation.certainty",
+      "subject": "english",
+      "unit": "english.english-lang.careful-evaluation",
+      "skills": [
+        "english-lang.sentences.condition",
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "How certain is your claim?"
+      },
+      "level": 10,
+      "prerequisites": [],
+      "title": {
+        "en": "How certain is your claim?",
+        "sv": "Hur säker är slutsatsen?"
+      },
+      "summary": {
+        "en": "Match the strength of a claim to the evidence. “Suggests” fits a pattern from a small test.",
+        "sv": "Låt resultaten avgöra hur säker din slutsats kan vara. ”Suggests” passar när några få försök pekar åt samma håll."
+      },
+      "beats": [
+        {
+          "id": "careful-evaluation-certainty-model",
+          "type": "explainer",
+          "skill": "english-lang.sentences.condition",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Might",
+                  "sv": "Might",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Probably",
+                  "sv": "Probably",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Very likely",
+                  "sv": "Very likely",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Definitely",
+                  "sv": "Definitely",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Match the strength of a claim to the evidence. “Suggests” fits a pattern from a small test.",
+                "sv": "Låt resultaten avgöra hur säker din slutsats kan vara. ”Suggests” passar när några få försök pekar åt samma håll."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Might” marks possibility. “Probably” and “very likely” sound stronger. “Definitely” expresses certainty.",
+                "sv": "”Might” säger att något är möjligt. ”Probably” och ”very likely” låter säkrare. ”Definitely” visar att du är säker."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which word could complete “A wider base ___ help”?",
+                "sv": "Vilket ord kan fylla luckan i ”A wider base ___ help”?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which word could complete “A wider base ___ help”?",
+                    "sv": "Vilket ord kan fylla luckan i ”A wider base ___ help”?"
+                  },
+                  "options": [
+                    {
+                      "en": "measured",
+                      "sv": "measured",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "might",
+                      "sv": "might",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "Use “might” before an action verb. Use “suggests” to report a pattern with limited evidence.",
+                  "sv": "Sätt ”might” före ett verb som beskriver en handling. Använd ”suggests” när du anar ett mönster utifrån få försök."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "How certain is your claim?",
+                "sv": "Hur säker är slutsatsen?"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A reader may ask how you know. Match each point you make to a detail someone can check.",
+                "sv": "Den som läser kan undra hur du vet det. Koppla varje påstående till en detalj som går att kontrollera."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How sure are we?",
+                "sv": "Hur säkra är vi?"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "One good run is a clue. “This might work” fits one try better than “This always works”.",
+                "sv": "Ett bra åk ger en ledtråd. Efter ett försök passar ”Det här kanske fungerar” bättre än ”Det här fungerar alltid”."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "One run → might",
+                      "sv": "Ett försök → might"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.sentences.condition",
+            "how-certain-is-your-claim"
+          ],
+          "teaches": [
+            "english-lang.sentences.condition",
+            "how-certain-is-your-claim",
+            "evidence"
+          ]
+        },
+        {
+          "id": "careful-evaluation-certainty-match",
+          "type": "match",
+          "skill": "english-lang.sentences.condition",
+          "pairs": [
+            [
+              {
+                "en": "Possible",
+                "sv": "Möjligt"
+              },
+              {
+                "en": "might",
+                "sv": "might",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Likely",
+                "sv": "Troligt"
+              },
+              {
+                "en": "probably",
+                "sv": "probably",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Highly likely",
+                "sv": "Mycket troligt"
+              },
+              {
+                "en": "very likely",
+                "sv": "very likely",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Certain",
+                "sv": "Säkert"
+              },
+              {
+                "en": "definitely",
+                "sv": "definitely",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.sentences.condition",
+            "how-certain-is-your-claim"
+          ]
+        },
+        {
+          "id": "careful-evaluation-certainty-worked",
+          "type": "worked",
+          "skill": "english-lang.sentences.condition",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Three trials",
+                  "sv": "Tre försök"
+                },
+                {
+                  "en": "Suggest",
+                  "sv": "Suggest",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Three trials suggest that felt reduces bouncing.",
+            "sv": "Three trials suggest that felt reduces bouncing.",
+            "englishPractice": true
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Three trials suggest that felt reduces bouncing.",
+                "sv": "Three trials suggest that felt reduces bouncing.",
+                "englishPractice": true
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Extra trials ___ help us check the pattern.",
+                "sv": "Extra trials ___ help us check the pattern.",
+                "englishPractice": true
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which word leaves room for uncertainty?",
+                  "sv": "Vilket ord visar att du inte är säker?"
+                },
+                "options": [
+                  {
+                    "en": "might",
+                    "sv": "might",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "definitely",
+                    "sv": "definitely",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Use “might” before an action verb. Use “suggests” to report a pattern with limited evidence.",
+                "sv": "Sätt ”might” före ett verb som beskriver en handling. Använd ”suggests” när du anar ett mönster utifrån få försök."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.sentences.condition",
+            "how-certain-is-your-claim"
+          ]
+        },
+        {
+          "id": "careful-evaluation-certainty-check",
+          "type": "check",
+          "skill": "english-lang.sentences.condition",
+          "why": "careful-evaluation-certainty-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You tried two surfaces. Which sentence fits that evidence?",
+              "sv": "Du jämförde två ytor i ett test. Vilken mening håller sig till det som testet visade?"
+            },
+            "options": [
+              {
+                "en": "This proves rubber always works best.",
+                "sv": "This proves rubber always works best.",
+                "englishPractice": true
+              },
+              {
+                "en": "These results suggest rubber grips better on this board.",
+                "sv": "These results suggest rubber grips better on this board.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Use “might” before an action verb. Use “suggests” to report a pattern with limited evidence.",
+            "sv": "Sätt ”might” före ett verb som beskriver en handling. Använd ”suggests” när du anar ett mönster utifrån få försök."
+          },
+          "uses": [
+            "english-lang.sentences.condition",
+            "how-certain-is-your-claim",
+            "evidence"
+          ]
+        },
+        {
+          "id": "careful-evaluation-certainty-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which word would you use after one trial? Why?",
+            "sv": "Vilket ord skulle du använda efter ett försök? Varför?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.sentences.condition",
+            "how-certain-is-your-claim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.careful-evaluation.strengths",
+      "subject": "english",
+      "unit": "english.english-lang.careful-evaluation",
+      "skills": [
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Strengths, limits and improvements"
+      },
+      "level": 10,
+      "prerequisites": [],
+      "title": {
+        "en": "Strengths, limits and improvements",
+        "sv": "Utvärdera ditt försök"
+      },
+      "summary": {
+        "en": "Name a strength and a specific limitation. Explain how each affects the results.",
+        "sv": "Nämn en styrka och en konkret begränsning. Förklara hur båda påverkar resultaten."
+      },
+      "beats": [
+        {
+          "id": "careful-evaluation-strengths-model",
+          "type": "explainer",
+          "skill": "english-lang.language.register",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Strength",
+                  "sv": "Styrka"
+                },
+                {
+                  "en": "Limitation",
+                  "sv": "Begränsning"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Ändring"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Name a strength and a specific limitation. Explain how each affects the results.",
+                "sv": "Nämn en styrka och en konkret begränsning. Förklara hur båda påverkar resultaten."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use “however” to introduce a contrast. Choose an improvement that tackles the limitation.",
+                "sv": "Använd ”however” för att visa en motsats. Välj en förbättring som åtgärdar problemet."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which detail made the comparison fairer?",
+                "sv": "Vilken detalj gjorde jämförelsen mer rättvis?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which detail made the comparison fairer?",
+                    "sv": "Vilken detalj gjorde jämförelsen mer rättvis?"
+                  },
+                  "options": [
+                    {
+                      "en": "We used the same wheel.",
+                      "sv": "We used the same wheel.",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "The start line moved.",
+                      "sv": "The start line moved.",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "Name what helped the comparison. Then name what could have changed the readings.",
+                  "sv": "Beskriv vad som gjorde jämförelsen rättvisare. Säg sedan vad som kan ha påverkat mätvärdena."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Strengths, limits and improvements",
+                "sv": "Utvärdera ditt försök"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A reader may ask how you know. Match each point you make to a detail someone can check.",
+                "sv": "Den som läser kan undra hur du vet det. Koppla varje påstående till en detalj som går att kontrollera."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How sure are we?",
+                "sv": "Hur säkra är vi?"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "One good run is a clue. “This might work” fits one try better than “This always works”.",
+                "sv": "Ett bra åk ger en ledtråd. Efter ett försök passar ”Det här kanske fungerar” bättre än ”Det här fungerar alltid”."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "One run → might",
+                      "sv": "Ett försök → might"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "strengths-limits-and-improvements"
+          ],
+          "teaches": [
+            "english-lang.language.register",
+            "strengths-limits-and-improvements"
+          ]
+        },
+        {
+          "id": "careful-evaluation-strengths-match",
+          "type": "match",
+          "skill": "english-lang.language.register",
+          "pairs": [
+            [
+              {
+                "en": "Strength",
+                "sv": "Styrka"
+              },
+              {
+                "en": "We used the same wheel in every trial.",
+                "sv": "We used the same wheel in every trial.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Limitation",
+                "sv": "Begränsning"
+              },
+              {
+                "en": "The start line moved.",
+                "sv": "The start line moved.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Improvement",
+                "sv": "Förbättring"
+              },
+              {
+                "en": "Tape down the start marker.",
+                "sv": "Tape down the start marker.",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "strengths-limits-and-improvements"
+          ]
+        },
+        {
+          "id": "careful-evaluation-strengths-worked",
+          "type": "worked",
+          "skill": "english-lang.language.register",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Same wheel",
+                  "sv": "Samma hjul"
+                },
+                {
+                  "en": "Board shifted",
+                  "sv": "Brädan gled"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "We used one wheel throughout. However, the board shifted in some trials.",
+            "sv": "We used one wheel throughout. However, the board shifted in some trials.",
+            "englishPractice": true
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "We used one wheel throughout. However, the board shifted in some trials.",
+                "sv": "We used one wheel throughout. However, the board shifted in some trials.",
+                "englishPractice": true
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "A shifting board can change the slope.",
+                "sv": "A shifting board can change the slope.",
+                "englishPractice": true
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "The board shifted during a wheel test. How could you keep it still?",
+                  "sv": "Brädan flyttade sig när du testade hjulet. Hur kan du hålla brädan stilla?"
+                },
+                "options": [
+                  {
+                    "en": "Clamp the board in place.",
+                    "sv": "Clamp the board in place.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "Count the wheels again.",
+                    "sv": "Count the wheels again.",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Name what helped the comparison. Then name what could have changed the readings.",
+                "sv": "Beskriv vad som gjorde jämförelsen rättvisare. Säg sedan vad som kan ha påverkat mätvärdena."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "strengths-limits-and-improvements"
+          ]
+        },
+        {
+          "id": "careful-evaluation-strengths-check",
+          "type": "check",
+          "skill": "english-lang.language.register",
+          "why": "careful-evaluation-strengths-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence balances a strength and a limitation?",
+              "sv": "Vilken mening tar upp både en styrka och en begränsning?"
+            },
+            "options": [
+              {
+                "en": "The test went well in every way.",
+                "sv": "The test went well in every way.",
+                "englishPractice": true
+              },
+              {
+                "en": "We repeated each trial. However, a loose wheel affected some rolls.",
+                "sv": "We repeated each trial. However, a loose wheel affected some rolls.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Name what helped the comparison. Then name what could have changed the readings.",
+            "sv": "Beskriv vad som gjorde jämförelsen rättvisare. Säg sedan vad som kan ha påverkat mätvärdena."
+          },
+          "uses": [
+            "english-lang.language.register",
+            "strengths-limits-and-improvements"
+          ]
+        },
+        {
+          "id": "careful-evaluation-strengths-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How would you keep a loose wheel from affecting the next test? (e.g. tighten it before each run)",
+            "sv": "Hur kan du hindra ett löst hjul från att påverka nästa test? (t.ex. dra åt det före varje försök)"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.language.register",
+            "strengths-limits-and-improvements"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.careful-evaluation.connectors",
+      "subject": "english",
+      "unit": "english.english-lang.careful-evaluation",
+      "skills": [
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Link ideas in an evaluation"
+      },
+      "level": 10,
+      "prerequisites": [],
+      "title": {
+        "en": "Link ideas in an evaluation",
+        "sv": "Samband i utvärderingen"
+      },
+      "summary": {
+        "en": "Signal how your ideas relate. Use “however” for contrast and “therefore” for a result.",
+        "sv": "Visa hur idéerna hänger ihop. Med ”however” visar du en motsats. Med ”therefore” visar du vad något ledde till."
+      },
+      "beats": [
+        {
+          "id": "careful-evaluation-connectors-model",
+          "type": "explainer",
+          "skill": "english-lang.language.register",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "However",
+                  "sv": "However",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Therefore",
+                  "sv": "Therefore",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Although",
+                  "sv": "Although",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Suggests",
+                  "sv": "Suggests",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Signal how your ideas relate. Use “however” for contrast and “therefore” for a result.",
+                "sv": "Visa hur idéerna hänger ihop. Med ”however” visar du en motsats. Med ”therefore” visar du vad något ledde till."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Start with “although” to admit a weakness. Use “suggests” to make a careful claim.",
+                "sv": "Inled med ”although” för att nämna en begränsning. Använd ”suggests” när resultaten pekar åt ett håll men du ännu inte är säker."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which word introduces what follows from a finding?",
+                "sv": "Vilket ord visar vad som följer av resultatet?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which word introduces what follows from a finding?",
+                    "sv": "Vilket ord visar vad som följer av resultatet?"
+                  },
+                  "options": [
+                    {
+                      "en": "however",
+                      "sv": "however",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "therefore",
+                      "sv": "therefore",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "“However” sets ideas against each other. “Therefore” tells what follows from an idea.",
+                  "sv": "”However” visar en motsats. ”Therefore” visar vad något ledde till."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Link ideas in an evaluation",
+                "sv": "Samband i utvärderingen"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Linking ideas",
+                "sv": "Bind ihop tankarna"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“We tried again because the wheel slipped” gives a reason. “The wheel slipped, so we tried again” gives the result.",
+                "sv": "I ”We tried again because the wheel slipped” visar because orsaken. I ”The wheel slipped, so we tried again” visar so följden."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "because → reason",
+                      "sv": "because → orsak"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "link-ideas-in-an-evaluation"
+          ],
+          "teaches": [
+            "english-lang.language.register",
+            "link-ideas-in-an-evaluation",
+            "conclusion"
+          ]
+        },
+        {
+          "id": "careful-evaluation-connectors-match",
+          "type": "match",
+          "skill": "english-lang.language.register",
+          "pairs": [
+            [
+              {
+                "en": "Introduces contrast",
+                "sv": "Visar kontrast"
+              },
+              {
+                "en": "however",
+                "sv": "however",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Introduces a result",
+                "sv": "Visar följd"
+              },
+              {
+                "en": "therefore",
+                "sv": "therefore",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Admits a weakness",
+                "sv": "Tar upp en svaghet"
+              },
+              {
+                "en": "although",
+                "sv": "although",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Signals a careful conclusion",
+                "sv": "Visar en försiktig slutsats"
+              },
+              {
+                "en": "suggests",
+                "sv": "suggests",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "link-ideas-in-an-evaluation",
+            "conclusion"
+          ]
+        },
+        {
+          "id": "careful-evaluation-connectors-worked",
+          "type": "worked",
+          "skill": "english-lang.language.register",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Bent ruler",
+                  "sv": "Böjd linjal"
+                },
+                {
+                  "en": "Possible error",
+                  "sv": "Möjligt mätfel"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The ruler bent. Therefore, some readings may be off.",
+            "sv": "The ruler bent. Therefore, some readings may be off.",
+            "englishPractice": true
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The ruler bent. Therefore, some readings may be off.",
+                "sv": "The ruler bent. Therefore, some readings may be off.",
+                "englishPractice": true
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "___ the ground was uneven, both boards used the same path.",
+                "sv": "___ the ground was uneven, both boards used the same path.",
+                "englishPractice": true
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which word admits the weakness at the start?",
+                  "sv": "Vilket ord inleder delen om problemet med marken?"
+                },
+                "options": [
+                  {
+                    "en": "Although",
+                    "sv": "Although",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "Therefore",
+                    "sv": "Therefore",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "“However” sets ideas against each other. “Therefore” tells what follows from an idea.",
+                "sv": "”However” visar en motsats. ”Therefore” visar vad något ledde till."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "link-ideas-in-an-evaluation"
+          ]
+        },
+        {
+          "id": "careful-evaluation-connectors-check",
+          "type": "check",
+          "skill": "english-lang.language.register",
+          "why": "careful-evaluation-connectors-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The wheels matched. ___, one axle was loose. Which word fits?",
+              "sv": "Hjulen var likadana, men en axel satt löst. Vilket engelskt ord visar kontrasten?"
+            },
+            "options": [
+              {
+                "en": "Therefore",
+                "sv": "Therefore",
+                "englishPractice": true
+              },
+              {
+                "en": "However",
+                "sv": "However",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "“However” sets ideas against each other. “Therefore” tells what follows from an idea.",
+            "sv": "”However” visar en motsats. ”Therefore” visar vad något ledde till."
+          },
+          "uses": [
+            "english-lang.language.register",
+            "link-ideas-in-an-evaluation"
+          ]
+        },
+        {
+          "id": "careful-evaluation-connectors-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Use “therefore” to link a loose axle to a possible measurement problem.",
+            "sv": "Använd ”therefore” för att visa hur en lös axel kan ge fel i mätningen."
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.language.register",
+            "link-ideas-in-an-evaluation"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "9-10",
+      "lessons": [
+        "english.english-lang.careful-evaluation.certainty",
+        "english.english-lang.careful-evaluation.strengths",
+        "english.english-lang.careful-evaluation.connectors"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "9-10",
+      "q": 0,
+      "beat": "careful-evaluation-certainty-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-10",
+      "q": 1,
+      "beat": "careful-evaluation-certainty-worked",
+      "skill": "english-lang.sentences.condition"
+    },
+    {
+      "mission": "9-10",
+      "q": 2,
+      "beat": "careful-evaluation-certainty-worked",
+      "skill": "english-lang.sentences.condition"
+    },
+    {
+      "mission": "9-10",
+      "q": 3,
+      "beat": "careful-evaluation-certainty-worked",
+      "skill": "english-lang.sentences.condition"
+    },
+    {
+      "mission": "9-10",
+      "q": 4,
+      "beat": "careful-evaluation-strengths-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-10",
+      "q": 5,
+      "beat": "careful-evaluation-strengths-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-10",
+      "q": 6,
+      "beat": "careful-evaluation-strengths-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-10",
+      "q": 7,
+      "beat": "careful-evaluation-strengths-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-10",
+      "q": 8,
+      "beat": "careful-evaluation-certainty-worked",
+      "skill": "english-lang.sentences.condition"
+    },
+    {
+      "mission": "9-10",
+      "q": 9,
+      "beat": "careful-evaluation-connectors-worked",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "9-10",
+      "q": 10,
+      "beat": "careful-evaluation-certainty-worked",
+      "skill": "english-lang.language.register"
+    }
+  ]
+}

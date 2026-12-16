@@ -1,0 +1,3187 @@
+{
+  "unit": "review.boss.6-12",
+  "lessons": [
+    {
+      "id": "review.boss.6-12.boss-6-12-solve",
+      "subject": "maths",
+      "unit": "review.boss.6-12",
+      "skills": [
+        "operations.inverse.twoStep",
+        "operations.inverse.oneStep"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "operations"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Undo operations",
+        "sv": "Omvända räknesätt"
+      },
+      "summary": {
+        "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+        "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+      },
+      "beats": [
+        {
+          "id": "boss-6-12-solve-model",
+          "type": "explainer",
+          "skill": "operations.inverse.twoStep",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Undo two steps",
+                  "sv": "Lös i två steg"
+                },
+                {
+                  "en": "Undo division",
+                  "sv": "Division baklänges"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Undo addition or subtraction first.",
+                "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Then undo multiplication. Do the same to both sides.",
+                "sv": "Dividera sedan för att ta bort multiplikationen. Gör samma sak i båda leden."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Undo a division by multiplying both sides by the divisor. Both sides stay equal.",
+                "sv": "Multiplicera båda leden med divisorn för att ta bort divisionen. Då är leden fortfarande lika stora."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Undo operations",
+                "sv": "Omvända räknesätt"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work backwards to find a missing number. Put it back into the original problem to check your answer.",
+                "sv": "Räkna baklänges för att hitta talet som saknas. Sätt in det i den ursprungliga uppgiften för att kontrollera svaret."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/9-12/boss-9-12-solv-1-equations-expressi.webp",
+                  "alt": {
+                    "en": "Scales and weights",
+                    "sv": "En våg och vikter"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-solv-2-start-here.webp",
+                  "alt": {
+                    "en": "Two scooters at sunset",
+                    "sv": "Två sparkcyklar i solnedgången"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-solv-5-worked-example-und.webp",
+                  "alt": {
+                    "en": "Scooter parts laid out on a bench",
+                    "sv": "Delar till en sparkcykel på en bänk"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-solv-6-undo-operations.webp",
+                  "alt": {
+                    "en": "Wheels and tools",
+                    "sv": "Hjul och verktyg"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "For 2x + 5 = 19, subtract 5 from both sides. That leaves 2x = 14, so dividing both sides by 2 gives x = 7.",
+                "sv": "I 2x + 5 = 19 drar du bort 5 från båda leden. Då får du 2x = 14 och delar båda leden med 2 för att få x = 7."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "19 → 14 → 7",
+                      "sv": "19 → 14 → 7"
+                    }
+                  ]
+                }
+              },
+              "example": true,
+              "visual": {
+                "type": "number-machine",
+                "params": {
+                  "output": 19,
+                  "steps": [
+                    "×2",
+                    "+5"
+                  ],
+                  "reverse": true
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operations.inverse.twoStep",
+            "undo-operations",
+            "operations.inverse.oneStep"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/9-12/boss-9-12-solv-1-equations-expressi.webp",
+              "alt": {
+                "en": "Scales and weights",
+                "sv": "En våg och vikter"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-solve-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Undo two steps",
+                  "sv": "Lös i två steg"
+                },
+                {
+                  "en": "Undo division",
+                  "sv": "Division baklänges"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Undo two steps",
+                "sv": "Lös i två steg"
+              },
+              "reveal": {
+                "en": "For 2x + 5 = 19, subtract five from both sides. Then divide both sides by two.",
+                "sv": "För att lösa 2x + 5 = 19, dra bort fem från båda leden. Dela sedan båda leden med två."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Undo two steps",
+                      "sv": "Lös i två steg"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "number-machine",
+                "params": {
+                  "output": 19,
+                  "steps": [
+                    "×2",
+                    "+5"
+                  ],
+                  "reverse": true
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "Undo division",
+                "sv": "Division baklänges"
+              },
+              "reveal": {
+                "en": "If x ÷ 3 = 6, three equal groups of six make the original amount, 18.",
+                "sv": "Om x ÷ 3 = 6 är det ursprungliga antalet tre grupper med sex, alltså 18."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Undo division",
+                      "sv": "Division baklänges"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-solv-6-undo-operations.webp",
+                  "alt": {
+                    "en": "Wheels and tools",
+                    "sv": "Hjul och verktyg"
+                  }
+                }
+              }
+            }
+          ],
+          "uses": [
+            "operations.inverse.twoStep",
+            "undo-operations"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-solv-5-worked-example-und.webp",
+              "alt": {
+                "en": "Scooter parts laid out on a bench",
+                "sv": "Delar till en sparkcykel på en bänk"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-solve-worked-solve",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Undo two steps",
+                  "sv": "Lös i två steg"
+                }
+              ]
+            }
+          },
+          "skill": "operations.inverse.twoStep",
+          "previewText": {
+            "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+            "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 2x + 5 = 19, subtract five from both sides. Then divide both sides by two.",
+                "sv": "För att lösa 2x + 5 = 19, dra bort fem från båda leden. Dela sedan båda leden med två."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "number-machine",
+                  "params": {
+                    "output": 19,
+                    "steps": [
+                      "×2",
+                      "+5"
+                    ],
+                    "reverse": true
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Undo two steps",
+                "sv": "Lös i två steg"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Solve 2x + 5 = 19.",
+                  "sv": "Lös 2x + 5 = 19."
+                },
+                "options": [
+                  {
+                    "en": "x = 12",
+                    "sv": "x = 12"
+                  },
+                  {
+                    "en": "x = 7",
+                    "sv": "x = 7"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+                "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+              }
+            }
+          ],
+          "uses": [
+            "operations.inverse.twoStep",
+            "undo-operations"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "output": 19,
+              "steps": [
+                "×2",
+                "+5"
+              ],
+              "reverse": true
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-solve-worked-inverse",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Undo division",
+                  "sv": "Division baklänges"
+                }
+              ]
+            }
+          },
+          "skill": "operations.inverse.oneStep",
+          "previewText": {
+            "en": "Undo a division by multiplying both sides by the divisor. Both sides stay equal.",
+            "sv": "Multiplicera båda leden med divisorn för att ta bort divisionen. Då är leden fortfarande lika stora."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "If x ÷ 3 = 6, three equal groups of six make the original amount, 18.",
+                "sv": "Om x ÷ 3 = 6 är det ursprungliga antalet tre grupper med sex, alltså 18."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Undo division",
+                "sv": "Division baklänges"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "How do you undo ÷ 5?",
+                  "sv": "Vilket räknesätt är motsatsen till att dividera med fem?"
+                },
+                "options": [
+                  {
+                    "en": "Divide by five again.",
+                    "sv": "Dela med fem igen."
+                  },
+                  {
+                    "en": "Multiply by five.",
+                    "sv": "Multiplicera med fem."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Undo a division by multiplying both sides by the divisor. Both sides stay equal.",
+                "sv": "Multiplicera båda leden med divisorn för att ta bort divisionen. Då är leden fortfarande lika stora."
+              }
+            }
+          ],
+          "uses": [
+            "operations.inverse.oneStep",
+            "undo-operations"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-solv-6-undo-operations.webp",
+              "alt": {
+                "en": "Wheels and tools",
+                "sv": "Hjul och verktyg"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-solve-check",
+          "type": "check",
+          "skill": "operations.inverse.twoStep",
+          "why": "boss-6-12-solve-worked-solve",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Solve 4x − 2 = 18.",
+              "sv": "Lös 4x − 2 = 18."
+            },
+            "options": [
+              {
+                "en": "x = 5",
+                "sv": "x = 5"
+              },
+              {
+                "en": "x = 4",
+                "sv": "x = 4"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Undo addition or subtraction first. Then undo multiplication. Do the same to both sides.",
+            "sv": "Börja med att använda motsatt räknesätt till additionen eller subtraktionen. Ta sedan bort multiplikationen genom att dividera. Gör samma sak i båda leden."
+          },
+          "uses": [
+            "operations.inverse.twoStep",
+            "undo-operations"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "output": 18,
+              "steps": [
+                "×4",
+                "−2"
+              ],
+              "reverse": true
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-solve-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What would you do to both sides of 4x − 2 = 18 first? (e.g. add two)",
+            "sv": "Vad skulle du göra på båda sidor av 4x − 2 = 18 först? (t.ex. lägg till två)"
+          },
+          "uses": [
+            "operations.inverse.twoStep",
+            "undo-operations"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/9-12/boss-9-12-solv-1-equations-expressi.webp",
+              "alt": {
+                "en": "Scales and weights",
+                "sv": "En våg och vikter"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.6-12.boss-6-12-addFrac",
+      "subject": "maths",
+      "unit": "review.boss.6-12",
+      "skills": [
+        "fractions.operations.add"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "fractions"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Combine fractional parts",
+        "sv": "Räkna med bråkdelar"
+      },
+      "summary": {
+        "en": "Rewrite fractions with equal denominators. Then add the top numbers and keep the bottom number.",
+        "sv": "Skriv om bråken med samma nämnare. Addera sedan täljarna och behåll nämnaren."
+      },
+      "beats": [
+        {
+          "id": "boss-6-12-addFrac-model",
+          "type": "explainer",
+          "skill": "fractions.operations.add",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Add equal-sized parts",
+                  "sv": "Addera lika stora delar"
+                },
+                {
+                  "en": "Subtract equal-sized parts",
+                  "sv": "Subtrahera lika stora delar"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Rewrite fractions with equal denominators.",
+                "sv": "Skriv om bråken med samma nämnare."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Then add the top numbers and keep the bottom number.",
+                "sv": "Addera sedan täljarna och behåll nämnaren."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Rename the fractions using the same denominator. Subtract the counts of pieces and keep that denominator.",
+                "sv": "Skriv om bråken med samma nämnare. Subtrahera täljarna och behåll nämnaren."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Combine fractional parts",
+                "sv": "Räkna med bråkdelar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Equal pieces let you describe a share exactly. First decide what counts as one whole.",
+                "sv": "Med lika stora delar kan du beskriva en andel exakt. Börja med att bestämma vad som är en hel."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-addf-3-how-it-works.webp",
+                  "alt": {
+                    "en": "Partitioned strips at the skate park",
+                    "sv": "Indelade remsor i skateparken"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/7-12/boss-7-12-medi-2-start-here.webp",
+                  "alt": {
+                    "en": "Circles divided into pieces",
+                    "sv": "Cirklar indelade i bitar"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/7-12/boss-7-12-medi-3-how-it-works.webp",
+                  "alt": {
+                    "en": "A divided circle",
+                    "sv": "En indelad cirkel"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/9-12/boss-9-12-addf-5-worked-example-fra.webp",
+                  "alt": {
+                    "en": "A circle split into sectors",
+                    "sv": "En cirkel indelad i sektorer"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Add a half and an eighth. A half is four eighths, so the total is five eighths.",
+                "sv": "Lägg ihop en halv och en åttondel. En halv är fyra åttondelar, så summan blir fem åttondelar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4/8 + 1/8 = 5/8",
+                      "sv": "4/8 + 1/8 = 5/8"
+                    }
+                  ]
+                }
+              },
+              "example": true,
+              "visual": {
+                "type": "model-bars",
+                "params": {
+                  "values": [
+                    4,
+                    1
+                  ],
+                  "parts": [
+                    8,
+                    8
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "fractions.operations.add",
+            "combine-fractional-parts"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-addf-3-how-it-works.webp",
+              "alt": {
+                "en": "Partitioned strips at the skate park",
+                "sv": "Indelade remsor i skateparken"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-addFrac-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Add equal-sized parts",
+                  "sv": "Addera lika stora delar"
+                },
+                {
+                  "en": "Subtract equal-sized parts",
+                  "sv": "Subtrahera lika stora delar"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Add equal-sized parts",
+                "sv": "Addera lika stora delar"
+              },
+              "reveal": {
+                "en": "For 1/2 + 1/8, write the half as 4/8. Now the pieces are the same size.",
+                "sv": "Skriv halvan som 4/8 i 1/2 + 1/8. Nu är delarna lika stora."
+              },
+              "scene": {
+                "kit": "fractionBar",
+                "props": {
+                  "total": 8,
+                  "filled": 4
+                }
+              },
+              "visual": {
+                "type": "model-bars",
+                "params": {
+                  "values": [
+                    4,
+                    1
+                  ],
+                  "parts": [
+                    8,
+                    8
+                  ]
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "Subtract equal-sized parts",
+                "sv": "Subtrahera lika stora delar"
+              },
+              "reveal": {
+                "en": "For 5/6 − 1/3, rename the third as 2/6. Remove two of the five sixths.",
+                "sv": "Skriv om en tredjedel som 2/6 i 5/6 − 1/3. Ta bort två av de fem sjättedelarna."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Subtract equal-sized parts",
+                      "sv": "Subtrahera lika stora delar"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "model-bars",
+                "params": {
+                  "values": [
+                    5,
+                    2
+                  ],
+                  "parts": [
+                    6,
+                    6
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "fractions.operations.add",
+            "combine-fractional-parts"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/7-12/boss-7-12-medi-2-start-here.webp",
+              "alt": {
+                "en": "Circles divided into pieces",
+                "sv": "Cirklar indelade i bitar"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-addFrac-worked-addFrac",
+          "type": "worked",
+          "scene": {
+            "kit": "fractionBar",
+            "props": {
+              "total": 8,
+              "filled": 4
+            }
+          },
+          "skill": "fractions.operations.add",
+          "previewText": {
+            "en": "Rewrite fractions with equal denominators. Then add the top numbers and keep the bottom number.",
+            "sv": "Skriv om bråken med samma nämnare. Addera sedan täljarna och behåll nämnaren."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 1/2 + 1/8, write the half as 4/8. Now the pieces are the same size.",
+                "sv": "Skriv halvan som 4/8 i 1/2 + 1/8. Nu är delarna lika stora."
+              },
+              "highlight": "bar",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "model-bars",
+                  "params": {
+                    "values": [
+                      4,
+                      1
+                    ],
+                    "parts": [
+                      8,
+                      8
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Add equal-sized parts",
+                "sv": "Addera lika stora delar"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is 4/8 + 1/8?",
+                  "sv": "Vad är 4/8 + 1/8?"
+                },
+                "options": [
+                  {
+                    "en": "5/16",
+                    "sv": "5/16"
+                  },
+                  {
+                    "en": "5/8",
+                    "sv": "5/8"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Rewrite fractions with equal denominators. Then add the top numbers and keep the bottom number.",
+                "sv": "Skriv om bråken med samma nämnare. Addera sedan täljarna och behåll nämnaren."
+              }
+            }
+          ],
+          "uses": [
+            "fractions.operations.add",
+            "combine-fractional-parts"
+          ],
+          "visual": {
+            "type": "model-bars",
+            "params": {
+              "values": [
+                4,
+                1
+              ],
+              "parts": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-addFrac-worked-subtractFrac",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Subtract equal-sized parts",
+                  "sv": "Subtrahera lika stora delar"
+                }
+              ]
+            }
+          },
+          "skill": "fractions.operations.add",
+          "previewText": {
+            "en": "Rename the fractions using the same denominator. Subtract the counts of pieces and keep that denominator.",
+            "sv": "Skriv om bråken med samma nämnare. Subtrahera täljarna och behåll nämnaren."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "For 5/6 − 1/3, rename the third as 2/6. Remove two of the five sixths.",
+                "sv": "Skriv om en tredjedel som 2/6 i 5/6 − 1/3. Ta bort två av de fem sjättedelarna."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Subtract equal-sized parts",
+                "sv": "Subtrahera lika stora delar"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What remains after 5/6 − 2/6?",
+                  "sv": "Vad blir kvar efter 5/6 − 2/6?"
+                },
+                "options": [
+                  {
+                    "en": "3/12",
+                    "sv": "3/12"
+                  },
+                  {
+                    "en": "3/6",
+                    "sv": "3/6"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Rename the fractions using the same denominator. Subtract the counts of pieces and keep that denominator.",
+                "sv": "Skriv om bråken med samma nämnare. Subtrahera täljarna och behåll nämnaren."
+              }
+            }
+          ],
+          "uses": [
+            "fractions.operations.add",
+            "combine-fractional-parts"
+          ],
+          "visual": {
+            "type": "model-bars",
+            "params": {
+              "values": [
+                5,
+                2
+              ],
+              "parts": [
+                6,
+                6
+              ]
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-addFrac-check",
+          "type": "check",
+          "skill": "fractions.operations.add",
+          "why": "boss-6-12-addFrac-worked-addFrac",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is 1/3 + 1/6?",
+              "sv": "Vad är 1/3 + 1/6?"
+            },
+            "options": [
+              {
+                "en": "1/2",
+                "sv": "1/2"
+              },
+              {
+                "en": "2/9",
+                "sv": "2/9"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Rewrite fractions with equal denominators. Then add the top numbers and keep the bottom number.",
+            "sv": "Skriv om bråken med samma nämnare. Addera sedan täljarna och behåll nämnaren."
+          },
+          "uses": [
+            "fractions.operations.add",
+            "combine-fractional-parts"
+          ],
+          "visual": {
+            "type": "model-bars",
+            "params": {
+              "values": [
+                1,
+                1
+              ],
+              "parts": [
+                3,
+                6
+              ]
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-addFrac-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "How can you rename one third so it is easier to add one sixth? (e.g. write it as two sixths)",
+            "sv": "Hur kan du skriva en tredjedel så att det blir lättare att lägga till en sjättedel? (t.ex. skriv två sjättedelar)"
+          },
+          "uses": [
+            "fractions.operations.add",
+            "combine-fractional-parts"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-addf-3-how-it-works.webp",
+              "alt": {
+                "en": "Partitioned strips at the skate park",
+                "sv": "Indelade remsor i skateparken"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.6-12.boss-6-12-chemical",
+      "subject": "chemistry",
+      "unit": "review.boss.6-12",
+      "skills": [
+        "read-comp.evidence.support",
+        "measurement.units.convert"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "read-comp"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Chemical changes and mass",
+        "sv": "Kemiska förändringar och massa"
+      },
+      "summary": {
+        "en": "A chemical change makes new substances. A change of shape or state alone can leave the substance unchanged.",
+        "sv": "Vid en kemisk förändring bildas nya ämnen. Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+      },
+      "beats": [
+        {
+          "id": "boss-6-12-chemical-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spot new substances",
+                  "sv": "Upptäck nya ämnen"
+                },
+                {
+                  "en": "Account for all the mass",
+                  "sv": "Följ massan"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A chemical change makes new substances.",
+                "sv": "Vid en kemisk förändring bildas nya ämnen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A change of shape or state alone can leave the substance unchanged.",
+                "sv": "Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "In a sealed container nothing leaves. The total mass stays the same even if gas forms.",
+                "sv": "I en sluten behållare kommer inget ut. Massan är densamma även om gas bildas."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Chemical changes and mass",
+                "sv": "Kemiska förändringar och massa"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Follow the substances before and after a reaction. This helps you explain where the material went, even when a gas forms.",
+                "sv": "Följ ämnena före och efter en reaktion. Då kan du förklara vart materialet tog vägen även när det bildas gas."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-chem-1-chemical-changes-a.webp",
+                  "alt": {
+                    "en": "Experiments near a lake",
+                    "sv": "Experiment vid en sjö"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-chem-2-start-here.webp",
+                  "alt": {
+                    "en": "A sealed jar",
+                    "sv": "En försluten burk"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/topic/change.webp",
+                  "alt": {
+                    "en": "Ice and liquid water both labelled H₂O",
+                    "sv": "Is och flytande vatten är båda märkta H₂O"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-chem-4-chemical-change.webp",
+                  "alt": {
+                    "en": "Metal samples on a tray",
+                    "sv": "Metallprover på en bricka"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Chemical change",
+                "sv": "Kemisk förändring"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Rust is a new substance, so rusting is a chemical change. Freezing and melting only change the state of the same substance.",
+                "sv": "Rost är ett nytt ämne, så när järn rostar sker en kemisk förändring. När något fryser eller smälter ändrar samma ämne bara form."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Iron and oxygen",
+                      "sv": "Järn och syre"
+                    },
+                    {
+                      "en": "Water",
+                      "sv": "Vatten"
+                    },
+                    {
+                      "en": "Rust",
+                      "sv": "Rost"
+                    }
+                  ]
+                }
+              },
+              "example": true,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/9-12/boss-9-12-chem-5-worked-example-rea.webp",
+                  "alt": {
+                    "en": "Rusty metal and ice",
+                    "sv": "Rostig metall och is"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.evidence.support",
+            "chemical-changes-and-mass",
+            "mass",
+            "gas",
+            "melting",
+            "rust",
+            "measurement.units.convert",
+            "chemical-change"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-chem-1-chemical-changes-a.webp",
+              "alt": {
+                "en": "Experiments near a lake",
+                "sv": "Experiment vid en sjö"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-chemical-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spot new substances",
+                  "sv": "Upptäck nya ämnen"
+                },
+                {
+                  "en": "Account for all the mass",
+                  "sv": "Följ massan"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Spot new substances",
+                "sv": "Upptäck nya ämnen"
+              },
+              "reveal": {
+                "en": "Iron reacting with oxygen can form rust. Melting ice still leaves water.",
+                "sv": "När järn reagerar med syre kan det bildas rost. Smält is är fortfarande vatten."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Spot new substances",
+                      "sv": "Upptäck nya ämnen"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/9-12/boss-9-12-chem-5-worked-example-rea.webp",
+                  "alt": {
+                    "en": "Rusty metal and ice",
+                    "sv": "Rostig metall och is"
+                  }
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "Account for all the mass",
+                "sv": "Följ massan"
+              },
+              "reveal": {
+                "en": "A sealed model starts at 240 g. After a reaction the gas remains inside that total.",
+                "sv": "En sluten behållare med innehåll har massan 240 g från början. Gasen som bildas stannar kvar, så den räknas fortfarande med."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Account for all the mass",
+                      "sv": "Följ massan"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-chem-2-start-here.webp",
+                  "alt": {
+                    "en": "A sealed jar",
+                    "sv": "En försluten burk"
+                  }
+                }
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "chemical-changes-and-mass",
+            "mass",
+            "gas",
+            "melting",
+            "rust"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-chem-4-chemical-change.webp",
+              "alt": {
+                "en": "Metal samples on a tray",
+                "sv": "Metallprover på en bricka"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-chemical-worked-chemical",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spot new substances",
+                  "sv": "Upptäck nya ämnen"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.evidence.support",
+          "previewText": {
+            "en": "A chemical change makes new substances. A change of shape or state alone can leave the substance unchanged.",
+            "sv": "Vid en kemisk förändring bildas nya ämnen. Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Iron reacting with oxygen can form rust. Melting ice still leaves water.",
+                "sv": "När järn reagerar med syre kan det bildas rost. Smält is är fortfarande vatten."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/review/boss/9-12/boss-9-12-chem-5-worked-example-rea.webp",
+                    "alt": {
+                      "en": "Rusty metal and ice",
+                      "sv": "Rostig metall och is"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Spot new substances",
+                "sv": "Upptäck nya ämnen"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which example forms a new substance?",
+                  "sv": "I vilket exempel bildas ett nytt ämne?"
+                },
+                "options": [
+                  {
+                    "en": "Ice melting",
+                    "sv": "Is som smälter"
+                  },
+                  {
+                    "en": "Iron rusting",
+                    "sv": "Järn som rostar"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "A chemical change makes new substances. A change of shape or state alone can leave the substance unchanged.",
+                "sv": "Vid en kemisk förändring bildas nya ämnen. Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.evidence.support",
+            "chemical-changes-and-mass",
+            "melting",
+            "rust"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/9-12/boss-9-12-chem-5-worked-example-rea.webp",
+              "alt": {
+                "en": "Rusty metal and ice",
+                "sv": "Rostig metall och is"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-chemical-worked-mass",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Account for all the mass",
+                  "sv": "Följ massan"
+                }
+              ]
+            }
+          },
+          "skill": "measurement.units.convert",
+          "previewText": {
+            "en": "In a sealed container nothing leaves. The total mass stays the same even if gas forms.",
+            "sv": "I en sluten behållare kommer inget ut. Massan är densamma även om gas bildas."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A sealed model starts at 240 g. After a reaction the gas remains inside that total.",
+                "sv": "En sluten behållare med innehåll har massan 240 g från början. Gasen som bildas stannar kvar, så den räknas fortfarande med."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Account for all the mass",
+                "sv": "Följ massan"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "The sealed container and its contents weigh 240 g before the reaction. How many grams do they weigh afterwards?",
+                  "sv": "Den stängda behållaren och innehållet väger 240 g före reaktionen. Hur många gram väger de efteråt?"
+                },
+                "options": [
+                  {
+                    "en": "0 g",
+                    "sv": "0 g"
+                  },
+                  {
+                    "en": "240 g",
+                    "sv": "240 g"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "In a sealed container nothing leaves. The total mass stays the same even if gas forms.",
+                "sv": "I en sluten behållare kommer inget ut. Massan är densamma även om gas bildas."
+              }
+            }
+          ],
+          "uses": [
+            "measurement.units.convert",
+            "chemical-changes-and-mass",
+            "mass"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-chem-2-start-here.webp",
+              "alt": {
+                "en": "A sealed jar",
+                "sv": "En försluten burk"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-chemical-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "boss-6-12-chemical-worked-chemical",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why can gas in a reaction signal a chemical change?",
+              "sv": "Varför kan gas i en reaktion tyda på en kemisk förändring?"
+            },
+            "options": [
+              {
+                "en": "A new substance may have formed.",
+                "sv": "Ett nytt ämne kan ha bildats."
+              },
+              {
+                "en": "Gas has no mass.",
+                "sv": "Gas har ingen massa."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A chemical change makes new substances. A change of shape or state alone can leave the substance unchanged.",
+            "sv": "Vid en kemisk förändring bildas nya ämnen. Ett ämne kan förbli detsamma även om formen eller aggregationstillståndet ändras."
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "chemical-changes-and-mass",
+            "gas",
+            "chemical-change"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-chem-6-chemical-changes-a.webp",
+              "alt": {
+                "en": "Students watching a bubbling mixture",
+                "sv": "Elever tittar på en bubblande blandning"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-chemical-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What might gas bubbles show when two substances react? (e.g. a new substance formed)",
+            "sv": "Vad kan gasbubblor visa när två ämnen reagerar? (t.ex. ett nytt ämne bildades)"
+          },
+          "uses": [
+            "read-comp.evidence.support",
+            "chemical-changes-and-mass",
+            "gas"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/topic/bubbles.webp",
+              "alt": {
+                "en": "Bubbles rising through a liquid",
+                "sv": "Bubblor som stiger i en vätska"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.6-12.boss-6-12-passive",
+      "subject": "english",
+      "unit": "review.boss.6-12",
+      "skills": [
+        "english-lang.voice.passive",
+        "english-lang.language.register",
+        "english-lang.words.spelling"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "english-lang"
+      },
+      "level": 9,
+      "prerequisites": [],
+      "title": {
+        "en": "Voice, register and spelling",
+        "sv": "Passiv, stil och stavning"
+      },
+      "summary": {
+        "en": "The passive puts the thing affected first. Look for forms like was measured or were drawn.",
+        "sv": "Passiv form lyfter fram det som påverkas. Leta efter former som was measured eller were drawn."
+      },
+      "beats": [
+        {
+          "id": "boss-6-12-passive-model",
+          "type": "explainer",
+          "skill": "english-lang.voice.passive",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Focus on what was done",
+                  "sv": "Fokusera på det som gjordes"
+                },
+                {
+                  "en": "Choose precise words",
+                  "sv": "Välj precisa ord"
+                },
+                {
+                  "en": "Spell separate",
+                  "sv": "Stava separate"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The passive puts the thing affected first. Look for forms like was measured or were drawn.",
+                "sv": "Passiv form lyfter fram det som påverkas. Leta efter former som was measured eller were drawn."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Formal writing often uses a precise verb. Examine means to look closely and carefully at something.",
+                "sv": "I formella texter väljer man ofta verb som säger exakt vad som händer. Examine betyder att undersöka något noggrant."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Break separate into sep, a and rate. The middle vowel is a.",
+                "sv": "Dela separate i sep, a och rate. Vokalen i mitten är a."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Voice, register and spelling",
+                "sv": "Passiv, stil och stavning"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-pass-1-voice-register-and.webp",
+                  "alt": {
+                    "en": "A group discussion outdoors",
+                    "sv": "Ett samtal utomhus"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-pass-2-start-here.webp",
+                  "alt": {
+                    "en": "Students talking by a lake",
+                    "sv": "Elever samtalar vid en sjö"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-pass-3-look-closer.webp",
+                  "alt": {
+                    "en": "Reading and taking notes",
+                    "sv": "Läsning och anteckningar"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-pass-4-how-it-works.webp",
+                  "alt": {
+                    "en": "Students studying letters",
+                    "sv": "Elever studerar bokstäver"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "english-lang.voice.passive",
+            "voice-register-and-spelling",
+            "english-lang.language.register",
+            "verb",
+            "english-lang.words.spelling",
+            "passive"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-pass-1-voice-register-and.webp",
+              "alt": {
+                "en": "A group discussion outdoors",
+                "sv": "Ett samtal utomhus"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-passive-worked-passive",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Focus on what was done",
+                  "sv": "Fokusera på det som gjordes"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.voice.passive",
+          "previewText": {
+            "en": "The passive puts the thing affected first. Look for forms like was measured or were drawn.",
+            "sv": "Passiv form lyfter fram det som påverkas. Leta efter former som was measured eller were drawn."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“We drew the chart” becomes “The chart was drawn.” The chart moves into focus.",
+                "sv": "”We drew the chart” blir ”The chart was drawn”. Diagrammet hamnar i fokus."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Ett löst exempel"
+                },
+                "quickCheck": "confirm",
+                "example": true,
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "We drew",
+                        "the chart."
+                      ],
+                      [
+                        "The chart",
+                        "was drawn."
+                      ]
+                    ],
+                    "alt": {
+                      "en": "Active and passive sentences. We drew the chart. → The chart was drawn.",
+                      "sv": "Aktiv och passiv mening. We drew the chart. → The chart was drawn."
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Focus on what was done",
+                "sv": "Fokusera på det som gjordes"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the focus in “The wheels were tested”?",
+                  "sv": "Vad handlar ”The wheels were tested” främst om?"
+                },
+                "options": [
+                  {
+                    "en": "The people testing",
+                    "sv": "Personerna som testar"
+                  },
+                  {
+                    "en": "The wheels",
+                    "sv": "Hjulen"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "The passive puts the thing affected first. Look for forms like was measured or were drawn.",
+                "sv": "Passiv form lyfter fram det som påverkas. Leta efter former som was measured eller were drawn."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.voice.passive",
+            "voice-register-and-spelling"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "The wheels",
+                  "were tested."
+                ]
+              ],
+              "alt": {
+                "en": "Two parts of the example sentence. The wheels were tested.",
+                "sv": "Exempelmeningen i två delar. The wheels were tested."
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-passive-worked-formal",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Choose precise words",
+                  "sv": "Välj precisa ord"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.language.register",
+          "previewText": {
+            "en": "Formal writing often uses a precise verb. Examine means to look closely and carefully at something.",
+            "sv": "I formella texter väljer man ofta verb som säger exakt vad som händer. Examine betyder att undersöka något noggrant."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“Examine the results” fits a report. “Check them out” sounds more like a chat.",
+                "sv": "”Examine the results” passar i en rapport. ”Check them out” låter mer som samtalsspråk."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Choose precise words",
+                "sv": "Välj precisa ord"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which verb fits a lab report?",
+                  "sv": "Vilket verb passar i en labbrapport?"
+                },
+                "options": [
+                  {
+                    "en": "Check out",
+                    "sv": "Check out"
+                  },
+                  {
+                    "en": "Examine",
+                    "sv": "Examine"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Formal writing often uses a precise verb. Examine means to look closely and carefully at something.",
+                "sv": "I formella texter väljer man ofta verb som säger exakt vad som händer. Examine betyder att undersöka något noggrant."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.language.register",
+            "voice-register-and-spelling",
+            "verb"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-pass-3-look-closer.webp",
+              "alt": {
+                "en": "Reading and taking notes",
+                "sv": "Läsning och anteckningar"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-passive-worked-separate",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Spell separate",
+                  "sv": "Stava separate"
+                }
+              ]
+            }
+          },
+          "skill": "english-lang.words.spelling",
+          "previewText": {
+            "en": "Break separate into sep, a and rate. The middle vowel is a.",
+            "sv": "Dela separate i sep, a och rate. Vokalen i mitten är a."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Build the word in chunks. Keep the a between sep and rate.",
+                "sv": "Bygg ordet i delar. Behåll a mellan sep och rate."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Spell separate",
+                "sv": "Stava separate"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which letter belongs in sep + ___ + rate?",
+                  "sv": "Vilken bokstav passar i sep + ___ + rate?"
+                },
+                "options": [
+                  {
+                    "en": "e",
+                    "sv": "e"
+                  },
+                  {
+                    "en": "a",
+                    "sv": "a"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Break separate into sep, a and rate. The middle vowel is a.",
+                "sv": "Dela separate i sep, a och rate. Vokalen i mitten är a."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.words.spelling",
+            "voice-register-and-spelling"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "sep",
+                  "___",
+                  "rate"
+                ]
+              ],
+              "alt": {
+                "en": "Missing middle vowel. sep ___ rate",
+                "sv": "Mittvokalen saknas. sep ___ rate"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-passive-check",
+          "type": "check",
+          "skill": "english-lang.voice.passive",
+          "why": "boss-6-12-passive-worked-passive",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence describes an action in the passive voice?",
+              "sv": "I vilken mening står verbet i passiv form?"
+            },
+            "options": [
+              {
+                "en": "The ramp was measured.",
+                "sv": "The ramp was measured."
+              },
+              {
+                "en": "We measured the ramp.",
+                "sv": "We measured the ramp."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The passive puts the thing affected first. Look for forms like was measured or were drawn.",
+            "sv": "Passiv form lyfter fram det som påverkas. Leta efter former som was measured eller were drawn."
+          },
+          "uses": [
+            "english-lang.voice.passive",
+            "voice-register-and-spelling",
+            "passive"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/7-12/boss-7-12-semi-6-punctuation-and-pr.webp",
+              "alt": {
+                "en": "Students writing together",
+                "sv": "Elever skriver tillsammans"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-passive-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "In “The ramp was measured,” what gets measured? (e.g. the ramp)",
+            "sv": "Vad är det som mäts i meningen ”The ramp was measured”? (t.ex. rampen)"
+          },
+          "uses": [
+            "english-lang.voice.passive",
+            "voice-register-and-spelling"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/9-12/boss-9-12-cycl-4-worked-example.webp",
+              "alt": {
+                "en": "A small wooden ramp",
+                "sv": "En liten träramp"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.6-12.boss-6-12-contour",
+      "subject": "geography",
+      "unit": "review.boss.6-12",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "read-comp"
+      },
+      "level": 1,
+      "prerequisites": [],
+      "title": {
+        "en": "Contour lines",
+        "sv": "Höjdkurvor"
+      },
+      "summary": {
+        "en": "Contour lines join places of equal height. Close lines show a large height change across little ground.",
+        "sv": "En höjdkurva binder ihop platser på samma höjd. Täta kurvor betyder stor höjdskillnad på en kort sträcka."
+      },
+      "beats": [
+        {
+          "id": "boss-6-12-contour-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read contour spacing",
+                  "sv": "Avstånd mellan höjdkurvor"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Contour lines join places of equal height.",
+                "sv": "En höjdkurva binder ihop platser på samma höjd."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Close lines show a large height change across little ground.",
+                "sv": "Täta kurvor betyder stor höjdskillnad på en kort sträcka."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "On the same map, wider spacing usually means a gentler slope.",
+                "sv": "På samma karta betyder större avstånd oftast en flackare sluttning."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Contour lines",
+                "sv": "Höjdkurvor"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Read the labels and compare two points. The change between them tells you how much something rises or falls.",
+                "sv": "Läs vad markeringarna betyder och jämför två punkter. Skillnaden visar hur mycket något ökar eller minskar."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-cont-1-contour-lines.webp",
+                  "alt": {
+                    "en": "Tracing lines on a map",
+                    "sv": "Linjer på en karta"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-cont-2-start-here.webp",
+                  "alt": {
+                    "en": "Hikers on a slope",
+                    "sv": "Vandrare i en sluttning"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "map-zoom",
+                "params": {
+                  "place": "contours"
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-cont-4-worked-example.webp",
+                  "alt": {
+                    "en": "Paths on a mountain ridge",
+                    "sv": "Stigar på en bergskam"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Two paths climb 40 m. One does it in half the distance, so its contour lines are closer and the path is steeper.",
+                "sv": "Två stigar stiger 40 m. Den ena gör det på halva sträckan, så höjdkurvorna ligger tätare och stigen är brantare."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "40 m ↑",
+                      "sv": "40 m ↑"
+                    }
+                  ]
+                }
+              },
+              "example": true,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-cont-5-worked-example-con.webp",
+                  "alt": {
+                    "en": "Curved terraces on a slope",
+                    "sv": "Böjda terrasser i en sluttning"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate",
+            "contour-lines",
+            "contour"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-cont-1-contour-lines.webp",
+              "alt": {
+                "en": "Tracing lines on a map",
+                "sv": "Linjer på en karta"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-contour-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read contour spacing",
+                  "sv": "Avstånd mellan höjdkurvor"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 50,
+              "y": 75,
+              "label": {
+                "en": "Read contour spacing",
+                "sv": "Avstånd mellan höjdkurvor"
+              },
+              "reveal": {
+                "en": "Two map paths cross the same set of lines. The shorter path climbs the same height more steeply.",
+                "sv": "Två vägar korsar samma höjdkurvor på kartan. Den kortare vägen stiger lika mycket på en kortare sträcka."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Read contour spacing",
+                      "sv": "Avstånd mellan höjdkurvor"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "map-zoom",
+                "params": {
+                  "place": "contours"
+                }
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "contour-lines",
+            "contour"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-cont-3-how-it-works.webp",
+              "alt": {
+                "en": "A map and a mountain valley",
+                "sv": "En karta och en bergsdal"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-contour-worked-contour",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read contour spacing",
+                  "sv": "Avstånd mellan höjdkurvor"
+                }
+              ]
+            }
+          },
+          "skill": "read-comp.detail.locate",
+          "previewText": {
+            "en": "Contour lines join places of equal height. Close lines show a large height change across little ground.",
+            "sv": "En höjdkurva binder ihop platser på samma höjd. Täta kurvor betyder stor höjdskillnad på en kort sträcka."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Two map paths cross the same set of lines. The shorter path climbs the same height more steeply.",
+                "sv": "Två vägar korsar samma höjdkurvor på kartan. Den kortare vägen stiger lika mycket på en kortare sträcka."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "map-zoom",
+                  "params": {
+                    "place": "contours"
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Read contour spacing",
+                "sv": "Avstånd mellan höjdkurvor"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Both paths climb the same height. Which path is steeper?",
+                  "sv": "Båda stigarna går lika högt upp. Vilken stig är brantast?"
+                },
+                "options": [
+                  {
+                    "en": "The longer path",
+                    "sv": "Den längre vägen"
+                  },
+                  {
+                    "en": "The shorter path",
+                    "sv": "Den kortare vägen"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Contour lines join places of equal height. Close lines show a large height change across little ground.",
+                "sv": "En höjdkurva binder ihop platser på samma höjd. Täta kurvor betyder stor höjdskillnad på en kort sträcka."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "contour-lines"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "contours"
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-contour-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "boss-6-12-contour-worked-contour",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which spacing usually shows gentler ground on the same map?",
+              "sv": "Vilket avstånd brukar visa flackare mark på samma karta?"
+            },
+            "options": [
+              {
+                "en": "Lines farther apart",
+                "sv": "Större mellanrum mellan kurvorna"
+              },
+              {
+                "en": "Lines close together",
+                "sv": "Mindre mellanrum mellan kurvorna"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Contour lines join places of equal height. Close lines show a large height change across little ground.",
+            "sv": "En höjdkurva binder ihop platser på samma höjd. Täta kurvor betyder stor höjdskillnad på en kort sträcka."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "contour-lines"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-cont-1-contour-lines.webp",
+              "alt": {
+                "en": "Tracing lines on a map",
+                "sv": "Linjer på en karta"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-contour-paper",
+          "type": "realWorld",
+          "adult": true,
+          "place": {
+            "en": "At home",
+            "sv": "Hemma"
+          },
+          "kit": [
+            {
+              "en": "Paper",
+              "sv": "Papper"
+            },
+            {
+              "en": "Pencil",
+              "sv": "Penna"
+            }
+          ],
+          "evidence": "none",
+          "steps": [
+            {
+              "en": "Work with an adult.",
+              "sv": "Gör uppgiften med en vuxen."
+            },
+            {
+              "en": "Draw one set of close contour lines and one set with wider gaps.",
+              "sv": "Rita en grupp täta höjdkurvor och en grupp med större mellanrum."
+            },
+            {
+              "en": "Point to the steeper patch and explain your choice.",
+              "sv": "Peka på det brantare området och förklara ditt val."
+            }
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "contour-lines"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-cont-5-worked-example-con.webp",
+              "alt": {
+                "en": "Curved terraces on a slope",
+                "sv": "Böjda terrasser i en sluttning"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-contour-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "What does a large gap between contour lines tell you about the slope? (e.g. it is less steep)",
+            "sv": "Vad säger stora mellanrum mellan höjdkurvorna om backen? (t.ex. den är flackare)"
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "contour-lines",
+            "contour"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "contours"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "review.boss.6-12.boss-6-12-range",
+      "subject": "maths",
+      "unit": "review.boss.6-12",
+      "skills": [
+        "data.summary.centre",
+        "operations.signed.calculate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "data"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Range and signed numbers",
+        "sv": "Variationsbredd och tecken"
+      },
+      "summary": {
+        "en": "Compare the biggest and smallest values. Subtract the smallest from the biggest to find the spread.",
+        "sv": "Jämför det största och minsta värdet. Dra det minsta från det största för att hitta variationsbredden."
+      },
+      "beats": [
+        {
+          "id": "boss-6-12-range-model",
+          "type": "explainer",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find the range",
+                  "sv": "Räkna ut variationsbredden"
+                },
+                {
+                  "en": "Move on the number line",
+                  "sv": "Steg på tallinjen"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare the biggest and smallest values.",
+                "sv": "Jämför det största och minsta värdet."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Subtract the smallest from the biggest to find the spread.",
+                "sv": "Dra det minsta från det största för att hitta variationsbredden."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Start on the first number. Adding a positive number moves you right, across zero if needed.",
+                "sv": "Börja vid det första talet. När du lägger till ett positivt tal går du åt höger. Passera noll om det behövs."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Range and signed numbers",
+                "sv": "Variationsbredd och tecken"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Zero is a useful landmark. Use it to compare positions and follow a move from one side to the other.",
+                "sv": "Noll är ett bra riktmärke. Använd noll för att jämföra lägen och följa en förflyttning från ena sidan till den andra."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-rang-1-range-and-signed-n.webp",
+                  "alt": {
+                    "en": "A coastal track",
+                    "sv": "En bana vid kusten"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-rang-2-start-here.webp",
+                  "alt": {
+                    "en": "A marked platform",
+                    "sv": "En markerad plattform"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-rang-3-how-it-works.webp",
+                  "alt": {
+                    "en": "A row of stepping stones",
+                    "sv": "En rad med trampstenar"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-rang-4-range.webp",
+                  "alt": {
+                    "en": "Balls beside a track",
+                    "sv": "Bollar vid en bana"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Range",
+                "sv": "Variationsbredd"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "The range tells how far apart the extremes are. For 3, 5 and 9 it is 9 − 3 = 6.",
+                "sv": "Variationsbredden visar avståndet mellan det minsta och det största värdet. För 3, 5 och 9 är den 9 − 3 = 6."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": 3,
+                  "max": 9,
+                  "value": 9
+                }
+              },
+              "example": true,
+              "visual": {
+                "type": "model-bars",
+                "params": {
+                  "values": [
+                    3,
+                    5,
+                    9
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "data.summary.centre",
+            "range-and-signed-numbers",
+            "range",
+            "operations.signed.calculate"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-rang-1-range-and-signed-n.webp",
+              "alt": {
+                "en": "A coastal track",
+                "sv": "En bana vid kusten"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-range-reveal",
+          "type": "tapReveal",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Find the range",
+                  "sv": "Räkna ut variationsbredden"
+                },
+                {
+                  "en": "Move on the number line",
+                  "sv": "Steg på tallinjen"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "x": 25,
+              "y": 75,
+              "label": {
+                "en": "Find the range",
+                "sv": "Räkna ut variationsbredden"
+              },
+              "reveal": {
+                "en": "The marker shows the largest reading, 16. Subtract the smallest reading, 5, to get 11.",
+                "sv": "Markören visar det största mätvärdet, 16. Dra bort det minsta, 5, så får du 11."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": 0,
+                  "max": 20,
+                  "value": 16
+                }
+              },
+              "visual": {
+                "type": "model-bars",
+                "params": {
+                  "values": [
+                    9,
+                    16,
+                    6
+                  ]
+                }
+              }
+            },
+            {
+              "x": 75,
+              "y": 75,
+              "label": {
+                "en": "Move on the number line",
+                "sv": "Steg på tallinjen"
+              },
+              "reveal": {
+                "en": "Start at −4. Move four to reach zero, then three more to add seven.",
+                "sv": "Börja vid −4. Gå fyra steg till noll och tre till för att lägga till sju."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": -6,
+                  "max": 4,
+                  "value": -4
+                }
+              },
+              "visual": {
+                "type": "number-machine",
+                "params": {
+                  "input": -4,
+                  "steps": [
+                    "+7"
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "data.summary.centre",
+            "range-and-signed-numbers",
+            "range"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-rang-3-how-it-works.webp",
+              "alt": {
+                "en": "A row of stepping stones",
+                "sv": "En rad med trampstenar"
+              }
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-range-worked-range",
+          "type": "worked",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 20,
+              "value": 16
+            }
+          },
+          "skill": "data.summary.centre",
+          "previewText": {
+            "en": "Compare the biggest and smallest values. Subtract the smallest from the biggest to find the spread.",
+            "sv": "Jämför det största och minsta värdet. Dra det minsta från det största för att hitta variationsbredden."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The marker shows the largest reading, 16. Subtract the smallest reading, 5, to get 11.",
+                "sv": "Markören visar det största mätvärdet, 16. Dra bort det minsta, 5, så får du 11."
+              },
+              "highlight": "marker",
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "model-bars",
+                  "params": {
+                    "values": [
+                      5,
+                      16
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Find the range",
+                "sv": "Räkna ut variationsbredden"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What is the range of 9, 16 and 6?",
+                  "sv": "Vad är variationsbredden för 9, 16 och 6?"
+                },
+                "options": [
+                  {
+                    "en": "7",
+                    "sv": "7"
+                  },
+                  {
+                    "en": "10",
+                    "sv": "10"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Compare the biggest and smallest values. Subtract the smallest from the biggest to find the spread.",
+                "sv": "Jämför det största och minsta värdet. Dra det minsta från det största för att hitta variationsbredden."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Readings: 9, 16, 6",
+                      "sv": "Mätvärden: 9, 16, 6"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "uses": [
+            "data.summary.centre",
+            "range-and-signed-numbers",
+            "range"
+          ],
+          "visual": {
+            "type": "model-bars",
+            "params": {
+              "values": [
+                9,
+                16,
+                6
+              ]
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-range-worked-signed",
+          "type": "worked",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": -6,
+              "max": 4,
+              "value": -4
+            }
+          },
+          "skill": "operations.signed.calculate",
+          "previewText": {
+            "en": "Start on the first number. Adding a positive number moves you right, past zero if needed.",
+            "sv": "Börja vid det första talet. När du lägger till ett positivt tal går du åt höger. Passera noll om det behövs."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Start at −4. Move four to reach zero, then three more to add seven.",
+                "sv": "Börja vid −4. Gå fyra steg till noll och tre till för att lägga till sju."
+              },
+              "highlight": "marker"
+            },
+            {
+              "show": {
+                "en": "Move on the number line",
+                "sv": "Steg på tallinjen"
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Where does −4 + 7 land?",
+                  "sv": "Var hamnar −4 + 7?"
+                },
+                "options": [
+                  {
+                    "en": "11",
+                    "sv": "11"
+                  },
+                  {
+                    "en": "3",
+                    "sv": "3"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Start on the first number. Adding a positive number moves you right, past zero if needed.",
+                "sv": "Börja vid det första talet. När du lägger till ett positivt tal går du åt höger. Passera noll om det behövs."
+              }
+            }
+          ],
+          "uses": [
+            "operations.signed.calculate",
+            "range-and-signed-numbers"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": -4,
+              "steps": [
+                "+7"
+              ]
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-range-check",
+          "type": "check",
+          "skill": "data.summary.centre",
+          "why": "boss-6-12-range-worked-range",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the range of 21, 15 and 29?",
+              "sv": "Vad är variationsbredden för 21, 15 och 29?"
+            },
+            "options": [
+              {
+                "en": "14",
+                "sv": "14"
+              },
+              {
+                "en": "8",
+                "sv": "8"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Compare the biggest and smallest values. Subtract the smallest from the biggest to find the spread.",
+            "sv": "Jämför det största och minsta värdet. Dra det minsta från det största för att hitta variationsbredden."
+          },
+          "uses": [
+            "data.summary.centre",
+            "range-and-signed-numbers",
+            "range"
+          ],
+          "visual": {
+            "type": "model-bars",
+            "params": {
+              "values": [
+                21,
+                15,
+                29
+              ]
+            }
+          }
+        },
+        {
+          "id": "boss-6-12-range-reflect",
+          "type": "reflect",
+          "mode": "text",
+          "prompt": {
+            "en": "Which two numbers would you compare to find the range of 21, 15 and 29? (e.g. the largest and smallest)",
+            "sv": "Vilka två tal jämför du för att hitta variationsbredden för 21, 15 och 29? (t.ex. störst och minst)"
+          },
+          "uses": [
+            "data.summary.centre",
+            "range-and-signed-numbers",
+            "range"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/review/boss/6-12/boss-6-12-rang-2-start-here.webp",
+              "alt": {
+                "en": "A marked platform",
+                "sv": "En markerad plattform"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-12",
+      "lessons": [
+        "review.boss.6-12.boss-6-12-solve",
+        "review.boss.6-12.boss-6-12-addFrac",
+        "review.boss.6-12.boss-6-12-chemical",
+        "review.boss.6-12.boss-6-12-passive",
+        "review.boss.6-12.boss-6-12-contour",
+        "review.boss.6-12.boss-6-12-range"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-12",
+      "q": 0,
+      "beat": "boss-6-12-solve-worked-solve",
+      "skill": "operations.inverse.twoStep"
+    },
+    {
+      "mission": "6-12",
+      "q": 1,
+      "beat": "boss-6-12-solve-worked-inverse",
+      "skill": "operations.inverse.oneStep"
+    },
+    {
+      "mission": "6-12",
+      "q": 2,
+      "beat": "boss-6-12-addFrac-worked-addFrac",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "6-12",
+      "q": 3,
+      "beat": "boss-6-12-addFrac-worked-subtractFrac",
+      "skill": "fractions.operations.add"
+    },
+    {
+      "mission": "6-12",
+      "q": 4,
+      "beat": "boss-6-12-chemical-worked-chemical",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "6-12",
+      "q": 5,
+      "beat": "boss-6-12-chemical-worked-mass",
+      "skill": "measurement.units.convert"
+    },
+    {
+      "mission": "6-12",
+      "q": 6,
+      "beat": "boss-6-12-passive-worked-passive",
+      "skill": "english-lang.voice.passive"
+    },
+    {
+      "mission": "6-12",
+      "q": 7,
+      "beat": "boss-6-12-passive-worked-formal",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "6-12",
+      "q": 10,
+      "beat": "boss-6-12-passive-worked-separate",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "6-12",
+      "q": 8,
+      "beat": "boss-6-12-contour-worked-contour",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "6-12",
+      "q": 9,
+      "beat": "boss-6-12-range-worked-range",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "6-12",
+      "q": 11,
+      "beat": "boss-6-12-range-worked-signed",
+      "skill": "operations.signed.calculate"
+    }
+  ]
+}

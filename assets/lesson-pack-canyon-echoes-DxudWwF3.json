@@ -1,0 +1,1216 @@
+{
+  "unit": "reading.read-comp.canyon-echoes",
+  "lessons": [
+    {
+      "id": "reading.read-comp.canyon-echoes.read-the-sound-explanation",
+      "subject": "reading",
+      "unit": "reading.read-comp.canyon-echoes",
+      "skills": [
+        "read-vocab.context.simple",
+        "read-comp.detail.locate",
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Read a word and its explanation",
+        "sv": "Ord och förklaringar"
+      },
+      "summary": {
+        "en": "Look for a definition, then see what the example shows. The example can explain how something works.",
+        "sv": "Leta efter en definition och läs sedan exemplet. Det kan visa hur något fungerar."
+      },
+      "beats": [
+        {
+          "id": "read-the-sound-explanation-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Word",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Meaning",
+                  "sv": "Betydelse"
+                },
+                {
+                  "en": "Example",
+                  "sv": "Exempel"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Waves hit a rock wall and bounced back. Water at a marsh edge barely rippled.",
+                "sv": "Vågorna slog mot en klippvägg och studsade tillbaka. Vid kanten av våtmarken syntes knappt några krusningar."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Look for a definition, then see what the example shows. The example can explain how something works.",
+                "sv": "Leta efter en definition och läs sedan exemplet. Det kan visa hur något fungerar."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read a word and its explanation",
+                "sv": "Ord och förklaringar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Picture the scene as you read. Nearby words help you choose the meaning that fits.",
+                "sv": "Tänk dig hur det ser ut när du läser. Orden runt omkring hjälper dig att välja rätt betydelse."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Context clues",
+                "sv": "Ledtrådar i texten"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The path was narrow, so we had to walk one behind the other.” The last part helps you work out that narrow means there was little room across.",
+                "sv": "”Stigen var smal, så vi fick gå på led.” Slutet hjälper dig att förstå att smal betyder att det är ont om plats på bredden."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Narrow → single file",
+                      "sv": "Smalt → gå på led"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-vocab.context.simple"
+          ]
+        },
+        {
+          "id": "read-the-sound-explanation-model-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the passage. What does “bounced back” mean here?",
+              "sv": "Läs i texten. Vad betyder ”studsade tillbaka” här?"
+            },
+            "options": [
+              {
+                "en": "Went through the wall",
+                "sv": "Gick igenom väggen"
+              },
+              {
+                "en": "Moved back from the wall",
+                "sv": "Vände vid väggen och gick tillbaka"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.canyon-echoes.read-the-sound-explanation.text"
+          },
+          "why": "read-the-sound-explanation-model",
+          "feedback": {
+            "en": "Look for a definition, then see what the example shows. The example can explain how something works.",
+            "sv": "Leta efter en definition och läs sedan exemplet. Det kan visa hur något fungerar."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Word",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Meaning",
+                  "sv": "Betydelse"
+                },
+                {
+                  "en": "Example",
+                  "sv": "Exempel"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.read-the-sound-explanation.text"
+        },
+        {
+          "id": "read-the-sound-explanation-interact",
+          "skill": "read-vocab.context.simple",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Reflect",
+                "sv": "Reflektera"
+              },
+              {
+                "en": "Bounce back",
+                "sv": "Studsa tillbaka"
+              }
+            ],
+            [
+              {
+                "en": "Absorb",
+                "sv": "Absorbera"
+              },
+              {
+                "en": "Take in",
+                "sv": "Ta upp"
+              }
+            ],
+            [
+              {
+                "en": "Echo",
+                "sv": "Eko"
+              },
+              {
+                "en": "A sound that comes back",
+                "sv": "Ett ljud som studsar tillbaka"
+              }
+            ]
+          ],
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.read-the-sound-explanation.text"
+        },
+        {
+          "id": "read-the-sound-explanation-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Word",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Meaning",
+                  "sv": "Betydelse"
+                },
+                {
+                  "en": "Example",
+                  "sv": "Exempel"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The wall sends sound back. “Took in” helps explain why the curtain makes the echo weaker.",
+            "sv": "Väggen skickar tillbaka ljudet. ”Tog upp” hjälper dig att förstå varför gardinen dämpar ekot."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A shout bounced off a concrete wall. A thick curtain in front of it took in much of the sound.",
+                "sv": "Ett rop studsade mot en betongvägg. En tjock gardin framför väggen tog upp mycket av ljudet."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The wall sends sound back. “Took in” helps explain why the curtain makes the echo weaker.",
+                "sv": "Väggen skickar tillbaka ljudet. ”Tog upp” hjälper dig att förstå varför gardinen dämpar ekot."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "A shout bounced off a concrete wall. A thick curtain in front of it took in much of the sound.",
+                "sv": "Ett rop studsade mot en betongvägg. En tjock gardin framför väggen tog upp mycket av ljudet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "read-the-sound-explanation-work-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the passage. Which surface absorbed more sound?",
+              "sv": "Läs i texten. Vilken yta tog upp mer ljud?"
+            },
+            "options": [
+              {
+                "en": "The curtain",
+                "sv": "Gardinen"
+              },
+              {
+                "en": "The wall",
+                "sv": "Väggen"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.canyon-echoes.read-the-sound-explanation.text"
+          },
+          "why": "read-the-sound-explanation-work",
+          "feedback": {
+            "en": "The wall sends sound back. “Took in” helps explain why the curtain makes the echo weaker.",
+            "sv": "Väggen skickar tillbaka ljudet. ”Tog upp” hjälper dig att förstå varför gardinen dämpar ekot."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Word",
+                  "sv": "Ord"
+                },
+                {
+                  "en": "Meaning",
+                  "sv": "Betydelse"
+                },
+                {
+                  "en": "Example",
+                  "sv": "Exempel"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.read-the-sound-explanation.text"
+        },
+        {
+          "id": "read-the-sound-explanation-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "read-the-sound-explanation-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The sensor used a returning sound, called an echo. It used the echo to locate a wall. What is the returning sound called?",
+              "sv": "Sensorn använde ett ljud som studsade tillbaka och bildade ett eko. Med hjälp av ekot hittade den en vägg. Vad kallas ljudet som kommer tillbaka?"
+            },
+            "options": [
+              {
+                "en": "A wall",
+                "sv": "En vägg"
+              },
+              {
+                "en": "An echo",
+                "sv": "Ett eko"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.canyon-echoes.read-the-sound-explanation.text"
+          },
+          "feedback": {
+            "en": "The first sentence gives the name for a sound that comes back. It’s called an echo.",
+            "sv": "I första meningen får du veta vad ljudet som studsar tillbaka heter. Det kallas eko."
+          },
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.read-the-sound-explanation.text"
+        },
+        {
+          "id": "read-the-sound-explanation-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What happens to the sound when the sensor hears an echo? (e.g. the sound comes back)",
+            "sv": "Vad händer med ljudet när sensorn hör ett eko? (t.ex. ljudet kommer tillbaka)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.read-the-sound-explanation.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.canyon-echoes.read-the-sound-explanation.text",
+        "en": "Waves hit a rock wall and bounced back. Water at a marsh edge barely rippled.\n\nA shout bounced off a concrete wall. A thick curtain in front of it took in much of the sound.\n\nThe sensor used a returning sound, called an echo. It used the echo to locate a wall.",
+        "sv": "Vågorna slog mot en klippvägg och studsade tillbaka. Vid kanten av våtmarken syntes knappt några krusningar.\n\nEtt rop studsade mot en betongvägg. En tjock gardin framför väggen tog upp mycket av ljudet.\n\nSensorn använde ett ljud som studsade tillbaka och bildade ett eko. Med hjälp av ekot hittade den en vägg."
+      }
+    },
+    {
+      "id": "reading.read-comp.canyon-echoes.trace-there-and-back",
+      "subject": "reading",
+      "unit": "reading.read-comp.canyon-echoes",
+      "skills": [
+        "read-comp.detail.locate",
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Trace a journey there and back",
+        "sv": "Dit och tillbaka"
+      },
+      "summary": {
+        "en": "Read the unit with the number. For a return journey, add the outward and return distances.",
+        "sv": "Läs både talet och enheten. Lägg ihop sträckan dit med sträckan tillbaka."
+      },
+      "beats": [
+        {
+          "id": "trace-there-and-back-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Out",
+                  "sv": "Dit"
+                },
+                {
+                  "en": "Back",
+                  "sv": "Tillbaka"
+                },
+                {
+                  "en": "Total",
+                  "sv": "Totalt"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A paddler went 30 m to a buoy. They paddled 30 m back along the same route.",
+                "sv": "En paddlare paddlade 30 m ut till en boj. Hon tog samma väg tillbaka, 30 m till."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Read the unit with the number. For a return journey, add the outward and return distances.",
+                "sv": "Läs både talet och enheten. Lägg ihop sträckan dit med sträckan tillbaka."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Trace a journey there and back",
+                "sv": "Dit och tillbaka"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Put the events in order. Then you can tell what happened first and what changed next.",
+                "sv": "Ordna händelserna i tur och ordning. Då ser du vad som hände först och vad som ändrades sedan."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Sequence",
+                "sv": "Händelsernas ordning"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“Before we left, we packed.” Packing happened first, even though the sentence mentions leaving first.",
+                "sv": "”Innan vi gick packade vi.” Vi packade först, trots att meningen börjar med att vi gick."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Pack",
+                      "sv": "Packa"
+                    },
+                    {
+                      "en": "Leave",
+                      "sv": "Gå i väg"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate"
+          ]
+        },
+        {
+          "id": "trace-there-and-back-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many metres was the one-way trip in the text?",
+              "sv": "Hur många meter var resan åt ena hållet enligt texten?"
+            },
+            "options": [
+              {
+                "en": "30 m",
+                "sv": "30 m"
+              },
+              {
+                "en": "60 m",
+                "sv": "60 m"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.canyon-echoes.trace-there-and-back.text"
+          },
+          "why": "trace-there-and-back-model",
+          "feedback": {
+            "en": "Read the unit with the number. For a return journey, add the outward and return distances.",
+            "sv": "Läs både talet och enheten. Lägg ihop sträckan dit med sträckan tillbaka."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Out",
+                  "sv": "Dit"
+                },
+                {
+                  "en": "Back",
+                  "sv": "Tillbaka"
+                },
+                {
+                  "en": "Total",
+                  "sv": "Totalt"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.trace-there-and-back.text"
+        },
+        {
+          "id": "trace-there-and-back-interact",
+          "skill": "read-comp.detail.locate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "One way",
+                "sv": "Bara dit"
+              },
+              {
+                "en": "Shore to buoy",
+                "sv": "Från land till bojen"
+              }
+            ],
+            [
+              {
+                "en": "Round trip",
+                "sv": "Tur och retur"
+              },
+              {
+                "en": "Shore to buoy and back",
+                "sv": "Från land till bojen och tillbaka"
+              }
+            ],
+            [
+              {
+                "en": "Rate of travel",
+                "sv": "Hastighet"
+              },
+              {
+                "en": "A figure in m/s",
+                "sv": "Ett tal i m/s"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.trace-there-and-back.text"
+        },
+        {
+          "id": "trace-there-and-back-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Out",
+                  "sv": "Dit"
+                },
+                {
+                  "en": "Back",
+                  "sv": "Tillbaka"
+                },
+                {
+                  "en": "Total",
+                  "sv": "Totalt"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The unit m/s gives a rate of travel, while m marks distance. Add only the two distances.",
+            "sv": "Enheten m/s anger hastighet och m anger sträcka. Lägg bara ihop de två sträckorna."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A robot goes 40 m to a door at 2 m/s. It returns 40 m to its starting point.",
+                "sv": "En robot går 40 m till en dörr med hastigheten 2 m/s. Den går 40 m tillbaka till starten."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The unit m/s gives a rate of travel, while m marks distance. Add only the two distances.",
+                "sv": "Enheten m/s anger hastighet och m anger sträcka. Lägg bara ihop de två sträckorna."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "A robot goes 40 m to a door at 2 m/s. It returns 40 m to its starting point.",
+                "sv": "En robot går 40 m till en dörr med hastigheten 2 m/s. Den går 40 m tillbaka till starten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "trace-there-and-back-work-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many metres did the robot walk on the outward and return trips together?",
+              "sv": "Hur många meter gick roboten sammanlagt på vägen dit och tillbaka?"
+            },
+            "options": [
+              {
+                "en": "40 m",
+                "sv": "40 m"
+              },
+              {
+                "en": "80 m",
+                "sv": "80 m"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.canyon-echoes.trace-there-and-back.text"
+          },
+          "why": "trace-there-and-back-work",
+          "feedback": {
+            "en": "The unit m/s gives a rate of travel, while m marks distance. Add only the two distances.",
+            "sv": "Enheten m/s anger hastighet och m anger sträcka. Lägg bara ihop de två sträckorna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Out",
+                  "sv": "Dit"
+                },
+                {
+                  "en": "Back",
+                  "sv": "Tillbaka"
+                },
+                {
+                  "en": "Total",
+                  "sv": "Totalt"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.trace-there-and-back.text"
+        },
+        {
+          "id": "trace-there-and-back-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "trace-there-and-back-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A ping travels 25 m to a wall. It returns along the same path. What distance does it cover?",
+              "sv": "En ljudpuls färdas 25 m till en vägg. Den tar samma väg tillbaka. Hur lång blir sträckan?"
+            },
+            "options": [
+              {
+                "en": "50 m",
+                "sv": "50 m"
+              },
+              {
+                "en": "25 m",
+                "sv": "25 m"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.canyon-echoes.trace-there-and-back.text"
+          },
+          "feedback": {
+            "en": "The ping goes 25 m each way. Add both parts, 25 + 25 = 50 m.",
+            "sv": "Ljudpulsen färdas 25 m åt varje håll. Tillsammans blir sträckorna 25 + 25 = 50 m."
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.trace-there-and-back.text"
+        },
+        {
+          "id": "trace-there-and-back-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would you underline in a question about a return journey?",
+            "sv": "En fråga handlar om en resa tur och retur. Vad skulle du stryka under?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.trace-there-and-back.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.canyon-echoes.trace-there-and-back.text",
+        "en": "A paddler went 30 m to a buoy. They paddled 30 m back along the same route.\n\nA robot goes 40 m to a door at 2 m/s. It returns 40 m to its starting point.\n\nA ping travels 25 m to a wall. It returns along the same path.",
+        "sv": "En paddlare paddlade 30 m ut till en boj. Hon tog samma väg tillbaka, 30 m till.\n\nEn robot går 40 m till en dörr med hastigheten 2 m/s. Den går 40 m tillbaka till starten.\n\nEn ljudpuls färdas 25 m till en vägg. Den tar samma väg tillbaka."
+      }
+    },
+    {
+      "id": "reading.read-comp.canyon-echoes.compare-the-person",
+      "subject": "reading",
+      "unit": "reading.read-comp.canyon-echoes",
+      "skills": [
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Notice a change in confidence",
+        "sv": "När modet växer"
+      },
+      "summary": {
+        "en": "Compare what the person does at the start and at the end. Use that change as evidence.",
+        "sv": "Jämför vad personen gör i början och i slutet. Använd skillnaden som ledtråd."
+      },
+      "beats": [
+        {
+          "id": "compare-the-person-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Början"
+                },
+                {
+                  "en": "End",
+                  "sv": "Slut"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Skillnad"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "On the pier, Mio whispered his question to a friend. Later, he asked the guide himself.",
+                "sv": "På bryggan viskade Mio sin fråga till en vän. Sedan ställde han den själv till guiden."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare what the person does at the start and at the end. Use that change as evidence.",
+                "sv": "Jämför vad personen gör i början och i slutet. Använd skillnaden som ledtråd."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Notice a change in confidence",
+                "sv": "När modet växer"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A character can show a feeling without naming it. Look at what the person does and ask what could explain it.",
+                "sv": "En person kan visa en känsla utan att säga vad den heter. Se vad personen gör och fundera på varför."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Clue and inference",
+                "sv": "Ledtråd och slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A clue is a detail that helps you work something out. Wet footprints lead inside, so you might infer that someone just came in from the rain.",
+                "sv": "En ledtråd är en detalj som hjälper dig att förstå något. Våta fotspår leder in, så du kan dra slutsatsen att någon just kom in från regnet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Wet footprints",
+                      "sv": "Våta fotspår"
+                    },
+                    {
+                      "en": "Rain outside",
+                      "sv": "Regn ute"
+                    },
+                    {
+                      "en": "Someone came in",
+                      "sv": "Någon kom in"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.clues.infer"
+          ]
+        },
+        {
+          "id": "compare-the-person-model-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does Mio's later action suggest?",
+              "sv": "Vad tyder det på att Mio nu frågar guiden själv?"
+            },
+            "options": [
+              {
+                "en": "He has forgotten his question.",
+                "sv": "Han har glömt sin fråga."
+              },
+              {
+                "en": "He feels more confident about asking.",
+                "sv": "Han känner sig tryggare med att ställa frågan själv."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.canyon-echoes.compare-the-person.text"
+          },
+          "why": "compare-the-person-model",
+          "feedback": {
+            "en": "Compare what the person does at the start and at the end. Use that change as evidence.",
+            "sv": "Jämför vad personen gör i början och i slutet. Använd skillnaden som ledtråd."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Början"
+                },
+                {
+                  "en": "End",
+                  "sv": "Slut"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Skillnad"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.compare-the-person.text"
+        },
+        {
+          "id": "compare-the-person-interact",
+          "skill": "read-comp.clues.infer",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Whispered to a friend",
+                "sv": "Viskade till en vän"
+              },
+              {
+                "en": "Hesitant to speak",
+                "sv": "Tvekade att prata"
+              }
+            ],
+            [
+              {
+                "en": "Asked the guide himself",
+                "sv": "Frågade guiden själv"
+              },
+              {
+                "en": "More confident about speaking",
+                "sv": "Kände sig tryggare med att prata"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.compare-the-person.text"
+        },
+        {
+          "id": "compare-the-person-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Början"
+                },
+                {
+                  "en": "End",
+                  "sv": "Slut"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Skillnad"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "At first, Ila holds back. Later, she offers to help without being asked again.",
+            "sv": "Först håller sig Ila i bakgrunden. Sedan erbjuder hon sig att hjälpa till utan att någon frågar igen."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Ila kept her hand in her pocket when the crew asked for help. Later, she offered to untie a rope.",
+                "sv": "Ila höll handen i fickan när besättningen bad om hjälp. Sedan erbjöd hon sig att lossa ett rep."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "At first, Ila holds back. Later, she offers to help without being asked again.",
+                "sv": "Först håller sig Ila i bakgrunden. Sedan erbjuder hon sig att hjälpa till utan att någon frågar igen."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Ila kept her hand in her pocket when the crew asked for help. Later, she offered to untie a rope.",
+                "sv": "Ila höll handen i fickan när besättningen bad om hjälp. Sedan erbjöd hon sig att lossa ett rep."
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare-the-person-work-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which action shows a change in Ila?",
+              "sv": "Vilken handling visar att Ila har förändrats?"
+            },
+            "options": [
+              {
+                "en": "She offers to untie a rope.",
+                "sv": "Hon erbjuder sig att lossa ett rep."
+              },
+              {
+                "en": "She keeps her hand in her pocket.",
+                "sv": "Hon håller handen i fickan."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.canyon-echoes.compare-the-person.text"
+          },
+          "why": "compare-the-person-work",
+          "feedback": {
+            "en": "At first, Ila holds back. Later, she offers to help without being asked again.",
+            "sv": "Först håller sig Ila i bakgrunden. Sedan erbjuder hon sig att hjälpa till utan att någon frågar igen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Start",
+                  "sv": "Början"
+                },
+                {
+                  "en": "End",
+                  "sv": "Slut"
+                },
+                {
+                  "en": "Change",
+                  "sv": "Skillnad"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.compare-the-person.text"
+        },
+        {
+          "id": "compare-the-person-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "compare-the-person-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Ken stepped behind the group at first. Later, he volunteered to read the map aloud. How did he change?",
+              "sv": "Ken ställde sig bakom gruppen i början. Sedan erbjöd han sig att läsa kartan högt. Hur förändrades han?"
+            },
+            "options": [
+              {
+                "en": "He grew less willing to join in.",
+                "sv": "Han blev mindre sugen på att vara med."
+              },
+              {
+                "en": "He grew more willing to speak up.",
+                "sv": "Han vågade säga något inför gruppen."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.canyon-echoes.compare-the-person.text"
+          },
+          "feedback": {
+            "en": "Ken starts behind the group. Offering to read aloud shows he is more willing to speak up.",
+            "sv": "Först ställer sig Ken bakom gruppen. När han sedan erbjuder sig att läsa högt visar han att han vågar prata inför de andra."
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.compare-the-person.text"
+        },
+        {
+          "id": "compare-the-person-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What did Ken do later that showed he was more willing to speak? (e.g. he offered to read the map aloud)",
+            "sv": "Vad gjorde Ken senare som visade att han vågade prata inför gruppen? (t.ex. han erbjöd sig att läsa kartan högt)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.canyon-echoes.compare-the-person.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.canyon-echoes.compare-the-person.text",
+        "en": "On the pier, Mio whispered his question to a friend. Later, he asked the guide himself.\n\nIla kept her hand in her pocket when the crew asked for help. Later, she offered to untie a rope.\n\nKen stepped behind the group at first. Later, he volunteered to read the map aloud.",
+        "sv": "På bryggan viskade Mio sin fråga till en vän. Sedan ställde han den själv till guiden.\n\nIla höll handen i fickan när besättningen bad om hjälp. Sedan erbjöd hon sig att lossa ett rep.\n\nKen ställde sig bakom gruppen i början. Sedan erbjöd han sig att läsa kartan högt."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "2-7",
+      "lessons": [
+        "reading.read-comp.canyon-echoes.read-the-sound-explanation",
+        "reading.read-comp.canyon-echoes.trace-there-and-back",
+        "reading.read-comp.canyon-echoes.compare-the-person"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "2-7",
+      "q": 0,
+      "beat": "trace-there-and-back-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "2-7",
+      "q": 1,
+      "beat": "compare-the-person-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "2-7",
+      "q": 2,
+      "beat": "read-the-sound-explanation-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "2-7",
+      "q": 3,
+      "beat": "trace-there-and-back-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-7",
+      "q": 4,
+      "beat": "trace-there-and-back-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-7",
+      "q": 5,
+      "beat": "read-the-sound-explanation-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-7",
+      "q": 6,
+      "beat": "read-the-sound-explanation-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "2-7",
+      "q": 7,
+      "beat": "read-the-sound-explanation-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "2-7",
+      "q": 8,
+      "beat": "compare-the-person-work",
+      "skill": "read-comp.clues.infer"
+    }
+  ]
+}

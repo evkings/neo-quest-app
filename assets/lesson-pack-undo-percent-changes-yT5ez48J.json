@@ -1,0 +1,524 @@
+{
+  "unit": "maths.fractions.undo-percent-changes",
+  "lessons": [
+    {
+      "id": "maths.fractions.undo-percent-changes.lesson",
+      "subject": "maths",
+      "unit": "maths.fractions.undo-percent-changes",
+      "skills": [
+        "fractions.percent.reverseCompound"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Number"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "Undo successive percentage changes",
+        "sv": "Procentändringar baklänges"
+      },
+      "summary": {
+        "en": "Multiply successive change factors and divide by their product to recover an original amount.",
+        "sv": "Multiplicera förändringsfaktorerna för alla ändringar. Dela det nya värdet med produkten för att få fram ursprungsvärdet."
+      },
+      "beats": [
+        {
+          "id": "undo-percent-changes-model",
+          "type": "explainer",
+          "skill": "fractions.percent.reverseCompound",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€80",
+                  "sv": "80 €"
+                },
+                {
+                  "en": "× 1.25",
+                  "sv": "× 1,25"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "€100",
+                  "sv": "100 €"
+                },
+                {
+                  "en": "€100",
+                  "sv": "100 €"
+                },
+                {
+                  "en": "× 0.80",
+                  "sv": "× 0,80"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "€80",
+                  "sv": "80 €"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An item costs €80. The shop raises the price by 25%, then cuts the new price by 20%.",
+                "sv": "Varan kostar 80 €. Butiken höjer priset med 25 % och sänker sedan det nya priset med 20 %."
+              },
+              "duration": 7
+            },
+            {
+              "at": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each change uses its own starting price. Multiply the factors to combine the changes.",
+                "sv": "Varje ändring utgår från det aktuella priset. Multiplicera förändringsfaktorerna för att se vad ändringarna ger tillsammans."
+              },
+              "duration": 7
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Undo successive percentage changes",
+                "sv": "Procentändringar baklänges"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Work out what you will pay so you can check a price or the change you get back.",
+                "sv": "Räkna ut vad du ska betala så att du kan kontrollera priset eller växeln."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Repeated change",
+                "sv": "Upprepad förändring"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An increase of 10% turns 100 into 110. Next time, take 10% of 110, so you add 11.",
+                "sv": "En ökning med 10 % gör att 100 blir 110. Nästa gång tar du 10 % av 110, så då lägger du till 11."
+              }
+            },
+            {
+              "heading": {
+                "en": "Multiplier",
+                "sv": "Förändringsfaktor"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A multiplier is the number you multiply by. After a 20% discount you keep 80% of the price, so multiply by 0.8.",
+                "sv": "En förändringsfaktor är talet du multiplicerar med. Efter 20 % rabatt återstår 80 % av priset, så multiplicera med 0,8."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "100% − 20% = 80%",
+                      "sv": "100 % − 20 % = 80 %"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "fractions.percent.reverseCompound",
+            "multiplier",
+            "percent"
+          ]
+        },
+        {
+          "id": "undo-percent-changes-model-check",
+          "type": "check",
+          "skill": "fractions.percent.reverseCompound",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Multiply by 1.25 and then by 0.80. Which single multiplier does the same?",
+              "sv": "Multiplicera med 1,25 och sedan med 0,80. Vilken enda faktor ger samma resultat?"
+            },
+            "options": [
+              {
+                "en": "0.95",
+                "sv": "0,95"
+              },
+              {
+                "en": "1.05",
+                "sv": "1,05"
+              },
+              {
+                "en": "1",
+                "sv": "1"
+              }
+            ],
+            "answer": 2
+          },
+          "why": "undo-percent-changes-model",
+          "feedback": {
+            "en": "The product of 1.25 and 0.80 is 1.",
+            "sv": "Produkten av 1,25 och 0,80 är 1."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€80",
+                  "sv": "80 €"
+                },
+                {
+                  "en": "× 1.25",
+                  "sv": "× 1,25"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "€100",
+                  "sv": "100 €"
+                },
+                {
+                  "en": "€100",
+                  "sv": "100 €"
+                },
+                {
+                  "en": "× 0.80",
+                  "sv": "× 0,80"
+                },
+                {
+                  "en": "=",
+                  "sv": "="
+                },
+                {
+                  "en": "€80",
+                  "sv": "80 €"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.percent.reverseCompound",
+            "multiplier"
+          ]
+        },
+        {
+          "id": "undo-percent-changes-try",
+          "skill": "fractions.percent.reverseCompound",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Undo a 10% rise",
+                "sv": "Räkna bakåt efter en höjning på 10 %"
+              },
+              {
+                "en": "÷ 1.10",
+                "sv": "÷ 1,10"
+              }
+            ],
+            [
+              {
+                "en": "Undo a 10% cut",
+                "sv": "Räkna bakåt efter en sänkning på 10 %"
+              },
+              {
+                "en": "÷ 0.90",
+                "sv": "÷ 0,90"
+              }
+            ],
+            [
+              {
+                "en": "Undo a 5% cut",
+                "sv": "Räkna bakåt efter en sänkning på 5 %"
+              },
+              {
+                "en": "÷ 0.95",
+                "sv": "÷ 0,95"
+              }
+            ]
+          ],
+          "uses": [
+            "fractions.percent.reverseCompound",
+            "percent"
+          ]
+        },
+        {
+          "id": "undo-percent-changes-worked",
+          "type": "worked",
+          "skill": "fractions.percent.reverseCompound",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€80",
+                  "sv": "80 €"
+                },
+                {
+                  "en": "× 0.90",
+                  "sv": "× 0,90"
+                },
+                {
+                  "en": "€72",
+                  "sv": "72 €"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Check the result by applying the combined factor to €80.",
+            "sv": "Kontrollera svaret genom att multiplicera 80 € med den sammanlagda faktorn."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "× 1.20",
+                      "sv": "× 1,20"
+                    },
+                    {
+                      "en": "× 0.75",
+                      "sv": "× 0,75"
+                    },
+                    {
+                      "en": "= × 0.90",
+                      "sv": "= × 0,90"
+                    },
+                    {
+                      "en": "€72",
+                      "sv": "72 €"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "A 20% rise and a 25% cut leave 90% of the original price. The result is €72.",
+                "sv": "En höjning på 20 % och en sänkning på 25 % ger 90 % av ursprungspriset. Priset blir 72 €."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "€72",
+                      "sv": "72 €"
+                    },
+                    {
+                      "en": "÷ 0.90",
+                      "sv": "÷ 0,90"
+                    },
+                    {
+                      "en": "?",
+                      "sv": "?"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Divide by the combined factor to undo both changes.",
+                "sv": "Dela det nya priset med den sammanlagda förändringsfaktorn. Då får du priset före båda ändringarna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "undo-percent-changes-worked-check",
+          "type": "check",
+          "skill": "fractions.percent.reverseCompound",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "After two changes, €72 is 90% of the original price. What was the original price in euros?",
+              "sv": "Efter två ändringar är 72 € lika med 90 % av ursprungspriset. Hur många euro var ursprungspriset?"
+            },
+            "answer": 80,
+            "hint": {
+              "en": "The new price is nine tenths of the original price. Find one tenth first.",
+              "sv": "Det nya priset är nio tiondelar av ursprungspriset. Hitta en tiondel först."
+            }
+          },
+          "why": "undo-percent-changes-worked",
+          "feedback": {
+            "en": "€72 is 90% of the original price. What was the original price?",
+            "sv": "72 € är 90 % av ursprungspriset. Vilket var ursprungspriset?"
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€72",
+                  "sv": "72 €"
+                },
+                {
+                  "en": "÷ 0.90",
+                  "sv": "÷ 0,90"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "fractions.percent.reverseCompound"
+          ]
+        },
+        {
+          "id": "undo-percent-changes-worked-2",
+          "type": "worked",
+          "skill": "fractions.percent.reverseCompound",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "€80",
+                  "sv": "80 €"
+                },
+                {
+                  "en": "× 0.90",
+                  "sv": "× 0,90"
+                },
+                {
+                  "en": "€72",
+                  "sv": "72 €"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Check the result by applying the combined factor to €80.",
+            "sv": "Kontrollera svaret genom att multiplicera 80 € med den sammanlagda faktorn."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Check the result by applying the combined factor to €80.",
+                "sv": "Kontrollera svaret genom att multiplicera 80 € med den sammanlagda faktorn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "undo-percent-changes-check",
+          "type": "check",
+          "skill": "fractions.percent.reverseCompound",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "?",
+                  "sv": "?"
+                },
+                {
+                  "en": "× 1.10",
+                  "sv": "× 1,10"
+                },
+                {
+                  "en": "× 1.20",
+                  "sv": "× 1,20"
+                },
+                {
+                  "en": "€66",
+                  "sv": "66 €"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A price rose by 10% and then by 20%. It is now €66. What was the original price in euros?",
+              "sv": "Ett pris steg först med 10 % och sedan med 20 %. Nu är priset 66 €. Vad var ursprungspriset i euro?"
+            },
+            "answer": 50,
+            "hint": {
+              "en": "Undo the last price increase first. Divide by the growth factor for each increase.",
+              "sv": "Börja med den sista höjningen av priset. Dela med förändringsfaktorn för varje höjning."
+            }
+          },
+          "feedback": {
+            "en": "Multiply the change factors to get 1.32. Divide €66 by that factor.",
+            "sv": "Multiplicera förändringsfaktorerna. Du får 1,32. Dela sedan 66 € med den faktorn."
+          },
+          "uses": [
+            "fractions.percent.reverseCompound",
+            "percent"
+          ]
+        },
+        {
+          "id": "undo-percent-changes-reflect",
+          "type": "reflect",
+          "skill": "fractions.percent.reverseCompound",
+          "prompt": {
+            "en": "Why does division undo a percentage change?",
+            "sv": "Varför kan du dividera för att få tillbaka värdet före en procentändring?"
+          },
+          "mode": "text",
+          "uses": [
+            "fractions.percent.reverseCompound",
+            "percent"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-16",
+      "lessons": [
+        "maths.fractions.undo-percent-changes.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

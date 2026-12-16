@@ -1,0 +1,1104 @@
+{
+  "unit": "chemistry.world.acids-bases-fizz",
+  "lessons": [
+    {
+      "id": "chemistry.world.acids-bases-fizz.families",
+      "subject": "chemistry",
+      "unit": "chemistry.world.acids-bases-fizz",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Chemical change"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Acids, bases and clues",
+        "sv": "Syror och baser"
+      },
+      "summary": {
+        "en": "An indicator gives a colour clue about acidity.",
+        "sv": "Indikatorns färg visar hur surt något är."
+      },
+      "beats": [
+        {
+          "id": "acids-bases-fizz-families-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Acid · citrus",
+                  "sv": "Surt · citrus"
+                },
+                {
+                  "en": "Neutral · water",
+                  "sv": "Neutralt · vatten"
+                },
+                {
+                  "en": "Base · soap",
+                  "sv": "Basiskt · tvål"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An indicator gives a colour clue about acidity.",
+                "sv": "Indikatorns färg visar hur surt något är."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Some familiar foods taste sour because they contain acids. Never taste test liquids.",
+                "sv": "Vissa vanliga livsmedel smakar surt eftersom de innehåller syror. Smaka aldrig på vätskorna i ett försök."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Many soap solutions are basic. Baking soda in water also gives a basic solution.",
+                "sv": "Många tvållösningar är basiska. Bikarbonat i vatten ger också en basisk lösning."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Acids and bases can hurt eyes. Wear goggles and work with an adult.",
+                "sv": "Syror och baser kan skada ögonen. Använd skyddsglasögon och arbeta med en vuxen."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Acids, bases and clues",
+                "sv": "Syror och baser"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A colour change or bubbles can give clues about a sample. Use those clues to compare substances.",
+                "sv": "En färgändring eller bubblor kan ge ledtrådar om ett prov. Använd dem för att jämföra ämnen."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Check the details",
+                "sv": "Kolla detaljerna"
+              },
+              "quickCheck": "confirm",
+              "frame": 3
+            },
+            {
+              "heading": {
+                "en": "The pH scale",
+                "sv": "pH-skalan"
+              },
+              "quickCheck": "confirm",
+              "frame": 3,
+              "explanation": {
+                "en": "At room conditions, pH 7 is neutral. Lower numbers mean acidic and higher numbers mean basic.",
+                "sv": "Vid rumstemperatur är pH 7 neutralt. Lägre tal betyder surt och högre tal betyder basiskt."
+              },
+              "scene": {
+                "kit": "numberLine",
+                "props": {
+                  "min": 0,
+                  "max": 14,
+                  "value": 7
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A colour chart puts a sample at pH 5. Five is below 7, so the sample is acidic.",
+                "sv": "Färgskalan visar att ett prov har pH 5. Fem är mindre än 7, så provet är surt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "5 < 7",
+                      "sv": "5 < 7"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-vocab.context.simple",
+            "acids-bases-and-clues",
+            "ph",
+            "acid"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-families-try",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "text": {
+            "en": "Connect each clue to its meaning.",
+            "sv": "Para ihop varje ledtråd med rätt förklaring."
+          },
+          "pairs": [
+            [
+              {
+                "en": "Acids in some fruits",
+                "sv": "Syror i vissa frukter"
+              },
+              {
+                "en": "Give a sour taste",
+                "sv": "Ger sur smak"
+              }
+            ],
+            [
+              {
+                "en": "Baking soda in water",
+                "sv": "Bikarbonat i vatten"
+              },
+              {
+                "en": "Makes a basic solution",
+                "sv": "Ger en basisk lösning"
+              }
+            ],
+            [
+              {
+                "en": "A pH indicator",
+                "sv": "En pH-indikator"
+              },
+              {
+                "en": "Shows acidity by colour",
+                "sv": "Visar med färg hur surt något är"
+              }
+            ]
+          ],
+          "uses": [
+            "read-vocab.context.simple",
+            "acids-bases-and-clues",
+            "ph",
+            "acid"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-families-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Indicator strip",
+                  "sv": "Indikatorpapper"
+                },
+                {
+                  "en": "Colour key",
+                  "sv": "Färgskala"
+                },
+                {
+                  "en": "Sample group",
+                  "sv": "Typ av prov"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A lab sample wets an indicator strip. The strip changes colour.",
+            "sv": "När vätskeprovet kommer på indikatorpapperet byter papperet färg."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A lab sample wets an indicator strip. The strip changes colour.",
+                "sv": "När vätskeprovet kommer på indikatorpapperet byter papperet färg."
+              }
+            },
+            {
+              "show": {
+                "en": "The strip’s guide marks that colour as acidic.",
+                "sv": "Enligt färgskalan visar färgen att provet är surt."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "The indicator colour matches pH 5 on the chart. How would you classify the sample?",
+                  "sv": "Indikatorns färg motsvarar pH 5 på skalan. Hur skulle du beskriva provet?"
+                },
+                "options": [
+                  {
+                    "en": "Basic",
+                    "sv": "Basiskt"
+                  },
+                  {
+                    "en": "Acidic",
+                    "sv": "Surt"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Read the indicator colour using its guide.",
+                "sv": "Läs av indikatorns färg med hjälp av färgskalan."
+              }
+            }
+          ],
+          "uses": [
+            "read-vocab.context.simple",
+            "acids-bases-and-clues",
+            "acid"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-families-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "acids-bases-fizz-families-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What do goggles protect you from in this experiment?",
+              "sv": "Vad skyddar skyddsglasögonen mot i försöket?"
+            },
+            "options": [
+              {
+                "en": "Splashes in your eyes",
+                "sv": "Stänk i ögonen"
+              },
+              {
+                "en": "Changes in the indicator colour",
+                "sv": "Att indikatorn byter färg"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Goggles shield your eyes from splashes that may injure them.",
+            "sv": "Glasögonen skyddar ögonen mot stänk som kan skada dem."
+          },
+          "uses": [
+            "read-vocab.context.simple",
+            "acids-bases-and-clues"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-families-reflect",
+          "type": "reflect",
+          "skill": "read-vocab.context.simple",
+          "prompt": {
+            "en": "What clue can you use in a lab instead of tasting?",
+            "sv": "Vilken ledtråd kan du använda i labbet i stället för att smaka?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-vocab.context.simple",
+            "acids-bases-and-clues"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.world.acids-bases-fizz.scale",
+      "subject": "chemistry",
+      "unit": "chemistry.world.acids-bases-fizz",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Chemical change"
+      },
+      "level": 1,
+      "prerequisites": [],
+      "title": {
+        "en": "Read the pH scale",
+        "sv": "Läs pH-skalan"
+      },
+      "summary": {
+        "en": "Use pH 7 as the neutral point on this scale.",
+        "sv": "På skalan är pH 7 neutralt."
+      },
+      "beats": [
+        {
+          "id": "acids-bases-fizz-scale-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 14,
+              "value": 7
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "marker",
+              "caption": {
+                "en": "Use pH 7 as the neutral point on this scale.",
+                "sv": "På skalan är pH 7 neutralt."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "countUp",
+              "target": "marker",
+              "caption": {
+                "en": "Acidic solutions are below 7. Lower numbers mean more acidic solutions.",
+                "sv": "Sura lösningar har pH under 7. Lägre tal betyder surare lösningar."
+              },
+              "params": {
+                "value": 4
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "countUp",
+              "target": "marker",
+              "caption": {
+                "en": "Basic solutions are above 7. Higher numbers mean more basic solutions.",
+                "sv": "Basiska lösningar har pH över 7. Högre tal betyder mer basiska lösningar."
+              },
+              "params": {
+                "value": 10
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read the pH scale",
+                "sv": "Läs pH-skalan"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A colour change or bubbles can give clues about a sample. Use those clues to compare substances.",
+                "sv": "En färgändring eller bubblor kan ge ledtrådar om ett prov. Använd dem för att jämföra ämnen."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A colour chart puts a sample at pH 5. Five is below 7, so the sample is acidic.",
+                "sv": "Färgskalan visar att ett prov har pH 5. Fem är mindre än 7, så provet är surt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "5 < 7",
+                      "sv": "5 < 7"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate",
+            "read-the-ph-scale",
+            "ph",
+            "acid"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-scale-try",
+          "type": "dragSort",
+          "skill": "read-comp.detail.locate",
+          "text": {
+            "en": "Order the samples from most acidic to most basic.",
+            "sv": "Börja med det suraste provet och sluta med det mest basiska."
+          },
+          "items": [
+            {
+              "en": "pH 12",
+              "sv": "pH 12"
+            },
+            {
+              "en": "pH 5",
+              "sv": "pH 5"
+            },
+            {
+              "en": "pH 7",
+              "sv": "pH 7"
+            }
+          ],
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "feedback": {
+            "en": "Start at the smallest pH and move up the scale.",
+            "sv": "Börja med det lägsta pH-värdet och gå uppåt på skalan."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "read-the-ph-scale",
+            "ph",
+            "acid"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-scale-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "numberLine",
+            "props": {
+              "min": 0,
+              "max": 14,
+              "value": 6
+            }
+          },
+          "previewText": {
+            "en": "The marker gives the rain sample’s pH: 6.",
+            "sv": "Markören visar regnprovets pH: 6."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The marker gives the rain sample’s pH: 6.",
+                "sv": "Markören visar regnprovets pH: 6."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Compare the marker at 6 with the neutral tick at 7.",
+                "sv": "Jämför markören vid 6 med den neutrala markeringen vid 7."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What does pH 6 tell you?",
+                  "sv": "Vad visar pH 6?"
+                },
+                "options": [
+                  {
+                    "en": "The sample is acidic.",
+                    "sv": "Provet är surt."
+                  },
+                  {
+                    "en": "The sample is basic.",
+                    "sv": "Provet är basiskt."
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Since 6 is below 7, the sample is acidic.",
+                "sv": "Eftersom 6 är under 7 är provet surt."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "read-the-ph-scale",
+            "ph",
+            "acid"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-scale-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "acids-bases-fizz-scale-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "One sample has pH 8. Another has pH 10. Which is more basic?",
+              "sv": "Ett prov har pH 8. Ett annat har pH 10. Vilket är mest basiskt?"
+            },
+            "options": [
+              {
+                "en": "pH 8",
+                "sv": "pH 8"
+              },
+              {
+                "en": "pH 10",
+                "sv": "pH 10"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Both values sit above 7. The higher one is more basic.",
+            "sv": "Båda värdena ligger över 7. Provet med högst pH är mest basiskt."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "read-the-ph-scale",
+            "ph"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-scale-reflect",
+          "type": "reflect",
+          "skill": "read-comp.detail.locate",
+          "prompt": {
+            "en": "How can the number 7 help you classify an unfamiliar sample?",
+            "sv": "Hur kan talet 7 hjälpa dig att placera ett okänt prov i rätt grupp?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate",
+            "read-the-ph-scale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.world.acids-bases-fizz.reaction",
+      "subject": "chemistry",
+      "unit": "chemistry.world.acids-bases-fizz",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Chemical change"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "What makes the fizz?",
+        "sv": "Varför bubblar det?"
+      },
+      "summary": {
+        "en": "Fizz can be a clue that a reaction made a gas.",
+        "sv": "Bubblor kan tyda på att det har bildats gas i en reaktion."
+      },
+      "beats": [
+        {
+          "id": "acids-bases-fizz-reaction-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Acid + bicarbonate",
+                  "sv": "Syra + bikarbonat"
+                },
+                {
+                  "en": "Product gas: CO₂",
+                  "sv": "Gas som bildas: CO₂"
+                },
+                {
+                  "en": "Equal amounts",
+                  "sv": "Lika mängder"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Fizz can be a clue that a reaction made a gas.",
+                "sv": "Bubblor kan tyda på att det har bildats gas i en reaktion."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Acid and bicarbonate react to form carbon dioxide. It escapes in bubbles.",
+                "sv": "Syra och bikarbonat reagerar så att koldioxid bildas. Gasen bubblar upp."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Some antacids contain bases. A base can neutralise some acid.",
+                "sv": "Vissa medel mot halsbränna innehåller baser. En bas kan neutralisera en del syra."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use equal amounts in a comparison. More fizz can suggest more acid reacted.",
+                "sv": "Använd lika mängder när du jämför. Fler bubblor kan tyda på att mer syra reagerade."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "What makes the fizz?",
+                "sv": "Varför bubblar det?"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A colour change or bubbles can give clues about a sample. Use those clues to compare substances.",
+                "sv": "En färgändring eller bubblor kan ge ledtrådar om ett prov. Använd dem för att jämföra ämnen."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 3,
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "More bubbles ↑",
+                      "sv": "Fler bubblor ↑"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "what-makes-the-fizz",
+            "acid",
+            "gas"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-reaction-try",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "text": {
+            "en": "Match each part of the test to its role.",
+            "sv": "Para ihop varje del av försöket med vad den visar eller gör."
+          },
+          "pairs": [
+            [
+              {
+                "en": "Bubbles",
+                "sv": "Bubblor"
+              },
+              {
+                "en": "Clue that gas formed",
+                "sv": "Tecken på att gas bildats"
+              }
+            ],
+            [
+              {
+                "en": "Carbon dioxide",
+                "sv": "Koldioxid"
+              },
+              {
+                "en": "Gas formed when acid meets bicarbonate",
+                "sv": "Gas som bildas när syra reagerar med bikarbonat"
+              }
+            ],
+            [
+              {
+                "en": "Equal spoonfuls",
+                "sv": "Lika mycket i båda kopparna"
+              },
+              {
+                "en": "Make comparisons fairer",
+                "sv": "Gör jämförelsen mer rättvis"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "what-makes-the-fizz",
+            "acid",
+            "gas"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-reaction-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A · apple juice",
+                  "sv": "A · äppeljuice"
+                },
+                {
+                  "en": "B · water",
+                  "sv": "B · vatten"
+                },
+                {
+                  "en": "Equal amounts",
+                  "sv": "Lika mängder"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Use equal amounts of liquid and baking soda in both cups.",
+            "sv": "Använd lika mycket vätska och bikarbonat i båda kopparna."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Use equal amounts of liquid and baking soda in both cups.",
+                "sv": "Använd lika mycket vätska och bikarbonat i båda kopparna."
+              }
+            },
+            {
+              "show": {
+                "en": "Suppose apple juice fizzes more than water. The gas is a clue.",
+                "sv": "Tänk dig att det bubblar mer i äppeljuicen än i vattnet. Gasen ger en ledtråd."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "What does the extra fizz suggest?",
+                  "sv": "Vad tyder de extra bubblorna på?"
+                },
+                "options": [
+                  {
+                    "en": "The juice changed the cup.",
+                    "sv": "Juicen förändrade koppen."
+                  },
+                  {
+                    "en": "Acid in the juice reacted.",
+                    "sv": "Syra i juicen reagerade."
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "The extra fizz suggests acid in the juice reacted with bicarbonate.",
+                "sv": "De extra bubblorna tyder på att syra i juicen reagerade med bikarbonat."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "what-makes-the-fizz",
+            "acid"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-reaction-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "acids-bases-fizz-reaction-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "You compare two juices. What should you keep equal?",
+              "sv": "Du jämför två juicer. Vad ska du ha lika mycket av i båda försöken?"
+            },
+            "options": [
+              {
+                "en": "The amount of juice and baking soda",
+                "sv": "Mängden juice och bikarbonat"
+              },
+              {
+                "en": "Only the colour of the label",
+                "sv": "Bara färgen på etiketten"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Keep both amounts equal. Then changing the liquid gives a fairer comparison.",
+            "sv": "Använd lika mycket juice och lika mycket bikarbonat i båda försöken. Då blir jämförelsen mer rättvis."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "what-makes-the-fizz"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-reaction-apply",
+          "notePrompt": {
+            "en": "In which cup did you see bubbles appear? (e.g. the cup with juice)",
+            "sv": "In welk bekertje zag je belletjes verschijnen? (t.ex. het bekertje met juice)"
+          },
+          "type": "realWorld",
+          "skill": "read-comp.causes.connect",
+          "place": {
+            "en": "In the kitchen",
+            "sv": "I köket"
+          },
+          "kit": [
+            {
+              "en": "Two open cups, water, vinegar, baking soda, spoons and goggles",
+              "sv": "Två öppna koppar, vatten, vinäger, bikarbonat, skedar och skyddsglasögon"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Work with an adult beside you. Put on goggles and leave both cups open.",
+              "sv": "Gör försöket med en vuxen bredvid dig. Ta på skyddsglasögon och låt kopparna stå öppna."
+            },
+            {
+              "en": "Use equal spoonfuls of baking soda. Add a spoonful of water or vinegar to each cup.",
+              "sv": "Ta lika mycket bikarbonat i båda kopparna. Häll en sked vatten i den ena och en sked vinäger i den andra."
+            },
+            {
+              "en": "Note where bubbles appear. Keep the samples away from your mouth and eyes.",
+              "sv": "Skriv ner var det bildas bubblor. Håll proverna borta från munnen och ögonen."
+            }
+          ],
+          "adult": true,
+          "evidence": "note",
+          "uses": [
+            "read-comp.causes.connect",
+            "what-makes-the-fizz"
+          ]
+        },
+        {
+          "id": "acids-bases-fizz-reaction-reflect",
+          "type": "reflect",
+          "skill": "read-comp.causes.connect",
+          "prompt": {
+            "en": "Why should you control the amounts before comparing the bubbles?",
+            "sv": "Varför ska du hålla mängderna lika innan du jämför bubblorna?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect",
+            "what-makes-the-fizz"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "3-5",
+      "lessons": [
+        "chemistry.world.acids-bases-fizz.families",
+        "chemistry.world.acids-bases-fizz.scale",
+        "chemistry.world.acids-bases-fizz.reaction"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "3-5",
+      "q": 0,
+      "beat": "acids-bases-fizz-families-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "3-5",
+      "q": 1,
+      "beat": "acids-bases-fizz-families-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "3-5",
+      "q": 2,
+      "beat": "acids-bases-fizz-families-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "3-5",
+      "q": 3,
+      "beat": "acids-bases-fizz-scale-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-5",
+      "q": 4,
+      "beat": "acids-bases-fizz-scale-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-5",
+      "q": 5,
+      "beat": "acids-bases-fizz-scale-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-5",
+      "q": 6,
+      "beat": "acids-bases-fizz-reaction-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "3-5",
+      "q": 7,
+      "beat": "acids-bases-fizz-reaction-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "3-5",
+      "q": 8,
+      "beat": "acids-bases-fizz-families-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "3-5",
+      "q": 9,
+      "beat": "acids-bases-fizz-families-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "3-5",
+      "q": 10,
+      "beat": "acids-bases-fizz-scale-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-5",
+      "q": 11,
+      "beat": "acids-bases-fizz-families-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "3-5",
+      "q": 12,
+      "beat": "acids-bases-fizz-reaction-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "3-5",
+      "q": 13,
+      "beat": "acids-bases-fizz-reaction-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "3-5",
+      "q": 14,
+      "beat": "acids-bases-fizz-reaction-model",
+      "skill": "read-comp.causes.connect"
+    }
+  ]
+}

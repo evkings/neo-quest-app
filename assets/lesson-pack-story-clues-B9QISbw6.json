@@ -1,0 +1,1202 @@
+{
+  "unit": "reading.read-comp.story-clues",
+  "lessons": [
+    {
+      "id": "reading.read-comp.story-clues.track",
+      "subject": "reading",
+      "unit": "reading.read-comp.story-clues",
+      "skills": [
+        "read-comp.detail.locate",
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Track details and events",
+        "sv": "Detaljer och händelser"
+      },
+      "summary": {
+        "en": "Find the exact detail. Follow the actions in the order they happen.",
+        "sv": "Leta efter detaljen som svarar på frågan. Lägg märke till i vilken ordning saker händer."
+      },
+      "beats": [
+        {
+          "id": "story-clues-track-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mira set a blue crate beside the jetty.",
+                  "sv": "Mira ställde en blå låda bredvid bryggan."
+                },
+                {
+                  "en": "She counted four ropes inside.",
+                  "sv": "Hon räknade fyra rep i lådan."
+                },
+                {
+                  "en": "Then she carried one rope onto the boat.",
+                  "sv": "Sedan bar hon ombord ett rep."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Find the exact detail. Follow the actions in the order they happen.",
+                "sv": "Leta efter detaljen som svarar på frågan. Lägg märke till i vilken ordning saker händer."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The blue crate tells what she set down. Beside the jetty tells where.",
+                "sv": "”En blå låda” talar om vad Mira ställde ner. ”Bredvid bryggan” talar om var."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Track details and events",
+                "sv": "Detaljer och händelser"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A single detail can solve a mystery. Look for the person, place or action that answers the question.",
+                "sv": "En enda detalj kan lösa ett mysterium. Leta efter personen, platsen eller handlingen som ger dig svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Sequence",
+                "sv": "Händelsernas ordning"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“Before we left, we packed.” Packing happened first, even though the sentence mentions leaving first.",
+                "sv": "”Innan vi gick packade vi.” Vi packade först, trots att meningen börjar med att vi gick."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Pack",
+                      "sv": "Packa"
+                    },
+                    {
+                      "en": "Leave",
+                      "sv": "Gå i väg"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate"
+          ]
+        },
+        {
+          "id": "story-clues-track-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the passage. Where did Mira set the crate?",
+              "sv": "Läs i texten. Var ställde Mira lådan?"
+            },
+            "options": [
+              {
+                "en": "Beside the jetty",
+                "sv": "Bredvid bryggan"
+              },
+              {
+                "en": "On the boat",
+                "sv": "På båten"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.story-clues.track.text"
+          },
+          "why": "story-clues-track-model",
+          "feedback": {
+            "en": "Find the exact detail. Follow the actions in the order they happen.",
+            "sv": "Leta efter detaljen som svarar på frågan. Lägg märke till i vilken ordning saker händer."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mira set a blue crate beside the jetty.",
+                  "sv": "Mira ställde en blå låda bredvid bryggan."
+                },
+                {
+                  "en": "She counted four ropes inside.",
+                  "sv": "Hon räknade fyra rep i lådan."
+                },
+                {
+                  "en": "Then she carried one rope onto the boat.",
+                  "sv": "Sedan bar hon ombord ett rep."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.story-clues.track.text"
+        },
+        {
+          "id": "story-clues-track-match",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "pairs": [
+            [
+              {
+                "en": "Where?",
+                "sv": "Var?"
+              },
+              {
+                "en": "Beside the jetty",
+                "sv": "Bredvid bryggan"
+              }
+            ],
+            [
+              {
+                "en": "How many at first?",
+                "sv": "Hur många från början?"
+              },
+              {
+                "en": "Four ropes",
+                "sv": "Fyra rep"
+              }
+            ],
+            [
+              {
+                "en": "What happened last?",
+                "sv": "Vad hände sist?"
+              },
+              {
+                "en": "Mira carried a rope aboard.",
+                "sv": "Mira bar ombord ett rep."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.story-clues.track.text"
+        },
+        {
+          "id": "story-clues-track-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mira set a blue crate beside the jetty.",
+                  "sv": "Mira ställde en blå låda bredvid bryggan."
+                },
+                {
+                  "en": "She counted four ropes inside.",
+                  "sv": "Hon räknade fyra rep i lådan."
+                },
+                {
+                  "en": "Then she carried one rope onto the boat.",
+                  "sv": "Sedan bar hon ombord ett rep."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The blue crate tells what she set down. Beside the jetty tells where.",
+            "sv": "”En blå låda” talar om vad Mira ställde ner. ”Bredvid bryggan” talar om var."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The blue crate tells what she set down. Beside the jetty tells where.",
+                "sv": "”En blå låda” talar om vad Mira ställde ner. ”Bredvid bryggan” talar om var."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Use then to place the last action after the count.",
+                "sv": "Ordet ”sedan” visar att Mira bar ombord repet efter att hon hade räknat repen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "story-clues-track-work-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What happened just before she carried a rope aboard?",
+              "sv": "Vad hände precis innan hon bar ombord ett rep?"
+            },
+            "options": [
+              {
+                "en": "She set down the crate.",
+                "sv": "Hon ställde ner lådan."
+              },
+              {
+                "en": "She counted the ropes.",
+                "sv": "Hon räknade repen."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.story-clues.track.text"
+          },
+          "why": "story-clues-track-work",
+          "feedback": {
+            "en": "Find the exact detail. Follow the actions in the order they happen.",
+            "sv": "Leta efter detaljen som svarar på frågan. Lägg märke till i vilken ordning saker händer."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mira set a blue crate beside the jetty.",
+                  "sv": "Mira ställde en blå låda bredvid bryggan."
+                },
+                {
+                  "en": "She counted four ropes inside.",
+                  "sv": "Hon räknade fyra rep i lådan."
+                },
+                {
+                  "en": "Then she carried one rope onto the boat.",
+                  "sv": "Sedan bar hon ombord ett rep."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.story-clues.track.text"
+        },
+        {
+          "id": "story-clues-track-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "story-clues-track-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Sam found a loose wheel. He fetched a spanner, then tightened the nut. What did Sam do before tightening the nut?",
+              "sv": "Sam hittade ett löst hjul. Han hämtade en skiftnyckel och drog sedan åt muttern. Vad gjorde Sam innan han drog åt muttern?"
+            },
+            "options": [
+              {
+                "en": "He fetched a spanner.",
+                "sv": "Han hämtade en skiftnyckel."
+              },
+              {
+                "en": "He tightened the nut.",
+                "sv": "Han drog åt muttern."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.story-clues.track.text"
+          },
+          "feedback": {
+            "en": "Find the exact detail. Follow the actions in the order they happen.",
+            "sv": "Leta efter detaljen som svarar på frågan. Lägg märke till i vilken ordning saker händer."
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.story-clues.track.text"
+        },
+        {
+          "id": "story-clues-track-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which words help you follow the order of events?",
+            "sv": "Vilka ord visar i vilken ordning saker händer?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.story-clues.track.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.story-clues.track.text",
+        "en": "Mira set a blue crate beside the jetty. She counted four ropes inside. Then she carried one rope onto the boat.\n\nSam found a loose wheel. He fetched a spanner, then tightened the nut.",
+        "sv": "Mira ställde en blå låda bredvid bryggan. Hon räknade fyra rep i lådan. Sedan bar hon ombord ett rep.\n\nSam hittade ett löst hjul. Han hämtade en skiftnyckel och drog sedan åt muttern."
+      }
+    },
+    {
+      "id": "reading.read-comp.story-clues.infer",
+      "subject": "reading",
+      "unit": "reading.read-comp.story-clues",
+      "skills": [
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Read what actions suggest",
+        "sv": "Handlingar som ledtrådar"
+      },
+      "summary": {
+        "en": "Link an action to what just happened. Then infer a feeling, motive or trait.",
+        "sv": "Tänk på vad som nyss hände. Det personen gör kan visa hur personen känner sig, vad personen vill eller hur personen brukar vara."
+      },
+      "beats": [
+        {
+          "id": "story-clues-infer-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Lea heard the wind rattle the model sail.",
+                  "sv": "Lea hörde hur modellens segel fladdrade i vinden."
+                },
+                {
+                  "en": "“It’ll hold,” said Bo, but he tucked a spare clip into her bag.",
+                  "sv": "”Det håller”, sa Bo, men han stoppade en extra klämma i hennes väska."
+                },
+                {
+                  "en": "Lea grinned when the sail stayed up.",
+                  "sv": "Lea log när seglet satt kvar."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Link an action to what just happened. Then infer a feeling, motive or trait.",
+                "sv": "Tänk på vad som nyss hände. Det personen gör kan visa hur personen känner sig, vad personen vill eller hur personen brukar vara."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Bo sounds sure. His spare clip shows he still plans to help.",
+                "sv": "Bo låter säker. Den extra klämman visar att han ändå tänker hjälpa till."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read what actions suggest",
+                "sv": "Handlingar som ledtrådar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A character can show a feeling without naming it. Look at what the person does and ask what could explain it.",
+                "sv": "En person kan visa en känsla utan att säga vad den heter. Se vad personen gör och fundera på varför."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Clue and inference",
+                "sv": "Ledtråd och slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A clue is a detail that helps you work something out. Wet footprints lead inside, so you might infer that someone just came in from the rain.",
+                "sv": "En ledtråd är en detalj som hjälper dig att förstå något. Våta fotspår leder in, så du kan dra slutsatsen att någon just kom in från regnet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Wet footprints",
+                      "sv": "Våta fotspår"
+                    },
+                    {
+                      "en": "Rain outside",
+                      "sv": "Regn ute"
+                    },
+                    {
+                      "en": "Someone came in",
+                      "sv": "Någon kom in"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.clues.infer"
+          ]
+        },
+        {
+          "id": "story-clues-infer-model-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does Bo’s spare clip suggest?",
+              "sv": "Vad kan du förstå av att Bo packar ner en extra klämma?"
+            },
+            "options": [
+              {
+                "en": "He wants to help if the sail slips.",
+                "sv": "Han vill hjälpa till om seglet lossnar."
+              },
+              {
+                "en": "He wants to take the sail down.",
+                "sv": "Han vill ta ner seglet."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.story-clues.infer.text"
+          },
+          "why": "story-clues-infer-model",
+          "feedback": {
+            "en": "Link an action to what just happened. Then infer a feeling, motive or trait.",
+            "sv": "Tänk på vad som nyss hände. Det personen gör kan visa hur personen känner sig, vad personen vill eller hur personen brukar vara."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Lea heard the wind rattle the model sail.",
+                  "sv": "Lea hörde hur modellens segel fladdrade i vinden."
+                },
+                {
+                  "en": "“It’ll hold,” said Bo, but he tucked a spare clip into her bag.",
+                  "sv": "”Det håller”, sa Bo, men han stoppade en extra klämma i hennes väska."
+                },
+                {
+                  "en": "Lea grinned when the sail stayed up.",
+                  "sv": "Lea log när seglet satt kvar."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.story-clues.infer.text"
+        },
+        {
+          "id": "story-clues-infer-match",
+          "type": "match",
+          "skill": "read-comp.clues.infer",
+          "pairs": [
+            [
+              {
+                "en": "Tucking in a spare clip",
+                "sv": "Stoppar ner en extra klämma"
+              },
+              {
+                "en": "Quiet support",
+                "sv": "Hjälper till utan att säga något"
+              }
+            ],
+            [
+              {
+                "en": "Grinning at the sail",
+                "sv": "Ler när seglet sitter kvar"
+              },
+              {
+                "en": "Pleased with the result",
+                "sv": "Nöjd med resultatet"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.story-clues.infer.text"
+        },
+        {
+          "id": "story-clues-infer-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Lea heard the wind rattle the model sail.",
+                  "sv": "Lea hörde hur modellens segel fladdrade i vinden."
+                },
+                {
+                  "en": "“It’ll hold,” said Bo, but he tucked a spare clip into her bag.",
+                  "sv": "”Det håller”, sa Bo, men han stoppade en extra klämma i hennes väska."
+                },
+                {
+                  "en": "Lea grinned when the sail stayed up.",
+                  "sv": "Lea log när seglet satt kvar."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Bo sounds sure. His spare clip shows he still plans to help.",
+            "sv": "Bo låter säker. Den extra klämman visar att han ändå tänker hjälpa till."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Bo sounds sure. His spare clip shows he still plans to help.",
+                "sv": "Bo låter säker. Den extra klämman visar att han ändå tänker hjälpa till."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Now link Lea’s grin to the sail staying up.",
+                "sv": "Seglet sitter kvar och Lea ler. Hennes leende ger en ledtråd till hur hon känner sig."
+              }
+            }
+          ]
+        },
+        {
+          "id": "story-clues-infer-work-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the passage. How does Lea probably feel?",
+              "sv": "Läs i texten. Hur tror du att Lea känner sig?"
+            },
+            "options": [
+              {
+                "en": "Worried that the sail will fall",
+                "sv": "Orolig för att seglet ska falla ner"
+              },
+              {
+                "en": "Pleased that the sail held",
+                "sv": "Nöjd med att seglet höll"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.story-clues.infer.text"
+          },
+          "why": "story-clues-infer-work",
+          "feedback": {
+            "en": "Link an action to what just happened. Then infer a feeling, motive or trait.",
+            "sv": "Tänk på vad som nyss hände. Det personen gör kan visa hur personen känner sig, vad personen vill eller hur personen brukar vara."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Lea heard the wind rattle the model sail.",
+                  "sv": "Lea hörde hur modellens segel fladdrade i vinden."
+                },
+                {
+                  "en": "“It’ll hold,” said Bo, but he tucked a spare clip into her bag.",
+                  "sv": "”Det håller”, sa Bo, men han stoppade en extra klämma i hennes väska."
+                },
+                {
+                  "en": "Lea grinned when the sail stayed up.",
+                  "sv": "Lea log när seglet satt kvar."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.story-clues.infer.text"
+        },
+        {
+          "id": "story-clues-infer-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "story-clues-infer-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Max’s model bridge sags twice. He checks the joints and tries again. What trait fits?",
+              "sv": "Max modellbro bågnar två gånger. Han undersöker fogarna och försöker igen. Vad säger det om Max?"
+            },
+            "options": [
+              {
+                "en": "Determined",
+                "sv": "Uthållig"
+              },
+              {
+                "en": "Careless",
+                "sv": "Slarvig"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.story-clues.infer.text"
+          },
+          "feedback": {
+            "en": "Link an action to what just happened. Then infer a feeling, motive or trait.",
+            "sv": "Tänk på vad som nyss hände. Det personen gör kan visa hur personen känner sig, vad personen vill eller hur personen brukar vara."
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.story-clues.infer.text"
+        },
+        {
+          "id": "story-clues-infer-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What action can show support without a character saying it?",
+            "sv": "Hur kan en person visa att hen vill hjälpa till utan att säga det?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.story-clues.infer.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.story-clues.infer.text",
+        "en": "Lea heard the wind rattle the model sail. “It’ll hold,” said Bo, but he tucked a spare clip into her bag. Lea grinned when the sail stayed up.\n\nMax’s model bridge sags twice. He checks the joints and tries again.",
+        "sv": "Lea hörde hur modellens segel fladdrade i vinden. ”Det håller”, sa Bo, men han stoppade en extra klämma i hennes väska. Lea log när seglet satt kvar.\n\nMax modellbro bågnar två gånger. Han undersöker fogarna och försöker igen."
+      }
+    },
+    {
+      "id": "reading.read-comp.story-clues.meaning",
+      "subject": "reading",
+      "unit": "reading.read-comp.story-clues",
+      "skills": [
+        "read-vocab.context.simple",
+        "read-comp.ideas.main"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 4,
+      "prerequisites": [],
+      "title": {
+        "en": "Use word clues and find the message",
+        "sv": "Ledtrådar till budskapet"
+      },
+      "summary": {
+        "en": "Use nearby words to test a meaning. Use the character’s choices and result to find the message.",
+        "sv": "Använd orden runt omkring för att pröva vad ordet kan betyda. Tänk på vad personen gör och hur det går för att hitta berättelsens budskap."
+      },
+      "beats": [
+        {
+          "id": "story-clues-meaning-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A model boat veered left and bumped the bank.",
+                  "sv": "En modellbåt girade åt vänster och stötte till strandkanten."
+                },
+                {
+                  "en": "Kim watched the rudder and shifted it a little.",
+                  "sv": "Kim tittade på rodret och justerade det lite."
+                },
+                {
+                  "en": "On the next launch, the boat stayed in the channel.",
+                  "sv": "Vid nästa sjösättning höll sig båten i rännan."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use nearby words to test a meaning. Use the character’s choices and result to find the message.",
+                "sv": "Använd orden runt omkring för att pröva vad ordet kan betyda. Tänk på vad personen gör och hur det går för att hitta berättelsens budskap."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Left and bumped the bank help explain veered. The boat turned aside.",
+                "sv": "Orden ”åt vänster” och ”stötte till strandkanten” ger ledtrådar till vad ”girade” betyder. Båten svängde åt sidan."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Use word clues and find the message",
+                "sv": "Ledtrådar till budskapet"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Picture the scene as you read. Nearby words help you choose the meaning that fits.",
+                "sv": "Tänk dig hur det ser ut när du läser. Orden runt omkring hjälper dig att välja rätt betydelse."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Context clues",
+                "sv": "Ledtrådar i texten"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The path was narrow, so we had to walk one behind the other.” The last part helps you work out that narrow means there was little room across.",
+                "sv": "”Stigen var smal, så vi fick gå på led.” Slutet hjälper dig att förstå att smal betyder att det är ont om plats på bredden."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Narrow → single file",
+                      "sv": "Smalt → gå på led"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-vocab.context.simple"
+          ]
+        },
+        {
+          "id": "story-clues-meaning-model-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the passage. What does veered suggest here?",
+              "sv": "Läs i texten. Vad betyder girade här?"
+            },
+            "options": [
+              {
+                "en": "Changed direction",
+                "sv": "Bytte riktning"
+              },
+              {
+                "en": "Sank below the surface",
+                "sv": "Sjönk under ytan"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.story-clues.meaning.text"
+          },
+          "why": "story-clues-meaning-model",
+          "feedback": {
+            "en": "Use nearby words to test a meaning. Use the character’s choices and result to find the message.",
+            "sv": "Använd orden runt omkring för att pröva vad ordet kan betyda. Tänk på vad personen gör och hur det går för att hitta berättelsens budskap."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A model boat veered left and bumped the bank.",
+                  "sv": "En modellbåt girade åt vänster och stötte till strandkanten."
+                },
+                {
+                  "en": "Kim watched the rudder and shifted it a little.",
+                  "sv": "Kim tittade på rodret och justerade det lite."
+                },
+                {
+                  "en": "On the next launch, the boat stayed in the channel.",
+                  "sv": "Vid nästa sjösättning höll sig båten i rännan."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.story-clues.meaning.text"
+        },
+        {
+          "id": "story-clues-meaning-match",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "pairs": [
+            [
+              {
+                "en": "Rudder shifted",
+                "sv": "Kim justerade rodret"
+              },
+              {
+                "en": "Choice that changed the result",
+                "sv": "Valet som ändrade resultatet"
+              }
+            ],
+            [
+              {
+                "en": "The boat stayed in the channel.",
+                "sv": "Båten höll sig i rännan."
+              },
+              {
+                "en": "Result of the adjustment",
+                "sv": "Resultat av justeringen"
+              }
+            ]
+          ],
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.story-clues.meaning.text"
+        },
+        {
+          "id": "story-clues-meaning-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A model boat veered left and bumped the bank.",
+                  "sv": "En modellbåt girade åt vänster och stötte till strandkanten."
+                },
+                {
+                  "en": "Kim watched the rudder and shifted it a little.",
+                  "sv": "Kim tittade på rodret och justerade det lite."
+                },
+                {
+                  "en": "On the next launch, the boat stayed in the channel.",
+                  "sv": "Vid nästa sjösättning höll sig båten i rännan."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Left and bumped the bank help explain veered. The boat turned aside.",
+            "sv": "Orden ”åt vänster” och ”stötte till strandkanten” ger ledtrådar till vad ”girade” betyder. Båten svängde åt sidan."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Left and bumped the bank help explain veered. The boat turned aside.",
+                "sv": "Orden ”åt vänster” och ”stötte till strandkanten” ger ledtrådar till vad ”girade” betyder. Båten svängde åt sidan."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Turn Kim’s choice and its result into a message.",
+                "sv": "Kims val och det som händer sedan ger ledtrådar till berättelsens budskap."
+              }
+            }
+          ]
+        },
+        {
+          "id": "story-clues-meaning-work-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which message fits the whole passage?",
+              "sv": "Vilket budskap passar bäst med hela texten?"
+            },
+            "options": [
+              {
+                "en": "Boats belong on display.",
+                "sv": "Båtar hör hemma i en monter."
+              },
+              {
+                "en": "Watching closely can help you fix a problem.",
+                "sv": "Att titta noga kan hjälpa dig att lösa ett problem."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.story-clues.meaning.text"
+          },
+          "why": "story-clues-meaning-work",
+          "feedback": {
+            "en": "Use nearby words to test a meaning. Use the character’s choices and result to find the message.",
+            "sv": "Använd orden runt omkring för att pröva vad ordet kan betyda. Tänk på vad personen gör och hur det går för att hitta berättelsens budskap."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A model boat veered left and bumped the bank.",
+                  "sv": "En modellbåt girade åt vänster och stötte till strandkanten."
+                },
+                {
+                  "en": "Kim watched the rudder and shifted it a little.",
+                  "sv": "Kim tittade på rodret och justerade det lite."
+                },
+                {
+                  "en": "On the next launch, the boat stayed in the channel.",
+                  "sv": "Vid nästa sjösättning höll sig båten i rännan."
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.story-clues.meaning.text"
+        },
+        {
+          "id": "story-clues-meaning-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "story-clues-meaning-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The dinghy veered at the buoy and headed towards the jetty. What does “veered” mean?",
+              "sv": "Jollen girade vid bojen och fortsatte mot bryggan. Vad betyder ”girade”?"
+            },
+            "options": [
+              {
+                "en": "It changed direction.",
+                "sv": "Den bytte riktning."
+              },
+              {
+                "en": "It spun around.",
+                "sv": "Den snurrade runt."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.story-clues.meaning.text"
+          },
+          "feedback": {
+            "en": "Use nearby words to test a meaning. Use the character’s choices and result to find the message.",
+            "sv": "Använd orden runt omkring för att pröva vad ordet kan betyda. Tänk på vad personen gör och hur det går för att hitta berättelsens budskap."
+          },
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.story-clues.meaning.text"
+        },
+        {
+          "id": "story-clues-meaning-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can the ending help you find a story’s message?",
+            "sv": "Hur kan slutet hjälpa dig att hitta berättelsens budskap?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-vocab.context.simple"
+          ],
+          "passageId": "reading.read-comp.story-clues.meaning.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.story-clues.meaning.text",
+        "en": "A model boat veered left and bumped the bank. Kim watched the rudder and shifted it a little. On the next launch, the boat stayed in the channel.\n\nThe dinghy veered at the buoy and headed towards the jetty.",
+        "sv": "En modellbåt girade åt vänster och stötte till strandkanten. Kim tittade på rodret och justerade det lite. Vid nästa sjösättning höll sig båten i rännan.\n\nJollen girade vid bojen och fortsatte mot bryggan."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "2-10",
+      "lessons": [
+        "reading.read-comp.story-clues.track",
+        "reading.read-comp.story-clues.infer",
+        "reading.read-comp.story-clues.meaning"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "2-10",
+      "q": 0,
+      "beat": "story-clues-track-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-10",
+      "q": 1,
+      "beat": "story-clues-track-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-10",
+      "q": 2,
+      "beat": "story-clues-track-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "2-10",
+      "q": 3,
+      "beat": "story-clues-infer-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "2-10",
+      "q": 4,
+      "beat": "story-clues-infer-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "2-10",
+      "q": 5,
+      "beat": "story-clues-infer-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "2-10",
+      "q": 6,
+      "beat": "story-clues-infer-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "2-10",
+      "q": 7,
+      "beat": "story-clues-meaning-work",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "2-10",
+      "q": 8,
+      "beat": "story-clues-track-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "2-10",
+      "q": 9,
+      "beat": "story-clues-infer-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "2-10",
+      "q": 10,
+      "beat": "story-clues-meaning-work",
+      "skill": "read-comp.ideas.main"
+    },
+    {
+      "mission": "2-10",
+      "q": 11,
+      "beat": "story-clues-track-work",
+      "skill": "read-comp.detail.locate"
+    }
+  ]
+}

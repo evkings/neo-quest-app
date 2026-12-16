@@ -1,0 +1,1703 @@
+{
+  "unit": "day3.logic",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day3.logic.pattern-machines",
+      "subject": "maths",
+      "unit": "day3.logic",
+      "level": 7,
+      "minutes": 40,
+      "skills": [
+        "number.sequences.nthTerm",
+        "operations.expressions.substitute"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Pattern Machines",
+        "sv": "Mönstermaskiner"
+      },
+      "summary": {
+        "en": "Test rules, run number machines and work backwards from the output.",
+        "sv": "Pröva olika regler i talmaskinerna. Utgå från talet som kommer ut och räkna baklänges."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day3.logic.pattern-machines.inputs",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day3.logic.pattern-machines.sort",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day3.logic.pattern-machines.practice-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day3.logic.pattern-machines.boss-forwards",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day3.logic.pattern-machines.inputs",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Input 2",
+                  "sv": "In 2"
+                },
+                {
+                  "en": "+ 5",
+                  "sv": "+ 5"
+                },
+                {
+                  "en": "Output 7",
+                  "sv": "Ut 7"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A pattern machine follows the same rule for every input. An add-five machine turns 2 into 7.",
+                "sv": "En mönstermaskin använder samma regel för varje tal du matar in. Om regeln är att lägga till fem blir 2 till 7."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Test the rule on two rows. Input 4 gives 9. Input 8 gives 13.",
+                "sv": "Pröva regeln på två rader. Talet 4 ger 9. Talet 8 ger 13."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Crack the machine’s rule",
+                "sv": "Knäck maskinens regel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "The number going in is the input and the number coming out is the output. Find the rule between them to predict the next result or recover a missing number.",
+                "sv": "Talet du matar in kallas indata och talet du får ut kallas utdata. Med regeln kan du räkna ut nästa svar eller lista ut vilket tal som saknas."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2 → 7",
+                      "sv": "2 → 7"
+                    },
+                    {
+                      "en": "7 → 12",
+                      "sv": "7 → 12"
+                    },
+                    {
+                      "en": "12 → ?",
+                      "sv": "12 → ?"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "pattern",
+                    "params": {
+                      "values": [
+                        2,
+                        7,
+                        12
+                      ]
+                    }
+                  }
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day3/pm-machine.webp",
+                  "alt": {
+                    "en": "A number machine: input in, output out",
+                    "sv": "En talmaskin: in går indata, ut kommer utdata"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Inputs and outputs",
+                "sv": "In och ut"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A pattern machine follows the same rule for every input. Adding five turns 2 into 7, 4 into 9 and 8 into 13.",
+                "sv": "En mönstermaskin följer samma regel för varje tal du matar in. Lägg till fem så blir 2 till 7, 4 till 9 och 8 till 13."
+              },
+              "visual": {
+                "type": "number-machine",
+                "params": {
+                  "input": 2,
+                  "steps": [
+                    "+5"
+                  ],
+                  "output": 7
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "input"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/pm-machine.webp",
+              "alt": {
+                "en": "A number machine: input in, output out",
+                "sv": "En talmaskin: in går indata, ut kommer utdata"
+              }
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.order",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Input 3",
+                  "sv": "In 3"
+                },
+                {
+                  "en": "× 2",
+                  "sv": "× 2"
+                },
+                {
+                  "en": "+ 4",
+                  "sv": "+ 4"
+                },
+                {
+                  "en": "Output 10",
+                  "sv": "Ut 10"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A two-step machine does each step in order. Double 3, then add 4. The output is 10.",
+                "sv": "Maskinen räknar i två steg. Dubbla 3 och lägg sedan till 4. Ut kommer 10."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Try reversing the order. Add 4, then double. The output is 14. Order matters.",
+                "sv": "Prova omvänd ordning. Lägg till 4 och dubbla sedan. Ut kommer 14. Ordningen spelar roll."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Two steps",
+                "sv": "Två steg"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Order matters in a two-step rule. Double 3, then add 4 to get 10. Add 4 first and then double to get 14.",
+                "sv": "Ordningen spelar roll i en regel med två steg. Dubbla 3 och lägg till 4 så får du 10. Lägg till 4 först och dubbla sedan så får du 14."
+              },
+              "visual": {
+                "type": "number-machine",
+                "params": {
+                  "input": 3,
+                  "steps": [
+                    "×2",
+                    "+4"
+                  ],
+                  "output": 10
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "operation-order"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 3,
+              "steps": [
+                "×2",
+                "+4"
+              ],
+              "output": 10
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.reverse",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Output 17",
+                  "sv": "Ut 17"
+                },
+                {
+                  "en": "− 2",
+                  "sv": "− 2"
+                },
+                {
+                  "en": "÷ 3",
+                  "sv": "÷ 3"
+                },
+                {
+                  "en": "Input 5",
+                  "sv": "In 5"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "To undo multiply by 3 then add 2, undo the add first. If the output is 17, subtract 2 to get 15.",
+                "sv": "Maskinen multiplicerar med 3 och lägger sedan till 2. När du räknar baklänges drar du bort 2 först. Om talet ut är 17 får du 15."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide 15 by 3 to recover 5. Check by running 5 forwards: 5 × 3 + 2 = 17.",
+                "sv": "Dividera 15 med 3 så får du 5. Kontrollera framlänges: 5 × 3 + 2 = 17."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Work backwards",
+                "sv": "Räkna baklänges"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An inverse operation undoes a step, like subtracting 7 after adding 7. To undo × 3 then + 2, reverse the order. From 17 subtract 2 to get 15, then divide by 3 to recover 5.",
+                "sv": "En omvänd räkneoperation tar dig tillbaka, som att dra bort 7 efter att ha lagt till 7. Ångra × 3 följt av + 2 baklänges. Dra bort 2 från 17 och dela sedan 15 med 3 för att få 5."
+              },
+              "visual": {
+                "type": "number-machine",
+                "params": {
+                  "input": 5,
+                  "steps": [
+                    "×3",
+                    "+2"
+                  ],
+                  "output": 17,
+                  "reverse": true
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "inverse"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 5,
+              "steps": [
+                "×3",
+                "+2"
+              ],
+              "output": 17,
+              "reverse": true
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 → 5",
+                  "sv": "1 → 5"
+                },
+                {
+                  "en": "2 → 8",
+                  "sv": "2 → 8"
+                },
+                {
+                  "en": "4 → 14",
+                  "sv": "4 → 14"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "One more in gives three more out. Try tripling 1, then adding 2 to reach 5. The same rule gives 8 and 14.",
+                "sv": "Ett steg in ger tre steg ut. Tredubbla 1 och lägg till 2 för att få 5. Samma regel ger 8 och 14."
+              },
+              "card": {
+                "heading": {
+                  "en": "Check every row",
+                  "sv": "Kontrollera varje rad"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            }
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 1,
+              "steps": [
+                "×3",
+                "+2"
+              ],
+              "output": 5
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.sort",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "1 → 4",
+              "sv": "1 → 4"
+            },
+            {
+              "en": "3 → 9",
+              "sv": "3 → 9"
+            },
+            {
+              "en": "4 → 9",
+              "sv": "4 → 9"
+            },
+            {
+              "en": "4 → 7",
+              "sv": "4 → 7"
+            },
+            {
+              "en": "5 → 15",
+              "sv": "5 → 15"
+            },
+            {
+              "en": "6 → 13",
+              "sv": "6 → 13"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Add 3",
+              "sv": "Lägg till 3"
+            },
+            {
+              "en": "Multiply by 3",
+              "sv": "Multiplicera med 3"
+            },
+            {
+              "en": "Double, add 1",
+              "sv": "Dubbla, lägg till 1"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "Each pair fits its machine.",
+            "sv": "Varje talpar passar sin maskin."
+          },
+          "uses": [
+            "input",
+            "operation-order"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/pm-detective.webp",
+              "alt": {
+                "en": "Cracking the machine's rule",
+                "sv": "Knäck maskinens regel"
+              }
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.switchboard",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Set the switches by testing each rule.",
+            "sv": "Ställ in reglagen genom att pröva varje regel."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which rule fits 2 → 6 and 5 → 9?",
+                  "sv": "Vilken regel passar 2 → 6 och 5 → 9?"
+                },
+                "options": [
+                  {
+                    "en": "× 3",
+                    "sv": "× 3"
+                  },
+                  {
+                    "en": "× 2",
+                    "sv": "× 2"
+                  },
+                  {
+                    "en": "+ 4",
+                    "sv": "+ 4"
+                  }
+                ],
+                "answer": 2,
+                "visual": {
+                  "type": "number-machine",
+                  "params": {
+                    "input": 2,
+                    "steps": [
+                      "?"
+                    ],
+                    "output": 6
+                  }
+                },
+                "feedback": {
+                  "en": "Both outputs are four more than the input.",
+                  "sv": "Båda svaren är fyra större än talen du började med."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which rule fits 2 → 5 and 4 → 9?",
+                  "sv": "Vilken regel passar 2 → 5 och 4 → 9?"
+                },
+                "options": [
+                  {
+                    "en": "× 2 then + 1",
+                    "sv": "× 2 och sedan + 1"
+                  },
+                  {
+                    "en": "+ 3",
+                    "sv": "+ 3"
+                  },
+                  {
+                    "en": "× 3 then − 1",
+                    "sv": "× 3 och sedan − 1"
+                  }
+                ],
+                "answer": 0,
+                "visual": {
+                  "type": "number-machine",
+                  "params": {
+                    "input": 4,
+                    "steps": [
+                      "?"
+                    ],
+                    "output": 9
+                  }
+                },
+                "feedback": {
+                  "en": "Double the input and add one. This works for both pairs.",
+                  "sv": "Dubbla talet och lägg till ett. Det fungerar för båda talparen."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Start at 4. Add 2, then multiply by 3. Find the output.",
+                  "sv": "Börja med 4. Lägg till 2 och multiplicera sedan med 3. Vad kommer ut?"
+                },
+                "options": [
+                  {
+                    "en": "14",
+                    "sv": "14"
+                  },
+                  {
+                    "en": "18",
+                    "sv": "18"
+                  },
+                  {
+                    "en": "26",
+                    "sv": "26"
+                  }
+                ],
+                "answer": 1,
+                "visual": {
+                  "type": "number-machine",
+                  "params": {
+                    "input": 4,
+                    "steps": [
+                      "+2",
+                      "×3"
+                    ]
+                  }
+                },
+                "feedback": {
+                  "en": "Add first to get six, then multiply six by three.",
+                  "sv": "Addera först så får du sex. Multiplicera sedan sex med tre."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "A machine adds 7. The output is 16. Find the input.",
+                  "sv": "En maskin lägger till 7. Ut kommer 16. Vilket tal gick in?"
+                },
+                "options": [
+                  {
+                    "en": "9",
+                    "sv": "9"
+                  },
+                  {
+                    "en": "12",
+                    "sv": "12"
+                  },
+                  {
+                    "en": "23",
+                    "sv": "23"
+                  }
+                ],
+                "answer": 0,
+                "visual": {
+                  "type": "number-machine",
+                  "params": {
+                    "steps": [
+                      "+7"
+                    ],
+                    "output": 16,
+                    "reverse": true
+                  }
+                },
+                "feedback": {
+                  "en": "Undo the addition by subtracting seven from sixteen.",
+                  "sv": "Ta bort sju från sexton för att få talet du började med."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/pm-switchboard.webp",
+              "alt": {
+                "en": "The machine's switchboard",
+                "sv": "Maskinens kopplingsbord"
+              }
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-1",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Multiply by 2, then add 1. What is the output for 3?",
+              "sv": "Multiplicera med 2 och lägg till 1. Vad blir resultatet om du börjar med 3?"
+            },
+            "answer": 7,
+            "hint": {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            }
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            },
+            {
+              "en": "3 × 2 + 1 = 7",
+              "sv": "3 × 2 + 1 = 7"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 3,
+              "steps": [
+                "×2",
+                "+1"
+              ]
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-2",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Multiply by 3, then add 2. What is the output for 4?",
+              "sv": "Multiplicera med 3 och lägg till 2. Vad blir resultatet om du börjar med 4?"
+            },
+            "answer": 14,
+            "hint": {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            }
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            },
+            {
+              "en": "4 × 3 + 2 = 14",
+              "sv": "4 × 3 + 2 = 14"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 4,
+              "steps": [
+                "×3",
+                "+2"
+              ]
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.add-six",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine adds 6. Put in 8. What comes out?",
+              "sv": "En maskin lägger till 6. Sätt in 8. Vad kommer ut?"
+            },
+            "answer": 14,
+            "hint": {
+              "en": "Start with the number you put into the machine. Add the amount in its rule.",
+              "sv": "Börja med talet som går in i maskinen. Lägg till det som står i regeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "Begin at 8.",
+              "sv": "Börja på 8."
+            },
+            {
+              "en": "Count six more.",
+              "sv": "Räkna sex steg till."
+            },
+            {
+              "en": "8 + 6 = 14.",
+              "sv": "8 + 6 = 14."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.inputs",
+          "uses": [
+            "input"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 8,
+              "steps": [
+                "+6"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-3",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Multiply by 4, then add 3. What is the output for 5?",
+              "sv": "Multiplicera med 4 och lägg till 3. Vad blir resultatet om du börjar med 5?"
+            },
+            "answer": 23,
+            "hint": {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            }
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            },
+            {
+              "en": "5 × 4 + 3 = 23",
+              "sv": "5 × 4 + 3 = 23"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 5,
+              "steps": [
+                "×4",
+                "+3"
+              ]
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-4",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Multiply by 2, then add 4. What is the output for 6?",
+              "sv": "Multiplicera med 2 och lägg till 4. Vad blir resultatet om du börjar med 6?"
+            },
+            "answer": 16,
+            "hint": {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            }
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            },
+            {
+              "en": "6 × 2 + 4 = 16",
+              "sv": "6 × 2 + 4 = 16"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 6,
+              "steps": [
+                "×2",
+                "+4"
+              ]
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-5",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Multiply by 3, then add 5. What is the output for 7?",
+              "sv": "Multiplicera med 3 och lägg till 5. Vad blir resultatet om du börjar med 7?"
+            },
+            "answer": 26,
+            "hint": {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            },
+            {
+              "en": "7 × 3 + 5 = 26",
+              "sv": "7 × 3 + 5 = 26"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 7,
+              "steps": [
+                "×3",
+                "+5"
+              ]
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-6",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Multiply by 4, then add 1. What is the output for 8?",
+              "sv": "Multiplicera med 4 och lägg till 1. Vad blir resultatet om du börjar med 8?"
+            },
+            "answer": 33,
+            "hint": {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            },
+            {
+              "en": "8 × 4 + 1 = 33",
+              "sv": "8 × 4 + 1 = 33"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 8,
+              "steps": [
+                "×4",
+                "+1"
+              ]
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.two-switches",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 2, then adds 5. Put in 6. What comes out?",
+              "sv": "En maskin multiplicerar med 2 och lägger till 5. Sätt in 6. Vad kommer ut?"
+            },
+            "answer": 17,
+            "hint": {
+              "en": "Start with 6 × 2. Then add 5.",
+              "sv": "Börja med 6 × 2. Lägg sedan till 5."
+            }
+          },
+          "hints": [
+            {
+              "en": "Follow the steps in the order shown.",
+              "sv": "Följ stegen i den ordning som står."
+            },
+            {
+              "en": "Start with 6 × 2. Then add 5.",
+              "sv": "Börja med 6 × 2. Lägg sedan till 5."
+            },
+            {
+              "en": "6 × 2 + 5 = 17.",
+              "sv": "6 × 2 + 5 = 17."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example",
+          "uses": [
+            "input",
+            "operation-order"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 6,
+              "steps": [
+                "×2",
+                "+5"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-7",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Multiply by 2, then add 2. What is the output for 9?",
+              "sv": "Multiplicera med 2 och lägg till 2. Vad blir resultatet om du börjar med 9?"
+            },
+            "answer": 20,
+            "hint": {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Multiply first.",
+              "sv": "Multiplicera först."
+            },
+            {
+              "en": "9 × 2 + 2 = 20",
+              "sv": "9 × 2 + 2 = 20"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 9,
+              "steps": [
+                "×2",
+                "+2"
+              ]
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-8",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 3, then adds 3. The output is 33. What was the input?",
+              "sv": "En maskin multiplicerar med 3 och lägger till 3. Resultatet är 33. Vilket tal började du med?"
+            },
+            "answer": 10,
+            "hint": {
+              "en": "Work backwards from the output. Undo what the machine adds before you divide.",
+              "sv": "Börja med resultatet. Dra bort det tal som maskinen lägger till innan du delar."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Work backwards. Subtract first.",
+              "sv": "Räkna baklänges. Börja med att subtrahera."
+            },
+            {
+              "en": "(33 − 3) ÷ 3 = 10",
+              "sv": "(33 − 3) ÷ 3 = 10"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "steps": [
+                "×3",
+                "+3"
+              ],
+              "output": 33,
+              "reverse": true
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-9",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 4, then adds 4. The output is 48. What was the input?",
+              "sv": "En maskin multiplicerar med 4 och lägger till 4. Resultatet är 48. Vilket tal började du med?"
+            },
+            "answer": 11,
+            "hint": {
+              "en": "Work backwards from the output. Undo what the machine adds before you divide.",
+              "sv": "Börja med resultatet. Dra bort det tal som maskinen lägger till innan du delar."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Work backwards. Subtract first.",
+              "sv": "Räkna baklänges. Börja med att subtrahera."
+            },
+            {
+              "en": "(48 − 4) ÷ 4 = 11",
+              "sv": "(48 − 4) ÷ 4 = 11"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "steps": [
+                "×4",
+                "+4"
+              ],
+              "output": 48,
+              "reverse": true
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-10",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 2, then adds 5. The output is 29. What was the input?",
+              "sv": "En maskin multiplicerar med 2 och lägger till 5. Resultatet är 29. Vilket tal började du med?"
+            },
+            "answer": 12,
+            "hint": {
+              "en": "Work backwards from the output. Undo what the machine adds before you divide.",
+              "sv": "Börja med resultatet. Dra bort det tal som maskinen lägger till innan du delar."
+            }
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Work backwards. Subtract first.",
+              "sv": "Räkna baklänges. Börja med att subtrahera."
+            },
+            {
+              "en": "(29 − 5) ÷ 2 = 12",
+              "sv": "(29 − 5) ÷ 2 = 12"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "steps": [
+                "×2",
+                "+5"
+              ],
+              "output": 29,
+              "reverse": true
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-11",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 3, then adds 1. The output is 40. What was the input?",
+              "sv": "En maskin multiplicerar med 3 och lägger till 1. Resultatet är 40. Vilket tal började du med?"
+            },
+            "answer": 13,
+            "hint": {
+              "en": "Work backwards from the output. Undo what the machine adds before you divide.",
+              "sv": "Börja med resultatet. Dra bort det tal som maskinen lägger till innan du delar."
+            }
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Work backwards. Subtract first.",
+              "sv": "Räkna baklänges. Börja med att subtrahera."
+            },
+            {
+              "en": "(40 − 1) ÷ 3 = 13",
+              "sv": "(40 − 1) ÷ 3 = 13"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "steps": [
+                "×3",
+                "+1"
+              ],
+              "output": 40,
+              "reverse": true
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.infer-rule",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine turns 2 into 11 and 3 into 15. It multiplies then adds 3. What comes out for 6?",
+              "sv": "En maskin gör 2 till 11 och 3 till 15. Den multiplicerar och lägger till 3. Vad ger 6?"
+            },
+            "answer": 27,
+            "hint": {
+              "en": "Subtract what the machine adds. Check which multiplier works for both pairs.",
+              "sv": "Dra bort det som maskinen lägger till. Vilken faktor fungerar för båda talparen?"
+            }
+          },
+          "hints": [
+            {
+              "en": "Undo the add to find the multiplier.",
+              "sv": "Ta bort det som läggs till för att hitta faktorn."
+            },
+            {
+              "en": "11 − 3 = 8, so 2 was multiplied by 4.",
+              "sv": "11 − 3 = 8, så 2 multiplicerades med 4."
+            },
+            {
+              "en": "6 × 4 + 3 = 27. The same rule gives 3 × 4 + 3 = 15.",
+              "sv": "6 × 4 + 3 = 27. Samma regel ger 3 × 4 + 3 = 15."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example",
+          "uses": [
+            "input",
+            "operation-order"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 6,
+              "steps": [
+                "?",
+                "+3"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-12",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 4, then adds 2. The output is 58. What was the input?",
+              "sv": "En maskin multiplicerar med 4 och lägger till 2. Resultatet är 58. Vilket tal började du med?"
+            },
+            "answer": 14,
+            "hint": {
+              "en": "Work backwards from the output. Undo what the machine adds before you divide.",
+              "sv": "Börja med resultatet. Dra bort det tal som maskinen lägger till innan du delar."
+            }
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Work backwards. Subtract first.",
+              "sv": "Räkna baklänges. Börja med att subtrahera."
+            },
+            {
+              "en": "(58 − 2) ÷ 4 = 14",
+              "sv": "(58 − 2) ÷ 4 = 14"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "steps": [
+                "×4",
+                "+2"
+              ],
+              "output": 58,
+              "reverse": true
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-13",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 2, then adds 3. The output is 33. What was the input?",
+              "sv": "En maskin multiplicerar med 2 och lägger till 3. Resultatet är 33. Vilket tal började du med?"
+            },
+            "answer": 15,
+            "hint": {
+              "en": "Work backwards from the output. Undo what the machine adds before you divide.",
+              "sv": "Börja med resultatet. Dra bort det tal som maskinen lägger till innan du delar."
+            }
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Work backwards. Subtract first.",
+              "sv": "Räkna baklänges. Börja med att subtrahera."
+            },
+            {
+              "en": "(33 − 3) ÷ 2 = 15",
+              "sv": "(33 − 3) ÷ 2 = 15"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "steps": [
+                "×2",
+                "+3"
+              ],
+              "output": 33,
+              "reverse": true
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.practice-14",
+          "type": "check",
+          "skill": "operations.expressions.substitute",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 3, then adds 4. The output is 52. What was the input?",
+              "sv": "En maskin multiplicerar med 3 och lägger till 4. Resultatet är 52. Vilket tal började du med?"
+            },
+            "answer": 16,
+            "hint": {
+              "en": "Work backwards from the output. Undo what the machine adds before you divide.",
+              "sv": "Börja med resultatet. Dra bort det tal som maskinen lägger till innan du delar."
+            }
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Check the order of the steps.",
+              "sv": "Kontrollera i vilken ordning du ska räkna."
+            },
+            {
+              "en": "Work backwards. Subtract first.",
+              "sv": "Räkna baklänges. Börja med att subtrahera."
+            },
+            {
+              "en": "(52 − 4) ÷ 3 = 16",
+              "sv": "(52 − 4) ÷ 3 = 16"
+            }
+          ],
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "steps": [
+                "×3",
+                "+4"
+              ],
+              "output": 52,
+              "reverse": true
+            }
+          },
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ]
+        },
+        {
+          "id": "day3.logic.pattern-machines.boss-forwards",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 3, then adds 4. Put in 7. What comes out?",
+              "sv": "En maskin multiplicerar med 3 och lägger till 4. Sätt in 7. Vad kommer ut?"
+            },
+            "answer": 25,
+            "hint": {
+              "en": "Start with 7 × 3. Then add 4.",
+              "sv": "Börja med 7 × 3. Lägg sedan till 4."
+            }
+          },
+          "hints": [
+            {
+              "en": "Follow the steps in the order shown.",
+              "sv": "Följ stegen i den ordning som står."
+            },
+            {
+              "en": "Start with 7 × 3. Then add 4.",
+              "sv": "Börja med 7 × 3. Lägg sedan till 4."
+            },
+            {
+              "en": "7 × 3 + 4 = 25.",
+              "sv": "7 × 3 + 4 = 25."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example",
+          "uses": [
+            "input",
+            "operation-order"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 7,
+              "steps": [
+                "×3",
+                "+4"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.boss-backwards",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine multiplies by 5, then adds 4. Its output is 34. What was the input?",
+              "sv": "En maskin multiplicerar med 5 och lägger till 4. Ut kommer 34. Vilket tal gick in?"
+            },
+            "answer": 6,
+            "hint": {
+              "en": "Work backwards from the output. Undo what the machine adds before you divide.",
+              "sv": "Börja med talet som kommer ut ur maskinen. Dra bort det tillagda talet före divisionen."
+            }
+          },
+          "hints": [
+            {
+              "en": "Undo the last step first.",
+              "sv": "Börja med det sista steget och räkna baklänges."
+            },
+            {
+              "en": "Subtract 4 from 34, then divide by 5.",
+              "sv": "Subtrahera 4 från 34 och dividera sedan med 5."
+            },
+            {
+              "en": "(34 − 4) ÷ 5 = 6.",
+              "sv": "(34 − 4) ÷ 5 = 6."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.reverse",
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "steps": [
+                "×5",
+                "+4"
+              ],
+              "output": 34,
+              "reverse": true
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.boss-rule",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A machine gives 11 for input 3 and 17 for input 5. Its rule is × 3 then + 2. What is the output for 8?",
+              "sv": "En maskin ger 11 för 3 och 17 för 5. Regeln är × 3 och sedan + 2. Vad kommer ut för 8?"
+            },
+            "answer": 26,
+            "hint": {
+              "en": "Multiply 8 by 3 to get 24, then add two.",
+              "sv": "Multiplicera 8 med 3 så får du 24. Lägg sedan till två."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use the same rule on 8.",
+              "sv": "Använd samma regel på 8."
+            },
+            {
+              "en": "Multiply 8 by 3 to get 24, then add two.",
+              "sv": "Multiplicera 8 med 3 så får du 24. Lägg sedan till två."
+            },
+            {
+              "en": "8 × 3 + 2 = 26.",
+              "sv": "8 × 3 + 2 = 26."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example",
+          "uses": [
+            "input",
+            "operation-order",
+            "inverse"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 8,
+              "steps": [
+                "×3",
+                "+2"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day3.logic.pattern-machines.boss-evidence",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The table shows 1 → 4, 2 → 7 and 4 → 13. Which rule fits every row?",
+              "sv": "Tabellen visar 1 → 4, 2 → 7 och 4 → 13. Vilken regel passar alla rader?"
+            },
+            "options": [
+              {
+                "en": "Add 3",
+                "sv": "Lägg till 3"
+              },
+              {
+                "en": "Multiply by 3, then add 1",
+                "sv": "Multiplicera med 3 och lägg till 1"
+              },
+              {
+                "en": "Double, then add 2",
+                "sv": "Dubbla och lägg till 2"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "en": "Try the rule on all three rows.",
+              "sv": "Pröva regeln på alla tre rader."
+            }
+          },
+          "hints": [
+            {
+              "en": "Try the rule on all three rows.",
+              "sv": "Pröva regeln på alla tre rader."
+            },
+            {
+              "en": "The output grows by 3 when the input grows by 1.",
+              "sv": "Ut ökar med 3 när in ökar med 1."
+            },
+            {
+              "en": "1 × 3 + 1 = 4, 2 × 3 + 1 = 7 and 4 × 3 + 1 = 13.",
+              "sv": "1 × 3 + 1 = 4, 2 × 3 + 1 = 7 och 4 × 3 + 1 = 13."
+            }
+          ],
+          "why": "day3.logic.pattern-machines.example",
+          "uses": [
+            "input",
+            "operation-order"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 4,
+              "steps": [
+                "?"
+              ],
+              "output": 13
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

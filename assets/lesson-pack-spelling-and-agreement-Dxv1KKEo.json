@@ -1,0 +1,1609 @@
+{
+  "unit": "english.english-lang.spelling-and-agreement",
+  "lessons": [
+    {
+      "id": "english.english-lang.spelling-and-agreement.word-patterns",
+      "subject": "english",
+      "unit": "english.english-lang.spelling-and-agreement",
+      "skills": [
+        "english-lang.words.spelling",
+        "english-lang.words.morphology"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Spelling and grammar"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Letters worth checking",
+        "sv": "Bokstäver att kontrollera"
+      },
+      "summary": {
+        "en": "Check lookalikes by meaning. Compare words letter by letter to alphabetise them.",
+        "sv": "När två ord ser lika ut kan betydelsen hjälpa dig att skilja dem åt. När du sorterar alfabetiskt jämför du en bokstav i taget."
+      },
+      "beats": [
+        {
+          "id": "spelling-and-agreement-word-patterns-model",
+          "type": "explainer",
+          "skill": "english-lang.words.spelling",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "stationary bike",
+                  "sv": "stationary bike",
+                  "englishPractice": true
+                },
+                {
+                  "en": "stationery shop",
+                  "sv": "stationery shop",
+                  "englishPractice": true
+                },
+                {
+                  "en": "necklace / needle",
+                  "sv": "necklace / needle",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Check lookalikes by meaning. Compare words letter by letter to alphabetise them.",
+                "sv": "När två ord ser lika ut kan betydelsen hjälpa dig att skilja dem åt. När du sorterar alfabetiskt jämför du en bokstav i taget."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Both words start with “ne”. In “necklace”, c comes before the next e in “needle”.",
+                "sv": "Båda börjar med ”ne”. Sedan kommer c i ”necklace” före det andra e:et i ”needle”."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Letters worth checking",
+                "sv": "Bokstäver att kontrollera"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Small word parts give you clues about spelling and meaning. Look for a part you already know.",
+                "sv": "Små delar av ett ord ger ledtrådar till stavning och betydelse. Leta efter en del du känner igen."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Check the letters",
+                "sv": "Kolla bokstäverna"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Split a long word into chunks you can remember. In “different”, dif + fer + ent helps you spot both f letters.",
+                "sv": "Dela upp långa ord i bitar som du minns. I ”different” hjälper dif + fer + ent dig att se båda f:en."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "dif + fer + ent",
+                      "sv": "dif + fer + ent"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "english-lang.words.spelling",
+            "letters-worth-checking",
+            "clue"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-word-patterns-model-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word belongs first in a dictionary?",
+              "sv": "Vilket ord kommer först i en ordbok?"
+            },
+            "options": [
+              {
+                "en": "necessary",
+                "sv": "necessary",
+                "englishPractice": true
+              },
+              {
+                "en": "needle",
+                "sv": "needle",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "why": "spelling-and-agreement-word-patterns-model",
+          "feedback": {
+            "en": "After “ne”, c comes before e.",
+            "sv": "Efter ”ne” kommer c före e."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "stationary bike",
+                  "sv": "stationary bike",
+                  "englishPractice": true
+                },
+                {
+                  "en": "stationery shop",
+                  "sv": "stationery shop",
+                  "englishPractice": true
+                },
+                {
+                  "en": "necklace / needle",
+                  "sv": "necklace / needle",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.spelling",
+            "letters-worth-checking"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-word-patterns-match",
+          "type": "match",
+          "skill": "english-lang.words.spelling",
+          "pairs": [
+            [
+              {
+                "en": "different",
+                "sv": "different",
+                "englishPractice": true
+              },
+              {
+                "en": "two letters f",
+                "sv": "två f"
+              }
+            ],
+            [
+              {
+                "en": "beautiful",
+                "sv": "beautiful",
+                "englishPractice": true
+              },
+              {
+                "en": "beauty becomes beauti before ful",
+                "sv": "beauty blir beauti före ful"
+              }
+            ],
+            [
+              {
+                "en": "rhythm",
+                "sv": "rhythm",
+                "englishPractice": true
+              },
+              {
+                "en": "rh at the start and th inside",
+                "sv": "rh i början och th mitt i"
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.words.spelling",
+            "letters-worth-checking"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-word-patterns-work",
+          "type": "worked",
+          "skill": "english-lang.words.spelling",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "one phenomenon",
+                  "sv": "one phenomenon",
+                  "englishPractice": true
+                },
+                {
+                  "en": "several phenomena",
+                  "sv": "several phenomena",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The plural “phenomena” changes “on” to “a”.",
+            "sv": "I pluralformen ”phenomena” ändras ”on” till ”a”."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The plural “phenomena” changes “on” to “a”.",
+                "sv": "I pluralformen ”phenomena” ändras ”on” till ”a”."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Use the sentence meaning to test the spelling.",
+                "sv": "Använd meningens betydelse för att kontrollera stavningen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-word-patterns-work-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word fits a drawer full of paper and pens?",
+              "sv": "Vilket ord beskriver innehållet i en låda full av papper och pennor?"
+            },
+            "options": [
+              {
+                "en": "stationary",
+                "sv": "stationary",
+                "englishPractice": true
+              },
+              {
+                "en": "stationery",
+                "sv": "stationery",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "spelling-and-agreement-word-patterns-work",
+          "feedback": {
+            "en": "“Stationery” means writing supplies. Remember the e in “pens”.",
+            "sv": "”Stationery” betyder skrivmaterial. Kom ihåg e i ”pens”."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "one phenomenon",
+                  "sv": "one phenomenon",
+                  "englishPractice": true
+                },
+                {
+                  "en": "several phenomena",
+                  "sv": "several phenomena",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.spelling",
+            "letters-worth-checking"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-word-patterns-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "why": "spelling-and-agreement-word-patterns-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence means there were several unusual events?",
+              "sv": "Vilken mening betyder att det hände flera ovanliga saker?"
+            },
+            "options": [
+              {
+                "en": "We saw strange phenomena.",
+                "sv": "We saw strange phenomena.",
+                "englishPractice": true
+              },
+              {
+                "en": "We saw strange phenomenon.",
+                "sv": "We saw strange phenomenon.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Use “phenomena” for more than one phenomenon.",
+            "sv": "Använd ”phenomena” för fler än ett fenomen."
+          },
+          "uses": [
+            "english-lang.words.spelling",
+            "letters-worth-checking"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-word-patterns-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What clue helps you remember “stationary” or “stationery”?",
+            "sv": "Vilken ledtråd hjälper dig att minnas ”stationary” eller ”stationery”?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.words.spelling",
+            "letters-worth-checking",
+            "clue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.spelling-and-agreement.earlier",
+      "subject": "english",
+      "unit": "english.english-lang.spelling-and-agreement",
+      "skills": [
+        "english-lang.sentences.aspect",
+        "english-lang.sentences.condition"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Spelling and grammar"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "What had already happened?",
+        "sv": "Vad hade redan hänt?"
+      },
+      "summary": {
+        "en": "Use “had” plus a past participle for an action before another past event.",
+        "sv": "Använd ”had” och verbets tredje form. Det visar vad som redan hade hänt före en annan händelse."
+      },
+      "beats": [
+        {
+          "id": "spelling-and-agreement-earlier-model",
+          "type": "explainer",
+          "skill": "english-lang.sentences.aspect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The boat had left.",
+                  "sv": "The boat had left.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "We reached the dock.",
+                  "sv": "We reached the dock.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use “had” plus a past participle for an action before another past event.",
+                "sv": "Använd ”had” och verbets tredje form. Det visar vad som redan hade hänt före en annan händelse."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“Had left” puts the departure before our arrival.",
+                "sv": "”Had left” visar att båten åkte innan vi kom fram."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "What had already happened?",
+                "sv": "Vad hade redan hänt?"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Past actions",
+                "sv": "Det som redan har hänt"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Some past forms change completely. Compare “I go today”, “I went yesterday” and “I had gone before lunch”.",
+                "sv": "Vissa verb ändras helt i dåtid. Jämför ”I go today”, ”I went yesterday” och ”I had gone before lunch”."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "go → went → had gone",
+                      "sv": "go → went → had gone"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "english-lang.sentences.aspect",
+            "what-had-already-happened"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-earlier-model-check",
+          "type": "check",
+          "skill": "english-lang.sentences.aspect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "“The boat had left when we reached the dock.” Which happened first?",
+              "sv": "”The boat had left when we reached the dock.” Vad hände först?"
+            },
+            "options": [
+              {
+                "en": "The boat left.",
+                "sv": "The boat left.",
+                "englishPractice": true
+              },
+              {
+                "en": "We arrived at the dock.",
+                "sv": "We arrived at the dock.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "why": "spelling-and-agreement-earlier-model",
+          "feedback": {
+            "en": "The action with “had” happened before the other past event.",
+            "sv": "Handlingen med ”had” hände före den andra händelsen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The boat had left.",
+                  "sv": "The boat had left.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "We reached the dock.",
+                  "sv": "We reached the dock.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.sentences.aspect",
+            "what-had-already-happened"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-earlier-match",
+          "type": "match",
+          "skill": "english-lang.sentences.aspect",
+          "pairs": [
+            [
+              {
+                "en": "build",
+                "sv": "build",
+                "englishPractice": true
+              },
+              {
+                "en": "had built",
+                "sv": "had built",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "start",
+                "sv": "start",
+                "englishPractice": true
+              },
+              {
+                "en": "had started",
+                "sv": "had started",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "know",
+                "sv": "know",
+                "englishPractice": true
+              },
+              {
+                "en": "had known",
+                "sv": "had known",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.sentences.aspect",
+            "what-had-already-happened"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-earlier-work",
+          "type": "worked",
+          "skill": "english-lang.sentences.aspect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "If I had packed a torch",
+                  "sv": "If I had packed a torch",
+                  "englishPractice": true
+                },
+                {
+                  "en": "I would have seen the path",
+                  "sv": "I would have seen the path",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“If I had packed” imagines a different past. “Would have seen” gives the imagined result.",
+            "sv": "Med ”If I had packed” föreställer du dig att du gjorde något annorlunda. ”Would have seen” berättar vad som skulle ha hänt då."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“If I had packed” imagines a different past. “Would have seen” gives the imagined result.",
+                "sv": "Med ”If I had packed” föreställer du dig att du gjorde något annorlunda. ”Would have seen” berättar vad som skulle ha hänt då."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Keep “had” in the part beginning with “if”.",
+                "sv": "Behåll ”had” i delen som börjar med ”if”."
+              }
+            }
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-earlier-work-check",
+          "type": "check",
+          "skill": "english-lang.sentences.aspect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Fill the gap. “If we ___ the map, we would have found the hut.”",
+              "sv": "Fyll i luckan. ”If we ___ the map, we would have found the hut.”"
+            },
+            "options": [
+              {
+                "en": "would check",
+                "sv": "would check",
+                "englishPractice": true
+              },
+              {
+                "en": "had checked",
+                "sv": "had checked",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "spelling-and-agreement-earlier-work",
+          "feedback": {
+            "en": "Put “had checked” in the condition. Keep “would have found” for the result.",
+            "sv": "Skriv ”had checked” i delen med ”if”. Använd ”would have found” för det som skulle ha hänt sedan."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "If I had packed a torch",
+                  "sv": "If I had packed a torch",
+                  "englishPractice": true
+                },
+                {
+                  "en": "I would have seen the path",
+                  "sv": "I would have seen the path",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.sentences.aspect",
+            "what-had-already-happened"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-earlier-check",
+          "type": "check",
+          "skill": "english-lang.sentences.aspect",
+          "why": "spelling-and-agreement-earlier-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Fill the gap. “When we opened the door, the show ___ already begun.”",
+              "sv": "Fyll i luckan. ”When we opened the door, the show ___ already begun.”"
+            },
+            "options": [
+              {
+                "en": "had",
+                "sv": "had",
+                "englishPractice": true
+              },
+              {
+                "en": "has",
+                "sv": "has",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "“Opened” locates the story in the past. “Had begun” puts the show earlier.",
+            "sv": "”Opened” placerar berättelsen i dåtid. ”Had begun” visar att föreställningen började innan dess."
+          },
+          "uses": [
+            "english-lang.sentences.aspect",
+            "what-had-already-happened"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-earlier-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How does “had” help you tell which event came first?",
+            "sv": "Hur hjälper ”had” dig att se vilken händelse som kom först?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.sentences.aspect",
+            "what-had-already-happened"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.spelling-and-agreement.agreement",
+      "subject": "english",
+      "unit": "english.english-lang.spelling-and-agreement",
+      "skills": [
+        "english-lang.sentences.present"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Spelling and grammar"
+      },
+      "level": 3,
+      "prerequisites": [],
+      "title": {
+        "en": "Subjects, verbs and how words",
+        "sv": "Subjekt, verb och adverb"
+      },
+      "summary": {
+        "en": "Match the verb to the subject. An adverb can tell you how an action happens.",
+        "sv": "Anpassa verbet efter subjektet. Ett adverb kan berätta hur något händer."
+      },
+      "beats": [
+        {
+          "id": "spelling-and-agreement-agreement-model",
+          "type": "explainer",
+          "skill": "english-lang.sentences.present",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "He doesn’t skate.",
+                  "sv": "He doesn’t skate.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Boards are dry.",
+                  "sv": "Boards are dry.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "She moved calmly.",
+                  "sv": "She moved calmly.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Match the verb to the subject. An adverb can tell you how an action happens.",
+                "sv": "Anpassa verbet efter subjektet. Ett adverb kan berätta hur något händer."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "After “doesn’t”, use the base verb “skate”.",
+                "sv": "Efter ”doesn’t” använder du grundformen ”skate”."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Subjects, verbs and how words",
+                "sv": "Subjekt, verb och adverb"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Word jobs",
+                "sv": "Ordens uppgifter"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In “A small dog runs”, dog names the animal, small describes it and runs tells what it does.",
+                "sv": "I ”A small dog runs” är dog namnet på djuret, small beskriver det och runs berättar vad det gör."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "small · description",
+                      "sv": "small · beskrivning"
+                    },
+                    {
+                      "en": "dog · animal",
+                      "sv": "dog · djur"
+                    },
+                    {
+                      "en": "runs · action",
+                      "sv": "runs · handling"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "english-lang.sentences.present",
+            "subjects-verbs-and-how-words",
+            "verb"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-agreement-model-check",
+          "type": "check",
+          "skill": "english-lang.sentences.present",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word tells how she moved?",
+              "sv": "Vilket ord berättar hur hon rörde sig?"
+            },
+            "options": [
+              {
+                "en": "She",
+                "sv": "She",
+                "englishPractice": true
+              },
+              {
+                "en": "calmly",
+                "sv": "calmly",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "spelling-and-agreement-agreement-model",
+          "feedback": {
+            "en": "“Calmly” describes how she moved. It is an adverb.",
+            "sv": "”Calmly” beskriver hur hon rörde sig. Det är ett adverb."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "He doesn’t skate.",
+                  "sv": "He doesn’t skate.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Boards are dry.",
+                  "sv": "Boards are dry.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "She moved calmly.",
+                  "sv": "She moved calmly.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.sentences.present",
+            "subjects-verbs-and-how-words"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-agreement-match",
+          "type": "match",
+          "skill": "english-lang.sentences.present",
+          "pairs": [
+            [
+              {
+                "en": "he",
+                "sv": "he",
+                "englishPractice": true
+              },
+              {
+                "en": "doesn’t",
+                "sv": "doesn’t",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "they",
+                "sv": "they",
+                "englishPractice": true
+              },
+              {
+                "en": "don’t",
+                "sv": "don’t",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "the boards",
+                "sv": "the boards",
+                "englishPractice": true
+              },
+              {
+                "en": "are",
+                "sv": "are",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.sentences.present",
+            "subjects-verbs-and-how-words"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-agreement-work",
+          "type": "worked",
+          "skill": "english-lang.sentences.present",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The scooter is outside.",
+                  "sv": "The scooter is outside.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "The scooters are outside.",
+                  "sv": "The scooters are outside.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "One scooter takes “is”. More than one takes “are”.",
+            "sv": "Med en sparkcykel skriver du ”is”. Med flera skriver du ”are”."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "One scooter takes “is”. More than one takes “are”.",
+                "sv": "Med en sparkcykel skriver du ”is”. Med flera skriver du ”are”."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Find the word that names who or what is outside.",
+                "sv": "Hitta ordet som säger vad som är utomhus."
+              }
+            }
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-agreement-work-check",
+          "type": "check",
+          "skill": "english-lang.sentences.present",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which fits “The tools ___ on the bench”?",
+              "sv": "Vad passar i ”The tools ___ on the bench”?"
+            },
+            "options": [
+              {
+                "en": "are",
+                "sv": "are",
+                "englishPractice": true
+              },
+              {
+                "en": "is",
+                "sv": "is",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "why": "spelling-and-agreement-agreement-work",
+          "feedback": {
+            "en": "“Tools” is plural, so use “are”.",
+            "sv": "”Tools” står i plural, så använd ”are”."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The scooter is outside.",
+                  "sv": "The scooter is outside.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "The scooters are outside.",
+                  "sv": "The scooters are outside.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.sentences.present",
+            "subjects-verbs-and-how-words"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-agreement-check",
+          "type": "check",
+          "skill": "english-lang.sentences.present",
+          "why": "spelling-and-agreement-agreement-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence uses the correct verb forms to describe wearing pads?",
+              "sv": "Vilken mening har rätt verbformer för att beskriva användning av skydd?"
+            },
+            "options": [
+              {
+                "en": "She doesn’t wears pads.",
+                "sv": "She doesn’t wears pads.",
+                "englishPractice": true
+              },
+              {
+                "en": "She doesn’t wear pads.",
+                "sv": "She doesn’t wear pads.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "“Doesn’t” already shows who the subject is. Use “wear” after it.",
+            "sv": "”Doesn’t” är redan böjt för att passa subjektet. Skriv grundformen ”wear” efter det."
+          },
+          "uses": [
+            "english-lang.sentences.present",
+            "subjects-verbs-and-how-words",
+            "verb"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-agreement-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can you find the subject before choosing the verb?",
+            "sv": "Hur kan du hitta subjektet innan du väljer verbform?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.sentences.present",
+            "subjects-verbs-and-how-words",
+            "verb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.spelling-and-agreement.marks",
+      "subject": "english",
+      "unit": "english.english-lang.spelling-and-agreement",
+      "skills": [
+        "english-lang.clauses.punctuate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Spelling and grammar"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Owners and list items",
+        "sv": "Ägande och uppräkningar"
+      },
+      "summary": {
+        "en": "Use apostrophes for owners. Use commas to separate items in a list.",
+        "sv": "Använd apostrofer för att visa vem något tillhör. Sätt kommatecken mellan saker som räknas upp."
+      },
+      "beats": [
+        {
+          "id": "spelling-and-agreement-marks-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "one rider’s helmet",
+                  "sv": "one rider’s helmet",
+                  "englishPractice": true
+                },
+                {
+                  "en": "two riders’ helmets",
+                  "sv": "two riders’ helmets",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use apostrophes for owners. Use commas to separate items in a list.",
+                "sv": "Använd apostrofer för att visa vem något tillhör. Sätt kommatecken mellan saker som räknas upp."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Start with the owner. “Rider” takes apostrophe plus s. “Riders” already ends in s.",
+                "sv": "Börja med ägaren. ”Rider” får apostrof och s. ”Riders” slutar redan på s."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Owners and list items",
+                "sv": "Ägande och uppräkningar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Apostrophes",
+                "sv": "Apostrofer"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In “Jo’s bike” the apostrophe shows who owns the bike. In “it’s red” it marks the missing letter in “it is”.",
+                "sv": "I ”Jo’s bike” visar apostrofen vem som äger cykeln. I ”it’s red” visar den att en bokstav i ”it is” har tagits bort."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Jo’s bike",
+                      "sv": "Jo’s bike"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "english-lang.clauses.punctuate",
+            "owners-and-list-items",
+            "apostrophe"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-marks-model-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which phrase shows that the helmet belongs to just one rider?",
+              "sv": "Vilket uttryck visar att hjälmen tillhör en enda åkare?"
+            },
+            "options": [
+              {
+                "en": "the rider’s helmet",
+                "sv": "the rider’s helmet",
+                "englishPractice": true
+              },
+              {
+                "en": "the riders’ helmets",
+                "sv": "the riders’ helmets",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "why": "spelling-and-agreement-marks-model",
+          "feedback": {
+            "en": "The owner is “rider”. The apostrophe comes before s.",
+            "sv": "Ägaren är ”rider”. Apostrofen står före s."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "one rider’s helmet",
+                  "sv": "one rider’s helmet",
+                  "englishPractice": true
+                },
+                {
+                  "en": "two riders’ helmets",
+                  "sv": "two riders’ helmets",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "owners-and-list-items"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-marks-match",
+          "type": "match",
+          "skill": "english-lang.clauses.punctuate",
+          "pairs": [
+            [
+              {
+                "en": "the sailor’s rope",
+                "sv": "the sailor’s rope",
+                "englishPractice": true
+              },
+              {
+                "en": "one sailor",
+                "sv": "en seglare"
+              }
+            ],
+            [
+              {
+                "en": "the sailors’ ropes",
+                "sv": "the sailors’ ropes",
+                "englishPractice": true
+              },
+              {
+                "en": "several sailors",
+                "sv": "flera seglare"
+              }
+            ],
+            [
+              {
+                "en": "rope, gloves and boots",
+                "sv": "rope, gloves and boots",
+                "englishPractice": true
+              },
+              {
+                "en": "three items",
+                "sv": "tre saker"
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "owners-and-list-items"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-marks-work",
+          "type": "worked",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "I packed a torch, gloves and a map.",
+                  "sv": "I packed a torch, gloves and a map.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The comma separates the torch from the gloves. “And” introduces the last item.",
+            "sv": "Kommat står mellan ”a torch” och ”gloves”. ”And” kommer före den sista saken."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The comma separates the torch from the gloves. “And” introduces the last item.",
+                "sv": "Kommat står mellan ”a torch” och ”gloves”. ”And” kommer före den sista saken."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Count the items before placing the comma.",
+                "sv": "Räkna sakerna innan du sätter kommat."
+              }
+            }
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-marks-work-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence lists three things clearly?",
+              "sv": "Vilken mening räknar upp tre saker tydligt?"
+            },
+            "options": [
+              {
+                "en": "I brought, a map a torch and gloves.",
+                "sv": "I brought, a map a torch and gloves.",
+                "englishPractice": true
+              },
+              {
+                "en": "I brought a map, a torch and gloves.",
+                "sv": "I brought a map, a torch and gloves.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "spelling-and-agreement-marks-work",
+          "feedback": {
+            "en": "Put the comma between items. Keep the verb next to the first item.",
+            "sv": "Sätt kommatecken mellan sakerna som räknas upp. Låt det första föremålet stå direkt efter verbet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "I packed a torch, gloves and a map.",
+                  "sv": "I packed a torch, gloves and a map.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "owners-and-list-items"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-marks-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "why": "spelling-and-agreement-marks-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which phrase shows several builders own the tools?",
+              "sv": "Vilken fras visar att flera byggare äger verktygen?"
+            },
+            "options": [
+              {
+                "en": "the builders’ tools",
+                "sv": "the builders’ tools",
+                "englishPractice": true
+              },
+              {
+                "en": "the builder’s tools",
+                "sv": "the builder’s tools",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "“Builders” is plural. Put the apostrophe after its final s.",
+            "sv": "”Builders” står i plural. Sätt apostrofen efter det sista s:et."
+          },
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "owners-and-list-items"
+          ]
+        },
+        {
+          "id": "spelling-and-agreement-marks-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How does finding the owner help you place the apostrophe?",
+            "sv": "Hur hjälper det dig att hitta ägaren när du ska sätta ut apostrofen?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "owners-and-list-items",
+            "apostrophe"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "1-4",
+      "lessons": [
+        "english.english-lang.spelling-and-agreement.word-patterns",
+        "english.english-lang.spelling-and-agreement.earlier",
+        "english.english-lang.spelling-and-agreement.agreement",
+        "english.english-lang.spelling-and-agreement.marks"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "1-4",
+      "q": 0,
+      "beat": "spelling-and-agreement-word-patterns-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "1-4",
+      "q": 1,
+      "beat": "spelling-and-agreement-word-patterns-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "1-4",
+      "q": 2,
+      "beat": "spelling-and-agreement-earlier-work",
+      "skill": "english-lang.sentences.aspect"
+    },
+    {
+      "mission": "1-4",
+      "q": 3,
+      "beat": "spelling-and-agreement-earlier-work",
+      "skill": "english-lang.sentences.condition"
+    },
+    {
+      "mission": "1-4",
+      "q": 4,
+      "beat": "spelling-and-agreement-agreement-work",
+      "skill": "english-lang.sentences.present"
+    },
+    {
+      "mission": "1-4",
+      "q": 5,
+      "beat": "spelling-and-agreement-agreement-work",
+      "skill": "english-lang.sentences.present"
+    },
+    {
+      "mission": "1-4",
+      "q": 6,
+      "beat": "spelling-and-agreement-agreement-work",
+      "skill": "english-lang.sentences.present"
+    },
+    {
+      "mission": "1-4",
+      "q": 7,
+      "beat": "spelling-and-agreement-marks-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "1-4",
+      "q": 8,
+      "beat": "spelling-and-agreement-marks-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "1-4",
+      "q": 9,
+      "beat": "spelling-and-agreement-word-patterns-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "1-4",
+      "q": 10,
+      "beat": "spelling-and-agreement-word-patterns-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "1-4",
+      "q": 11,
+      "beat": "spelling-and-agreement-word-patterns-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "1-4",
+      "q": 12,
+      "beat": "spelling-and-agreement-marks-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "1-4",
+      "q": 13,
+      "beat": "spelling-and-agreement-word-patterns-work",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "1-4",
+      "q": 14,
+      "beat": "spelling-and-agreement-word-patterns-work",
+      "skill": "english-lang.words.morphology"
+    }
+  ]
+}

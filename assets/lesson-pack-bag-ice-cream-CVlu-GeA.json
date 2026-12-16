@@ -1,0 +1,1177 @@
+{
+  "unit": "reading.read-comp.bag-ice-cream",
+  "lessons": [
+    {
+      "id": "reading.read-comp.bag-ice-cream.read-materials-and-measures",
+      "subject": "reading",
+      "unit": "reading.read-comp.bag-ice-cream",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 2,
+      "prerequisites": [],
+      "title": {
+        "en": "Find materials and measurements",
+        "sv": "Hitta material och mått"
+      },
+      "summary": {
+        "en": "Match each ingredient to its place. Read the label and sign that go with a measurement.",
+        "sv": "Koppla varje ingrediens till rätt ställe. Titta sedan på vad som mättes och vilket tecken som står framför talet."
+      },
+      "beats": [
+        {
+          "id": "read-materials-and-measures-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Material",
+                  "sv": "Material"
+                },
+                {
+                  "en": "Container",
+                  "sv": "Behållare"
+                },
+                {
+                  "en": "Reading",
+                  "sv": "Mätvärde"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A small tub held fruit juice. A large bowl held ice and water around the tub.",
+                "sv": "Fruktjuicen fanns i en liten burk. Burken stod i en stor skål med vatten och is."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Match each ingredient to its place. Read the label and sign that go with a measurement.",
+                "sv": "Koppla varje ingrediens till rätt ställe. Titta sedan på vad som mättes och vilket tecken som står framför talet."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find materials and measurements",
+                "sv": "Hitta material och mått"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A single detail can solve a mystery. Look for the person, place or action that answers the question.",
+                "sv": "En enda detalj kan lösa ett mysterium. Leta efter personen, platsen eller handlingen som ger dig svaret."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Find a detail",
+                "sv": "Hitta en detalj"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A detail is one small piece of information. In “Mia put three red cups on the shelf”, three tells how many and the shelf tells where.",
+                "sv": "En detalj är en liten bit information. I ”Mia ställde tre röda muggar på hyllan” visar tre hur många och hyllan var de står."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "How many? Three",
+                      "sv": "Hur många? Tre"
+                    },
+                    {
+                      "en": "Where? On the shelf",
+                      "sv": "Var? På hyllan"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate"
+          ]
+        },
+        {
+          "id": "read-materials-and-measures-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the passage. Which container held the fruit juice?",
+              "sv": "Läs i texten. Vilken behållare innehöll fruktjuicen?"
+            },
+            "options": [
+              {
+                "en": "The small tub",
+                "sv": "Den lilla burken"
+              },
+              {
+                "en": "The large bowl",
+                "sv": "Den stora skålen"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bag-ice-cream.read-materials-and-measures.text"
+          },
+          "why": "read-materials-and-measures-model",
+          "feedback": {
+            "en": "Match each ingredient to its place. Read the label and sign that go with a measurement.",
+            "sv": "Koppla varje ingrediens till rätt ställe. Titta sedan på vad som mättes och vilket tecken som står framför talet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Material",
+                  "sv": "Material"
+                },
+                {
+                  "en": "Container",
+                  "sv": "Behållare"
+                },
+                {
+                  "en": "Reading",
+                  "sv": "Mätvärde"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.read-materials-and-measures.text"
+        },
+        {
+          "id": "read-materials-and-measures-interact",
+          "skill": "read-comp.detail.locate",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Small tub",
+                "sv": "Liten burk"
+              },
+              {
+                "en": "Fruit juice",
+                "sv": "Fruktjuice"
+              }
+            ],
+            [
+              {
+                "en": "Large bowl",
+                "sv": "Stor skål"
+              },
+              {
+                "en": "Ice and water",
+                "sv": "Is och vatten"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.read-materials-and-measures.text"
+        },
+        {
+          "id": "read-materials-and-measures-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Material",
+                  "sv": "Material"
+                },
+                {
+                  "en": "Container",
+                  "sv": "Behållare"
+                },
+                {
+                  "en": "Reading",
+                  "sv": "Mätvärde"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The label tells you which reading to use. The minus sign puts it below zero.",
+            "sv": "Läs vad mätvärdet hör till så att du väljer rätt tal. Minustecknet visar att värdet ligger under noll."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The room thermometer read 18 °C. The thermometer in the cooler read −4 °C.",
+                "sv": "Termometern i rummet visade 18 °C. Termometern i kylväskan visade −4 °C."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The label tells you which reading to use. The minus sign puts it below zero.",
+                "sv": "Läs vad mätvärdet hör till så att du väljer rätt tal. Minustecknet visar att värdet ligger under noll."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "The room thermometer read 18 °C. The thermometer in the cooler read −4 °C.",
+                "sv": "Termometern i rummet visade 18 °C. Termometern i kylväskan visade −4 °C."
+              }
+            }
+          ]
+        },
+        {
+          "id": "read-materials-and-measures-work-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "How many degrees below zero was it in the cooler?",
+              "sv": "Hur många grader under noll var det i kylväskan?"
+            },
+            "options": [
+              {
+                "en": "18",
+                "sv": "18"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bag-ice-cream.read-materials-and-measures.text"
+          },
+          "why": "read-materials-and-measures-work",
+          "feedback": {
+            "en": "The label tells you which reading to use. The minus sign puts it below zero.",
+            "sv": "Läs vad mätvärdet hör till så att du väljer rätt tal. Minustecknet visar att värdet ligger under noll."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Material",
+                  "sv": "Material"
+                },
+                {
+                  "en": "Container",
+                  "sv": "Behållare"
+                },
+                {
+                  "en": "Reading",
+                  "sv": "Mätvärde"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.read-materials-and-measures.text"
+        },
+        {
+          "id": "read-materials-and-measures-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "read-materials-and-measures-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "It was −3 °C on tray A and −8 °C on tray B. Which number completes “Tray B was minus ___ degrees”?",
+              "sv": "På bricka A var det −3 °C. På bricka B var det −8 °C. Vilket tal saknas i ”På bricka B var det minus ___ grader”?"
+            },
+            "options": [
+              {
+                "en": "8",
+                "sv": "8"
+              },
+              {
+                "en": "3",
+                "sv": "3"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bag-ice-cream.read-materials-and-measures.text"
+          },
+          "feedback": {
+            "en": "Focus on tray B. Its reading is −8 °C, so eight fills the blank after “minus”.",
+            "sv": "Titta på bricka B. Där var det −8 °C, så det ska stå åtta efter ”minus”."
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.read-materials-and-measures.text"
+        },
+        {
+          "id": "read-materials-and-measures-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What do you read with the number on a thermometer?",
+            "sv": "Vad behöver du läsa av på termometern förutom själva talet?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.read-materials-and-measures.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.bag-ice-cream.read-materials-and-measures.text",
+        "en": "A small tub held fruit juice. A large bowl held ice and water around the tub.\n\nThe room thermometer read 18 °C. The thermometer in the cooler read −4 °C.\n\nIt was −3 °C on tray A and −8 °C on tray B.",
+        "sv": "Fruktjuicen fanns i en liten burk. Burken stod i en stor skål med vatten och is.\n\nTermometern i rummet visade 18 °C. Termometern i kylväskan visade −4 °C.\n\nPå bricka A var det −3 °C. På bricka B var det −8 °C."
+      }
+    },
+    {
+      "id": "reading.read-comp.bag-ice-cream.follow-the-cause",
+      "subject": "reading",
+      "unit": "reading.read-comp.bag-ice-cream",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 2,
+      "prerequisites": [],
+      "title": {
+        "en": "Trace cause and effect",
+        "sv": "Orsak och verkan"
+      },
+      "summary": {
+        "en": "Link what changes to what happens next. Ask where heat moves and what cools down.",
+        "sv": "Följ vad som händer. Lägg märke till vart värmen tar vägen och vad som kyls ner."
+      },
+      "beats": [
+        {
+          "id": "follow-the-cause-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cause",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Heat",
+                  "sv": "Värme"
+                },
+                {
+                  "en": "Effect",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Ice in a cup melted. It took in heat from the fruit juice, and the juice cooled.",
+                "sv": "Isen i en kopp smälte. Den tog upp värme från fruktjuicen och juicen blev kallare."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Link what changes to what happens next. Ask where heat moves and what cools down.",
+                "sv": "Följ vad som händer. Lägg märke till vart värmen tar vägen och vad som kyls ner."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Trace cause and effect",
+                "sv": "Orsak och verkan"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Put the events in order. Then you can tell what happened first and what changed next.",
+                "sv": "Ordna händelserna i tur och ordning. Då ser du vad som hände först och vad som ändrades sedan."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Cause and effect",
+                "sv": "Orsak och följd"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The path flooded because it rained.” Rain is the cause, and water on the path is the effect.",
+                "sv": "”Stigen svämmade över för att det regnade.” Regnet är orsaken och vattnet på stigen är följden."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Rain",
+                      "sv": "Regn"
+                    },
+                    {
+                      "en": "Flooded path",
+                      "sv": "Översvämmad stig"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "melting",
+            "liquid"
+          ]
+        },
+        {
+          "id": "follow-the-cause-model-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the passage. Which gave heat to the ice?",
+              "sv": "Läs i texten. Vad avgav värme till isen?"
+            },
+            "options": [
+              {
+                "en": "The frozen ice itself",
+                "sv": "Den frusna isen"
+              },
+              {
+                "en": "The juice",
+                "sv": "Juicen"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bag-ice-cream.follow-the-cause.text"
+          },
+          "why": "follow-the-cause-model",
+          "feedback": {
+            "en": "Link what changes to what happens next. Ask where heat moves and what cools down.",
+            "sv": "Följ vad som händer. Lägg märke till vart värmen tar vägen och vad som kyls ner."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cause",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Heat",
+                  "sv": "Värme"
+                },
+                {
+                  "en": "Effect",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.follow-the-cause.text"
+        },
+        {
+          "id": "follow-the-cause-interact",
+          "skill": "read-comp.causes.connect",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Heat moves to the ice.",
+                "sv": "Värme överförs till isen."
+              },
+              {
+                "en": "The ice melts.",
+                "sv": "Isen smälter."
+              }
+            ],
+            [
+              {
+                "en": "The juice loses heat.",
+                "sv": "Juicen avger värme."
+              },
+              {
+                "en": "The juice cools.",
+                "sv": "Juicen blir kallare."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "melting"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.follow-the-cause.text"
+        },
+        {
+          "id": "follow-the-cause-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cause",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Heat",
+                  "sv": "Värme"
+                },
+                {
+                  "en": "Effect",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Salt lowers water's freezing point. That helps explain why salted ice can melt below zero.",
+            "sv": "Salt sänker vattnets fryspunkt. Det förklarar varför is kan smälta under noll grader när du strör salt på den."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Salt reached the ice on a step. The salty water stayed liquid a little below zero.",
+                "sv": "Salt hamnade på ett isigt trappsteg. Det salta vattnet frös inte, trots att det var strax under noll grader."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Salt lowers water's freezing point. That helps explain why salted ice can melt below zero.",
+                "sv": "Salt sänker vattnets fryspunkt. Det förklarar varför is kan smälta under noll grader när du strör salt på den."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Salt reached the ice on a step. The salty water stayed liquid a little below zero.",
+                "sv": "Salt hamnade på ett isigt trappsteg. Det salta vattnet frös inte, trots att det var strax under noll grader."
+              }
+            }
+          ]
+        },
+        {
+          "id": "follow-the-cause-work-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Why did the salty water stay liquid below zero?",
+              "sv": "Varför var saltvattnet flytande under noll grader?"
+            },
+            "options": [
+              {
+                "en": "The salt lowered its freezing point.",
+                "sv": "Saltet sänkte vattnets fryspunkt."
+              },
+              {
+                "en": "The salt raised its freezing point.",
+                "sv": "Saltet höjde vattnets fryspunkt."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bag-ice-cream.follow-the-cause.text"
+          },
+          "why": "follow-the-cause-work",
+          "feedback": {
+            "en": "Salt lowers water's freezing point. That helps explain why salted ice can melt below zero.",
+            "sv": "Salt sänker vattnets fryspunkt. Det förklarar varför is kan smälta under noll grader när du strör salt på den."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Cause",
+                  "sv": "Orsak"
+                },
+                {
+                  "en": "Heat",
+                  "sv": "Värme"
+                },
+                {
+                  "en": "Effect",
+                  "sv": "Följd"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "liquid"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.follow-the-cause.text"
+        },
+        {
+          "id": "follow-the-cause-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "follow-the-cause-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Lia stirred her slush. Stirring broke up ice clumps. Why did she stir it?",
+              "sv": "Lia rörde om i sin isdryck. Då föll isklumparna isär. Varför rörde hon om?"
+            },
+            "options": [
+              {
+                "en": "To make larger ice clumps.",
+                "sv": "För att göra större isklumpar."
+              },
+              {
+                "en": "To keep the ice pieces small.",
+                "sv": "För att hålla isbitarna små."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bag-ice-cream.follow-the-cause.text"
+          },
+          "feedback": {
+            "en": "The ice clumps broke up when Lia stirred. That keeps the pieces small.",
+            "sv": "När Lia rörde om föll isklumparna isär, så isbitarna höll sig små."
+          },
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.follow-the-cause.text"
+        },
+        {
+          "id": "follow-the-cause-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Use “because” to explain why Lia stirred her slush. What happened to the ice? (e.g. because it broke up the ice)",
+            "sv": "Använd ”because” för att berätta varför Lia rörde om sin slush. Vad hände med isen? (t.ex. because it broke up the ice)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.follow-the-cause.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.bag-ice-cream.follow-the-cause.text",
+        "en": "Ice in a cup melted. It took in heat from the fruit juice, and the juice cooled.\n\nSalt reached the ice on a step. The salty water stayed liquid a little below zero.\n\nSalt lowers water's freezing point. That helps explain why salted ice can melt below zero.\n\nLia stirred her slush. Stirring broke up ice clumps.",
+        "sv": "Isen i en kopp smälte. Den tog upp värme från fruktjuicen och juicen blev kallare.\n\nSalt hamnade på ett isigt trappsteg. Det salta vattnet frös inte, trots att det var strax under noll grader.\n\nSalt sänker vattnets fryspunkt. Det förklarar varför is kan smälta under noll grader när du strör salt på den.\n\nLia rörde om i sin isdryck. Då föll isklumparna isär."
+      }
+    },
+    {
+      "id": "reading.read-comp.bag-ice-cream.steps-and-purpose",
+      "subject": "reading",
+      "unit": "reading.read-comp.bag-ice-cream",
+      "skills": [
+        "read-comp.purpose.analyse"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 2,
+      "prerequisites": [],
+      "title": {
+        "en": "Tell instructions from explanations",
+        "sv": "Instruktion eller förklaring?"
+      },
+      "summary": {
+        "en": "Instructions say what to do. Explanations say why it works. A text can do both.",
+        "sv": "En instruktion visar vad du ska göra. En förklaring berättar varför det fungerar. En text kan göra båda sakerna."
+      },
+      "beats": [
+        {
+          "id": "steps-and-purpose-model",
+          "type": "explainer",
+          "skill": "read-comp.purpose.analyse",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Do this",
+                  "sv": "Gör så här"
+                },
+                {
+                  "en": "Why it works",
+                  "sv": "Därför fungerar det"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 12,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Put a lid on the pot. The lid traps steam and keeps more heat inside.",
+                "sv": "Lägg ett lock på kastrullen. Locket håller kvar ångan och mer av värmen."
+              }
+            },
+            {
+              "at": 12,
+              "duration": 8,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Instructions say what to do. Explanations say why it works. A text can do both.",
+                "sv": "En instruktion visar vad du ska göra. En förklaring berättar varför det fungerar. En text kan göra båda sakerna."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Tell instructions from explanations",
+                "sv": "Instruktion eller förklaring?"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Imagine a friend following your instructions. Give each action a clear place so your friend can repeat it.",
+                "sv": "Tänk dig att en kompis följer dina instruktioner. Skriv momenten i rätt ordning så att kompisen kan göra likadant."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Command verbs",
+                "sv": "Uppmaningar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“Fold the paper” starts with a verb that tells you what to do. “The fold makes it stronger” explains why.",
+                "sv": "”Vik pappret” börjar med ett verb som säger vad du ska göra. ”Viket gör pappret stadigare” förklarar varför."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Fold → action",
+                      "sv": "Vik → handling"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.purpose.analyse"
+          ]
+        },
+        {
+          "id": "steps-and-purpose-model-check",
+          "type": "check",
+          "skill": "read-comp.purpose.analyse",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the first sentence for?",
+              "sv": "Vad är den första meningen till för?"
+            },
+            "options": [
+              {
+                "en": "Gives a step to follow.",
+                "sv": "Talar om vad du ska göra."
+              },
+              {
+                "en": "Explains why the step works.",
+                "sv": "Förklarar varför steget fungerar."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bag-ice-cream.steps-and-purpose.text"
+          },
+          "why": "steps-and-purpose-model",
+          "feedback": {
+            "en": "Instructions say what to do. Explanations say why it works. A text can do both.",
+            "sv": "En instruktion visar vad du ska göra. En förklaring berättar varför det fungerar. En text kan göra båda sakerna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Do this",
+                  "sv": "Gör så här"
+                },
+                {
+                  "en": "Why it works",
+                  "sv": "Därför fungerar det"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.purpose.analyse"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.steps-and-purpose.text"
+        },
+        {
+          "id": "steps-and-purpose-interact",
+          "skill": "read-comp.purpose.analyse",
+          "type": "match",
+          "pairs": [
+            [
+              {
+                "en": "Instruction",
+                "sv": "Instruktion"
+              },
+              {
+                "en": "Put a lid on the pot.",
+                "sv": "Lägg ett lock på kastrullen."
+              }
+            ],
+            [
+              {
+                "en": "Explanation",
+                "sv": "Förklaring"
+              },
+              {
+                "en": "The lid keeps more heat inside.",
+                "sv": "Locket håller kvar mer av värmen."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.purpose.analyse"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.steps-and-purpose.text"
+        },
+        {
+          "id": "steps-and-purpose-work",
+          "type": "worked",
+          "skill": "read-comp.purpose.analyse",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Do this",
+                  "sv": "Gör så här"
+                },
+                {
+                  "en": "Why it works",
+                  "sv": "Därför fungerar det"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The first sentence gives a step. The next explains how the step helps.",
+            "sv": "Den första meningen säger vad du ska göra. Den andra förklarar varför det hjälper."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Wrap a flask in a dry cloth. The cloth traps air and slows heat loss.",
+                "sv": "Linda en torr trasa runt en flaska. Trasan håller kvar luft så att värmen försvinner långsammare."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The first sentence gives a step. The next explains how the step helps.",
+                "sv": "Den första meningen säger vad du ska göra. Den andra förklarar varför det hjälper."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Wrap a flask in a dry cloth. The cloth traps air and slows heat loss.",
+                "sv": "Linda en torr trasa runt en flaska. Trasan håller kvar luft så att värmen försvinner långsammare."
+              }
+            }
+          ]
+        },
+        {
+          "id": "steps-and-purpose-work-check",
+          "type": "check",
+          "skill": "read-comp.purpose.analyse",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What is the purpose of both sentences together?",
+              "sv": "Varför har författaren med båda meningarna?"
+            },
+            "options": [
+              {
+                "en": "To tell a story about a flask.",
+                "sv": "Att berätta en historia om en flaska."
+              },
+              {
+                "en": "To show what to do and explain why.",
+                "sv": "Att visa vad man ska göra och förklara varför."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.bag-ice-cream.steps-and-purpose.text"
+          },
+          "why": "steps-and-purpose-work",
+          "feedback": {
+            "en": "The first sentence gives a step. The next explains how the step helps.",
+            "sv": "Den första meningen säger vad du ska göra. Den andra förklarar varför det hjälper."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Do this",
+                  "sv": "Gör så här"
+                },
+                {
+                  "en": "Why it works",
+                  "sv": "Därför fungerar det"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.purpose.analyse"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.steps-and-purpose.text"
+        },
+        {
+          "id": "steps-and-purpose-check",
+          "type": "check",
+          "skill": "read-comp.purpose.analyse",
+          "why": "steps-and-purpose-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Cover the dough. A cover keeps the top from drying out. What is the text for?",
+              "sv": "Täck över degen. Då torkar inte ytan ut. Vad är syftet med texten?"
+            },
+            "options": [
+              {
+                "en": "Give advice and explain it.",
+                "sv": "Ge ett råd och förklara det."
+              },
+              {
+                "en": "Describe what bread tastes like.",
+                "sv": "Beskriva hur bröd smakar."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.bag-ice-cream.steps-and-purpose.text"
+          },
+          "feedback": {
+            "en": "The first line tells you to cover the dough. The next explains how a cover helps.",
+            "sv": "Den första meningen säger att du ska täcka över degen. Den andra förklarar varför det hjälper."
+          },
+          "uses": [
+            "read-comp.purpose.analyse"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.steps-and-purpose.text"
+        },
+        {
+          "id": "steps-and-purpose-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can you tell when a text explains why something works?",
+            "sv": "Hur märker du att en text förklarar varför något fungerar?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.purpose.analyse"
+          ],
+          "passageId": "reading.read-comp.bag-ice-cream.steps-and-purpose.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.bag-ice-cream.steps-and-purpose.text",
+        "en": "Put a lid on the pot. The lid traps steam and keeps more heat inside.\n\nWrap a flask in a dry cloth. The cloth traps air and slows heat loss.\n\nCover the dough. A cover keeps the top from drying out.",
+        "sv": "Lägg ett lock på kastrullen. Locket håller kvar ångan och mer av värmen.\n\nLinda en torr trasa runt en flaska. Trasan håller kvar luft så att värmen försvinner långsammare.\n\nTäck över degen. Då torkar inte ytan ut."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "3-7",
+      "lessons": [
+        "reading.read-comp.bag-ice-cream.read-materials-and-measures",
+        "reading.read-comp.bag-ice-cream.follow-the-cause",
+        "reading.read-comp.bag-ice-cream.steps-and-purpose"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "3-7",
+      "q": 0,
+      "beat": "read-materials-and-measures-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-7",
+      "q": 1,
+      "beat": "read-materials-and-measures-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-7",
+      "q": 2,
+      "beat": "read-materials-and-measures-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-7",
+      "q": 3,
+      "beat": "follow-the-cause-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "3-7",
+      "q": 4,
+      "beat": "follow-the-cause-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "3-7",
+      "q": 5,
+      "beat": "read-materials-and-measures-work",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "3-7",
+      "q": 6,
+      "beat": "follow-the-cause-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "3-7",
+      "q": 7,
+      "beat": "follow-the-cause-work",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "3-7",
+      "q": 8,
+      "beat": "steps-and-purpose-work",
+      "skill": "read-comp.purpose.analyse"
+    }
+  ]
+}

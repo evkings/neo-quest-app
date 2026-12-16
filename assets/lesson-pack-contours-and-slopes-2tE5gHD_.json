@@ -1,0 +1,1121 @@
+{
+  "unit": "geography.world.contours-and-slopes",
+  "lessons": [
+    {
+      "id": "geography.world.contours-and-slopes.height",
+      "subject": "geography",
+      "unit": "geography.world.contours-and-slopes",
+      "skills": [
+        "read-vocab.context.simple"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Mapping terrain"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Read elevation",
+        "sv": "Läs av höjden"
+      },
+      "summary": {
+        "en": "Elevation tells you how high a place lies above sea level.",
+        "sv": "Höjden på kartan visar hur högt en plats ligger över havet."
+      },
+      "beats": [
+        {
+          "id": "contours-and-slopes-height-model",
+          "type": "explainer",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sea: 0 m",
+                  "sv": "Hav: 0 m"
+                },
+                {
+                  "en": "20 → 40 → 60 m",
+                  "sv": "20 → 40 → 60 m"
+                },
+                {
+                  "en": "• 85 m",
+                  "sv": "• 85 m"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Elevation tells you how high a place lies above sea level.",
+                "sv": "Höjden på kartan visar hur högt en plats ligger över havet."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A contour joins places at one elevation. A spot height gives the elevation of one point.",
+                "sv": "En höjdkurva binder ihop platser på samma höjd. En höjdpunkt anger höjden på en plats."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The contour interval is the rise between neighbouring curves. Count the gaps between heights.",
+                "sv": "Ekvidistans är höjdskillnaden mellan två intilliggande höjdkurvor. Räkna stegen mellan höjderna."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The Troodos summit of Mount Olympus reaches 1,952 metres above sea level.",
+                "sv": "Berget Olympos i Troodos når 1 952 meter över havet."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read elevation",
+                "sv": "Läs av höjden"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Check the details",
+                "sv": "Kolla detaljerna"
+              },
+              "quickCheck": "confirm",
+              "frame": 3
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 3,
+              "example": true,
+              "explanation": {
+                "en": "Contours at 40, 60 and 80 m have two gaps of 20 m. The climb is 2 × 20 = 40 m.",
+                "sv": "Höjdkurvor på 40, 60 och 80 m har två mellanrum på 20 m. Stigningen blir 2 × 20 = 40 m."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "40 → 60 → 80 m",
+                      "sv": "40 → 60 → 80 m"
+                    },
+                    {
+                      "en": "2 × 20 = 40 m",
+                      "sv": "2 × 20 = 40 m"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-vocab.context.simple",
+            "read-elevation",
+            "contour"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-height-match",
+          "type": "match",
+          "skill": "read-vocab.context.simple",
+          "pairs": [
+            [
+              {
+                "en": "0 m reference",
+                "sv": "Referensnivå vid 0 m"
+              },
+              {
+                "en": "Sea level",
+                "sv": "Havsnivån"
+              }
+            ],
+            [
+              {
+                "en": "Curve labelled 60 m",
+                "sv": "Kurva märkt 60 m"
+              },
+              {
+                "en": "All points on it are at 60 m",
+                "sv": "Alla punkter på kurvan ligger 60 m över havet"
+              }
+            ]
+          ],
+          "uses": [
+            "read-vocab.context.simple",
+            "read-elevation"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-height-work",
+          "type": "worked",
+          "skill": "read-vocab.context.simple",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Sea: 0 m",
+                  "sv": "Hav: 0 m"
+                },
+                {
+                  "en": "20 → 40 → 60 m",
+                  "sv": "20 → 40 → 60 m"
+                },
+                {
+                  "en": "• 85 m",
+                  "sv": "• 85 m"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "From 20 m to 60 m, climb two steps of 20 m. The rise is 40 m.",
+            "sv": "Från 20 m till 60 m är det två steg på 20 m. Höjdskillnaden är 40 m."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "From 20 m to 60 m, climb two steps of 20 m. The rise is 40 m.",
+                "sv": "Från 20 m till 60 m är det två steg på 20 m. Höjdskillnaden är 40 m."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "Each height step on this map is 10 m.",
+                "sv": "Varje höjdsteg på den här kartan är 10 m."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "10 → 20 → 30 → 40 m",
+                      "sv": "10 → 20 → 30 → 40 m"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "The first contour is at 10 m and the last at 40 m. How many metres higher is the last one?",
+                  "sv": "Den första höjdkurvan ligger på 10 m och den sista på 40 m. Hur många meter högre ligger den sista?"
+                },
+                "options": [
+                  {
+                    "en": "40 m",
+                    "sv": "40 m"
+                  },
+                  {
+                    "en": "30 m",
+                    "sv": "30 m"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Subtract the starting height from the final height: 40 − 10 = 30 m.",
+                "sv": "Dra bort starthöjden från sluthöjden: 40 − 10 = 30 m."
+              }
+            }
+          ],
+          "uses": [
+            "read-vocab.context.simple",
+            "read-elevation",
+            "contour"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-height-check",
+          "type": "check",
+          "skill": "read-vocab.context.simple",
+          "why": "contours-and-slopes-height-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A summit is at 850 m and the path starts at 200 m. How much does it rise?",
+              "sv": "En topp ligger på 850 m och stigen börjar på 200 m. Hur stor är höjdskillnaden?"
+            },
+            "options": [
+              {
+                "en": "650 m",
+                "sv": "650 m"
+              },
+              {
+                "en": "850 m",
+                "sv": "850 m"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "Start with the summit height and subtract the path’s starting height.",
+            "sv": "Utgå från toppens höjd och dra bort stigens starthöjd."
+          },
+          "uses": [
+            "read-vocab.context.simple",
+            "read-elevation"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-height-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would a spot height tell you near a summit?",
+            "sv": "Vad visar en höjdpunkt nära en bergstopp?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-vocab.context.simple",
+            "read-elevation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.world.contours-and-slopes.scale",
+      "subject": "geography",
+      "unit": "geography.world.contours-and-slopes",
+      "skills": [
+        "read-comp.detail.locate"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Mapping terrain"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "From map length to distance",
+        "sv": "Från kartmått till avstånd"
+      },
+      "summary": {
+        "en": "A map scale compares map length with distance on the ground.",
+        "sv": "Kartans skala visar hur ett avstånd på kartan motsvarar ett avstånd i verkligheten."
+      },
+      "beats": [
+        {
+          "id": "contours-and-slopes-scale-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 : 50,000",
+                  "sv": "1 : 50 000"
+                },
+                {
+                  "en": "1 cm → 500 m",
+                  "sv": "1 cm → 500 m"
+                },
+                {
+                  "en": "1,000 m → 1 km",
+                  "sv": "1 000 m → 1 km"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A map scale compares map length with distance on the ground.",
+                "sv": "Kartans skala visar hur ett avstånd på kartan motsvarar ett avstånd i verkligheten."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "At 1 : 50,000, each centimetre stands for 50,000 centimetres. That is 500 metres.",
+                "sv": "I skala 1 : 50 000 motsvarar varje centimeter 50 000 centimeter. Det är 500 meter."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiply by the number of centimetres measured. 1,000 metres is 1 kilometre.",
+                "sv": "Multiplicera med antalet centimeter du mätte. 1 000 meter är 1 kilometer."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "From map length to distance",
+                "sv": "Från kartmått till avstånd"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Map heights",
+                "sv": "Höjder på kartan"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Sea level is zero metres. A spot height gives the height at one dot, while a contour line links places at the same height.",
+                "sv": "Havsytan motsvarar noll meter. En punkthöjd visar höjden vid en viss punkt medan en höjdkurva binder ihop platser på samma höjd."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Sea level → 0 m",
+                      "sv": "Havsyta → 0 m"
+                    },
+                    {
+                      "en": "● 60 m",
+                      "sv": "● 60 m"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "example": true,
+              "explanation": {
+                "en": "At 500 m per centimetre, 4 cm means 4 × 500 = 2,000 m. That is 2 km.",
+                "sv": "När varje centimeter motsvarar 500 m blir 4 cm lika med 4 × 500 = 2 000 m. Det är 2 km."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 × 500 m",
+                      "sv": "4 × 500 m"
+                    },
+                    {
+                      "en": "2 km",
+                      "sv": "2 km"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate",
+            "from-map-length-to-distance",
+            "contour",
+            "spot-height"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-scale-match",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "pairs": [
+            [
+              {
+                "en": "Scale",
+                "sv": "Skala"
+              },
+              {
+                "en": "Map length compared with ground distance",
+                "sv": "Kartmått jämfört med verkligt avstånd"
+              }
+            ],
+            [
+              {
+                "en": "Spot height",
+                "sv": "Höjdpunkt"
+              },
+              {
+                "en": "Height at a dot",
+                "sv": "Höjd vid en punkt"
+              }
+            ],
+            [
+              {
+                "en": "Sea level",
+                "sv": "Havsnivå"
+              },
+              {
+                "en": "Reference at 0 m",
+                "sv": "Referensnivå vid 0 m"
+              }
+            ],
+            [
+              {
+                "en": "Contour",
+                "sv": "Höjdkurva"
+              },
+              {
+                "en": "Line of equal elevation",
+                "sv": "Linje som binder ihop punkter på samma höjd"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "from-map-length-to-distance",
+            "contour",
+            "spot-height"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-scale-work",
+          "type": "worked",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 : 50,000",
+                  "sv": "1 : 50 000"
+                },
+                {
+                  "en": "1 cm → 500 m",
+                  "sv": "1 cm → 500 m"
+                },
+                {
+                  "en": "1,000 m → 1 km",
+                  "sv": "1 000 m → 1 km"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A line of 3 cm represents three stretches of 500 m. That makes 1.5 km.",
+            "sv": "En linje på 3 cm motsvarar tre sträckor på 500 m. Det blir 1,5 km."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A line of 3 cm represents three stretches of 500 m. That makes 1.5 km.",
+                "sv": "En linje på 3 cm motsvarar tre sträckor på 500 m. Det blir 1,5 km."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Use the same scale for a line of 4 cm.",
+                "sv": "Använd samma skala för en linje på 4 cm."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "4 cm",
+                      "sv": "4 cm"
+                    },
+                    {
+                      "en": "1 cm → 500 m",
+                      "sv": "1 cm → 500 m"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Each centimetre on the map represents 500 m. How many kilometres does a 4 cm line represent?",
+                  "sv": "Varje centimeter på kartan motsvarar 500 m. Hur många kilometer motsvarar en linje på 4 cm?"
+                },
+                "options": [
+                  {
+                    "en": "2 km",
+                    "sv": "2 km"
+                  },
+                  {
+                    "en": "500 m",
+                    "sv": "500 m"
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "Four stretches of 500 m make 2,000 m. That is 2 km.",
+                "sv": "Fyra sträckor på 500 m blir 2 000 m. Det är 2 km."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.detail.locate",
+            "from-map-length-to-distance"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-scale-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "contours-and-slopes-scale-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The scale is 1 to 25,000. How many metres does 1 cm represent?",
+              "sv": "Skalan är 1 till 25 000. Hur många meter motsvarar 1 cm?"
+            },
+            "options": [
+              {
+                "en": "25 m",
+                "sv": "25 m"
+              },
+              {
+                "en": "250 m",
+                "sv": "250 m"
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Divide 25,000 centimetres by 100 to get metres.",
+            "sv": "Dela 25 000 centimeter med 100 för att få meter."
+          },
+          "uses": [
+            "read-comp.detail.locate",
+            "from-map-length-to-distance"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-scale-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Why read the scale before comparing lines on two maps?",
+            "sv": "Varför behöver du läsa skalan innan du jämför linjer på två kartor?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate",
+            "from-map-length-to-distance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography.world.contours-and-slopes.gradient",
+      "subject": "geography",
+      "unit": "geography.world.contours-and-slopes",
+      "skills": [
+        "read-comp.causes.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Mapping terrain"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Compare slopes",
+        "sv": "Jämför lutningar"
+      },
+      "summary": {
+        "en": "Close contours show a rise over a short horizontal distance.",
+        "sv": "När höjdkurvorna ligger tätt stiger marken mycket på en kort sträcka."
+      },
+      "beats": [
+        {
+          "id": "contours-and-slopes-gradient-model",
+          "type": "explainer",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Close → steep",
+                  "sv": "Tätt → brant"
+                },
+                {
+                  "en": "Wide → gentle",
+                  "sv": "Glest → flackt"
+                },
+                {
+                  "en": "Rise ÷ run",
+                  "sv": "Höjdskillnad ÷ vågrät sträcka"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Close contours show a rise over a short horizontal distance.",
+                "sv": "När höjdkurvorna ligger tätt stiger marken mycket på en kort sträcka."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A 10% gradient rises 10 metres for every 100 metres horizontally.",
+                "sv": "Vid 10 procents lutning stiger marken 10 meter på 100 meter vågrätt."
+              }
+            },
+            {
+              "at": 14,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Compare a rise of 1 metre. A 5-metre horizontal run is steeper than a 20-metre run.",
+                "sv": "Tänk dig två backar som båda stiger 1 meter. Den som stiger på 5 meter vågrätt är brantare än den som stiger på 20 meter."
+              }
+            },
+            {
+              "at": 21,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A zigzag spreads the rise over a longer route. Rivers flow downhill under gravity.",
+                "sv": "En sicksackväg fördelar stigningen över en längre sträcka. Tyngdkraften får floder att rinna nedåt."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Compare slopes",
+                "sv": "Jämför lutningar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Check the details",
+                "sv": "Kolla detaljerna"
+              },
+              "quickCheck": "confirm",
+              "frame": 3
+            },
+            {
+              "heading": {
+                "en": "See how it works",
+                "sv": "Så här går det till"
+              },
+              "quickCheck": "confirm",
+              "frame": 3,
+              "example": true,
+              "explanation": {
+                "en": "Both trails climb one metre. The 5 m route is steeper because it makes the same climb in less distance than the 20 m route.",
+                "sv": "Båda stigarna stiger en meter. Stigen på 5 m är brantare eftersom den stiger lika mycket på kortare sträcka än stigen på 20 m."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1 m ÷ 5 m",
+                      "sv": "1 m ÷ 5 m"
+                    },
+                    {
+                      "en": "1 m ÷ 20 m",
+                      "sv": "1 m ÷ 20 m"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "read-comp.causes.connect",
+            "compare-slopes",
+            "percent",
+            "gradient"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-gradient-match",
+          "type": "match",
+          "skill": "read-comp.causes.connect",
+          "pairs": [
+            [
+              {
+                "en": "Zigzag route",
+                "sv": "Sicksackväg"
+              },
+              {
+                "en": "Spreads the rise over more ground",
+                "sv": "Fördelar stigningen över en längre sträcka"
+              }
+            ],
+            [
+              {
+                "en": "River flow",
+                "sv": "Flodens riktning"
+              },
+              {
+                "en": "From higher to lower ground",
+                "sv": "Från högre till lägre mark"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "compare-slopes"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-gradient-work",
+          "type": "worked",
+          "skill": "read-comp.causes.connect",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Close → steep",
+                  "sv": "Tätt → brant"
+                },
+                {
+                  "en": "Wide → gentle",
+                  "sv": "Glest → flackt"
+                },
+                {
+                  "en": "Rise ÷ run",
+                  "sv": "Höjdskillnad ÷ vågrät sträcka"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Rise 5 m over 100 m horizontally. That is 5 m per 100 m, or 5%.",
+            "sv": "Marken stiger 5 m på 100 m vågrätt. Det är 5 m per 100 m, alltså 5 procent."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Rise 5 m over 100 m horizontally. That is 5 m per 100 m, or 5%.",
+                "sv": "Marken stiger 5 m på 100 m vågrätt. Det är 5 m per 100 m, alltså 5 procent."
+              },
+              "highlight": "tiles"
+            },
+            {
+              "show": {
+                "en": "This road rises 10 m over 50 m horizontally.",
+                "sv": "Den här vägen stiger 10 m på 50 m vågrätt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Rise: 10 m",
+                      "sv": "Stigning: 10 m"
+                    },
+                    {
+                      "en": "Across: 50 m",
+                      "sv": "Vågrätt: 50 m"
+                    }
+                  ]
+                }
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "A path rises 10 m over 50 m horizontally. What is the gradient as a percentage?",
+                  "sv": "En stig stiger 10 m på 50 m i sidled. Hur stor är lutningen i procent?"
+                },
+                "options": [
+                  {
+                    "en": "4%",
+                    "sv": "4 procent"
+                  },
+                  {
+                    "en": "20%",
+                    "sv": "20 procent"
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "Double both distances to get a rise of 20 m per 100 m.",
+                "sv": "Dubbla båda sträckorna så får du en stigning på 20 m per 100 m."
+              }
+            }
+          ],
+          "uses": [
+            "read-comp.causes.connect",
+            "compare-slopes",
+            "percent",
+            "gradient"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-gradient-check",
+          "type": "check",
+          "skill": "read-comp.causes.connect",
+          "why": "contours-and-slopes-gradient-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Both paths rise 5 m. Which path is gentler?",
+              "sv": "Båda stigarna stiger 5 m. Vilken är flackare?"
+            },
+            "options": [
+              {
+                "en": "The one that extends 60 m horizontally",
+                "sv": "Den som går 60 m vågrätt"
+              },
+              {
+                "en": "The one that extends 15 m horizontally",
+                "sv": "Den som går 15 m vågrätt"
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "The same rise spread over more ground gives a gentler slope.",
+            "sv": "Samma stigning över en längre sträcka ger en flackare sluttning."
+          },
+          "uses": [
+            "read-comp.causes.connect",
+            "compare-slopes"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-gradient-apply",
+          "notePrompt": {
+            "en": "Which path made the same climb feel gentler? (e.g. the longer path)",
+            "sv": "Vilken väg gjorde samma klättring mindre brant? (t.ex. den längre vägen)"
+          },
+          "type": "realWorld",
+          "place": {
+            "en": "At the kitchen table",
+            "sv": "Vid köksbordet"
+          },
+          "adult": true,
+          "kit": [
+            {
+              "en": "Paper, pencil and ruler",
+              "sv": "Papper, penna och linjal"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Work with an adult.",
+              "sv": "Gör uppgiften tillsammans med en vuxen."
+            },
+            {
+              "en": "Mark two dots for the bottom and top of a hill.",
+              "sv": "Rita två punkter för backens fot och topp."
+            },
+            {
+              "en": "Draw a straight route and a zigzag between the dots.",
+              "sv": "Rita en rak väg och en sicksackväg mellan punkterna."
+            },
+            {
+              "en": "Compare route lengths. Explain which route spreads out the same climb.",
+              "sv": "Jämför vägarnas längd. Förklara vilken väg som tar upp samma höjdskillnad på en längre sträcka."
+            }
+          ],
+          "evidence": "note",
+          "uses": [
+            "read-comp.causes.connect",
+            "compare-slopes"
+          ]
+        },
+        {
+          "id": "contours-and-slopes-gradient-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Why might a mountain road take a longer route?",
+            "sv": "Varför går en väg uppför ett berg ibland en omväg?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.causes.connect",
+            "compare-slopes"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "6-8",
+      "lessons": [
+        "geography.world.contours-and-slopes.height",
+        "geography.world.contours-and-slopes.scale",
+        "geography.world.contours-and-slopes.gradient"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "6-8",
+      "q": 0,
+      "beat": "contours-and-slopes-height-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "6-8",
+      "q": 1,
+      "beat": "contours-and-slopes-gradient-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "6-8",
+      "q": 2,
+      "beat": "contours-and-slopes-height-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "6-8",
+      "q": 3,
+      "beat": "contours-and-slopes-height-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "6-8",
+      "q": 4,
+      "beat": "contours-and-slopes-height-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "6-8",
+      "q": 5,
+      "beat": "contours-and-slopes-scale-model",
+      "skill": "read-comp.detail.locate"
+    },
+    {
+      "mission": "6-8",
+      "q": 6,
+      "beat": "contours-and-slopes-gradient-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "6-8",
+      "q": 7,
+      "beat": "contours-and-slopes-gradient-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "6-8",
+      "q": 8,
+      "beat": "contours-and-slopes-height-model",
+      "skill": "read-vocab.context.simple"
+    },
+    {
+      "mission": "6-8",
+      "q": 9,
+      "beat": "contours-and-slopes-gradient-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "6-8",
+      "q": 10,
+      "beat": "contours-and-slopes-gradient-model",
+      "skill": "read-comp.causes.connect"
+    },
+    {
+      "mission": "6-8",
+      "q": 11,
+      "beat": "contours-and-slopes-scale-model",
+      "skill": "read-comp.detail.locate"
+    }
+  ]
+}
