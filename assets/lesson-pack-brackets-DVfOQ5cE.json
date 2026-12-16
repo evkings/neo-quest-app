@@ -1,0 +1,942 @@
+{
+  "unit": "maths.algebra.brackets",
+  "lessons": [
+    {
+      "id": "maths.algebra.brackets.lesson",
+      "subject": "maths",
+      "unit": "maths.algebra.brackets",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "operations.algebra.linear"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "operations.expressions.substitute"
+      ],
+      "title": {
+        "en": "Expand brackets",
+        "sv": "Multiplicera in i parenteser"
+      },
+      "summary": {
+        "en": "Multiply every term in a group and check the result.",
+        "sv": "Multiplicera varje term i en parentes och kontrollera resultatet."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "algebra.brackets-idea-0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "algebra.brackets-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "algebra.brackets-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "algebra.brackets-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "algebra.brackets-idea-0",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3",
+                  "(x + 2)"
+                ],
+                [
+                  "x + 2",
+                  "x + 2",
+                  "x + 2"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "bracket"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Three ramp kits",
+                "sv": "Tre ramppaket"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "3",
+                      "(x + 2)"
+                    ],
+                    [
+                      "x + 2",
+                      "x + 2",
+                      "x + 2"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each kit has x long bolts and 2 short ones. Brackets keep the kit together, so 3(x + 2) means three complete kits.",
+                "sv": "Varje paket har x långa bultar och 2 korta. Parentesen håller ihop paketet, så 3(x + 2) betyder tre hela paket."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.brackets-idea-1",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3",
+                  "(x + 2)"
+                ],
+                [
+                  "3 × x",
+                  "+ 3 × 2"
+                ],
+                [
+                  "3x",
+                  "+ 6"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "expand"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Multiply both terms",
+                "sv": "Multiplicera båda termerna"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "3",
+                      "(x + 2)"
+                    ],
+                    [
+                      "3 × x",
+                      "+ 3 × 2"
+                    ],
+                    [
+                      "3x",
+                      "+ 6"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "To expand, multiply each term inside by the factor outside. The number in front of x is its coefficient. For 3(2x + 1), multiply 3 by 2 to get 6x, then add 3.",
+                "sv": "Multiplicera varje term i parentesen med faktorn utanför. Talet framför x är dess koefficient. I 3(2x + 1) multiplicerar du 3 med 2 för att få 6x och lägger sedan till 3."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.brackets-idea-2",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4",
+                  "(x − 2)"
+                ],
+                [
+                  "4 × x",
+                  "− 4 × 2"
+                ],
+                [
+                  "4x",
+                  "− 8"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "sign"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A loss in every group",
+                "sv": "Lika mycket bort varje gång"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "4",
+                      "(x − 2)"
+                    ],
+                    [
+                      "4 × x",
+                      "− 4 × 2"
+                    ],
+                    [
+                      "4x",
+                      "− 8"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A minus inside belongs to the term after it. Taking 2 from each of four groups removes 8 altogether.",
+                "sv": "Ett minustecken hör till termen som följer. Tar du bort 2 från var och en av fyra grupper försvinner totalt 8."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.brackets-idea-3",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2(x + 3)",
+                  "≡",
+                  "2x + 6"
+                ],
+                [
+                  "x = 1"
+                ],
+                [
+                  "2(1 + 3)",
+                  "=",
+                  "2 + 6"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "identity"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Always equal",
+                "sv": "Alltid lika"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2(x + 3)",
+                      "≡",
+                      "2x + 6"
+                    ],
+                    [
+                      "x = 1"
+                    ],
+                    [
+                      "2(1 + 3)",
+                      "=",
+                      "2 + 6"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An identity (≡) is true for every value of the letter. Expanding proves the expressions match for all x. Trying one value can catch a mistake but cannot prove an identity.",
+                "sv": "En identitet (≡) gäller för alla värden på bokstaven. När du multiplicerar in faktorn ser du att uttrycken är lika för alla x. Ett enda test kan avslöja ett fel men räcker inte som bevis."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.brackets-idea-4",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "5",
+                  "(2x − 3)"
+                ],
+                [
+                  "5 × 2x",
+                  "− 5 × 3"
+                ],
+                [
+                  "10x",
+                  "− 15"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Expand 5(2x − 3). Five lots of 2x make 10x and five lots of −3 make −15, giving 10x − 15.",
+                "sv": "Multiplicera in 5 i 5(2x − 3). Fem gånger 2x blir 10x och fem gånger −3 blir −15, så resultatet är 10x − 15."
+              },
+              "card": {
+                "heading": {
+                  "en": "Two products",
+                  "sv": "Två produkter"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "5",
+                        "(2x − 3)"
+                      ],
+                      [
+                        "5 × 2x",
+                        "− 5 × 3"
+                      ],
+                      [
+                        "10x",
+                        "− 15"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.brackets-idea-5",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4",
+                  "(3x + 2)"
+                ],
+                [
+                  "12x",
+                  "+ 4 × 2"
+                ],
+                [
+                  "12x",
+                  "+ ?"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "In 4(3x + 2), the first product is 12x. There are also four pairs of loose bolts.",
+                "sv": "I 4(3x + 2) blir den första produkten 12x. Dessutom finns fyra par lösa bultar."
+              },
+              "card": {
+                "heading": {
+                  "en": "One more product",
+                  "sv": "En produkt till"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "4",
+                        "(3x + 2)"
+                      ],
+                      [
+                        "12x",
+                        "+ 4 × 2"
+                      ],
+                      [
+                        "12x",
+                        "+ ?"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.brackets-explore",
+          "type": "tapReveal",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2",
+                  "(3x + 5)"
+                ]
+              ]
+            }
+          },
+          "uses": [
+            "bracket",
+            "expand",
+            "sign",
+            "identity"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "2 × 3x",
+                "sv": "2 × 3x"
+              },
+              "reveal": {
+                "en": "Double the coefficient.",
+                "sv": "Dubbla koefficienten."
+              },
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2 × 3x"
+                    ],
+                    [
+                      "6x"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "2 × 5",
+                "sv": "2 × 5"
+              },
+              "reveal": {
+                "en": "Double the loose bolts too.",
+                "sv": "Dubbla även antalet lösa bultar."
+              },
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2 × 5"
+                    ],
+                    [
+                      "10"
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.brackets-q1",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "bracket",
+            "expand",
+            "sign",
+            "identity"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4",
+                  "(3x + 2)"
+                ],
+                [
+                  "12x",
+                  "+ ?"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Expand 4(3x + 2) to 12x + ?. What number replaces the question mark?",
+              "sv": "Skriv 4(3x + 2) som 12x + ?. Vilket tal saknas?"
+            },
+            "kind": "number",
+            "answer": 8
+          },
+          "hints": [
+            {
+              "en": "Count all the pairs.",
+              "sv": "Räkna alla par."
+            },
+            {
+              "en": "The outside factor applies twice.",
+              "sv": "Faktorn utanför används för båda termerna."
+            },
+            {
+              "en": "Four pairs give a total of eight.",
+              "sv": "Fyra par ger totalt åtta."
+            }
+          ],
+          "feedback": {
+            "en": "Four pairs give a total of eight.",
+            "sv": "Fyra par ger totalt åtta."
+          }
+        },
+        {
+          "id": "algebra.brackets-q2",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "bracket",
+            "expand",
+            "sign",
+            "identity"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x + 3",
+                  "x + 3",
+                  "x + 3"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Three kits each contain x long bolts and 3 short ones. Which expression groups the total correctly?",
+              "sv": "Tre paket innehåller vardera x långa och 3 korta bultar. Vilket uttryck visar totalen med rätt gruppering?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "3x + 3",
+                "sv": "3x + 3"
+              },
+              {
+                "en": "3(x + 3)",
+                "sv": "3(x + 3)"
+              },
+              {
+                "en": "x + 3 × 3",
+                "sv": "x + 3 × 3"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Check how many kits include short bolts.",
+              "sv": "Kontrollera hur många paket som har korta bultar."
+            },
+            {
+              "en": "Repeat the whole kit.",
+              "sv": "Upprepa hela paketet."
+            },
+            {
+              "en": "Every kit contributes both types, giving 3(x + 3).",
+              "sv": "Båda sorterna finns i varje paket, vilket ger 3(x + 3)."
+            }
+          ],
+          "feedback": {
+            "en": "Every kit contributes both types, giving 3(x + 3).",
+            "sv": "Båda sorterna finns i varje paket, vilket ger 3(x + 3)."
+          }
+        },
+        {
+          "id": "algebra.brackets-q3",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "bracket",
+            "expand",
+            "sign",
+            "identity"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "6",
+                  "(x − 4)"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Expand 6(x − 4).",
+              "sv": "Multiplicera in 6 i 6(x − 4)."
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "6x − 24",
+                "sv": "6x − 24"
+              },
+              {
+                "en": "6x − 4",
+                "sv": "6x − 4"
+              },
+              {
+                "en": "6x + 24",
+                "sv": "6x + 24"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "Follow the minus sign.",
+              "sv": "Följ minustecknet."
+            },
+            {
+              "en": "Each group loses the same amount.",
+              "sv": "Varje grupp minskar lika mycket."
+            },
+            {
+              "en": "Multiply both terms by six and keep the subtraction.",
+              "sv": "Multiplicera båda termerna med sex och behåll minustecknet."
+            }
+          ],
+          "feedback": {
+            "en": "Multiply both terms by six and keep the subtraction.",
+            "sv": "Multiplicera båda termerna med sex och behåll minustecknet."
+          }
+        },
+        {
+          "id": "algebra.brackets-q4",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "bracket",
+            "expand",
+            "sign",
+            "identity"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3",
+                  "(5a + 4)"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "What is the coefficient of a after expanding 3(5a + 4)?",
+              "sv": "Vilken koefficient får a när du multiplicerar in 3 i 3(5a + 4)?"
+            },
+            "kind": "number",
+            "answer": 15
+          },
+          "hints": [
+            {
+              "en": "Look for the term with a.",
+              "sv": "Leta efter termen med a."
+            },
+            {
+              "en": "Multiply the two factors beside a.",
+              "sv": "Multiplicera de två tal som hör till a."
+            },
+            {
+              "en": "3 × 5a gives 15a, so the coefficient is 15.",
+              "sv": "3 × 5a ger 15a, så koefficienten är 15."
+            }
+          ],
+          "feedback": {
+            "en": "3 × 5a gives 15a, so the coefficient is 15.",
+            "sv": "3 × 5a ger 15a, så koefficienten är 15."
+          }
+        },
+        {
+          "id": "algebra.brackets-q5",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "bracket",
+            "expand",
+            "sign",
+            "identity"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2(x + 4)",
+                  "≡",
+                  "?"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which right side makes 2(x + 4) ≡ ? an identity?",
+              "sv": "Vilket högerled gör 2(x + 4) ≡ ? till en identitet?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "2x + 4",
+                "sv": "2x + 4"
+              },
+              {
+                "en": "x + 8",
+                "sv": "x + 8"
+              },
+              {
+                "en": "2x + 8",
+                "sv": "2x + 8"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "One matching value is not proof.",
+              "sv": "Ett enda värde räcker inte som bevis."
+            },
+            {
+              "en": "Expand both parts before comparing.",
+              "sv": "Multiplicera båda termerna före jämförelsen."
+            },
+            {
+              "en": "Both terms double for every x, giving 2x + 8.",
+              "sv": "Båda termerna fördubblas för alla x, vilket ger 2x + 8."
+            }
+          ],
+          "feedback": {
+            "en": "Both terms double for every x, giving 2x + 8.",
+            "sv": "Båda termerna fördubblas för alla x, vilket ger 2x + 8."
+          }
+        },
+        {
+          "id": "algebra.brackets-q6",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "bracket",
+            "expand",
+            "sign",
+            "identity"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3",
+                  "(2x − 1)"
+                ],
+                [
+                  "x = 4"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Check 3(2x − 1) at x = 4. What number do you get?",
+              "sv": "Kontrollera 3(2x − 1) när x = 4. Vilket värde får du?"
+            },
+            "kind": "number",
+            "answer": 21
+          },
+          "hints": [
+            {
+              "en": "Keep the subtraction inside.",
+              "sv": "Behåll subtraktionen i parentesen."
+            },
+            {
+              "en": "Find the value of one group first.",
+              "sv": "Räkna ut värdet av en grupp först."
+            },
+            {
+              "en": "3 × (8 − 1) = 21.",
+              "sv": "3 gånger (8 − 1) blir 21."
+            }
+          ],
+          "feedback": {
+            "en": "3 × (8 − 1) = 21.",
+            "sv": "3 gånger (8 − 1) blir 21."
+          }
+        },
+        {
+          "id": "algebra.brackets-q7",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "bracket",
+            "expand",
+            "sign",
+            "identity"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "7",
+                  "(3a − 2)"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Expand 7(3a − 2).",
+              "sv": "Multiplicera in 7 i 7(3a − 2)."
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "10a − 14",
+                "sv": "10a − 14"
+              },
+              {
+                "en": "21a − 14",
+                "sv": "21a − 14"
+              },
+              {
+                "en": "21a − 2",
+                "sv": "21a − 2"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Check for an addition of factors.",
+              "sv": "Se upp så att du inte adderar faktorerna."
+            },
+            {
+              "en": "Multiply each term and keep its sign.",
+              "sv": "Multiplicera varje term och behåll tecknet."
+            },
+            {
+              "en": "Seven times the first term gives 21a. Each group loses two.",
+              "sv": "Sju gånger första termen ger 21a. Varje grupp minskar med två."
+            }
+          ],
+          "feedback": {
+            "en": "Seven times the first term gives 21a. Each group loses two.",
+            "sv": "Sju gånger första termen ger 21a. Varje grupp minskar med två."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "175-2",
+      "lessons": [
+        "maths.algebra.brackets.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}
