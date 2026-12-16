@@ -1,0 +1,697 @@
+{
+  "unit": "day2.logic",
+  "lessons": [
+    {
+      "id": "day2.logic.codebreaker",
+      "subject": "maths",
+      "unit": "day2.logic",
+      "level": 7,
+      "minutes": 20,
+      "skills": [
+        "number.sequences.nthTerm",
+        "operations.expressions.substitute",
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Code Breaker",
+        "sv": "Kodknäckaren"
+      },
+      "summary": {
+        "en": "Spot repeatable rules and use clues to open a code lock.",
+        "sv": "Hitta regler som upprepas och använd ledtrådar för att öppna ett kodlås."
+      },
+      "beats": [
+        {
+          "id": "day2.logic.codebreaker.add-rule",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "3",
+                  "sv": "3"
+                },
+                {
+                  "en": "7",
+                  "sv": "7"
+                },
+                {
+                  "en": "11",
+                  "sv": "11"
+                },
+                {
+                  "en": "15",
+                  "sv": "15"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A sequence follows a rule. Subtract neighbours to spot a constant increase.",
+                "sv": "En talföljd följer en regel. Subtrahera tal bredvid varandra för att se om ökningen är lika stor."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "7 − 3 and 11 − 7 both give 4. Add 4 again to get 15.",
+                "sv": "7 − 3 och 11 − 7 ger båda 4. Lägg till 4 igen och få 15."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Code Breaker",
+                "sv": "Kodknäckaren"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A short rule can describe many numbers. Try it on numbers you know before using it to predict a new one.",
+                "sv": "En kort regel kan beskriva många tal. Prova den på tal du känner till innan du räknar ut ett nytt."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day2/logic/codebreaker-1-code-breaker.webp",
+                  "alt": {
+                    "en": "Riders on a ramp",
+                    "sv": "Åkare på en ramp"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Addition",
+                "sv": "Addera samma tal"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A sequence follows a rule. The gaps in 3, 7, 11 are both 4, so add 4 again to get 15.",
+                "sv": "En talföljd följer en regel. I 3, 7, 11 är båda stegen 4, så lägg till 4 igen för att få 15."
+              },
+              "visual": {
+                "type": "number-machine",
+                "params": {
+                  "input": 11,
+                  "steps": [
+                    "+4"
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "sequence"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 11,
+              "steps": [
+                "+4"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.multiply-rule",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2",
+                  "sv": "2"
+                },
+                {
+                  "en": "6",
+                  "sv": "6"
+                },
+                {
+                  "en": "18",
+                  "sv": "18"
+                },
+                {
+                  "en": "54",
+                  "sv": "54"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "When the gaps change, try multiplication. Check the same rule on every pair.",
+                "sv": "När skillnaderna ändras kan du prova multiplikation. Testa samma regel på alla par."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "2 × 3 = 6. Then 6 × 3 = 18, and 18 × 3 = 54.",
+                "sv": "2 × 3 = 6. Sedan är 6 × 3 = 18 och 18 × 3 = 54."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Multiplication",
+                "sv": "Multiplicera med samma tal"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "When the gaps change, try multiplying. In 2, 6, 18, 54 the multiplier is always 3.",
+                "sv": "När stegen är olika stora kan du prova att multiplicera. I 2, 6, 18, 54 multiplicerar du hela tiden med 3."
+              },
+              "visual": {
+                "type": "number-machine",
+                "params": {
+                  "input": 6,
+                  "steps": [
+                    "×3"
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "multiplier"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 6,
+              "steps": [
+                "×3"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.clue-filter",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2 or 5",
+                  "sv": "2 eller 5"
+                },
+                {
+                  "en": "Must be odd",
+                  "sv": "Måste vara udda"
+                },
+                {
+                  "en": "5",
+                  "sv": "5"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "With logic clues, keep only the choices that fit every clue.",
+                "sv": "Med logiska ledtrådar behåller du bara svar som passar alla ledtrådar."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A lock digit is 2 or 5. It is odd. Cross out 2 and keep 5.",
+                "sv": "En siffra i låset är 2 eller 5. Den är udda. Stryk 2 och behåll 5."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Code clues",
+                "sv": "Kodens ledtrådar"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An even digit splits into two equal whole groups, while an odd digit leaves one over. If the code needs an odd digit from 2 or 5, only 5 fits.",
+                "sv": "En jämn siffra går att dela i två lika stora grupper, men med en udda siffra blir det en över. Om du behöver en udda siffra av 2 och 5 passar bara 5."
+              },
+              "visual": {
+                "type": "model-bars",
+                "params": {
+                  "values": [
+                    2,
+                    5
+                  ],
+                  "mode": "dots"
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "digit",
+            "even"
+          ],
+          "visual": {
+            "type": "model-bars",
+            "params": {
+              "values": [
+                2,
+                5
+              ],
+              "mode": "dots"
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2 → 5",
+                  "sv": "2 → 5"
+                },
+                {
+                  "en": "5 → 11",
+                  "sv": "5 → 11"
+                },
+                {
+                  "en": "11 → 23",
+                  "sv": "11 → 23"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Try doubling 2. That gives 4. Add 1 to reach 5.",
+                "sv": "Prova att dubbla 2. Det blir 4. Lägg till 1 för att få 5."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Ett löst exempel"
+                },
+                "quickCheck": "confirm",
+                "example": true,
+                "visual": {
+                  "type": "number-machine",
+                  "params": {
+                    "input": 2,
+                    "steps": [
+                      "×2",
+                      "+1"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Check the next pair: 5 × 2 + 1 = 11. Both pairs fit.",
+                "sv": "Kontrollera nästa par: 5 × 2 + 1 = 11. Regeln passar båda paren."
+              }
+            },
+            {
+              "show": {
+                "en": "Apply both steps again: 11 × 2 + 1 = 23.",
+                "sv": "Gör båda stegen igen: 11 × 2 + 1 = 23."
+              }
+            }
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 11,
+              "steps": [
+                "×2",
+                "+1"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.add",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Add the same amount each time: 4, 7, 10, ___.",
+              "sv": "Lägg till lika mycket varje gång: 4, 7, 10, ___."
+            },
+            "answer": 13,
+            "hint": {
+              "en": "Compare the first two numbers. Use the same change again.",
+              "sv": "Jämför de två första talen. Gör samma ändring en gång till."
+            }
+          },
+          "hints": [
+            {
+              "en": "Find the gap between 4 and 7.",
+              "sv": "Hitta skillnaden mellan 4 och 7."
+            },
+            {
+              "en": "The gap is 3. Add it to 10.",
+              "sv": "Skillnaden är 3. Lägg den till 10."
+            },
+            {
+              "en": "10 + 3 = 13.",
+              "sv": "10 + 3 = 13."
+            }
+          ],
+          "why": "day2.logic.codebreaker.example",
+          "placement": {
+            "zone": "logic",
+            "band": 1
+          },
+          "uses": [
+            "sequence"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 10,
+              "steps": [
+                "?"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.multiply",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Use the same multiplier: 2, 6, ___, 54.",
+              "sv": "Multiplicera med samma tal: 2, 6, ___, 54."
+            },
+            "answer": 18,
+            "hint": {
+              "en": "Find the multiplier that takes the first number to the second.",
+              "sv": "Vilket tal ska du multiplicera det första talet med för att få det andra?"
+            }
+          },
+          "hints": [
+            {
+              "en": "What turns 2 into 6?",
+              "sv": "Vad gör att 2 blir 6?"
+            },
+            {
+              "en": "Multiply each term by 3.",
+              "sv": "Multiplicera varje tal med 3."
+            },
+            {
+              "en": "6 × 3 = 18. Check: 18 × 3 = 54.",
+              "sv": "6 × 3 = 18. Kontroll: 18 × 3 = 54."
+            }
+          ],
+          "why": "day2.logic.codebreaker.example",
+          "placement": {
+            "zone": "logic",
+            "band": 2
+          },
+          "uses": [
+            "multiplier"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 6,
+              "steps": [
+                "?"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.step-rule",
+          "type": "realWorld",
+          "place": {
+            "en": "Act out a rule",
+            "sv": "Visa en regel med kroppen"
+          },
+          "steps": [
+            {
+              "en": "Choose taps on a table or steps on the floor. Start with two.",
+              "sv": "Välj knackningar på bordet eller steg på golvet. Börja med två."
+            },
+            {
+              "en": "Add one each round. Try three, then four. Say what would come next.",
+              "sv": "Lägg till en varje omgång. Testa tre och sedan fyra. Säg vad som kommer härnäst."
+            }
+          ],
+          "kit": [],
+          "adult": false,
+          "evidence": "none",
+          "uses": [
+            "sequence"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 2,
+              "steps": [
+                "+1"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.double-add",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Double and add 2 each time: 1, 4, 10, ___.",
+              "sv": "Dubbla och lägg till 2 varje gång: 1, 4, 10, ___."
+            },
+            "answer": 22,
+            "hint": {
+              "en": "Double 10 first. Then add 2.",
+              "sv": "Dubbla först 10. Lägg sedan till 2."
+            }
+          },
+          "hints": [
+            {
+              "en": "Apply the rule to the last number.",
+              "sv": "Använd regeln på det sista talet."
+            },
+            {
+              "en": "Double 10 first. Then add 2.",
+              "sv": "Dubbla först 10. Lägg sedan till 2."
+            },
+            {
+              "en": "10 × 2 + 2 = 22.",
+              "sv": "10 × 2 + 2 = 22."
+            }
+          ],
+          "why": "day2.logic.codebreaker.example",
+          "placement": {
+            "zone": "logic",
+            "band": 3
+          },
+          "uses": [
+            "sequence"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 10,
+              "steps": [
+                "×2",
+                "+2"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.code-first",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Lock digit 1: complete 1, 3, 5, ___ by adding the same amount.",
+              "sv": "Låsets första siffra: fyll i 1, 3, 5, ___ genom att lägga till lika mycket."
+            },
+            "answer": 7,
+            "hint": {
+              "en": "Compare the first two numbers. Use the same change again.",
+              "sv": "Jämför de två första talen. Gör samma ändring en gång till."
+            }
+          },
+          "hints": [
+            {
+              "en": "Find what was added to 1.",
+              "sv": "Ta reda på vad som lades till 1."
+            },
+            {
+              "en": "Each step adds 2.",
+              "sv": "Varje steg lägger till 2."
+            },
+            {
+              "en": "5 + 2 = 7. The first digit is 7.",
+              "sv": "5 + 2 = 7. Första siffran är 7."
+            }
+          ],
+          "why": "day2.logic.codebreaker.example",
+          "uses": [
+            "digit"
+          ],
+          "visual": {
+            "type": "number-machine",
+            "params": {
+              "input": 5,
+              "steps": [
+                "?"
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.code-second",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Lock digit 2 is 3, 4 or 6. It is even and less than 6.",
+              "sv": "Låsets siffra 2 är 3, 4 eller 6. Den är jämn och mindre än 6."
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "3",
+                "sv": "3"
+              },
+              {
+                "en": "4",
+                "sv": "4"
+              },
+              {
+                "en": "6",
+                "sv": "6"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Rule out anything that cannot be split into two equal whole groups.",
+              "sv": "Stryk tal som inte kan delas i två lika stora heltalsgrupper."
+            },
+            {
+              "en": "4 and 6 are even. Now apply the size clue.",
+              "sv": "4 och 6 är jämna. Använd nu ledtråden om storlek."
+            },
+            {
+              "en": "4 is even and below 6. Digit 2 is 4.",
+              "sv": "4 är jämnt och mindre än 6. Siffra 2 är 4."
+            }
+          ],
+          "why": "day2.logic.codebreaker.example",
+          "uses": [
+            "digit",
+            "even"
+          ],
+          "visual": {
+            "type": "model-bars",
+            "params": {
+              "values": [
+                3,
+                4,
+                6
+              ]
+            }
+          }
+        },
+        {
+          "id": "day2.logic.codebreaker.unlock",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "typed",
+            "prompt": {
+              "en": "Continue 1, 3, 5 by adding 2. Then choose the even digit below 6 from 3, 4, 6. Enter both digits together.",
+              "sv": "Fortsätt talföljden 1, 3, 5 genom att lägga till 2. Välj sedan den jämna siffran under 6 bland 3, 4, 6. Skriv ihop siffrorna."
+            },
+            "answers": [
+              "74"
+            ],
+            "hint": {
+              "en": "Find the step between dock numbers first. Check the even digit separately.",
+              "sv": "Hitta skillnaden mellan kajnumren först. Kontrollera sedan vilken siffra som är jämn."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use the sequence digit first.",
+              "sv": "Börja med siffran från talföljden."
+            },
+            {
+              "en": "The sequence gives 7. The logic clues give 4.",
+              "sv": "Talföljden ger 7. De logiska ledtrådarna ger 4."
+            },
+            {
+              "en": "Put 7 before 4. The code is 74.",
+              "sv": "Sätt 7 före 4. Koden är 74."
+            }
+          ],
+          "why": "day2.logic.codebreaker.example",
+          "uses": [
+            "digit"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day2/logic/codebreaker-5-worked-example-cod.webp",
+              "alt": {
+                "en": "A puzzle box with two round spaces for the two digits of the code",
+                "sv": "En pussellåda med två runda platser för kodens två siffror"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}
