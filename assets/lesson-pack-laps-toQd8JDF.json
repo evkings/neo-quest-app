@@ -1,0 +1,908 @@
+{
+  "unit": "maths.statistics-ks3.laps",
+  "lessons": [
+    {
+      "id": "maths.statistics-ks3.laps.lesson",
+      "subject": "maths",
+      "unit": "maths.statistics-ks3.laps",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "data.samples.compare"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Statistics and probability"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "data.summary.centre"
+      ],
+      "title": {
+        "en": "Scooter lap records",
+        "sv": "Varvtider på sparkcykel"
+      },
+      "summary": {
+        "en": "Compare lap times using frequency tables, averages and range.",
+        "sv": "Jämför varvtider med frekvenstabeller, lägesmått och variationsbredd."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "stats.laps-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "stats.laps-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "stats.laps-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "stats.laps-q5",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "stats.laps-card0",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "laps",
+              "values": [
+                18,
+                20,
+                20,
+                20,
+                22
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "five-laps"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Five laps",
+                "sv": "Fem varv"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "laps",
+                  "values": [
+                    18,
+                    20,
+                    20,
+                    20,
+                    22
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each dot shows one scooter lap time (s). A distribution shows which times occur and how often. The mean is the total time divided by the number of laps.",
+                "sv": "Varje prick visar en varvtid på sparkcykel (s). En fördelning visar vilka tider som förekommer och hur ofta. Medelvärdet är den totala tiden delad med antalet varv."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.laps-card1",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "freq",
+              "values": [
+                18,
+                1,
+                20,
+                3,
+                22,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "count-repeats"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Count repeats",
+                "sv": "Räkna upprepningar"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "freq",
+                  "values": [
+                    18,
+                    1,
+                    20,
+                    3,
+                    22,
+                    1
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Frequency counts how often a value appears. In this frequency table, 20 has frequency 3 because three laps took 20 s. The mode is the value with the highest frequency.",
+                "sv": "Frekvens anger hur ofta ett värde förekommer. I frekvenstabellen har 20 frekvensen 3 eftersom tre varv tog 20 s. Typvärdet är värdet med högst frekvens."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.laps-card2",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "laps",
+              "values": [
+                18,
+                20,
+                20,
+                20,
+                22
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "find-the-middle"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find the middle",
+                "sv": "Hitta mitten"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "laps",
+                  "values": [
+                    18,
+                    20,
+                    20,
+                    20,
+                    22
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The median is the middle time after sorting. With an even number of laps, average the middle two. The range is the largest time minus the smallest.",
+                "sv": "Medianen är tiden i mitten när du sorterat tiderna. Vid jämnt antal varv tar du medelvärdet av de två mittersta tiderna. Variationsbredden är största tiden minus den minsta."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.laps-card3",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "laps",
+              "values": [
+                18,
+                20,
+                20,
+                22,
+                40
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "a-stop-on-the-track"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A stop on the track",
+                "sv": "Ett stopp på banan"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "laps",
+                  "values": [
+                    18,
+                    20,
+                    20,
+                    22,
+                    40
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A time far from the others is an outlier. A stop can pull the mean up and widen the range while the median stays put. Compare typical times and spread together.",
+                "sv": "En varvtid långt från de andra är ett avvikande värde. Ett stopp kan höja medelvärdet och öka variationsbredden utan att medianen ändras. Jämför både typisk varvtid och spridning."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.laps-card4",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "freq",
+              "values": [
+                18,
+                1,
+                20,
+                3,
+                22,
+                1
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "18 + 3 × 20 + 22 = 100 s. Mean = 100 ÷ 5 = 20 s, also the median and mode. Range = 22 − 18 = 4 s.",
+                "sv": "18 + 3 × 20 + 22 = 100 s. Medelvärdet är 100 ÷ 5 = 20 s, liksom medianen och typvärdet. Variationsbredden är 22 − 18 = 4 s."
+              },
+              "card": {
+                "heading": {
+                  "en": "Count every lap",
+                  "sv": "Räkna varje varv"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "freq",
+                    "values": [
+                      18,
+                      1,
+                      20,
+                      3,
+                      22,
+                      1
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.laps-card5",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "freq",
+              "values": [
+                16,
+                2,
+                18,
+                3,
+                22,
+                1
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Six laps give 2 × 16 + 3 × 18 + 22 = 108 s. The mean is 108 ÷ 6 = … s.",
+                "sv": "Sex varv ger 2 × 16 + 3 × 18 + 22 = 108 s. Medelvärdet är 108 ÷ 6 = … s."
+              },
+              "card": {
+                "heading": {
+                  "en": "From rows to laps",
+                  "sv": "Från rader till varv"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "freq",
+                    "values": [
+                      16,
+                      2,
+                      18,
+                      3,
+                      22,
+                      1
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.laps-explore",
+          "skill": "data.samples.compare",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "type": "tapReveal",
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "laps",
+              "values": [
+                18,
+                20,
+                20,
+                20,
+                22
+              ]
+            }
+          },
+          "uses": [
+            "five-laps",
+            "count-repeats",
+            "find-the-middle",
+            "a-stop-on-the-track"
+          ],
+          "hotspots": [
+            {
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "laps",
+                  "values": [
+                    18,
+                    20,
+                    20,
+                    20,
+                    22
+                  ]
+                }
+              },
+              "label": {
+                "en": "See dots",
+                "sv": "Visa prickar"
+              },
+              "reveal": {
+                "en": "Three dots sit at 20 s.",
+                "sv": "Tre prickar ligger vid 20 s."
+              }
+            },
+            {
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "freq",
+                  "values": [
+                    18,
+                    1,
+                    20,
+                    3,
+                    22,
+                    1
+                  ]
+                }
+              },
+              "label": {
+                "en": "Pack into rows",
+                "sv": "Samla i rader"
+              },
+              "reveal": {
+                "en": "One row counts all three dots at 20 s.",
+                "sv": "En rad räknar alla tre prickarna vid 20 s."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.laps-q1",
+          "skill": "data.samples.compare",
+          "type": "check",
+          "uses": [
+            "five-laps",
+            "count-repeats",
+            "find-the-middle",
+            "a-stop-on-the-track"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "freq",
+              "values": [
+                16,
+                2,
+                18,
+                3,
+                22,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "What is the mean lap time in s for the table?",
+              "sv": "Vilken är medeltiden i s för de sex varven i tabellen?"
+            },
+            "kind": "number",
+            "answer": 18,
+            "hint": {
+              "en": "One row of the table can represent several laps.",
+              "sv": "En rad kan stå för flera varv."
+            }
+          },
+          "hints": [
+            {
+              "en": "One row of the table can represent several laps.",
+              "sv": "En rad kan stå för flera varv."
+            },
+            {
+              "en": "Multiply each time by its frequency before adding.",
+              "sv": "Multiplicera varje varvtid med sin frekvens innan du summerar."
+            },
+            {
+              "en": "108 ÷ 6 gives 18 s per lap.",
+              "sv": "108 ÷ 6 ger 18 s per varv."
+            }
+          ],
+          "feedback": {
+            "en": "108 ÷ 6 gives 18 s per lap.",
+            "sv": "108 ÷ 6 ger 18 s per varv."
+          }
+        },
+        {
+          "id": "stats.laps-q2",
+          "skill": "data.samples.compare",
+          "type": "check",
+          "uses": [
+            "five-laps",
+            "count-repeats",
+            "find-the-middle",
+            "a-stop-on-the-track"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "laps",
+              "values": [
+                15,
+                17,
+                17,
+                17,
+                19,
+                21
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Complete the frequency table for 15, 17, 17, 17, 19, 21 s. What frequency goes beside 17 s?",
+              "sv": "Fyll i frekvenstabellen för 15, 17, 17, 17, 19, 21 s. Vilken frekvens ska stå vid 17 s?"
+            },
+            "kind": "number",
+            "answer": 3,
+            "hint": {
+              "en": "Frequency counts laps, not their length.",
+              "sv": "En frekvens anger hur många varv som har samma värde."
+            }
+          },
+          "hints": [
+            {
+              "en": "Frequency counts laps, not their length.",
+              "sv": "En frekvens anger hur många varv som har samma värde."
+            },
+            {
+              "en": "Count only dots above the requested time.",
+              "sv": "Räkna bara prickarna ovanför den angivna tiden."
+            },
+            {
+              "en": "Three laps took 17 s each.",
+              "sv": "Tre varv tog 17 s var."
+            }
+          ],
+          "feedback": {
+            "en": "Three laps took 17 s each.",
+            "sv": "Tre varv tog 17 s var."
+          }
+        },
+        {
+          "id": "stats.laps-q3",
+          "skill": "data.samples.compare",
+          "type": "check",
+          "uses": [
+            "five-laps",
+            "count-repeats",
+            "find-the-middle",
+            "a-stop-on-the-track"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "freq",
+              "values": [
+                14,
+                2,
+                16,
+                1,
+                20,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "What is the median lap time in s in this table?",
+              "sv": "Vilken är medianen i s för varvtiderna i tabellen?"
+            },
+            "kind": "number",
+            "answer": 18,
+            "hint": {
+              "en": "The middle row of the table can mislead.",
+              "sv": "Mittraden i tabellen kan lura dig."
+            }
+          },
+          "hints": [
+            {
+              "en": "The middle row of the table can mislead.",
+              "sv": "Mittraden i tabellen kan lura dig."
+            },
+            {
+              "en": "Write out the laps and average the two middle times.",
+              "sv": "Skriv ut alla varv och ta medelvärdet av de två mittersta tiderna."
+            },
+            {
+              "en": "The middle times are 16 and 20 s. Their mean is 18 s.",
+              "sv": "I mitten står 16 och 20 s. Deras medelvärde är 18 s."
+            }
+          ],
+          "feedback": {
+            "en": "The middle times are 16 and 20 s. Their mean is 18 s.",
+            "sv": "I mitten står 16 och 20 s. Deras medelvärde är 18 s."
+          }
+        },
+        {
+          "id": "stats.laps-q4",
+          "skill": "data.samples.compare",
+          "type": "check",
+          "uses": [
+            "five-laps",
+            "count-repeats",
+            "find-the-middle",
+            "a-stop-on-the-track"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "freq",
+              "values": [
+                14,
+                2,
+                16,
+                1,
+                20,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which lap time is the mode in this table?",
+              "sv": "Vilken varvtid är typvärdet i tabellen?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "hint": {
+              "en": "A frequency and a lap time have different units.",
+              "sv": "Frekvens och varvtid har olika enheter."
+            },
+            "options": [
+              {
+                "en": "3 s",
+                "sv": "Varvtiden 3 s"
+              },
+              {
+                "en": "16 s",
+                "sv": "Varvtiden 16 s"
+              },
+              {
+                "en": "20 s",
+                "sv": "Varvtiden 20 s"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "A frequency and a lap time have different units.",
+              "sv": "Frekvens och varvtid har olika enheter."
+            },
+            {
+              "en": "Look across from the largest count.",
+              "sv": "Följ raden med det största antalet."
+            },
+            {
+              "en": "Three laps took 20 s, more than for any other time.",
+              "sv": "Tre varv tog 20 s. Ingen annan varvtid var lika vanlig."
+            }
+          ],
+          "feedback": {
+            "en": "Three laps took 20 s, more than for any other time.",
+            "sv": "Tre varv tog 20 s. Ingen annan varvtid var lika vanlig."
+          }
+        },
+        {
+          "id": "stats.laps-q5",
+          "skill": "data.samples.compare",
+          "type": "check",
+          "uses": [
+            "five-laps",
+            "count-repeats",
+            "find-the-middle",
+            "a-stop-on-the-track"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "freq",
+              "values": [
+                14,
+                2,
+                16,
+                1,
+                20,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "What is the range of lap times in s in this table?",
+              "sv": "Hur stor är varvtidernas variationsbredd i s i tabellen?"
+            },
+            "kind": "number",
+            "answer": 6,
+            "hint": {
+              "en": "Use lap times, not counts.",
+              "sv": "Utgå från varvtiderna i tabellen, inte antalen."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use lap times, not counts.",
+              "sv": "Utgå från varvtiderna i tabellen, inte antalen."
+            },
+            {
+              "en": "Find the gap between the extreme times.",
+              "sv": "Beräkna skillnaden mellan yttervärdena."
+            },
+            {
+              "en": "20 − 14 = 6 s.",
+              "sv": "Skillnaden blir 20 − 14 = 6 s."
+            }
+          ],
+          "feedback": {
+            "en": "20 − 14 = 6 s.",
+            "sv": "Skillnaden blir 20 − 14 = 6 s."
+          }
+        },
+        {
+          "id": "stats.laps-q6",
+          "skill": "data.samples.compare",
+          "type": "check",
+          "uses": [
+            "five-laps",
+            "count-repeats",
+            "find-the-middle",
+            "a-stop-on-the-track"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "laps",
+              "values": [
+                16,
+                18,
+                20,
+                22,
+                36
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A rider stops on the last lap. Which average best represents a typical lap of 16, 18, 20, 22, 36 s?",
+              "sv": "En åkare stannar på sista varvet. Vilket lägesmått beskriver bäst en typisk varvtid bland 16, 18, 20, 22, 36 s?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "hint": {
+              "en": "Check for a time far from the others.",
+              "sv": "Leta efter en varvtid långt från de andra."
+            },
+            "options": [
+              {
+                "en": "Mean",
+                "sv": "Medelvärde"
+              },
+              {
+                "en": "Median",
+                "sv": "Medianen"
+              },
+              {
+                "en": "Mode",
+                "sv": "Typvärde"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Check for a time far from the others.",
+              "sv": "Leta efter en varvtid långt från de andra."
+            },
+            {
+              "en": "Which measure resists one very long stop?",
+              "sv": "Vilket mått påverkas minst av ett långt stopp?"
+            },
+            {
+              "en": "The median stays at 20 s. The stop pulls the mean up and no time repeats.",
+              "sv": "Medianen är kvar på 20 s. Stoppet höjer medelvärdet och ingen varvtid upprepas."
+            }
+          ],
+          "feedback": {
+            "en": "The median stays at 20 s. The stop pulls the mean up and no time repeats.",
+            "sv": "Medianen är kvar på 20 s. Stoppet höjer medelvärdet och ingen varvtid upprepas."
+          }
+        },
+        {
+          "id": "stats.laps-q7",
+          "skill": "data.samples.compare",
+          "type": "check",
+          "uses": [
+            "five-laps",
+            "count-repeats",
+            "find-the-middle",
+            "a-stop-on-the-track"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "compare",
+              "values": [
+                19,
+                20,
+                21,
+                15,
+                20,
+                25
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Track A has laps of 19, 20, 21 s. Track B has 15, 20, 25 s. Which comparison is correct?",
+              "sv": "Bana A har tiderna 19, 20, 21 s. Bana B har 15, 20, 25 s. Vilken jämförelse stämmer?"
+            },
+            "kind": "mcq",
+            "answer": 0,
+            "hint": {
+              "en": "One lap cannot settle the comparison.",
+              "sv": "Ett enstaka varv räcker inte för en rättvis jämförelse."
+            },
+            "options": [
+              {
+                "en": "Same mean, smaller range on A",
+                "sv": "Samma medelvärde, mindre variationsbredd på A"
+              },
+              {
+                "en": "Same range and mean",
+                "sv": "Samma variationsbredd och medelvärde"
+              },
+              {
+                "en": "Lower mean on B",
+                "sv": "Lägre medelvärde på B"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "One lap cannot settle the comparison.",
+              "sv": "Ett enstaka varv räcker inte för en rättvis jämförelse."
+            },
+            {
+              "en": "Compare both totals and both gaps between extremes.",
+              "sv": "Jämför både summorna och skillnaderna mellan yttervärdena."
+            },
+            {
+              "en": "Both means are 20 s. A spans 2 s and B spans 10 s.",
+              "sv": "Båda medelvärdena är 20 s. Variationsbredden är 2 s på A och 10 s på B."
+            }
+          ],
+          "feedback": {
+            "en": "Both means are 20 s. A spans 2 s and B spans 10 s.",
+            "sv": "Båda medelvärdena är 20 s. Variationsbredden är 2 s på A och 10 s på B."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "181-1",
+      "lessons": [
+        "maths.statistics-ks3.laps.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}
