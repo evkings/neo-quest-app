@@ -1,0 +1,866 @@
+{
+  "unit": "maths.geometry-ks3.scale-copies",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.scale-copies.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.scale-copies",
+      "level": 7,
+      "minutes": 16,
+      "skills": [
+        "geometry.shape.transform"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "geometry.shape.properties"
+      ],
+      "title": {
+        "en": "Same shape, new size",
+        "sv": "Samma form, ny storlek"
+      },
+      "summary": {
+        "en": "Compare congruent and similar shapes and enlarge lengths by a scale factor.",
+        "sv": "Jämför kongruenta och likformiga figurer och förstora längder med en skalfaktor."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.scale-copies-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.scale-copies-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.scale-copies-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.scale-copies-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.scale-copies-card0",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                6,
+                3,
+                6,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "congruent"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "An exact fit",
+                "sv": "Precis lika stora"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "pair",
+                  "values": [
+                    6,
+                    3,
+                    6,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Congruent shapes match exactly in shape and size. You can slide, turn or flip one to cover the other. The two rectangular stickers would fit perfectly.",
+                "sv": "Kongruenta figurer har samma form och storlek. Du kan flytta, vrida eller spegla den ena så att den täcker den andra. De båda rektangulära klistermärkena passar precis på varandra."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.scale-copies-card1",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                6,
+                3,
+                12,
+                6
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "similar"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Keep the shape",
+                "sv": "Behåll formen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "pair",
+                  "values": [
+                    6,
+                    3,
+                    12,
+                    6
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Similar shapes have equal matching angles and the same multiplier for all matching lengths. They can differ in size. Congruent shapes are also similar, with multiplier one.",
+                "sv": "Likformiga figurer har lika stora motsvarande vinklar. Alla motsvarande längder ändras med samma faktor. Kongruenta figurer är också likformiga, med faktorn ett."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.scale-copies-card2",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                4,
+                2,
+                12,
+                6
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "scale-factor"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Enlarge every side",
+                "sv": "Förstora alla sidor"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "pair",
+                  "values": [
+                    4,
+                    2,
+                    12,
+                    6
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The multiplier is the scale factor. For an enlargement, multiply every length by the same factor greater than one. Here width and height both triple, so the scale factor is three.",
+                "sv": "Talet du multiplicerar med kallas skalfaktor. Vid en förstoring multiplicerar du alla längder med samma tal större än ett. Här tredubblas både bredd och höjd, så skalfaktorn är tre."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.scale-copies-card3",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                4,
+                2,
+                12,
+                5
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "inverse-scale"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Check both directions",
+                "sv": "Kontrollera båda måtten"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "pair",
+                  "values": [
+                    4,
+                    2,
+                    12,
+                    5
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide each new length by the matching original length to find its factor. If the factors differ, the shape has stretched unevenly. To undo an enlargement, divide by the scale factor.",
+                "sv": "Dela varje ny längd med motsvarande ursprungliga längd för att hitta faktorn. Olika faktorer betyder att formen har ändrats. Dela med skalfaktorn för att få tillbaka den ursprungliga längden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.scale-copies-card4",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                5,
+                3,
+                15,
+                9
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The width grows from 5 to 15 cm, a factor of 15 ÷ 5 = 3. The height grows from 3 to 9 cm. Both lengths triple.",
+                "sv": "Bredden ökar från 5 till 15 cm. Skalfaktorn är 15 ÷ 5 = 3. Höjden ökar från 3 till 9 cm och tredubblas också."
+              },
+              "card": {
+                "heading": {
+                  "en": "A larger board logo",
+                  "sv": "En större logga på brädan"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "pair",
+                    "values": [
+                      5,
+                      3,
+                      15,
+                      9
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.scale-copies-card5",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                4,
+                3,
+                8,
+                6,
+                1
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The width doubles from 4 to 8 cm. For a similar copy the height becomes 3 × 2 = … cm.",
+                "sv": "Bredden fördubblas från 4 till 8 cm. För en likformig kopia blir höjden 3 × 2 = … cm."
+              },
+              "card": {
+                "heading": {
+                  "en": "Leave room for the logo",
+                  "sv": "Gör plats för loggan"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "pair",
+                    "values": [
+                      4,
+                      3,
+                      8,
+                      6,
+                      1
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.scale-copies-explore",
+          "type": "tapReveal",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                6,
+                3,
+                6,
+                3
+              ]
+            }
+          },
+          "uses": [
+            "congruent",
+            "similar",
+            "scale-factor",
+            "inverse-scale"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Double both",
+                "sv": "Dubbla båda"
+              },
+              "reveal": {
+                "en": "The copy keeps the shape because both lengths double.",
+                "sv": "Kopian behåller formen eftersom båda längderna fördubblas."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "pair",
+                  "values": [
+                    4,
+                    3,
+                    8,
+                    6
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Double only the width",
+                "sv": "Dubbla bara bredden"
+              },
+              "reveal": {
+                "en": "The copy is too flat to be similar. The height stayed the same.",
+                "sv": "Kopian är för platt för att vara likformig. Höjden ändrades inte."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "pair",
+                  "values": [
+                    4,
+                    3,
+                    8,
+                    3
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.scale-copies-q1",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "congruent",
+            "similar",
+            "scale-factor",
+            "inverse-scale"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                4,
+                3,
+                8,
+                6,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A 4 cm wide logo is 3 cm high. A similar copy is 8 cm wide. How high is it in cm?",
+              "sv": "En logga är 4 cm bred och 3 cm hög. En likformig kopia är 8 cm bred. Hur hög är den i cm?"
+            },
+            "kind": "number",
+            "answer": 6,
+            "hint": {
+              "en": "Compare how wide the logo and copy are.",
+              "sv": "Jämför hur bred loggan är med hur bred kopian är."
+            }
+          },
+          "hints": [
+            {
+              "en": "Compare how wide the logo and copy are.",
+              "sv": "Jämför hur bred loggan är med hur bred kopian är."
+            },
+            {
+              "en": "Use the same multiplier for height.",
+              "sv": "Använd samma faktor för höjden."
+            },
+            {
+              "en": "The width doubles, so the height doubles to 6 cm.",
+              "sv": "Bredden fördubblas, så höjden fördubblas till 6 cm."
+            }
+          ],
+          "feedback": {
+            "en": "The width doubles, so the height doubles to 6 cm.",
+            "sv": "Bredden fördubblas, så höjden fördubblas till 6 cm."
+          }
+        },
+        {
+          "id": "geom.scale-copies-q2",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "congruent",
+            "similar",
+            "scale-factor",
+            "inverse-scale"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                6,
+                4,
+                6,
+                4
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Two rectangles both measure 6 cm by 4 cm. Which description is correct?",
+              "sv": "Två rektanglar mäter båda 6 cm gånger 4 cm. Vilken beskrivning stämmer?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "options": [
+              {
+                "en": "Similar but different in size",
+                "sv": "Likformiga men olika stora"
+              },
+              {
+                "en": "Congruent and similar",
+                "sv": "Kongruenta och likformiga"
+              },
+              {
+                "en": "Different in shape",
+                "sv": "Olika till formen"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Imagine placing one over the other.",
+              "sv": "Tänk dig att du lägger den ena ovanpå den andra."
+            },
+            {
+              "en": "Check both size and shape.",
+              "sv": "Kontrollera både storlek och form."
+            },
+            {
+              "en": "They fit exactly, so they are congruent with scale factor one.",
+              "sv": "De passar precis, så de är kongruenta med skalfaktorn ett."
+            }
+          ],
+          "feedback": {
+            "en": "They fit exactly, so they are congruent with scale factor one.",
+            "sv": "De passar precis, så de är kongruenta med skalfaktorn ett."
+          }
+        },
+        {
+          "id": "geom.scale-copies-q3",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "congruent",
+            "similar",
+            "scale-factor",
+            "inverse-scale"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                3,
+                2,
+                12,
+                8
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A rectangle grows from 3 cm by 2 cm to 12 cm by 8 cm. What is the scale factor?",
+              "sv": "En rektangel förstoras från 3 cm gånger 2 cm till 12 cm gånger 8 cm. Vilken är skalfaktorn?"
+            },
+            "kind": "number",
+            "answer": 4,
+            "hint": {
+              "en": "A scale factor multiplies a length.",
+              "sv": "Skalfaktorn visar hur många gånger större varje längd blir."
+            }
+          },
+          "hints": [
+            {
+              "en": "A scale factor multiplies a length.",
+              "sv": "Skalfaktorn visar hur många gånger större varje längd blir."
+            },
+            {
+              "en": "Divide each new length by its original length.",
+              "sv": "Dela varje ny längd med den ursprungliga längden."
+            },
+            {
+              "en": "Both 12 ÷ 3 and 8 ÷ 2 give a factor of 4.",
+              "sv": "Både 12 ÷ 3 och 8 ÷ 2 ger faktorn 4."
+            }
+          ],
+          "feedback": {
+            "en": "Both 12 ÷ 3 and 8 ÷ 2 give a factor of 4.",
+            "sv": "Både 12 ÷ 3 och 8 ÷ 2 ger faktorn 4."
+          }
+        },
+        {
+          "id": "geom.scale-copies-q4",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "congruent",
+            "similar",
+            "scale-factor",
+            "inverse-scale"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                5,
+                2,
+                10,
+                5
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Are rectangles measuring 5 cm by 2 cm and 10 cm by 5 cm similar? Why?",
+              "sv": "Är rektanglar på 5 cm gånger 2 cm och 10 cm gånger 5 cm likformiga? Varför?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "options": [
+              {
+                "en": "Yes, all angles match",
+                "sv": "Ja, alla vinklar stämmer"
+              },
+              {
+                "en": "Yes, both widths are longer than the heights",
+                "sv": "Ja, båda är bredare än de är höga"
+              },
+              {
+                "en": "No, the length factors differ",
+                "sv": "Nej, längderna ändras med olika faktorer"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Matching angles alone are not enough here.",
+              "sv": "Här räcker det inte att vinklarna är lika stora."
+            },
+            {
+              "en": "Test whether the change in width also works for the height.",
+              "sv": "Pröva om breddens skalfaktor fungerar även för höjden."
+            },
+            {
+              "en": "The width doubles but the height more than doubles.",
+              "sv": "Bredden fördubblas men höjden blir mer än dubbelt så stor."
+            }
+          ],
+          "feedback": {
+            "en": "The width doubles but the height more than doubles.",
+            "sv": "Bredden fördubblas men höjden blir mer än dubbelt så stor."
+          }
+        },
+        {
+          "id": "geom.scale-copies-q5",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "congruent",
+            "similar",
+            "scale-factor",
+            "inverse-scale"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                7,
+                4,
+                21,
+                12,
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A logo is enlarged by a factor of 3. The new width is 21 cm. What was its original width in cm?",
+              "sv": "En logga förstoras med skalfaktorn 3. Den nya bredden är 21 cm. Hur bred var loggan från början i cm?"
+            },
+            "kind": "number",
+            "answer": 7,
+            "hint": {
+              "en": "The original is smaller.",
+              "sv": "Bredden var mindre före förstoringen."
+            }
+          },
+          "hints": [
+            {
+              "en": "The original is smaller.",
+              "sv": "Bredden var mindre före förstoringen."
+            },
+            {
+              "en": "Undo the multiplication.",
+              "sv": "Gör multiplikationen baklänges."
+            },
+            {
+              "en": "Divide 21 by 3 to recover 7 cm.",
+              "sv": "Dela 21 med 3 så får du 7 cm."
+            }
+          ],
+          "feedback": {
+            "en": "Divide 21 by 3 to recover 7 cm.",
+            "sv": "Dela 21 med 3 så får du 7 cm."
+          }
+        },
+        {
+          "id": "geom.scale-copies-q6",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "congruent",
+            "similar",
+            "scale-factor",
+            "inverse-scale"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                3,
+                2,
+                9,
+                6
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which rule enlarges a rectangle by a scale factor of three?",
+              "sv": "Vilken regel förstorar en rektangel med skalfaktorn tre?"
+            },
+            "kind": "mcq",
+            "answer": 0,
+            "options": [
+              {
+                "en": "Triple both lengths",
+                "sv": "Tredubbla båda längderna"
+              },
+              {
+                "en": "Add three to each length",
+                "sv": "Lägg till tre på varje längd"
+              },
+              {
+                "en": "Triple only the width",
+                "sv": "Tredubbla bara bredden"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "A scale factor describes multiplication.",
+              "sv": "En skalfaktor anger en multiplikation."
+            },
+            {
+              "en": "Every matching side has to follow the same rule.",
+              "sv": "Alla motsvarande sidor måste följa samma regel."
+            },
+            {
+              "en": "Multiplying every length by three keeps the shape.",
+              "sv": "När alla längder multipliceras med tre behålls formen."
+            }
+          ],
+          "feedback": {
+            "en": "Multiplying every length by three keeps the shape.",
+            "sv": "När alla längder multipliceras med tre behålls formen."
+          }
+        },
+        {
+          "id": "geom.scale-copies-q7",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "congruent",
+            "similar",
+            "scale-factor",
+            "inverse-scale"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "pair",
+              "values": [
+                6,
+                5,
+                18,
+                15,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A rectangle is 6 cm wide and 5 cm high. Its similar copy is 18 cm wide. Find the new height in cm.",
+              "sv": "En rektangel är 6 cm bred och 5 cm hög. En likformig kopia är 18 cm bred. Ange den nya höjden i cm."
+            },
+            "kind": "number",
+            "answer": 15,
+            "hint": {
+              "en": "Use the two widths to find the multiplier for the height.",
+              "sv": "Jämför hur bred varje rektangel är."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use the two widths to find the multiplier for the height.",
+              "sv": "Jämför hur bred varje rektangel är."
+            },
+            {
+              "en": "Multiply the original height by the width factor.",
+              "sv": "Multiplicera den ursprungliga höjden med breddens skalfaktor."
+            },
+            {
+              "en": "The width triples, so the height triples to 15 cm.",
+              "sv": "Bredden tredubblas, så höjden tredubblas till 15 cm."
+            }
+          ],
+          "feedback": {
+            "en": "The width triples, so the height triples to 15 cm.",
+            "sv": "Bredden tredubblas, så höjden tredubblas till 15 cm."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-9",
+      "lessons": [
+        "maths.geometry-ks3.scale-copies.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}
