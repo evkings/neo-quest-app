@@ -1,0 +1,1631 @@
+{
+  "unit": "english.english-lang.lab-proofreading",
+  "lessons": [
+    {
+      "id": "english.english-lang.lab-proofreading.word-choice",
+      "subject": "english",
+      "unit": "english.english-lang.lab-proofreading",
+      "skills": [
+        "english-lang.words.spelling"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Words that fit"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Words that fit",
+        "sv": "Ord som passar"
+      },
+      "summary": {
+        "en": "Proofread by asking what each word does. Then check its spelling.",
+        "sv": "När du korrekturläser, börja med att se om varje ord passar i meningen. Kontrollera sedan stavningen."
+      },
+      "beats": [
+        {
+          "id": "lab-proofreading-word-choice-model",
+          "type": "explainer",
+          "skill": "english-lang.words.spelling",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Than",
+                  "sv": "Than",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Then",
+                  "sv": "Then",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Their",
+                  "sv": "Their",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Affect",
+                  "sv": "Affect",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Proofread by asking what each word does. Then check its spelling.",
+                "sv": "När du korrekturläser, börja med att se om varje ord passar i meningen. Kontrollera sedan stavningen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use “than” to compare and “then” to sequence. Use “affect” for influence.",
+                "sv": "Använd ”than” när du jämför och ”then” när du berättar vad som händer sedan. ”Affect” betyder ”påverka”."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Words that fit",
+                "sv": "Ord som passar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/word-choice-1-words-that-fit.webp",
+                  "alt": {
+                    "en": "A group studying together",
+                    "sv": "En grupp som studerar tillsammans"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/word-choice-2-start-here.webp",
+                  "alt": {
+                    "en": "Students discussing their notes",
+                    "sv": "Elever diskuterar sina anteckningar"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/word-choice-3-look-closer.webp",
+                  "alt": {
+                    "en": "A group studying together",
+                    "sv": "En grupp som studerar tillsammans"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Meaning first",
+                "sv": "Börja med betydelsen"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“Their” and “there” sound alike. In “their bikes are over there”, the first word shows ownership and the last points to a place.",
+                "sv": "”Their” och ”there” låter likadant. I ”their bikes are over there” visar första ordet vems cyklar det är och sista ordet var de står."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "their · ownership",
+                      "sv": "their · ägande"
+                    },
+                    {
+                      "en": "there · place",
+                      "sv": "there · plats"
+                    }
+                  ]
+                }
+              },
+              "example": true,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/word-choice-4-meaning-first.webp",
+                  "alt": {
+                    "en": "A group talking outdoors",
+                    "sv": "En grupp samtalar utomhus"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "english-lang.words.spelling",
+            "words-that-fit",
+            "verb"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/word-choice-1-words-that-fit.webp",
+              "alt": {
+                "en": "A group studying together",
+                "sv": "En grupp som studerar tillsammans"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-word-choice-model-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The blocks are over ___. Which word completes the sentence?",
+              "sv": "The blocks are over ___. Vilket ord passar i meningen?"
+            },
+            "options": [
+              {
+                "en": "there",
+                "sv": "there",
+                "englishPractice": true
+              },
+              {
+                "en": "their",
+                "sv": "their",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "why": "lab-proofreading-word-choice-model",
+          "feedback": {
+            "en": "“There” tells you where something is. “Their” tells you who something belongs to.",
+            "sv": "”There” visar var något är. ”Their” visar vem något tillhör."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Than",
+                  "sv": "Than",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Then",
+                  "sv": "Then",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Their",
+                  "sv": "Their",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Affect",
+                  "sv": "Affect",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.spelling",
+            "words-that-fit"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/word-choice-2-start-here.webp",
+              "alt": {
+                "en": "Students discussing their notes",
+                "sv": "Elever diskuterar sina anteckningar"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-word-choice-match",
+          "type": "match",
+          "skill": "english-lang.words.spelling",
+          "pairs": [
+            [
+              {
+                "en": "Comparison",
+                "sv": "Jämförelse"
+              },
+              {
+                "en": "taller than",
+                "sv": "taller than",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Next step",
+                "sv": "Nästa steg"
+              },
+              {
+                "en": "then we measured",
+                "sv": "then we measured",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Belonging",
+                "sv": "Tillhörighet"
+              },
+              {
+                "en": "their notebook",
+                "sv": "their notebook",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Influence",
+                "sv": "Påverkan"
+              },
+              {
+                "en": "affect the reading",
+                "sv": "affect the reading",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.words.spelling",
+            "words-that-fit"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/word-choice-3-look-closer.webp",
+              "alt": {
+                "en": "A group studying together",
+                "sv": "En grupp som studerar tillsammans"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-word-choice-worked",
+          "type": "worked",
+          "skill": "english-lang.words.spelling",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Their box",
+                  "sv": "Their box",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Height",
+                  "sv": "Height",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Pattern",
+                  "sv": "Pattern",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "In “their box”, the box belongs to them. Check “height” and “pattern” letter by letter.",
+            "sv": "I ”their box” tillhör lådan dem. Kontrollera ”height” och ”pattern” bokstav för bokstav."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "In “their box”, the box belongs to them. Check “height” and “pattern” letter by letter.",
+                "sv": "I ”their box” tillhör lådan dem. Kontrollera ”height” och ”pattern” bokstav för bokstav."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/english/english-lang/lab-proofreading/word-choice-5-worked-example-wor.webp",
+                    "alt": {
+                      "en": "Students discussing their notes",
+                      "sv": "Elever diskuterar sina anteckningar"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "The mat can ___ the result.",
+                "sv": "The mat can ___ the result.",
+                "englishPractice": true
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "The mat can ___ the result.",
+                      "sv": "The mat can ___ the result.",
+                      "englishPractice": true
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/word-choice-5-worked-example-wor.webp",
+              "alt": {
+                "en": "Students discussing their notes",
+                "sv": "Elever diskuterar sina anteckningar"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-word-choice-worked-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which verb means “influence”?",
+              "sv": "Vilket verb betyder ”påverka”?"
+            },
+            "options": [
+              {
+                "en": "affect",
+                "sv": "affect",
+                "englishPractice": true
+              },
+              {
+                "en": "effect",
+                "sv": "effect",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "why": "lab-proofreading-word-choice-worked",
+          "feedback": {
+            "en": "After “can”, use the verb “affect”, which means “influence”.",
+            "sv": "Efter ”can” behövs verbet ”affect”, som betyder ”påverka”."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The mat can ___ the result.",
+                  "sv": "The mat can ___ the result.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.words.spelling",
+            "words-that-fit",
+            "verb"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/word-choice-4-meaning-first.webp",
+              "alt": {
+                "en": "A group talking outdoors",
+                "sv": "En grupp samtalar utomhus"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-word-choice-check",
+          "type": "check",
+          "skill": "english-lang.words.spelling",
+          "why": "lab-proofreading-word-choice-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which sentence starts with a capital and spells “height” correctly?",
+              "sv": "Vilken mening börjar med stor bokstav och stavar ”height” rätt?"
+            },
+            "options": [
+              {
+                "en": "the height changed.",
+                "sv": "the height changed.",
+                "englishPractice": true
+              },
+              {
+                "en": "The hieght changed.",
+                "sv": "The hieght changed.",
+                "englishPractice": true
+              },
+              {
+                "en": "The height changed.",
+                "sv": "The height changed.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "“There” tells you where something is. “Their” tells you who something belongs to.",
+            "sv": "”There” visar var något är. ”Their” visar vem något tillhör."
+          },
+          "uses": [
+            "english-lang.words.spelling",
+            "words-that-fit"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/word-choice-2-start-here.webp",
+              "alt": {
+                "en": "Students discussing their notes",
+                "sv": "Elever diskuterar sina anteckningar"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-word-choice-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which word pair would you check in your own report?",
+            "sv": "Vilket ordpar skulle du kontrollera i din egen rapport?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.words.spelling",
+            "words-that-fit"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/word-choice-6-words-that-fit.webp",
+              "alt": {
+                "en": "A group talking outdoors",
+                "sv": "En grupp samtalar utomhus"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.lab-proofreading.verb-check",
+      "subject": "english",
+      "unit": "english.english-lang.lab-proofreading",
+      "skills": [
+        "english-lang.sentences.past"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Verbs that agree"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Verbs that agree",
+        "sv": "Subjekt och verb"
+      },
+      "summary": {
+        "en": "Find the subject of each verb. Then check when the action happened.",
+        "sv": "Hitta subjektet till varje verb. Kontrollera sedan vilken tid meningen handlar om."
+      },
+      "beats": [
+        {
+          "id": "lab-proofreading-verb-check-model",
+          "type": "explainer",
+          "skill": "english-lang.sentences.past",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One",
+                  "sv": "En"
+                },
+                {
+                  "en": "Many",
+                  "sv": "Flera"
+                },
+                {
+                  "en": "Each",
+                  "sv": "Each",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Find the subject of each verb. Then check when the action happened.",
+                "sv": "Hitta subjektet till varje verb. Kontrollera sedan vilken tid meningen handlar om."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Use “were” with plural subjects and “was” with “each”. Keep completed actions in past tense.",
+                "sv": "Använd ”were” när subjektet är i plural och ”was” när det står ”each”. Använd dåtid för det som redan är avslutat."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Verbs that agree",
+                "sv": "Subjekt och verb"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/verb-check-1-verbs-that-agree.webp",
+                  "alt": {
+                    "en": "A conversation between students",
+                    "sv": "Ett samtal mellan elever"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/verb-check-4-agreement.webp",
+                  "alt": {
+                    "en": "Hands and notes on a table",
+                    "sv": "Händer och anteckningar på ett bord"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/verb-check-5-worked-example-ver.webp",
+                  "alt": {
+                    "en": "Weighing a packed bag",
+                    "sv": "En packad väska vägs"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Agreement",
+                "sv": "Rätt verbform"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "One rider jumps, but two riders jump. Look for who does the action before you choose the verb ending.",
+                "sv": "Det heter ”one rider jumps” men ”two riders jump”. Ta reda på vem som gör något innan du väljer verbets ändelse."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "one jumps → two jump",
+                      "sv": "one jumps → two jump"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/verb-check-6-verbs-that-agree.webp",
+                  "alt": {
+                    "en": "A group studying together",
+                    "sv": "En grupp som studerar tillsammans"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "english-lang.sentences.past",
+            "verbs-that-agree",
+            "verb"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/verb-check-1-verbs-that-agree.webp",
+              "alt": {
+                "en": "A conversation between students",
+                "sv": "Ett samtal mellan elever"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-verb-check-model-check",
+          "type": "check",
+          "skill": "english-lang.sentences.past",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which verb fits after “Each of the bags”?",
+              "sv": "Vilket verb passar efter ”Each of the bags”?"
+            },
+            "options": [
+              {
+                "en": "were weighed",
+                "sv": "were weighed",
+                "englishPractice": true
+              },
+              {
+                "en": "was weighed",
+                "sv": "was weighed",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "lab-proofreading-verb-check-model",
+          "feedback": {
+            "en": "“Each” means one at a time, so use “was”.",
+            "sv": "”Each” syftar på en i taget. Därför passar ”was”."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "One",
+                  "sv": "En"
+                },
+                {
+                  "en": "Many",
+                  "sv": "Flera"
+                },
+                {
+                  "en": "Each",
+                  "sv": "Each",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.sentences.past",
+            "verbs-that-agree",
+            "verb"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/verb-check-4-agreement.webp",
+              "alt": {
+                "en": "Hands and notes on a table",
+                "sv": "Händer och anteckningar på ett bord"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-verb-check-match",
+          "type": "match",
+          "skill": "english-lang.sentences.past",
+          "pairs": [
+            [
+              {
+                "en": "One trial",
+                "sv": "Ett försök"
+              },
+              {
+                "en": "The trial was recorded.",
+                "sv": "The trial was recorded.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Several trials",
+                "sv": "Flera försök"
+              },
+              {
+                "en": "The trials were recorded.",
+                "sv": "The trials were recorded.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Taking them one by one",
+                "sv": "Ett i taget"
+              },
+              {
+                "en": "Each of the trials was recorded.",
+                "sv": "Each of the trials was recorded.",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.sentences.past",
+            "verbs-that-agree"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/verb-check-3-look-closer.webp",
+              "alt": {
+                "en": "A group talking outdoors",
+                "sv": "En grupp samtalar utomhus"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-verb-check-worked",
+          "type": "worked",
+          "skill": "english-lang.sentences.past",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Packed",
+                  "sv": "Packed",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Weighed",
+                  "sv": "Weighed",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Lifted",
+                  "sv": "Lifted",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Yesterday we packed the kit and weighed it.",
+            "sv": "Yesterday we packed the kit and weighed it.",
+            "englishPractice": true
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Yesterday we packed the kit and weighed it.",
+                "sv": "Yesterday we packed the kit and weighed it.",
+                "englishPractice": true
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/english/english-lang/lab-proofreading/verb-check-5-worked-example-ver.webp",
+                    "alt": {
+                      "en": "Weighing a packed bag",
+                      "sv": "En packad väska vägs"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Yesterday we filled the bag and ___ it.",
+                "sv": "Yesterday we filled the bag and ___ it.",
+                "englishPractice": true
+              }
+            }
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/verb-check-5-worked-example-ver.webp",
+              "alt": {
+                "en": "Weighing a packed bag",
+                "sv": "En packad väska vägs"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-verb-check-worked-check",
+          "type": "check",
+          "skill": "english-lang.sentences.past",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which form keeps both actions in the past?",
+              "sv": "Vilken form gör att båda verben står i dåtid?"
+            },
+            "options": [
+              {
+                "en": "lift",
+                "sv": "lift",
+                "englishPractice": true
+              },
+              {
+                "en": "lifted",
+                "sv": "lifted",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "lab-proofreading-verb-check-worked",
+          "feedback": {
+            "en": "“Each” means one at a time, so use “was”.",
+            "sv": "”Each” syftar på en i taget. Därför passar ”was”."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Packed",
+                  "sv": "Packed",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Weighed",
+                  "sv": "Weighed",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Lifted",
+                  "sv": "Lifted",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.sentences.past",
+            "verbs-that-agree"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/verb-check-4-agreement.webp",
+              "alt": {
+                "en": "Hands and notes on a table",
+                "sv": "Händer och anteckningar på ett bord"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-verb-check-check",
+          "type": "check",
+          "skill": "english-lang.sentences.past",
+          "why": "lab-proofreading-verb-check-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which line compares a smaller number of countable objects?",
+              "sv": "Vilken mening jämför antal och säger att det blev färre?"
+            },
+            "options": [
+              {
+                "en": "Fewer blocks were used than we planned.",
+                "sv": "Fewer blocks were used than we planned.",
+                "englishPractice": true
+              },
+              {
+                "en": "Less blocks was used then we planned.",
+                "sv": "Less blocks was used then we planned.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "“Each” means one at a time, so use “was”.",
+            "sv": "”Each” syftar på en i taget. Därför passar ”was”."
+          },
+          "uses": [
+            "english-lang.sentences.past",
+            "verbs-that-agree"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/verb-check-2-start-here.webp",
+              "alt": {
+                "en": "A group talking outdoors",
+                "sv": "En grupp samtalar utomhus"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-verb-check-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would you underline before choosing “was” or “were”?",
+            "sv": "Vad skulle du stryka under innan du väljer ”was” eller ”were”?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.sentences.past",
+            "verbs-that-agree"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/verb-check-6-verbs-that-agree.webp",
+              "alt": {
+                "en": "A group studying together",
+                "sv": "En grupp som studerar tillsammans"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.lab-proofreading.punctuation",
+      "subject": "english",
+      "unit": "english.english-lang.lab-proofreading",
+      "skills": [
+        "english-lang.clauses.punctuate",
+        "english-lang.clauses.connect"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Dots, commas and apostrophes"
+      },
+      "level": 7,
+      "prerequisites": [],
+      "title": {
+        "en": "Dots, commas and apostrophes",
+        "sv": "Punkt, komma och apostrof"
+      },
+      "summary": {
+        "en": "Read each side of a comma. If both sides can stand alone, try a full stop.",
+        "sv": "Läs det som står på var sida om kommatecknet. Kan båda delarna stå som egna meningar? Sätt i så fall punkt mellan dem."
+      },
+      "beats": [
+        {
+          "id": "lab-proofreading-punctuation-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Full stop",
+                  "sv": "Punkt"
+                },
+                {
+                  "en": "List",
+                  "sv": "Lista"
+                },
+                {
+                  "en": "It’s",
+                  "sv": "It’s",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Read each side of a comma. If both sides can stand alone, try a full stop.",
+                "sv": "Läs det som står på var sida om kommatecknet. Sätt punkt mellan delarna om båda kan stå för sig själva."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "In a list, leave out the comma after “and”. Use “it’s” when you mean “it is”.",
+                "sv": "Sätt kommatecken mellan sakerna i en lista. Sätt inget komma direkt efter ”and”. Skriv ”it’s” när du menar ”it is”."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Dots, commas and apostrophes",
+                "sv": "Punkt, komma och apostrof"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Look at the job each word does. That helps you choose a form or a punctuation mark that makes the sentence clear.",
+                "sv": "Se vilken uppgift varje ord har. Då blir det lättare att välja en ordform eller ett skiljetecken som gör meningen tydlig."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/punctuation-1-dots-commas-and-ap.webp",
+                  "alt": {
+                    "en": "Punctuation shapes on a desk",
+                    "sv": "Skiljetecken på ett skrivbord"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/punctuation-2-start-here.webp",
+                  "alt": {
+                    "en": "Students discussing their notes",
+                    "sv": "Elever diskuterar sina anteckningar"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/punctuation-5-worked-example-dot.webp",
+                  "alt": {
+                    "en": "An angle tool and a notebook",
+                    "sv": "Ett vinkelverktyg och ett block"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Spoken words",
+                "sv": "Det som sägs"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In “Stop!” she said, only Stop! is spoken aloud. The marks close after the exclamation mark.",
+                "sv": "I ”Stop!” she said är det bara Stop! som sägs högt. Citattecknet kommer efter utropstecknet."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "“Stop!”",
+                      "sv": "“Stop!”"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/lab-proofreading/punctuation-4-spoken-words.webp",
+                  "alt": {
+                    "en": "A group studying together",
+                    "sv": "En grupp som studerar tillsammans"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "english-lang.clauses.punctuate",
+            "dots-commas-and-apostrophes"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/punctuation-1-dots-commas-and-ap.webp",
+              "alt": {
+                "en": "Punctuation shapes on a desk",
+                "sv": "Skiljetecken på ett skrivbord"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-punctuation-model-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which form fits if you can say “it is level”?",
+              "sv": "Vilken form passar om du kan säga ”it is level”?"
+            },
+            "options": [
+              {
+                "en": "Its level.",
+                "sv": "Its level.",
+                "englishPractice": true
+              },
+              {
+                "en": "It’s level.",
+                "sv": "It’s level.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "why": "lab-proofreading-punctuation-model",
+          "feedback": {
+            "en": "Use a full stop between separate thoughts. In a simple list, “and” joins the final item.",
+            "sv": "Sätt punkt mellan meningar som kan stå själva. I en enkel lista sätter du ”and” före det sista ordet eller ledet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Full stop",
+                  "sv": "Punkt"
+                },
+                {
+                  "en": "List",
+                  "sv": "Lista"
+                },
+                {
+                  "en": "It’s",
+                  "sv": "It’s",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "dots-commas-and-apostrophes"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/punctuation-5-worked-example-dot.webp",
+              "alt": {
+                "en": "An angle tool and a notebook",
+                "sv": "Ett vinkelverktyg och ett block"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-punctuation-match",
+          "type": "match",
+          "skill": "english-lang.clauses.punctuate",
+          "pairs": [
+            [
+              {
+                "en": "Two complete thoughts",
+                "sv": "Två hela meningar"
+              },
+              {
+                "en": "We measured the board. We drew a plan.",
+                "sv": "We measured the board. We drew a plan.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Things in a list",
+                "sv": "Saker i en lista"
+              },
+              {
+                "en": "We used tape, card and string.",
+                "sv": "We used tape, card and string.",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Short for “it is”",
+                "sv": "Kortform av ”it is”"
+              },
+              {
+                "en": "It’s level.",
+                "sv": "It’s level.",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "dots-commas-and-apostrophes"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/punctuation-4-spoken-words.webp",
+              "alt": {
+                "en": "A group studying together",
+                "sv": "En grupp som studerar tillsammans"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-punctuation-worked",
+          "type": "worked",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Raised",
+                  "sv": "Raised",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Checked",
+                  "sv": "Checked",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "We raised the shelf. We checked the angle.",
+            "sv": "We raised the shelf. We checked the angle.",
+            "englishPractice": true
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "We raised the shelf. We checked the angle.",
+                "sv": "We raised the shelf. We checked the angle.",
+                "englishPractice": true
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/english/english-lang/lab-proofreading/punctuation-5-worked-example-dot.webp",
+                    "alt": {
+                      "en": "An angle tool and a notebook",
+                      "sv": "Ett vinkelverktyg och ett block"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "We marked the edge ___ We cut the card.",
+                "sv": "We marked the edge ___ We cut the card.",
+                "englishPractice": true
+              }
+            }
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/punctuation-5-worked-example-dot.webp",
+              "alt": {
+                "en": "An angle tool and a notebook",
+                "sv": "Ett vinkelverktyg och ett block"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-punctuation-worked-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which mark separates these complete thoughts?",
+              "sv": "Vilket skiljetecken ska stå mellan meningarna?"
+            },
+            "options": [
+              {
+                "en": "A comma",
+                "sv": "Ett komma"
+              },
+              {
+                "en": "A full stop",
+                "sv": "En punkt"
+              }
+            ],
+            "answer": 1
+          },
+          "why": "lab-proofreading-punctuation-worked",
+          "feedback": {
+            "en": "Use a full stop between separate thoughts. In a simple list, “and” joins the final item.",
+            "sv": "Sätt punkt mellan meningar som kan stå själva. I en enkel lista sätter du ”and” före det sista ordet eller ledet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Raised",
+                  "sv": "Raised",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Checked",
+                  "sv": "Checked",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "dots-commas-and-apostrophes"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/punctuation-6-dots-commas-and-ap.webp",
+              "alt": {
+                "en": "Students discussing their notes",
+                "sv": "Elever diskuterar sina anteckningar"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-punctuation-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "why": "lab-proofreading-punctuation-worked",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which list is punctuated correctly?",
+              "sv": "Vilken lista har rätt skiljetecken?"
+            },
+            "options": [
+              {
+                "en": "We used clips, card and, tape.",
+                "sv": "We used clips, card and, tape.",
+                "englishPractice": true
+              },
+              {
+                "en": "We used clips, card and tape.",
+                "sv": "We used clips, card and tape.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "Use a full stop between separate thoughts. In a simple list, “and” joins the final item.",
+            "sv": "Sätt punkt mellan meningar som kan stå själva. I en enkel lista sätter du ”and” före det sista ordet eller ledet."
+          },
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "dots-commas-and-apostrophes"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/punctuation-1-dots-commas-and-ap.webp",
+              "alt": {
+                "en": "Punctuation shapes on a desk",
+                "sv": "Skiljetecken på ett skrivbord"
+              }
+            }
+          }
+        },
+        {
+          "id": "lab-proofreading-punctuation-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "How can reading both halves help you spot a comma splice?",
+            "sv": "Läs båda delarna för sig. Hur märker du att två huvudsatser sitter ihop med bara ett kommatecken?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "dots-commas-and-apostrophes"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/lab-proofreading/punctuation-6-dots-commas-and-ap.webp",
+              "alt": {
+                "en": "Students discussing their notes",
+                "sv": "Elever diskuterar sina anteckningar"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "8-10",
+      "lessons": [
+        "english.english-lang.lab-proofreading.word-choice",
+        "english.english-lang.lab-proofreading.verb-check",
+        "english.english-lang.lab-proofreading.punctuation"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "8-10",
+      "q": 0,
+      "beat": "lab-proofreading-word-choice-worked",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "8-10",
+      "q": 1,
+      "beat": "lab-proofreading-punctuation-worked",
+      "skill": "english-lang.clauses.connect"
+    },
+    {
+      "mission": "8-10",
+      "q": 2,
+      "beat": "lab-proofreading-verb-check-worked",
+      "skill": "english-lang.sentences.past"
+    },
+    {
+      "mission": "8-10",
+      "q": 3,
+      "beat": "lab-proofreading-punctuation-worked",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "8-10",
+      "q": 4,
+      "beat": "lab-proofreading-word-choice-worked",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "8-10",
+      "q": 5,
+      "beat": "lab-proofreading-word-choice-worked",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "8-10",
+      "q": 6,
+      "beat": "lab-proofreading-verb-check-worked",
+      "skill": "english-lang.sentences.past"
+    },
+    {
+      "mission": "8-10",
+      "q": 7,
+      "beat": "lab-proofreading-verb-check-worked",
+      "skill": "english-lang.sentences.past"
+    },
+    {
+      "mission": "8-10",
+      "q": 8,
+      "beat": "lab-proofreading-word-choice-worked",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "8-10",
+      "q": 9,
+      "beat": "lab-proofreading-punctuation-worked",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "8-10",
+      "q": 10,
+      "beat": "lab-proofreading-word-choice-worked",
+      "skill": "english-lang.words.spelling"
+    },
+    {
+      "mission": "8-10",
+      "q": 11,
+      "beat": "lab-proofreading-verb-check-worked",
+      "skill": "english-lang.sentences.past"
+    }
+  ]
+}

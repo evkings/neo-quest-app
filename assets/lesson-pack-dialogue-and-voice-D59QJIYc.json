@@ -1,0 +1,1465 @@
+{
+  "unit": "english.english-lang.dialogue-and-voice",
+  "lessons": [
+    {
+      "id": "english.english-lang.dialogue-and-voice.quoted",
+      "subject": "english",
+      "unit": "english.english-lang.dialogue-and-voice",
+      "skills": [
+        "english-lang.clauses.punctuate",
+        "english-lang.clauses.reported"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Dialogue and register"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Mark the exact words",
+        "sv": "Citat och repliker"
+      },
+      "summary": {
+        "en": "Direct speech quotes someone’s exact words. Give a new speaker a new paragraph.",
+        "sv": "I direkt tal återger du någons exakta ord. Börja ett nytt stycke när någon annan tar vid."
+      },
+      "beats": [
+        {
+          "id": "dialogue-and-voice-quoted-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“Can you reach it?”",
+                  "sv": "“Can you reach it?”",
+                  "englishPractice": true
+                },
+                {
+                  "en": "asked Nia.",
+                  "sv": "asked Nia.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Direct speech quotes someone’s exact words. Give a new speaker a new paragraph.",
+                "sv": "I direkt tal återger du någons exakta ord. Börja ett nytt stycke när någon annan tar vid."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A question mark goes inside the speech marks. The tag tells who asked.",
+                "sv": "Frågetecknet står innanför citattecknen. Anföringssatsen visar vem som frågade."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "What kind of speech is “Can you reach it?”",
+                "sv": "Hur återges frågan ”Can you reach it?”"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "What kind of speech is “Can you reach it?”",
+                    "sv": "Hur återges frågan ”Can you reach it?”"
+                  },
+                  "options": [
+                    {
+                      "en": "a question in direct speech",
+                      "sv": "en fråga i direkt tal"
+                    },
+                    {
+                      "en": "a statement in reported speech",
+                      "sv": "ett påstående i indirekt tal"
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "The speech marks enclose the speaker’s exact question.",
+                  "sv": "Citattecknen visar exakt vad personen frågade."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Mark the exact words",
+                "sv": "Citat och repliker"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Follow who is speaking and how the words sound. That helps you write a conversation a reader can follow.",
+                "sv": "Håll reda på vem som pratar och hur orden låter. Då kan du skriva ett samtal som är lätt att följa."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/quoted-1-mark-the-exact-wor.webp",
+                  "alt": {
+                    "en": "A conversation between students",
+                    "sv": "Ett samtal mellan elever"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/quoted-2-start-here.webp",
+                  "alt": {
+                    "en": "A student gesturing while speaking",
+                    "sv": "En elev gestikulerar under ett samtal"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/quoted-3-look-closer.webp",
+                  "alt": {
+                    "en": "A group talking outdoors",
+                    "sv": "En grupp samtalar utomhus"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Spoken words",
+                "sv": "Det som sägs"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "In “Stop!” she said, only Stop! is spoken aloud. The marks close after the exclamation mark.",
+                "sv": "I ”Stop!” she said är det bara Stop! som sägs högt. Citattecknet kommer efter utropstecknet."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "“Stop!”",
+                      "sv": "“Stop!”"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/quoted-4-spoken-words.webp",
+                  "alt": {
+                    "en": "Hands and notes on a table",
+                    "sv": "Händer och anteckningar på ett bord"
+                  }
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "mark-the-exact-words"
+          ],
+          "teaches": [
+            "english-lang.clauses.punctuate",
+            "mark-the-exact-words"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/quoted-1-mark-the-exact-wor.webp",
+              "alt": {
+                "en": "A conversation between students",
+                "sv": "Ett samtal mellan elever"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-quoted-match",
+          "type": "match",
+          "skill": "english-lang.clauses.punctuate",
+          "pairs": [
+            [
+              {
+                "en": "we’re",
+                "sv": "we’re",
+                "englishPractice": true
+              },
+              {
+                "en": "we are",
+                "sv": "we are",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "were",
+                "sv": "were",
+                "englishPractice": true
+              },
+              {
+                "en": "past form of “are”",
+                "sv": "dåtidsform av ”are”"
+              }
+            ],
+            [
+              {
+                "en": "“Wet paint”",
+                "sv": "“Wet paint”",
+                "englishPractice": true
+              },
+              {
+                "en": "words copied from the notice",
+                "sv": "ord som återges från skylten"
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "mark-the-exact-words"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/quoted-5-worked-example-mar.webp",
+              "alt": {
+                "en": "Students discussing their notes",
+                "sv": "Elever diskuterar sina anteckningar"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-quoted-build",
+          "type": "build",
+          "skill": "english-lang.clauses.punctuate",
+          "parts": [
+            {
+              "en": "said Nia,",
+              "sv": "said Nia,",
+              "englishPractice": true
+            },
+            {
+              "en": "“we can lift it.”",
+              "sv": "“we can lift it.”",
+              "englishPractice": true
+            },
+            {
+              "en": "“If we help,”",
+              "sv": "“If we help,”",
+              "englishPractice": true
+            }
+          ],
+          "target": [
+            2,
+            0,
+            1
+          ],
+          "text": {
+            "en": "Place the speech tag inside the spoken sentence.",
+            "sv": "Placera anföringssatsen mellan replikens två delar."
+          },
+          "feedback": {
+            "en": "Start with “If we help”. Put the speech tag before the rest of the sentence.",
+            "sv": "Börja med ”If we help”. Sätt anföringssatsen före resten av repliken."
+          },
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "mark-the-exact-words"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/quoted-6-mark-the-exact-wor.webp",
+              "alt": {
+                "en": "Books and writing materials",
+                "sv": "Böcker och skrivmaterial"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-quoted-work",
+          "type": "worked",
+          "skill": "english-lang.clauses.punctuate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“If we lift together,”",
+                  "sv": "“If we lift together,”",
+                  "englishPractice": true
+                },
+                {
+                  "en": "said Nia,",
+                  "sv": "said Nia,",
+                  "englishPractice": true
+                },
+                {
+                  "en": "“we can move it.”",
+                  "sv": "“we can move it.”",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Read the speech without “said Nia”. The same sentence carries on after the tag.",
+            "sv": "Läs repliken utan ”said Nia”. Samma mening fortsätter efter anföringssatsen."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Read the speech without “said Nia”. The same sentence carries on after the tag.",
+                "sv": "Läs repliken utan ”said Nia”. Samma mening fortsätter efter anföringssatsen."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/english/english-lang/dialogue-and-voice/quoted-4-spoken-words.webp",
+                    "alt": {
+                      "en": "Hands and notes on a table",
+                      "sv": "Händer och anteckningar på ett bord"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Look for the two commas around the speech tag.",
+                "sv": "Leta efter de två kommatecknen runt anföringssatsen."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which puts the tag between the two spoken parts?",
+                  "sv": "Vilken mening sätter anföringssatsen mellan replikens två delar?"
+                },
+                "options": [
+                  {
+                    "en": "“If it fits,” said Nia “we can use it.”",
+                    "sv": "“If it fits,” said Nia “we can use it.”",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "“If it fits,” said Nia, “we can use it.”",
+                    "sv": "“If it fits,” said Nia, “we can use it.”",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "The comma after the tag leads back into the speaker’s sentence.",
+                "sv": "Kommat efter anföringssatsen visar att repliken fortsätter."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "mark-the-exact-words"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/quoted-4-spoken-words.webp",
+              "alt": {
+                "en": "Hands and notes on a table",
+                "sv": "Händer och anteckningar på ett bord"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-quoted-check",
+          "type": "check",
+          "skill": "english-lang.clauses.punctuate",
+          "why": "dialogue-and-voice-quoted-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Where should a different speaker’s answer begin?",
+              "sv": "Var börjar nästa persons replik?"
+            },
+            "options": [
+              {
+                "en": "In a new paragraph.",
+                "sv": "I ett nytt stycke."
+              },
+              {
+                "en": "Inside the first speaker’s speech marks.",
+                "sv": "Inuti den första talarens citattecken."
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "A new paragraph helps the reader follow the change of speaker.",
+            "sv": "Ett nytt stycke gör det lätt att se att någon annan börjar prata."
+          },
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "mark-the-exact-words"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-5-worked-example-hea.webp",
+              "alt": {
+                "en": "Students discussing their notes",
+                "sv": "Elever diskuterar sina anteckningar"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-quoted-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Why might a writer quote the exact words from a sign?",
+            "sv": "Varför kan en författare vilja återge exakt vad det står på en skylt?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.clauses.punctuate",
+            "mark-the-exact-words"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/quoted-6-mark-the-exact-wor.webp",
+              "alt": {
+                "en": "Books and writing materials",
+                "sv": "Böcker och skrivmaterial"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.dialogue-and-voice.reporting-verbs",
+      "subject": "english",
+      "unit": "english.english-lang.dialogue-and-voice",
+      "skills": [
+        "english-lang.sentences.past"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Dialogue and register"
+      },
+      "level": 5,
+      "prerequisites": [],
+      "title": {
+        "en": "Hearing the speaker’s mood",
+        "sv": "Tonfall i repliker"
+      },
+      "summary": {
+        "en": "A reporting verb can show the speaker’s tone or purpose.",
+        "sv": "Ett anföringsverb kan visa talarens ton eller avsikt."
+      },
+      "beats": [
+        {
+          "id": "dialogue-and-voice-reporting-verbs-model",
+          "type": "explainer",
+          "skill": "english-lang.sentences.past",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "snapped",
+                  "sv": "snapped",
+                  "englishPractice": true
+                },
+                {
+                  "en": "boasted",
+                  "sv": "boasted",
+                  "englishPractice": true
+                },
+                {
+                  "en": "pleaded",
+                  "sv": "pleaded",
+                  "englishPractice": true
+                },
+                {
+                  "en": "admitted",
+                  "sv": "admitted",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A reporting verb can show the speaker’s tone or purpose.",
+                "sv": "Ett anföringsverb kan visa talarens ton eller avsikt."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Someone who “snapped” answered sharply. Someone who “pleaded” was asking desperately.",
+                "sv": "”Snapped” betyder att någon svarade vasst. ”Pleaded” betyder att någon vädjade om något."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Which verb suggests an angry reply?",
+                "sv": "Vilket verb antyder ett argt svar?"
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Which verb suggests an angry reply?",
+                    "sv": "Vilket verb antyder ett argt svar?"
+                  },
+                  "options": [
+                    {
+                      "en": "snapped",
+                      "sv": "snapped",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "giggled",
+                      "sv": "giggled",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 0
+                },
+                "feedback": {
+                  "en": "“Snapped” suggests sharp, irritated speech.",
+                  "sv": "”Snapped” antyder att någon svarade vasst och irriterat."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Hearing the speaker’s mood",
+                "sv": "Tonfall i repliker"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Follow who is speaking and how the words sound. That helps you write a conversation a reader can follow.",
+                "sv": "Håll reda på vem som pratar och hur orden låter. Då kan du skriva ett samtal som är lätt att följa."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-1-hearing-the-speake.webp",
+                  "alt": {
+                    "en": "A conversation between students",
+                    "sv": "Ett samtal mellan elever"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-2-start-here.webp",
+                  "alt": {
+                    "en": "A group talking outdoors",
+                    "sv": "En grupp samtalar utomhus"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-3-look-closer.webp",
+                  "alt": {
+                    "en": "A conversation between students",
+                    "sv": "Ett samtal mellan elever"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Speech tags",
+                "sv": "Vem säger vad?"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Compare “Come here,” she whispered with “Come here,” she shouted. The verb changes how the line sounds.",
+                "sv": "Jämför ”Come here,” she whispered med ”Come here,” she shouted. Verbet visar hur repliken låter."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "whispered → shouted",
+                      "sv": "whispered → shouted"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-4-speech-tags.webp",
+                  "alt": {
+                    "en": "Hands and notes on a table",
+                    "sv": "Händer och anteckningar på ett bord"
+                  }
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.sentences.past",
+            "hearing-the-speaker-s-mood",
+            "verb"
+          ],
+          "teaches": [
+            "english-lang.sentences.past",
+            "hearing-the-speaker-s-mood",
+            "verb"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-1-hearing-the-speake.webp",
+              "alt": {
+                "en": "A conversation between students",
+                "sv": "Ett samtal mellan elever"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-reporting-verbs-match",
+          "type": "match",
+          "skill": "english-lang.sentences.past",
+          "pairs": [
+            [
+              {
+                "en": "boasted",
+                "sv": "boasted",
+                "englishPractice": true
+              },
+              {
+                "en": "spoke proudly",
+                "sv": "skröt"
+              }
+            ],
+            [
+              {
+                "en": "pleaded",
+                "sv": "pleaded",
+                "englishPractice": true
+              },
+              {
+                "en": "begged",
+                "sv": "vädjade"
+              }
+            ],
+            [
+              {
+                "en": "admitted",
+                "sv": "admitted",
+                "englishPractice": true
+              },
+              {
+                "en": "confessed",
+                "sv": "erkände"
+              }
+            ],
+            [
+              {
+                "en": "joked",
+                "sv": "joked",
+                "englishPractice": true
+              },
+              {
+                "en": "tried to be funny",
+                "sv": "skämtade"
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.sentences.past",
+            "hearing-the-speaker-s-mood"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-5-worked-example-hea.webp",
+              "alt": {
+                "en": "Students discussing their notes",
+                "sv": "Elever diskuterar sina anteckningar"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-reporting-verbs-work",
+          "type": "worked",
+          "skill": "english-lang.sentences.past",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“I did it all,” boasted Nia.",
+                  "sv": "“I did it all,” boasted Nia.",
+                  "englishPractice": true
+                },
+                {
+                  "en": "“I broke it,” admitted Sam.",
+                  "sv": "“I broke it,” admitted Sam.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“Boasted” shows that Nia wants praise for what she did.",
+            "sv": "”Boasted” visar att Nia vill få beröm för det hon gjort."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“Boasted” shows that Nia wants praise for what she did.",
+                "sv": "”Boasted” visar att Nia vill få beröm för det hon gjort."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-3-look-closer.webp",
+                    "alt": {
+                      "en": "A conversation between students",
+                      "sv": "Ett samtal mellan elever"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "Think about what Sam is doing by telling the truth.",
+                "sv": "Fundera på vad Sam gör genom att berätta sanningen."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which verb fits Sam owning up to a mistake?",
+                  "sv": "Vilket verb passar när Sam erkänner ett misstag?"
+                },
+                "options": [
+                  {
+                    "en": "joked",
+                    "sv": "joked",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "admitted",
+                    "sv": "admitted",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 1
+              },
+              "feedback": {
+                "en": "“Admitted” shows Sam accepted responsibility and told what happened.",
+                "sv": "”Admitted” visar att Sam tog ansvar och berättade vad som hände."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.sentences.past",
+            "hearing-the-speaker-s-mood",
+            "verb"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-3-look-closer.webp",
+              "alt": {
+                "en": "A conversation between students",
+                "sv": "Ett samtal mellan elever"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-reporting-verbs-check",
+          "type": "check",
+          "skill": "english-lang.sentences.past",
+          "why": "dialogue-and-voice-reporting-verbs-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which fits “Please let me try one more turn,” ___ Nia?",
+              "sv": "Vilket ord passar efter ”Please let me try one more turn,”?"
+            },
+            "options": [
+              {
+                "en": "pleaded",
+                "sv": "pleaded",
+                "englishPractice": true
+              },
+              {
+                "en": "boasted",
+                "sv": "boasted",
+                "englishPractice": true
+              }
+            ],
+            "answer": 0
+          },
+          "feedback": {
+            "en": "“Please” helps show Nia is begging for another turn.",
+            "sv": "Ordet ”Please” visar hur gärna Nia vill få försöka en gång till."
+          },
+          "uses": [
+            "english-lang.sentences.past",
+            "hearing-the-speaker-s-mood"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-1-hearing-the-speake.webp",
+              "alt": {
+                "en": "A conversation between students",
+                "sv": "Ett samtal mellan elever"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-reporting-verbs-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What could a speaker say if the tag was “joked”?",
+            "sv": "Hur skulle en replik kunna låta om anföringsverbet var ”joked”?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.sentences.past",
+            "hearing-the-speaker-s-mood"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/reporting-verb-2-start-here.webp",
+              "alt": {
+                "en": "A group talking outdoors",
+                "sv": "En grupp samtalar utomhus"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "english.english-lang.dialogue-and-voice.retelling",
+      "subject": "english",
+      "unit": "english.english-lang.dialogue-and-voice",
+      "skills": [
+        "english-lang.clauses.reported",
+        "english-lang.language.register"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Dialogue and register"
+      },
+      "level": 8,
+      "prerequisites": [],
+      "title": {
+        "en": "Retell what someone said",
+        "sv": "Indirekt tal"
+      },
+      "summary": {
+        "en": "Reported speech retells the meaning. After “said”, present forms often shift to past forms.",
+        "sv": "I indirekt tal återberättar du vad någon sa. Efter ”said” byter man ofta från presens till dåtid."
+      },
+      "beats": [
+        {
+          "id": "dialogue-and-voice-retelling-model",
+          "type": "explainer",
+          "skill": "english-lang.clauses.reported",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Nia said, “I am fine.”",
+                  "sv": "Nia said, “I am fine.”",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Nia said she was fine.",
+                  "sv": "Nia said she was fine.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Reported speech retells the meaning. After “said”, present forms often shift to past forms.",
+                "sv": "I indirekt tal återberättar du vad någon sa. Efter ”said” byter man ofta från presens till dåtid."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "“I” changes to “she” here. “Am” becomes “was”, and “can” often becomes “could”.",
+                "sv": "”I” ändras här till ”she”. ”Am” blir ”was” och ”can” blir ofta ”could”."
+              }
+            },
+            {
+              "at": 14,
+              "action": "ask",
+              "target": "tiles",
+              "caption": {
+                "en": "Use the past form in “Nia said she ___ help”. Nia said “I can help”.",
+                "sv": "Använd dåtidsformen i ”Nia said she ___ help”. Nia sa ”I can help”."
+              },
+              "params": {
+                "question": {
+                  "kind": "mcq",
+                  "prompt": {
+                    "en": "Use the past form in “Nia said she ___ help”. Nia said “I can help”.",
+                    "sv": "Använd dåtidsformen i ”Nia said she ___ help”. Nia sa ”I can help”."
+                  },
+                  "options": [
+                    {
+                      "en": "will",
+                      "sv": "will",
+                      "englishPractice": true
+                    },
+                    {
+                      "en": "could",
+                      "sv": "could",
+                      "englishPractice": true
+                    }
+                  ],
+                  "answer": 1
+                },
+                "feedback": {
+                  "en": "“Could” reports the ability Nia expressed with “can”.",
+                  "sv": "Med ”could” återberättar du att Nia sa att hon kunde hjälpa till."
+                }
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Retell what someone said",
+                "sv": "Indirekt tal"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Follow who is speaking and how the words sound. That helps you write a conversation a reader can follow.",
+                "sv": "Håll reda på vem som pratar och hur orden låter. Då kan du skriva ett samtal som är lätt att följa."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/retelling-1-retell-what-someon.webp",
+                  "alt": {
+                    "en": "Hands and notes on a table",
+                    "sv": "Händer och anteckningar på ett bord"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/retelling-2-start-here.webp",
+                  "alt": {
+                    "en": "A group talking outdoors",
+                    "sv": "En grupp samtalar utomhus"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/retelling-3-look-closer.webp",
+                  "alt": {
+                    "en": "Students discussing their notes",
+                    "sv": "Elever diskuterar sina anteckningar"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Reported speech",
+                "sv": "Indirekt tal"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Jo said, “I am tired.” When I retell it, I say that Jo was tired. I no longer need speech marks.",
+                "sv": "Jo sa ”I am tired.” När jag återberättar det säger jag ”Jo said she was tired” utan citattecken runt hennes egna ord."
+              },
+              "example": true,
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "I am → she was",
+                      "sv": "I am → she was"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/english/english-lang/dialogue-and-voice/retelling-4-reported-speech.webp",
+                  "alt": {
+                    "en": "A group studying together",
+                    "sv": "En grupp som studerar tillsammans"
+                  }
+                }
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.reported",
+            "retell-what-someone-said"
+          ],
+          "teaches": [
+            "english-lang.clauses.reported",
+            "retell-what-someone-said"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/retelling-1-retell-what-someon.webp",
+              "alt": {
+                "en": "Hands and notes on a table",
+                "sv": "Händer och anteckningar på ett bord"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-retelling-match",
+          "type": "match",
+          "skill": "english-lang.clauses.reported",
+          "pairs": [
+            [
+              {
+                "en": "I am",
+                "sv": "I am",
+                "englishPractice": true
+              },
+              {
+                "en": "she was",
+                "sv": "she was",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "I can",
+                "sv": "I can",
+                "englishPractice": true
+              },
+              {
+                "en": "she could",
+                "sv": "she could",
+                "englishPractice": true
+              }
+            ],
+            [
+              {
+                "en": "Could you wait?",
+                "sv": "Could you wait?",
+                "englishPractice": true
+              },
+              {
+                "en": "He asked whether we could wait.",
+                "sv": "He asked whether we could wait.",
+                "englishPractice": true
+              }
+            ]
+          ],
+          "uses": [
+            "english-lang.clauses.reported",
+            "retell-what-someone-said"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/retelling-3-look-closer.webp",
+              "alt": {
+                "en": "Students discussing their notes",
+                "sv": "Elever diskuterar sina anteckningar"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-retelling-work",
+          "type": "worked",
+          "skill": "english-lang.clauses.reported",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“Could you hold this?”",
+                  "sv": "“Could you hold this?”",
+                  "englishPractice": true
+                },
+                {
+                  "en": "Nia asked whether I could.",
+                  "sv": "Nia asked whether I could.",
+                  "englishPractice": true
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "“Asked whether” reports the request in a more formal style. The reported part uses statement order.",
+            "sv": "”Asked whether” återger frågan på ett mer formellt sätt. Efter ”whether” är ordföljden densamma som i ett påstående."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "“Asked whether” reports the request in a more formal style. The reported part uses statement order.",
+                "sv": "”Asked whether” återger frågan på ett mer formellt sätt. Efter ”whether” är ordföljden densamma som i ett påstående."
+              },
+              "highlight": "tiles",
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/english/english-lang/dialogue-and-voice/retelling-5-worked-example-ret.webp",
+                    "alt": {
+                      "en": "Books and writing materials",
+                      "sv": "Böcker och skrivmaterial"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "show": {
+                "en": "After “whether”, put the subject before “could”.",
+                "sv": "Sätt subjektet före ”could” efter ”whether”."
+              },
+              "fadeInput": {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which formally reports “Could you open the gate?”",
+                  "sv": "Vilken mening återger ”Could you open the gate?” formellt?"
+                },
+                "options": [
+                  {
+                    "en": "He asked whether I could open the gate.",
+                    "sv": "He asked whether I could open the gate.",
+                    "englishPractice": true
+                  },
+                  {
+                    "en": "He was like, open the gate.",
+                    "sv": "He was like, open the gate.",
+                    "englishPractice": true
+                  }
+                ],
+                "answer": 0
+              },
+              "feedback": {
+                "en": "“Asked whether” gives the request a clear, formal wording.",
+                "sv": "”Asked whether” är ett tydligt och formellt sätt att återge frågan."
+              }
+            }
+          ],
+          "uses": [
+            "english-lang.clauses.reported",
+            "retell-what-someone-said"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/retelling-5-worked-example-ret.webp",
+              "alt": {
+                "en": "Books and writing materials",
+                "sv": "Böcker och skrivmaterial"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-retelling-check",
+          "type": "check",
+          "skill": "english-lang.clauses.reported",
+          "why": "dialogue-and-voice-retelling-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which reports “I’m ready,” she said?",
+              "sv": "Vilken mening återger ”I’m ready,” she said?"
+            },
+            "options": [
+              {
+                "en": "She said I’m ready.",
+                "sv": "She said I’m ready.",
+                "englishPractice": true
+              },
+              {
+                "en": "She said she was ready.",
+                "sv": "She said she was ready.",
+                "englishPractice": true
+              }
+            ],
+            "answer": 1
+          },
+          "feedback": {
+            "en": "“She” identifies the speaker in the report. “Was” gives the usual shift after “said”.",
+            "sv": "”She” visar vem som talade. Efter ”said” blir ”am” oftast ”was”."
+          },
+          "uses": [
+            "english-lang.clauses.reported",
+            "retell-what-someone-said"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/retelling-4-reported-speech.webp",
+              "alt": {
+                "en": "A group studying together",
+                "sv": "En grupp som studerar tillsammans"
+              }
+            }
+          }
+        },
+        {
+          "id": "dialogue-and-voice-retelling-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What changes when you report someone else saying “I can help”?",
+            "sv": "Vad ändras när du återberättar att någon annan sa ”I can help”?"
+          },
+          "mode": "text",
+          "uses": [
+            "english-lang.clauses.reported",
+            "retell-what-someone-said"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/english/english-lang/dialogue-and-voice/retelling-6-retell-what-someon.webp",
+              "alt": {
+                "en": "A conversation between students",
+                "sv": "Ett samtal mellan elever"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "4-10",
+      "lessons": [
+        "english.english-lang.dialogue-and-voice.quoted",
+        "english.english-lang.dialogue-and-voice.reporting-verbs",
+        "english.english-lang.dialogue-and-voice.retelling"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "4-10",
+      "q": 0,
+      "beat": "dialogue-and-voice-quoted-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "4-10",
+      "q": 1,
+      "beat": "dialogue-and-voice-reporting-verbs-work",
+      "skill": "english-lang.sentences.past"
+    },
+    {
+      "mission": "4-10",
+      "q": 2,
+      "beat": "dialogue-and-voice-quoted-model",
+      "skill": "english-lang.clauses.reported"
+    },
+    {
+      "mission": "4-10",
+      "q": 3,
+      "beat": "dialogue-and-voice-retelling-work",
+      "skill": "english-lang.clauses.reported"
+    },
+    {
+      "mission": "4-10",
+      "q": 4,
+      "beat": "dialogue-and-voice-quoted-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "4-10",
+      "q": 5,
+      "beat": "dialogue-and-voice-reporting-verbs-work",
+      "skill": "english-lang.sentences.past"
+    },
+    {
+      "mission": "4-10",
+      "q": 6,
+      "beat": "dialogue-and-voice-quoted-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "4-10",
+      "q": 7,
+      "beat": "dialogue-and-voice-quoted-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "4-10",
+      "q": 8,
+      "beat": "dialogue-and-voice-retelling-work",
+      "skill": "english-lang.clauses.reported"
+    },
+    {
+      "mission": "4-10",
+      "q": 9,
+      "beat": "dialogue-and-voice-quoted-work",
+      "skill": "english-lang.clauses.punctuate"
+    },
+    {
+      "mission": "4-10",
+      "q": 10,
+      "beat": "dialogue-and-voice-retelling-work",
+      "skill": "english-lang.language.register"
+    },
+    {
+      "mission": "4-10",
+      "q": 11,
+      "beat": "dialogue-and-voice-quoted-work",
+      "skill": "english-lang.clauses.punctuate"
+    }
+  ]
+}
