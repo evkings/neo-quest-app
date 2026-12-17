@@ -1,0 +1,2009 @@
+{
+  "unit": "day3.geography",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day3.geography.cyprus",
+      "subject": "geography",
+      "unit": "day3.geography",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "geometry.coordinates.plot",
+        "measurement.scale.apply",
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "geography"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Cyprus from Above",
+        "sv": "Cypern uppifrån"
+      },
+      "summary": {
+        "en": "Find Cyprus landmarks on a sketch map. Read contours and use scale on practice maps.",
+        "sv": "Hitta platser på en karta över Cypern. Öva på att läsa höjdkurvor och använda kartans skala."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day3.geography.cyprus.coast",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day3.geography.cyprus.map-desk",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day3.geography.cyprus.practice-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day3.geography.cyprus.boss-direction",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day3.geography.cyprus.coast",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Mediterranean",
+                  "sv": "Medelhavet"
+                },
+                {
+                  "en": "Coast",
+                  "sv": "Kust"
+                },
+                {
+                  "en": "Inland",
+                  "sv": "Inland"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Cyprus is an island in the eastern Mediterranean. Its coastline is the boundary between land and sea.",
+                "sv": "Cypern är en ö i östra Medelhavet. Kusten är gränsen mellan land och hav."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Pafos, Limassol and Larnaka are near the sea. Nicosia is inland.",
+                "sv": "Pafos, Limassol och Larnaka ligger nära havet. Nicosia ligger inne i landet."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Plan a trip across Cyprus",
+                "sv": "Planera en resa på Cypern"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A map helps you choose a route from the coast to the mountains. Use it to find which way to go, how far it is and where the climb gets steep.",
+                "sv": "På en karta kan du välja väg från kusten till bergen. Du ser åt vilket håll du ska åka, hur långt det är och var det blir brant."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Coast",
+                      "sv": "Kust"
+                    },
+                    {
+                      "en": "Inland",
+                      "sv": "Inland"
+                    },
+                    {
+                      "en": "Mountains",
+                      "sv": "Berg"
+                    }
+                  ],
+                  "illustration": {
+                    "type": "map",
+                    "params": {
+                      "motif": "cyprus"
+                    }
+                  }
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/review/boss/6-12/boss-6-12-cont-3-how-it-works.webp",
+                  "alt": {
+                    "en": "A map and a mountain valley",
+                    "sv": "En karta och en bergsdal"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "By the sea",
+                "sv": "Vid havet"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Cyprus is an island in the eastern Mediterranean. Its coastline is where land meets sea. Pafos, Limassol and Larnaka are coastal, while Nicosia is inland.",
+                "sv": "Cypern är en ö i östra Medelhavet. Kustlinjen är gränsen mellan land och hav. Pafos, Limassol och Larnaka ligger vid kusten medan Nicosia ligger i inlandet."
+              },
+              "visual": {
+                "type": "map-zoom",
+                "params": {
+                  "place": "harbour"
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "coastline"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.map",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "axes": {
+                "x": {
+                  "step": 1,
+                  "label": {
+                    "en": "east",
+                    "sv": "öster"
+                  }
+                },
+                "y": {
+                  "step": 1,
+                  "label": {
+                    "en": "north",
+                    "sv": "norr"
+                  }
+                }
+              },
+              "points": [
+                {
+                  "x": 0,
+                  "y": 1,
+                  "label": {
+                    "en": "Pafos",
+                    "sv": "Pafos"
+                  }
+                },
+                {
+                  "x": 2,
+                  "y": 0,
+                  "label": {
+                    "en": "Limassol",
+                    "sv": "Limassol"
+                  }
+                },
+                {
+                  "x": 4,
+                  "y": 1,
+                  "label": {
+                    "en": "Larnaka",
+                    "sv": "Larnaka"
+                  }
+                },
+                {
+                  "x": 3,
+                  "y": 4,
+                  "label": {
+                    "en": "Nicosia",
+                    "sv": "Nicosia"
+                  }
+                },
+                {
+                  "x": 1,
+                  "y": 3,
+                  "label": {
+                    "en": "Troodos",
+                    "sv": "Troodos"
+                  }
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "This sketch shows relative positions. Find Pafos on the left and Larnaka on the right.",
+                "sv": "Skissen visar hur platserna ligger i förhållande till varandra. Hitta Pafos till vänster och Larnaka till höger."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "North is up. Troodos lies inland, north of Limassol. Nicosia is farther east than Troodos.",
+                "sv": "Norr är uppåt. Troodos ligger inne i landet, norr om Limassol. Nicosia ligger längre österut än Troodos."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find north",
+                "sv": "Hitta norr"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "North is up, west is left and east is right. Pafos is furthest west and Larnaka furthest east. The Troodos mountains lie west of Nicosia, the inland capital.",
+                "sv": "Norr är uppåt, väster åt vänster och öster åt höger. Pafos ligger längst västerut och Larnaka längst österut. Troodosbergen ligger väster om huvudstaden Nicosia i inlandet."
+              },
+              "visual": {
+                "type": "map-zoom",
+                "params": {
+                  "place": "island"
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "direction"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.contours",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "200 m",
+                  "sv": "200 m"
+                },
+                {
+                  "en": "300 m",
+                  "sv": "300 m"
+                },
+                {
+                  "en": "400 m",
+                  "sv": "400 m"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A contour line joins places at the same elevation. Elevation is height above sea level.",
+                "sv": "En höjdkurva binder ihop platser på samma höjd. Höjden räknas från havets nivå."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Close contour lines mark steep ground. The same change in height takes less distance across the ground.",
+                "sv": "När höjdkurvorna ligger tätt är marken brant. Det är samma höjdskillnad på en kortare sträcka."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Contour lines",
+                "sv": "Höjdkurvor"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A contour line joins places at the same elevation, or height above sea level. Close lines mean steep ground because the height changes over a short distance.",
+                "sv": "En höjdkurva binder ihop platser på samma höjd över havet. Täta kurvor betyder brant terräng eftersom höjden ändras på en kort sträcka."
+              },
+              "visual": {
+                "type": "map-zoom",
+                "params": {
+                  "place": "contours"
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Map scale",
+                "sv": "Kartans skala"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Scale links a length on paper to a real distance. If 1 cm means 2 km, a 3 cm route is 3 × 2 = 6 km.",
+                "sv": "Skalan kopplar en längd på kartan till ett verkligt avstånd. Om 1 cm betyder 2 km är en väg på 3 cm egentligen 3 × 2 = 6 km."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1 cm on paper",
+                      "sv": "1 cm på kartan"
+                    },
+                    {
+                      "en": "2 km on the ground",
+                      "sv": "2 km i verkligheten"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "map-zoom",
+                "params": {
+                  "place": "island"
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Height difference",
+                "sv": "Höjdskillnad"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Subtract the lower height from the higher one. Going from 200 m to 300 m means climbing 300 − 200 = 100 m.",
+                "sv": "Dra den lägre höjden från den högre. Från 200 m till 300 m stiger marken 300 − 200 = 100 m."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "200 m → 300 m",
+                      "sv": "200 m → 300 m"
+                    },
+                    {
+                      "en": "+100 m",
+                      "sv": "+100 m"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day3/cy-contours.webp",
+                  "alt": {
+                    "en": "Curved lines around a hill",
+                    "sv": "Böjda linjer runt en kulle"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "contour",
+            "scale",
+            "height-change"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "contours"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1 cm → 5 km",
+                  "sv": "1 cm → 5 km"
+                },
+                {
+                  "en": "4 cm → 20 km",
+                  "sv": "4 cm → 20 km"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Each centimetre means 5 km. A 4 cm line gives 20 km as the crow flies. Winding roads can be longer.",
+                "sv": "Varje centimeter motsvarar 5 km. En linje på 4 cm ger 20 km fågelvägen. Slingriga vägar kan vara längre."
+              },
+              "card": {
+                "heading": {
+                  "en": "How far to the hills?",
+                  "sv": "Hur långt är det till bergen?"
+                },
+                "quickCheck": "confirm",
+                "example": true
+              }
+            }
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.map-desk",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "Pafos",
+              "sv": "Pafos"
+            },
+            {
+              "en": "Troodos",
+              "sv": "Troodos"
+            },
+            {
+              "en": "Mediterranean",
+              "sv": "Medelhavet"
+            },
+            {
+              "en": "Limassol",
+              "sv": "Limassol"
+            },
+            {
+              "en": "Nicosia",
+              "sv": "Nicosia"
+            },
+            {
+              "en": "Water beyond the coast",
+              "sv": "Vattnet utanför kusten"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Coastal",
+              "sv": "Vid kusten"
+            },
+            {
+              "en": "Inland",
+              "sv": "Inne i landet"
+            },
+            {
+              "en": "Sea",
+              "sv": "Hav"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "feedback": {
+            "en": "The labels are filed by location.",
+            "sv": "Kartetiketterna är sorterade efter läge."
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.survey-board",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Check the survey notes before filing the map.",
+            "sv": "Kontrollera kartanteckningarna innan du sparar kartan."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Cyprus from Above — What does a contour line connect?",
+                  "sv": "Cypern uppifrån – Vad binder en höjdkurva ihop?"
+                },
+                "options": [
+                  {
+                    "en": "Places at the same height",
+                    "sv": "Platser på samma höjd"
+                  },
+                  {
+                    "en": "Every road",
+                    "sv": "Alla vägar"
+                  },
+                  {
+                    "en": "All coastal towns",
+                    "sv": "Alla kuststäder"
+                  }
+                ],
+                "answer": 0,
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day3/cy-contours.webp",
+                    "alt": {
+                      "en": "Curved lines around a hill",
+                      "sv": "Böjda linjer runt en kulle"
+                    }
+                  }
+                },
+                "feedback": {
+                  "en": "Contour lines join points of equal height.",
+                  "sv": "En höjdkurva binder ihop punkter på samma höjd."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Cyprus from Above — Which place is a mountain region?",
+                  "sv": "Cypern uppifrån – Vilken plats är ett bergsområde?"
+                },
+                "options": [
+                  {
+                    "en": "Larnaka",
+                    "sv": "Larnaka"
+                  },
+                  {
+                    "en": "Pafos",
+                    "sv": "Pafos"
+                  },
+                  {
+                    "en": "Troodos",
+                    "sv": "Troodos"
+                  }
+                ],
+                "answer": 2,
+                "visual": {
+                  "type": "map-zoom",
+                  "params": {
+                    "place": "island"
+                  }
+                },
+                "feedback": {
+                  "en": "The Troodos mountains form a high region in Cyprus.",
+                  "sv": "Troodosbergen är ett högt område på Cypern."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Which side is east on a north-up map?",
+                  "sv": "Vilken sida är öster på en karta med norr uppåt?"
+                },
+                "options": [
+                  {
+                    "en": "Left",
+                    "sv": "Vänster"
+                  },
+                  {
+                    "en": "Right",
+                    "sv": "Höger"
+                  },
+                  {
+                    "en": "Bottom",
+                    "sv": "Nederst"
+                  }
+                ],
+                "answer": 1,
+                "visual": {
+                  "type": "map-zoom",
+                  "params": {
+                    "place": "island"
+                  }
+                },
+                "feedback": {
+                  "en": "When north is up, east is to your right.",
+                  "sv": "När norr är uppåt ligger öster åt höger."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "On a practice map, 1 cm represents 3 km. How far is 4 cm?",
+                  "sv": "På en övningskarta motsvarar 1 cm tre kilometer. Hur långt är 4 cm?"
+                },
+                "options": [
+                  {
+                    "en": "12 km",
+                    "sv": "12 km"
+                  },
+                  {
+                    "en": "7 km",
+                    "sv": "7 km"
+                  },
+                  {
+                    "en": "16 km",
+                    "sv": "16 km"
+                  }
+                ],
+                "answer": 0,
+                "visual": {
+                  "type": "map-zoom",
+                  "params": {
+                    "place": "island"
+                  }
+                },
+                "feedback": {
+                  "en": "Each centimetre means 3 km, so multiply 4 by 3.",
+                  "sv": "Varje centimeter motsvarar 3 km. Multiplicera därför 4 med 3."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "coastline",
+            "scale",
+            "contour",
+            "direction"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/cy-contours.webp",
+              "alt": {
+                "en": "Curved lines around a hill",
+                "sv": "Böjda linjer runt en kulle"
+              }
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.practice-1",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The island shown on this map",
+              "sv": "Vilket begrepp passar till ledtråden? Ön på kartan"
+            },
+            "options": [
+              {
+                "en": "Pafos",
+                "sv": "Pafos"
+              },
+              {
+                "en": "Cyprus",
+                "sv": "Cypern"
+              },
+              {
+                "en": "Troodos",
+                "sv": "Troodos"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The island shown on this map → Cyprus",
+              "sv": "Ön på kartan → Cypern"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island",
+              "mode": "outline",
+              "alt": {
+                "en": "Island coastline on a map grid with a north arrow",
+                "sv": "En ös kustlinje på ett kartrutnät med en nordpil"
+              }
+            }
+          },
+          "uses": [
+            "coastline"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-2",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The westernmost city on this sketch",
+              "sv": "Vilket begrepp passar till ledtråden? Staden längst västerut på skissen"
+            },
+            "options": [
+              {
+                "en": "Pafos",
+                "sv": "Pafos"
+              },
+              {
+                "en": "Larnaka",
+                "sv": "Larnaka"
+              },
+              {
+                "en": "Contour line",
+                "sv": "Höjdkurva"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The westernmost city on this sketch → Pafos",
+              "sv": "Staden längst västerut på skissen → Pafos"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "pafos"
+            }
+          },
+          "uses": [
+            "coastline",
+            "contour",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.map-practice",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which inland label names a mountain region?",
+              "sv": "Vilken etikett inne i landet visar ett bergsområde?"
+            },
+            "options": [
+              {
+                "en": "Pafos",
+                "sv": "Pafos"
+              },
+              {
+                "en": "Nicosia",
+                "sv": "Nicosia"
+              },
+              {
+                "en": "Troodos",
+                "sv": "Troodos"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Find the land labels above the coast.",
+              "sv": "Hitta etiketterna ovanför kuststäderna."
+            },
+            {
+              "en": "Troodos and Nicosia are inland. Which name is the mountain region?",
+              "sv": "Troodos och Nicosia ligger inne i landet. Vilket namn visar bergsområdet?"
+            },
+            {
+              "en": "Troodos is the mountain region here.",
+              "sv": "Troodos är bergsområdet här."
+            }
+          ],
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "axes": {
+                "x": {
+                  "step": 1,
+                  "label": {
+                    "en": "east",
+                    "sv": "öster"
+                  }
+                },
+                "y": {
+                  "step": 1,
+                  "label": {
+                    "en": "north",
+                    "sv": "norr"
+                  }
+                }
+              },
+              "points": [
+                {
+                  "x": 0,
+                  "y": 1,
+                  "label": {
+                    "en": "Pafos",
+                    "sv": "Pafos"
+                  }
+                },
+                {
+                  "x": 2,
+                  "y": 0,
+                  "label": {
+                    "en": "Limassol",
+                    "sv": "Limassol"
+                  }
+                },
+                {
+                  "x": 4,
+                  "y": 1,
+                  "label": {
+                    "en": "Larnaka",
+                    "sv": "Larnaka"
+                  }
+                },
+                {
+                  "x": 3,
+                  "y": 4,
+                  "label": {
+                    "en": "Nicosia",
+                    "sv": "Nicosia"
+                  }
+                },
+                {
+                  "x": 1,
+                  "y": 3,
+                  "label": {
+                    "en": "Troodos",
+                    "sv": "Troodos"
+                  }
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.practice-3",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The coastal city east of Pafos and Limassol",
+              "sv": "Vilket begrepp passar till ledtråden? Kuststaden öster om Pafos och Limassol"
+            },
+            "options": [
+              {
+                "en": "Nicosia",
+                "sv": "Nicosia"
+              },
+              {
+                "en": "Coastline",
+                "sv": "Kustlinje"
+              },
+              {
+                "en": "Larnaka",
+                "sv": "Larnaka"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The coastal city east of Pafos and Limassol → Larnaka",
+              "sv": "Kuststaden öster om Pafos och Limassol → Larnaka"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "larnaka"
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-4",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The inland capital",
+              "sv": "Vilket begrepp passar till ledtråden? Huvudstaden som ligger inne i landet"
+            },
+            "options": [
+              {
+                "en": "Troodos",
+                "sv": "Troodos"
+              },
+              {
+                "en": "Nicosia",
+                "sv": "Nicosia"
+              },
+              {
+                "en": "Cyprus",
+                "sv": "Cypern"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The inland capital → Nicosia",
+              "sv": "Huvudstaden som ligger inne i landet → Nicosia"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 1
+          },
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "nicosia"
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-5",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The mountain region north of Limassol",
+              "sv": "Vilket begrepp passar till ledtråden? Bergsområdet norr om Limassol"
+            },
+            "options": [
+              {
+                "en": "Troodos",
+                "sv": "Troodos"
+              },
+              {
+                "en": "Contour line",
+                "sv": "Höjdkurva"
+              },
+              {
+                "en": "Pafos",
+                "sv": "Pafos"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The mountain region north of Limassol → Troodos",
+              "sv": "Bergsområdet norr om Limassol → Troodos"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "troodos"
+            }
+          },
+          "uses": [
+            "coastline",
+            "contour",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-6",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? A line joining places at the same elevation",
+              "sv": "Vilket begrepp passar till ledtråden? En linje mellan platser på samma höjd"
+            },
+            "options": [
+              {
+                "en": "Coastline",
+                "sv": "Kustlinje"
+              },
+              {
+                "en": "Larnaka",
+                "sv": "Larnaka"
+              },
+              {
+                "en": "Contour line",
+                "sv": "Höjdkurva"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "A line joining places at the same elevation → Contour line",
+              "sv": "En linje mellan platser på samma höjd → Höjdkurva"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/cy-contours.webp",
+              "alt": {
+                "en": "Curved lines around a hill",
+                "sv": "Böjda linjer runt en kulle"
+              }
+            }
+          },
+          "uses": [
+            "coastline",
+            "contour"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.scale",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "On a practice map, 1 cm represents 6 km. A trail measures 7 cm. How many kilometres does that represent?",
+              "sv": "På en övningskarta motsvarar 1 cm sex kilometer. En stig mäter 7 cm. Hur många kilometer motsvarar det?"
+            },
+            "answer": 42,
+            "hint": {
+              "en": "Start with what one centimetre represents.",
+              "sv": "Börja med vad en centimeter motsvarar."
+            }
+          },
+          "hints": [
+            {
+              "en": "Start with what one centimetre represents.",
+              "sv": "Börja med vad en centimeter motsvarar."
+            },
+            {
+              "en": "Count seven groups of six kilometres.",
+              "sv": "Räkna sju grupper med sex kilometer i varje."
+            },
+            {
+              "en": "7 × 6 km = 42 km.",
+              "sv": "7 × 6 km = 42 km."
+            }
+          ],
+          "why": "day3.geography.cyprus.example",
+          "uses": [
+            "coastline",
+            "scale"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.practice-7",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which term matches this clue? The boundary between land and sea",
+              "sv": "Vilket begrepp passar till ledtråden? Gränsen mellan land och hav"
+            },
+            "options": [
+              {
+                "en": "Cyprus",
+                "sv": "Cypern"
+              },
+              {
+                "en": "Coastline",
+                "sv": "Kustlinje"
+              },
+              {
+                "en": "Nicosia",
+                "sv": "Nicosia"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The boundary between land and sea → Coastline",
+              "sv": "Gränsen mellan land och hav → Kustlinje"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/cy-harbour.webp",
+              "alt": {
+                "en": "The southern harbour and coastline",
+                "sv": "Hamnen och sydkusten"
+              }
+            }
+          },
+          "uses": [
+            "coastline"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-8",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description best explains the meaning of “Cyprus”?",
+              "sv": "Vilken beskrivning passar bäst till begreppet ”Cypern”?"
+            },
+            "options": [
+              {
+                "en": "The island shown on this map",
+                "sv": "Ön på kartan"
+              },
+              {
+                "en": "The coastal city east of Pafos and Limassol",
+                "sv": "Kuststaden öster om Pafos och Limassol"
+              },
+              {
+                "en": "A line joining places at the same elevation",
+                "sv": "En linje mellan platser på samma höjd"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The island shown on this map → Cyprus",
+              "sv": "Ön på kartan → Cypern"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-9",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description best explains the meaning of “Pafos”?",
+              "sv": "Vilken beskrivning passar bäst till begreppet ”Pafos”?"
+            },
+            "options": [
+              {
+                "en": "The inland capital",
+                "sv": "Huvudstaden som ligger inne i landet"
+              },
+              {
+                "en": "The boundary between land and sea",
+                "sv": "Gränsen mellan land och hav"
+              },
+              {
+                "en": "The westernmost city on this sketch",
+                "sv": "Staden längst västerut på skissen"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The westernmost city on this sketch → Pafos",
+              "sv": "Staden längst västerut på skissen → Pafos"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 2
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/cy-pafos.webp",
+              "alt": {
+                "en": "Pafos harbour and its fort",
+                "sv": "Hamnen i Pafos med fästningen"
+              }
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-10",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description best explains the meaning of “Larnaka”?",
+              "sv": "Vilken beskrivning passar bäst till begreppet ”Larnaka”?"
+            },
+            "options": [
+              {
+                "en": "The mountain region north of Limassol",
+                "sv": "Bergsområdet norr om Limassol"
+              },
+              {
+                "en": "The coastal city east of Pafos and Limassol",
+                "sv": "Kuststaden öster om Pafos och Limassol"
+              },
+              {
+                "en": "The island shown on this map",
+                "sv": "Ön på kartan"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The coastal city east of Pafos and Limassol → Larnaka",
+              "sv": "Kuststaden öster om Pafos och Limassol → Larnaka"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/cy-larnaka.webp",
+              "alt": {
+                "en": "Flamingos on the salt lake at Larnaka",
+                "sv": "Flamingor på saltsjön vid Larnaka"
+              }
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-11",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description best explains the meaning of “Nicosia”?",
+              "sv": "Vilken beskrivning passar bäst till begreppet ”Nicosia”?"
+            },
+            "options": [
+              {
+                "en": "The inland capital",
+                "sv": "Huvudstaden som ligger inne i landet"
+              },
+              {
+                "en": "A line joining places at the same elevation",
+                "sv": "En linje mellan platser på samma höjd"
+              },
+              {
+                "en": "The westernmost city on this sketch",
+                "sv": "Staden längst västerut på skissen"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The inland capital → Nicosia",
+              "sv": "Huvudstaden som ligger inne i landet → Nicosia"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/cy-nicosia.webp",
+              "alt": {
+                "en": "Nicosia's star-shaped old walls",
+                "sv": "Nicosias stjärnformade stadsmurar"
+              }
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.contour-route",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two trails climb 200 m. One crosses closely spaced contours. Which trail is steeper?",
+              "sv": "Två stigar stiger 200 m. En korsar täta höjdkurvor. Vilken stig är brantare?"
+            },
+            "options": [
+              {
+                "en": "The one with close contours",
+                "sv": "Den med täta höjdkurvor"
+              },
+              {
+                "en": "The one with wide contours",
+                "sv": "Den med glesa höjdkurvor"
+              },
+              {
+                "en": "Both equally steep",
+                "sv": "Båda lika branta"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "en": "Both trails gain the same height.",
+              "sv": "Båda stigarna stiger lika mycket."
+            }
+          },
+          "hints": [
+            {
+              "en": "Both trails gain the same height.",
+              "sv": "Båda stigarna stiger lika mycket."
+            },
+            {
+              "en": "Look for the shorter distance across the contour lines.",
+              "sv": "Leta efter den kortare sträckan mellan höjdkurvorna."
+            },
+            {
+              "en": "Close contours mean the trail gains height over less distance.",
+              "sv": "Täta höjdkurvor betyder att stigen stiger på en kortare sträcka."
+            }
+          ],
+          "why": "day3.geography.cyprus.contours",
+          "uses": [
+            "coastline",
+            "contour"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "contours"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.practice-12",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description best explains the meaning of “Troodos”?",
+              "sv": "Vilken beskrivning passar bäst till begreppet ”Troodos”?"
+            },
+            "options": [
+              {
+                "en": "The boundary between land and sea",
+                "sv": "Gränsen mellan land och hav"
+              },
+              {
+                "en": "The coastal city east of Pafos and Limassol",
+                "sv": "Kuststaden öster om Pafos och Limassol"
+              },
+              {
+                "en": "The mountain region north of Limassol",
+                "sv": "Bergsområdet norr om Limassol"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The mountain region north of Limassol → Troodos",
+              "sv": "Bergsområdet norr om Limassol → Troodos"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/cy-troodos.webp",
+              "alt": {
+                "en": "The Troodos mountains",
+                "sv": "Troodosbergen"
+              }
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-13",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description best explains the meaning of “Contour line”?",
+              "sv": "Vilken beskrivning passar bäst till begreppet ”Höjdkurva”?"
+            },
+            "options": [
+              {
+                "en": "The island shown on this map",
+                "sv": "Ön på kartan"
+              },
+              {
+                "en": "A line joining places at the same elevation",
+                "sv": "En linje mellan platser på samma höjd"
+              },
+              {
+                "en": "The inland capital",
+                "sv": "Huvudstaden som ligger inne i landet"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "A line joining places at the same elevation → Contour line",
+              "sv": "En linje mellan platser på samma höjd → Höjdkurva"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/cy-contours.webp",
+              "alt": {
+                "en": "Curved lines around a hill",
+                "sv": "Böjda linjer runt en kulle"
+              }
+            }
+          },
+          "uses": [
+            "coastline",
+            "contour"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.practice-14",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which description best explains the meaning of “Coastline”?",
+              "sv": "Vilken beskrivning passar bäst till begreppet ”Kustlinje”?"
+            },
+            "options": [
+              {
+                "en": "The boundary between land and sea",
+                "sv": "Gränsen mellan land och hav"
+              },
+              {
+                "en": "The westernmost city on this sketch",
+                "sv": "Staden längst västerut på skissen"
+              },
+              {
+                "en": "The mountain region north of Limassol",
+                "sv": "Bergsområdet norr om Limassol"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Use the map key and the position of the coast.",
+              "sv": "Använd kartans teckenförklaring och kustens läge."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The boundary between land and sea → Coastline",
+              "sv": "Gränsen mellan land och hav → Kustlinje"
+            }
+          ],
+          "placement": {
+            "zone": "geography",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day3/cy-harbour.webp",
+              "alt": {
+                "en": "The southern harbour and coastline",
+                "sv": "Hamnen och sydkusten"
+              }
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ]
+        },
+        {
+          "id": "day3.geography.cyprus.boss-direction",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "From Limassol, which coastal city is west on the sketch?",
+              "sv": "Vilken kuststad ligger väster om Limassol på skissen?"
+            },
+            "options": [
+              {
+                "en": "Nicosia",
+                "sv": "Nicosia"
+              },
+              {
+                "en": "Pafos",
+                "sv": "Pafos"
+              },
+              {
+                "en": "Larnaka",
+                "sv": "Larnaka"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "en": "Find the starting city on the sketch. West is to the left.",
+              "sv": "Hitta staden du börjar i på skissen. Väster är åt vänster."
+            }
+          },
+          "hints": [
+            {
+              "en": "Start at Limassol.",
+              "sv": "Börja vid Limassol."
+            },
+            {
+              "en": "West is to the left on this sketch.",
+              "sv": "Väster är till vänster på skissen."
+            },
+            {
+              "en": "Pafos is left of Limassol, so it lies west of it.",
+              "sv": "Pafos ligger till vänster om Limassol, alltså västerut."
+            }
+          ],
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "axes": {
+                "x": {
+                  "step": 1,
+                  "label": {
+                    "en": "east",
+                    "sv": "öster"
+                  }
+                },
+                "y": {
+                  "step": 1,
+                  "label": {
+                    "en": "north",
+                    "sv": "norr"
+                  }
+                }
+              },
+              "points": [
+                {
+                  "x": 0,
+                  "y": 1,
+                  "label": {
+                    "en": "Pafos",
+                    "sv": "Pafos"
+                  }
+                },
+                {
+                  "x": 2,
+                  "y": 0,
+                  "label": {
+                    "en": "Limassol",
+                    "sv": "Limassol"
+                  }
+                },
+                {
+                  "x": 4,
+                  "y": 1,
+                  "label": {
+                    "en": "Larnaka",
+                    "sv": "Larnaka"
+                  }
+                },
+                {
+                  "x": 3,
+                  "y": 4,
+                  "label": {
+                    "en": "Nicosia",
+                    "sv": "Nicosia"
+                  }
+                },
+                {
+                  "x": 1,
+                  "y": 3,
+                  "label": {
+                    "en": "Troodos",
+                    "sv": "Troodos"
+                  }
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coastline",
+            "direction"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.boss-scale",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A practice map uses 1 cm for 8 km. An inland route is 5 cm on that map. How many kilometres does it represent?",
+              "sv": "På en övningskarta motsvarar 1 cm åtta kilometer. En väg i inlandet är 5 cm på kartan. Hur många kilometer motsvarar det?"
+            },
+            "answer": 40,
+            "hint": {
+              "en": "Use the map scale. Multiply the number of centimetres by the distance each represents.",
+              "sv": "Använd kartans skala. Multiplicera antalet centimeter med den sträcka varje centimeter motsvarar."
+            }
+          },
+          "hints": [
+            {
+              "en": "Identify the distance for one centimetre.",
+              "sv": "Hitta sträckan för en centimeter."
+            },
+            {
+              "en": "Take five groups of eight.",
+              "sv": "Ta fem grupper med åtta i varje."
+            },
+            {
+              "en": "5 × 8 = 40 km.",
+              "sv": "5 × 8 = 40 km."
+            }
+          ],
+          "why": "day3.geography.cyprus.example",
+          "uses": [
+            "coastline",
+            "scale",
+            "direction"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.boss-terrain",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A route crosses one contour marked 200 m and the next marked 400 m. What height change is that?",
+              "sv": "En väg passerar en höjdkurva märkt 200 m och nästa märkt 400 m. Hur stor är höjdskillnaden?"
+            },
+            "options": [
+              {
+                "en": "600 m",
+                "sv": "600 m"
+              },
+              {
+                "en": "400 m",
+                "sv": "400 m"
+              },
+              {
+                "en": "200 m",
+                "sv": "200 m"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Read the two heights above sea level.",
+              "sv": "Läs av de två höjderna över havet."
+            },
+            {
+              "en": "Find the difference between the heights.",
+              "sv": "Räkna skillnaden mellan höjderna."
+            },
+            {
+              "en": "400 m − 200 m = 200 m of height change.",
+              "sv": "400 m − 200 m = 200 m i höjdskillnad."
+            }
+          ],
+          "why": "day3.geography.cyprus.contours",
+          "uses": [
+            "coastline",
+            "contour",
+            "height-change"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "contours"
+            }
+          }
+        },
+        {
+          "id": "day3.geography.cyprus.boss-route",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Two roads connect the same towns. One bends around a hill. What does a straight map measurement give?",
+              "sv": "Två vägar binder ihop samma städer. En svänger runt en kulle. Vad visar en rak mätning på kartan?"
+            },
+            "options": [
+              {
+                "en": "Distance between towns as the crow flies",
+                "sv": "Avståndet mellan städerna fågelvägen"
+              },
+              {
+                "en": "Length along the bending road",
+                "sv": "Sträckan längs den svängda vägen"
+              },
+              {
+                "en": "Height of the hill",
+                "sv": "Kullens höjd"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "en": "A straight line skips the bends.",
+              "sv": "En rak linje hoppar över svängarna."
+            }
+          },
+          "hints": [
+            {
+              "en": "Look at the shape of the measurement line.",
+              "sv": "Titta på mätlinjens form."
+            },
+            {
+              "en": "A straight line skips the bends.",
+              "sv": "En rak linje hoppar över svängarna."
+            },
+            {
+              "en": "A straight measurement gives the distance as the crow flies.",
+              "sv": "En rak mätning visar avståndet fågelvägen."
+            }
+          ],
+          "why": "day3.geography.cyprus.example",
+          "uses": [
+            "coastline",
+            "scale"
+          ],
+          "visual": {
+            "type": "map-zoom",
+            "params": {
+              "place": "island"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

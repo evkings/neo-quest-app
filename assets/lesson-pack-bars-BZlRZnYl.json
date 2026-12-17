@@ -1,0 +1,864 @@
+{
+  "unit": "maths.statistics-ks3.bars",
+  "lessons": [
+    {
+      "id": "maths.statistics-ks3.bars.lesson",
+      "subject": "maths",
+      "unit": "maths.statistics-ks3.bars",
+      "level": 7,
+      "minutes": 16,
+      "skills": [
+        "data.charts.construct"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Statistics and probability"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "data.charts.bar"
+      ],
+      "title": {
+        "en": "Skate park bar charts",
+        "sv": "Stapeldiagram i skateparken"
+      },
+      "summary": {
+        "en": "Draw bars, compare grouped visits and spot misleading scales.",
+        "sv": "Rita staplar, jämför grupperade besökstal och avslöja vilseledande skalor."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "stats.bars-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "stats.bars-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "stats.bars-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "stats.bars-q5",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "stats.bars-card0",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "bars",
+              "values": [
+                0,
+                8,
+                12,
+                16
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "three-park-zones"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Three park zones",
+                "sv": "Tre delar av parken"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "bars",
+                  "values": [
+                    0,
+                    8,
+                    12,
+                    16
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A bar chart gives each category a bar of equal width. A, B and C are skate park zones. Each step on the left means four visits.",
+                "sv": "I ett stapeldiagram får varje kategori en lika bred stapel. A, B och C är delar av skateparken. Varje steg till vänster står för fyra besök."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.bars-card1",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "bars",
+              "values": [
+                0,
+                12,
+                14,
+                16
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "build-from-zero"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Build from zero",
+                "sv": "Börja vid noll"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "bars",
+                  "values": [
+                    0,
+                    12,
+                    14,
+                    16
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Start at zero and draw bars to their counts using equal steps. Halfway between 12 and 16 means 14 visits. Type a height to draw the gold bar in drawing tasks.",
+                "sv": "Börja på noll och rita staplar upp till rätt antal med lika stora skalsteg. Mitt mellan 12 och 16 är det 14 besök. Skriv höjden för att rita den gula stapeln i rituppgifterna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.bars-card2",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "bars",
+              "values": [
+                10,
+                12,
+                14,
+                16
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "a-hidden-baseline"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A hidden baseline",
+                "sv": "En dold startpunkt"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "bars",
+                  "values": [
+                    10,
+                    12,
+                    14,
+                    16
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Starting at 10 exaggerates the difference between 12 and 16 visits. Only 2 and 6 units show, so C looks three times as tall as A.",
+                "sv": "När skalan börjar på 10 överdrivs skillnaden mellan 12 och 16 besök. Bara 2 och 6 enheter syns, så C ser tre gånger så hög ut som A."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.bars-card3",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "groups",
+              "values": [
+                2,
+                5,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "group-the-days"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Group the days",
+                "sv": "Gruppera dagarna"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "groups",
+                  "values": [
+                    2,
+                    5,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Group days by visit count without gaps or overlaps. A day with 9 visits belongs in 5–9. Bar height now counts days, not visits.",
+                "sv": "Gruppera dagarna efter antal besök utan luckor eller överlapp. En dag med 9 besök hör till 5–9. Stapelhöjden visar nu antal dagar, inte besök."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.bars-card4",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "groups",
+              "values": [
+                2,
+                5,
+                3
+              ],
+              "detail": "middleBar"
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "2 + 5 + 3 = 10 days. Most fall in the 5–9 group, which hides the exact count for 7 visits.",
+                "sv": "2 + 5 + 3 = 10 dagar. Flest dagar ligger i gruppen 5–9, där antalet dagar med exakt 7 besök inte syns."
+              },
+              "card": {
+                "heading": {
+                  "en": "Ten days",
+                  "sv": "Tio dagar"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "groups",
+                    "values": [
+                      2,
+                      5,
+                      3
+                    ],
+                    "detail": "middleBar"
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.bars-card5",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "bars",
+              "values": [
+                0,
+                8,
+                12,
+                16
+              ],
+              "detail": "readHeights"
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Zone C has 16 visits. A reaches mark two above zero. The difference is 16 − 2 × 4 = … visits.",
+                "sv": "Område C har 16 besök. A når andra strecket ovanför noll. Skillnaden är 16 − 2 × 4 = … besök."
+              },
+              "card": {
+                "heading": {
+                  "en": "Compare two zones",
+                  "sv": "Jämför två områden"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "bars",
+                    "values": [
+                      0,
+                      8,
+                      12,
+                      16
+                    ],
+                    "detail": "readHeights"
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.bars-explore",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "type": "tapReveal",
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "bars",
+              "values": [
+                10,
+                12,
+                14,
+                16
+              ],
+              "detail": "scale"
+            }
+          },
+          "uses": [
+            "three-park-zones",
+            "build-from-zero",
+            "a-hidden-baseline",
+            "group-the-days"
+          ],
+          "hotspots": [
+            {
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "bars",
+                  "values": [
+                    10,
+                    12,
+                    14,
+                    16
+                  ],
+                  "detail": "cut"
+                }
+              },
+              "label": {
+                "en": "Cut the scale",
+                "sv": "Korta skalan"
+              },
+              "reveal": {
+                "en": "Only the part above 10 is visible.",
+                "sv": "Bara delen ovanför 10 syns."
+              }
+            },
+            {
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "bars",
+                  "values": [
+                    0,
+                    12,
+                    14,
+                    16
+                  ],
+                  "detail": "zero"
+                }
+              },
+              "label": {
+                "en": "Restore zero",
+                "sv": "Visa noll igen"
+              },
+              "reveal": {
+                "en": "The counts stay the same but the bars look much closer in height.",
+                "sv": "Antalen är desamma men staplarna ser mycket jämnare ut."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.bars-q1",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "three-park-zones",
+            "build-from-zero",
+            "a-hidden-baseline",
+            "group-the-days"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "bars",
+              "values": [
+                0,
+                8,
+                12,
+                16
+              ],
+              "detail": "outerBars"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "How many more visits did zone C get than zone A in the chart?",
+              "sv": "Hur många fler besök fick område C än område A i diagrammet?"
+            },
+            "kind": "number",
+            "answer": 8,
+            "hint": {
+              "en": "Count visits rather than grid lines.",
+              "sv": "Räkna besök i stället för stödlinjer."
+            }
+          },
+          "hints": [
+            {
+              "en": "Count visits rather than grid lines.",
+              "sv": "Räkna besök i stället för stödlinjer."
+            },
+            {
+              "en": "Subtract the smaller reading from the larger.",
+              "sv": "Ta det större värdet minus det mindre."
+            },
+            {
+              "en": "16 − 8 = 8 visits.",
+              "sv": "16 − 8 = 8 besök."
+            }
+          ],
+          "feedback": {
+            "en": "16 − 8 = 8 visits.",
+            "sv": "16 − 8 = 8 besök."
+          },
+          "why": "stats.bars-card0"
+        },
+        {
+          "id": "stats.bars-q2",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "three-park-zones",
+            "build-from-zero",
+            "a-hidden-baseline",
+            "group-the-days"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "drawBar",
+              "values": [
+                8,
+                12
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Draw bar C for twice as many visits as A. Enter its height in visits.",
+              "sv": "Rita stapel C för dubbelt så många besök som i A. Ange höjden i antal besök."
+            },
+            "kind": "number",
+            "answer": 16,
+            "hint": {
+              "en": "Check which bar to double.",
+              "sv": "Kontrollera vilken stapel du ska dubbla."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check which bar to double.",
+              "sv": "Kontrollera vilken stapel du ska dubbla."
+            },
+            {
+              "en": "Read A from zero and add that count to itself.",
+              "sv": "Läs av A från noll och lägg till lika många."
+            },
+            {
+              "en": "Twice 8 gives 16 visits.",
+              "sv": "Dubbelt så många som 8 är 16 besök."
+            }
+          ],
+          "feedback": {
+            "en": "Twice 8 gives 16 visits.",
+            "sv": "Dubbelt så många som 8 är 16 besök."
+          },
+          "why": "stats.bars-card0"
+        },
+        {
+          "id": "stats.bars-q3",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "three-park-zones",
+            "build-from-zero",
+            "a-hidden-baseline",
+            "group-the-days"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "bars",
+              "values": [
+                10,
+                12,
+                14,
+                16
+              ],
+              "detail": "baseline"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "C has 16 visits and A has 12. Why does C look three times as tall?",
+              "sv": "C har 16 besök och A har 12. Varför ser C tre gånger så hög ut?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "hint": {
+              "en": "Compare the visible heights with the numbers of visits.",
+              "sv": "Jämför höjderna med antalen besök."
+            },
+            "options": [
+              {
+                "en": "C is wider",
+                "sv": "C är bredare"
+              },
+              {
+                "en": "The scale starts at 10",
+                "sv": "Skalan börjar på 10"
+              },
+              {
+                "en": "The steps are unequal",
+                "sv": "Stegen är olika stora"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Compare the visible heights with the numbers of visits.",
+              "sv": "Jämför höjderna med antalen besök."
+            },
+            {
+              "en": "Check what the bottom line represents.",
+              "sv": "Kontrollera vad den nedersta linjen står för."
+            },
+            {
+              "en": "The first ten visits are hidden for both bars.",
+              "sv": "De första tio besöken är dolda för båda staplarna."
+            }
+          ],
+          "feedback": {
+            "en": "The first ten visits are hidden for both bars.",
+            "sv": "De första tio besöken är dolda för båda staplarna."
+          },
+          "why": "stats.bars-card1"
+        },
+        {
+          "id": "stats.bars-q4",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "three-park-zones",
+            "build-from-zero",
+            "a-hidden-baseline",
+            "group-the-days"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "groups",
+              "values": [
+                3,
+                4,
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "How many days had at least 5 visits in this grouped chart?",
+              "sv": "Hur många dagar hade minst 5 besök i det grupperade diagrammet?"
+            },
+            "kind": "number",
+            "answer": 6,
+            "hint": {
+              "en": "One group alone may miss some days.",
+              "sv": "En enda grupp kan missa några dagar."
+            }
+          },
+          "hints": [
+            {
+              "en": "One group alone may miss some days.",
+              "sv": "En enda grupp kan missa några dagar."
+            },
+            {
+              "en": "Include every group starting at or above the limit.",
+              "sv": "Ta med alla grupper som börjar vid gränsen eller högre."
+            },
+            {
+              "en": "4 + 2 = 6 days.",
+              "sv": "4 + 2 = 6 dagar."
+            }
+          ],
+          "feedback": {
+            "en": "4 + 2 = 6 days.",
+            "sv": "4 + 2 = 6 dagar."
+          },
+          "why": "stats.bars-card3"
+        },
+        {
+          "id": "stats.bars-q5",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "three-park-zones",
+            "build-from-zero",
+            "a-hidden-baseline",
+            "group-the-days"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "drawGroup",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Draw the 10–14 bar. Daily visits were 1, 4, 5, 6, 8, 10, 11, 12, 14. Enter the number of days in that group.",
+              "sv": "Rita stapeln för 10–14. Antalen besök var 1, 4, 5, 6, 8, 10, 11, 12, 14. Ange antalet dagar i gruppen."
+            },
+            "kind": "number",
+            "answer": 4,
+            "hint": {
+              "en": "Include both ends of the group.",
+              "sv": "Ta med båda gränserna i gruppen."
+            }
+          },
+          "hints": [
+            {
+              "en": "Include both ends of the group.",
+              "sv": "Ta med båda gränserna i gruppen."
+            },
+            {
+              "en": "Count qualifying days instead of adding visits.",
+              "sv": "Räkna dagarna som passar i stället för att summera besöken."
+            },
+            {
+              "en": "10, 11, 12 and 14 give four days.",
+              "sv": "10, 11, 12 och 14 ger fyra dagar."
+            }
+          ],
+          "feedback": {
+            "en": "10, 11, 12 and 14 give four days.",
+            "sv": "10, 11, 12 och 14 ger fyra dagar."
+          },
+          "why": "stats.bars-card3"
+        },
+        {
+          "id": "stats.bars-q6",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "three-park-zones",
+            "build-from-zero",
+            "a-hidden-baseline",
+            "group-the-days"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "groups",
+              "values": [
+                2,
+                5,
+                3
+              ],
+              "detail": "middleBand"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Can this grouped chart tell us exactly how many days had 6 visits?",
+              "sv": "Kan diagrammet visa exakt hur många dagar som hade 6 besök?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "hint": {
+              "en": "Read the whole label under the bar.",
+              "sv": "Läs hela texten under stapeln."
+            },
+            "options": [
+              {
+                "en": "Yes, five days",
+                "sv": "Ja, fem dagar"
+              },
+              {
+                "en": "Yes, six days",
+                "sv": "Ja, sex dagar"
+              },
+              {
+                "en": "No, only the group total",
+                "sv": "Nej, bara gruppens totalantal"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Read the whole label under the bar.",
+              "sv": "Läs hela texten under stapeln."
+            },
+            {
+              "en": "Could several different counts share that bar?",
+              "sv": "Kan flera olika besökstal höra till samma stapel?"
+            },
+            {
+              "en": "The bar combines all days with 5 to 9 visits.",
+              "sv": "Stapeln samlar alla dagar med 5 till 9 besök."
+            }
+          ],
+          "feedback": {
+            "en": "The bar combines all days with 5 to 9 visits.",
+            "sv": "Stapeln samlar alla dagar med 5 till 9 besök."
+          },
+          "why": "stats.bars-card3"
+        },
+        {
+          "id": "stats.bars-q7",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "three-park-zones",
+            "build-from-zero",
+            "a-hidden-baseline",
+            "group-the-days"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "drawBar",
+              "values": [
+                12,
+                16
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Zones A, B and C had 42 visits altogether. Draw C by entering its visit count using the two bars shown.",
+              "sv": "Områdena A, B och C fick totalt 42 besök. Rita C genom att ange antalet besök med hjälp av de två synliga staplarna."
+            },
+            "kind": "number",
+            "answer": 14,
+            "hint": {
+              "en": "The zones need not have equal counts.",
+              "sv": "Alla områdena behöver inte ha lika många besök."
+            }
+          },
+          "hints": [
+            {
+              "en": "The zones need not have equal counts.",
+              "sv": "Alla områdena behöver inte ha lika många besök."
+            },
+            {
+              "en": "Remove both known counts from the total.",
+              "sv": "Dra bort båda kända antalen från totalen."
+            },
+            {
+              "en": "42 − 12 − 16 = 14 visits.",
+              "sv": "42 − 12 − 16 = 14 besök."
+            }
+          ],
+          "feedback": {
+            "en": "42 − 12 − 16 = 14 visits.",
+            "sv": "42 − 12 − 16 = 14 besök."
+          },
+          "why": "stats.bars-card0"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "181-2",
+      "lessons": [
+        "maths.statistics-ks3.bars.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

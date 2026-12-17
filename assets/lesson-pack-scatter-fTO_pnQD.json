@@ -1,0 +1,954 @@
+{
+  "unit": "maths.statistics-ks3.scatter",
+  "lessons": [
+    {
+      "id": "maths.statistics-ks3.scatter.lesson",
+      "subject": "maths",
+      "unit": "maths.statistics-ks3.scatter",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "data.charts.scatter"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Statistics and probability"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "data.charts.line"
+      ],
+      "title": {
+        "en": "Poolside scatter graphs",
+        "sv": "Spridningsdiagram vid poolen"
+      },
+      "summary": {
+        "en": "Plot pairs, describe correlation and estimate pool temperatures with a line of best fit.",
+        "sv": "Markera talpar, beskriv samband och uppskatta pooltemperaturer med en trendlinje."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "stats.scatter-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "stats.scatter-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "stats.scatter-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "stats.scatter-q5",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "stats.scatter-card0",
+          "skill": "data.charts.scatter",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "scatter",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "one-day-one-dot"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "One day, one dot",
+                "sv": "En dag, en punkt"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "scatter",
+                  "values": [
+                    22,
+                    24,
+                    23,
+                    26,
+                    25
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "At a pool in Cyprus, record air and water temperatures together. A scatter graph uses one dot per pair. Go across for air, then up for water.",
+                "sv": "Vid en pool på Cypern mäts luftens och vattnets temperatur samtidigt. I ett spridningsdiagram får varje talpar en punkt. Gå åt höger för luften och uppåt för vattnet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.scatter-card1",
+          "skill": "data.charts.scatter",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "scatter",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ],
+              "detail": "rising"
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "look-for-a-pattern"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Look for a pattern",
+                "sv": "Leta efter ett mönster"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "scatter",
+                  "values": [
+                    22,
+                    24,
+                    23,
+                    26,
+                    25
+                  ],
+                  "detail": "rising"
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Positive correlation means the dots tend to rise from left to right. Negative correlation means they tend to fall. With no clear upward or downward trend, there is no clear linear correlation.",
+                "sv": "Vid positiv korrelation stiger punkterna oftast från vänster till höger. Vid negativ korrelation sjunker de oftast. Utan tydlig riktning uppåt eller nedåt syns inget tydligt linjärt samband."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.scatter-card2",
+          "skill": "data.charts.scatter",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "fit",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "fit-by-eye"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Fit by eye",
+                "sv": "Dra en trendlinje"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "fit",
+                  "values": [
+                    22,
+                    24,
+                    23,
+                    26,
+                    25
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Draw one straight line of best fit through the middle of the dots. Aim for roughly as many points above as below. Follow the trend instead of joining dots in order.",
+                "sv": "Dra en rak trendlinje genom mitten av punktmolnet. Försök få ungefär lika många punkter ovanför som nedanför. Följ riktningen i stället för att binda ihop punkterna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.scatter-card3",
+          "skill": "data.charts.scatter",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "fit",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ],
+              "detail": "estimate"
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "an-estimate"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "An estimate",
+                "sv": "En uppskattning"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "fit",
+                  "values": [
+                    22,
+                    24,
+                    23,
+                    26,
+                    25
+                  ],
+                  "detail": "estimate"
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Read up to the line and across to estimate the water temperature. Stay within the observed air temperatures. A link alone cannot prove cause because sunshine could warm both air and water.",
+                "sv": "Gå upp till linjen och sedan åt vänster för att uppskatta vattentemperaturen. Håll dig inom de uppmätta lufttemperaturerna. Ett samband bevisar ingen orsak eftersom solen kan värma både luft och vatten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.scatter-card4",
+          "skill": "data.charts.scatter",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "fit",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ],
+              "detail": "residual"
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "At 26°C air, the dot shows 24°C water. The line gives an estimate of 23°C, one degree lower.",
+                "sv": "Vid 26 °C i luften visar punkten 24 °C i vattnet. Linjen ger uppskattningen 23 °C, en grad lägre."
+              },
+              "card": {
+                "heading": {
+                  "en": "Dot or line?",
+                  "sv": "Punkt eller linje?"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "fit",
+                    "values": [
+                      22,
+                      24,
+                      23,
+                      26,
+                      25
+                    ],
+                    "detail": "residual"
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.scatter-card5",
+          "skill": "data.charts.scatter",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "fit",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ],
+              "detail": "readLine"
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "At 30°C air, the dot shows 26°C water. Follow the gold line instead to estimate … °C.",
+                "sv": "Vid 30 °C i luften visar punkten 26 °C i vattnet. Följ i stället den gula linjen för att uppskatta … °C."
+              },
+              "card": {
+                "heading": {
+                  "en": "Try another reading",
+                  "sv": "En ny avläsning"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "fit",
+                    "values": [
+                      22,
+                      24,
+                      23,
+                      26,
+                      25
+                    ],
+                    "detail": "readLine"
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.scatter-explore",
+          "skill": "data.charts.scatter",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "type": "tapReveal",
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "scatter",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ],
+              "detail": "axes"
+            }
+          },
+          "uses": [
+            "one-day-one-dot",
+            "look-for-a-pattern",
+            "fit-by-eye",
+            "an-estimate"
+          ],
+          "hotspots": [
+            {
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "scatter",
+                  "values": [
+                    22,
+                    24,
+                    23,
+                    26,
+                    25
+                  ],
+                  "detail": "onePair"
+                }
+              },
+              "label": {
+                "en": "Show pairs",
+                "sv": "Visa talpar"
+              },
+              "reveal": {
+                "en": "The dots rise overall despite small dips.",
+                "sv": "Punkterna stiger överlag trots små nedgångar."
+              }
+            },
+            {
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "fit",
+                  "values": [
+                    22,
+                    24,
+                    23,
+                    26,
+                    25
+                  ],
+                  "detail": "fitEnds"
+                }
+              },
+              "label": {
+                "en": "Fit a line",
+                "sv": "Visa trendlinjen"
+              },
+              "reveal": {
+                "en": "Two points sit above the line and two below.",
+                "sv": "Två punkter ligger ovanför linjen och två nedanför."
+              }
+            },
+            {
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "scatter",
+                  "values": [
+                    26,
+                    24,
+                    25,
+                    22,
+                    21
+                  ]
+                }
+              },
+              "label": {
+                "en": "Reverse the trend",
+                "sv": "Vänd riktningen"
+              },
+              "reveal": {
+                "en": "In this different sample the dots tend to fall.",
+                "sv": "I det här andra urvalet sjunker punkterna överlag."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.scatter-q1",
+          "skill": "data.charts.scatter",
+          "type": "check",
+          "uses": [
+            "one-day-one-dot",
+            "look-for-a-pattern",
+            "fit-by-eye",
+            "an-estimate"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "fit",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ],
+              "detail": "air30"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "At 30°C air, what water temperature in °C does the gold line predict?",
+              "sv": "Vid 30 °C i luften, vilken vattentemperatur i °C visar den gula linjen?"
+            },
+            "kind": "number",
+            "answer": 25,
+            "hint": {
+              "en": "Use the line for a prediction.",
+              "sv": "Använd linjen för en uppskattning."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use the line for a prediction.",
+              "sv": "Använd linjen för en uppskattning."
+            },
+            {
+              "en": "Read across from the line to the left scale.",
+              "sv": "Gå från linjen till skalan till vänster."
+            },
+            {
+              "en": "The line reaches 25°C while the dot shows 26°C.",
+              "sv": "Linjen når 25 °C medan punkten visar 26 °C."
+            }
+          ],
+          "feedback": {
+            "en": "The line reaches 25°C while the dot shows 26°C.",
+            "sv": "Linjen når 25 °C medan punkten visar 26 °C."
+          },
+          "why": "stats.scatter-card3"
+        },
+        {
+          "id": "stats.scatter-q2",
+          "skill": "data.charts.scatter",
+          "type": "check",
+          "uses": [
+            "one-day-one-dot",
+            "look-for-a-pattern",
+            "fit-by-eye",
+            "an-estimate"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "scatter",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ],
+              "detail": "air28"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "What water temperature in °C was recorded when the air was 28°C?",
+              "sv": "Vilken vattentemperatur i °C uppmättes när det var 28 °C i luften?"
+            },
+            "kind": "number",
+            "answer": 23,
+            "hint": {
+              "en": "Locate the air reading first.",
+              "sv": "Börja med värdet för luften."
+            }
+          },
+          "hints": [
+            {
+              "en": "Locate the air reading first.",
+              "sv": "Börja med värdet för luften."
+            },
+            {
+              "en": "Trace the dot back to the vertical scale.",
+              "sv": "Följ punkten till den lodräta skalan."
+            },
+            {
+              "en": "The dot above 28 shows 23°C in the water.",
+              "sv": "Punkten ovanför 28 visar 23 °C i vattnet."
+            }
+          ],
+          "feedback": {
+            "en": "The dot above 28 shows 23°C in the water.",
+            "sv": "Punkten ovanför 28 visar 23 °C i vattnet."
+          },
+          "why": "stats.scatter-card0"
+        },
+        {
+          "id": "stats.scatter-q3",
+          "skill": "data.charts.scatter",
+          "type": "check",
+          "uses": [
+            "one-day-one-dot",
+            "look-for-a-pattern",
+            "fit-by-eye",
+            "an-estimate"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "drawPoint",
+              "values": [
+                22,
+                24,
+                0,
+                26,
+                25
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Plot the missing dot at 28°C air. Water was 2°C below air. Enter the water temperature in °C.",
+              "sv": "Rita punkten för 28 °C i luften. Vattnet var 2 °C kallare. Ange vattentemperaturen i °C."
+            },
+            "kind": "number",
+            "answer": 26,
+            "hint": {
+              "en": "The water was cooler than the air.",
+              "sv": "Vattnet var kallare än luften."
+            }
+          },
+          "hints": [
+            {
+              "en": "The water was cooler than the air.",
+              "sv": "Vattnet var kallare än luften."
+            },
+            {
+              "en": "Subtract the temperature difference before plotting.",
+              "sv": "Dra bort temperaturskillnaden innan du markerar punkten."
+            },
+            {
+              "en": "28 − 2 puts the new dot at 26°C.",
+              "sv": "28 − 2 ger den nya punkten på 26 °C."
+            }
+          ],
+          "feedback": {
+            "en": "28 − 2 puts the new dot at 26°C.",
+            "sv": "28 − 2 ger den nya punkten på 26 °C."
+          },
+          "why": "stats.scatter-card0"
+        },
+        {
+          "id": "stats.scatter-q4",
+          "skill": "data.charts.scatter",
+          "type": "check",
+          "uses": [
+            "one-day-one-dot",
+            "look-for-a-pattern",
+            "fit-by-eye",
+            "an-estimate"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "scatter",
+              "values": [
+                26,
+                24,
+                25,
+                22,
+                21
+              ],
+              "detail": "endpoints"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which correlation best describes the temperatures in this scatter graph?",
+              "sv": "Vilket samband syns mellan temperaturerna i spridningsdiagrammet?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "hint": {
+              "en": "Read the graph from left to right.",
+              "sv": "Läs spridningsdiagrammet från vänster till höger."
+            },
+            "options": [
+              {
+                "en": "Positive correlation",
+                "sv": "Positiv korrelation"
+              },
+              {
+                "en": "Negative correlation",
+                "sv": "Negativ korrelation"
+              },
+              {
+                "en": "No clear linear correlation",
+                "sv": "Inget tydligt linjärt samband"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Read the graph from left to right.",
+              "sv": "Läs spridningsdiagrammet från vänster till höger."
+            },
+            {
+              "en": "Follow the overall trend despite a small change of direction.",
+              "sv": "Följ helheten trots en liten ändring i riktning."
+            },
+            {
+              "en": "Water temperatures tend to fall as air temperatures rise in this sample.",
+              "sv": "I det här urvalet sjunker vattentemperaturen oftast när lufttemperaturen stiger."
+            }
+          ],
+          "feedback": {
+            "en": "Water temperatures tend to fall as air temperatures rise in this sample.",
+            "sv": "I det här urvalet sjunker vattentemperaturen oftast när lufttemperaturen stiger."
+          },
+          "why": "stats.scatter-card1"
+        },
+        {
+          "id": "stats.scatter-q5",
+          "skill": "data.charts.scatter",
+          "type": "check",
+          "uses": [
+            "one-day-one-dot",
+            "look-for-a-pattern",
+            "fit-by-eye",
+            "an-estimate"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "scatter",
+              "values": [
+                22,
+                26,
+                24,
+                26,
+                22
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which description fits the linear correlation in this graph?",
+              "sv": "Vilken beskrivning passar det linjära sambandet i diagrammet?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "hint": {
+              "en": "Look across the entire graph.",
+              "sv": "Titta på hela diagrammet."
+            },
+            "options": [
+              {
+                "en": "Positive correlation",
+                "sv": "Positiv korrelation"
+              },
+              {
+                "en": "Negative correlation",
+                "sv": "Negativ korrelation"
+              },
+              {
+                "en": "No clear linear correlation",
+                "sv": "Inget tydligt linjärt samband"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Look across the entire graph.",
+              "sv": "Titta på hela diagrammet."
+            },
+            {
+              "en": "Check whether a rise or fall continues across the plot.",
+              "sv": "Se om en ökning eller minskning håller i sig."
+            },
+            {
+              "en": "The points rise and fall without a consistent straight trend.",
+              "sv": "Punkterna stiger och sjunker utan en tydlig rak trend."
+            }
+          ],
+          "feedback": {
+            "en": "The points rise and fall without a consistent straight trend.",
+            "sv": "Punkterna stiger och sjunker utan en tydlig rak trend."
+          },
+          "why": "stats.scatter-card1"
+        },
+        {
+          "id": "stats.scatter-q6",
+          "skill": "data.charts.scatter",
+          "type": "check",
+          "uses": [
+            "one-day-one-dot",
+            "look-for-a-pattern",
+            "fit-by-eye",
+            "an-estimate"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "fit",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ],
+              "detail": "deviations"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which claim about these air and water temperatures is supported by the graph?",
+              "sv": "Vilket påstående om luft och vatten stöds av diagrammet?"
+            },
+            "kind": "mcq",
+            "answer": 0,
+            "hint": {
+              "en": "Consider what the graph can prove.",
+              "sv": "Fundera på vad diagrammet kan bevisa."
+            },
+            "options": [
+              {
+                "en": "Warmer air often goes with warmer water",
+                "sv": "Varmare luft hör ofta ihop med varmare vatten"
+              },
+              {
+                "en": "Air alone sets water temperature",
+                "sv": "Bara luften bestämmer vattentemperaturen"
+              },
+              {
+                "en": "Water always matches air temperature",
+                "sv": "Vatten och luft har alltid samma temperatur"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Consider what the graph can prove.",
+              "sv": "Fundera på vad diagrammet kan bevisa."
+            },
+            {
+              "en": "Other factors might influence both readings.",
+              "sv": "Andra faktorer kan påverka båda värdena."
+            },
+            {
+              "en": "Both tend to rise together, but sunshine might affect both.",
+              "sv": "Båda tenderar att öka tillsammans men solen kan påverka båda."
+            }
+          ],
+          "feedback": {
+            "en": "Both tend to rise together, but sunshine might affect both.",
+            "sv": "Båda tenderar att öka tillsammans men solen kan påverka båda."
+          },
+          "why": "stats.scatter-card3"
+        },
+        {
+          "id": "stats.scatter-q7",
+          "skill": "data.charts.scatter",
+          "type": "check",
+          "uses": [
+            "one-day-one-dot",
+            "look-for-a-pattern",
+            "fit-by-eye",
+            "an-estimate"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "lines",
+              "values": [
+                22,
+                24,
+                23,
+                26,
+                25
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A pool experiment varies air temperature. Which line best fits the measured dots by eye?",
+              "sv": "I ett poolförsök varierar man lufttemperaturen. Vilken linje passar mätpunkterna bäst på ögonmått?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "hint": {
+              "en": "Check the measured dots across the whole graph.",
+              "sv": "Titta på mätpunkterna i hela diagrammet."
+            },
+            "options": [
+              {
+                "en": "Line A",
+                "sv": "Linje A"
+              },
+              {
+                "en": "Line B",
+                "sv": "Linje B"
+              },
+              {
+                "en": "Line C",
+                "sv": "Linje C"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Check the measured dots across the whole graph.",
+              "sv": "Titta på mätpunkterna i hela diagrammet."
+            },
+            {
+              "en": "Look for a balance across the whole pattern.",
+              "sv": "Leta efter balans i hela mönstret."
+            },
+            {
+              "en": "Line C follows the rise with two points above and two below.",
+              "sv": "Linje C följer ökningen med två punkter ovanför och två nedanför."
+            }
+          ],
+          "feedback": {
+            "en": "Line C follows the rise with two points above and two below.",
+            "sv": "Linje C följer ökningen med två punkter ovanför och två nedanför."
+          },
+          "why": "stats.scatter-card2"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "181-4",
+      "lessons": [
+        "maths.statistics-ks3.scatter.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

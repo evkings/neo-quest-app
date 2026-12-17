@@ -1,0 +1,593 @@
+{
+  "unit": "maths.data.spread-and-scatter",
+  "lessons": [
+    {
+      "id": "maths.data.spread-and-scatter.lesson",
+      "subject": "maths",
+      "unit": "maths.data.spread-and-scatter",
+      "skills": [
+        "data.statistics.spreadAssociation"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Statistics and probability"
+      },
+      "level": 12,
+      "prerequisites": [],
+      "title": {
+        "en": "Spread and association",
+        "sv": "Spridning och samband"
+      },
+      "summary": {
+        "en": "Use range and IQR for spread. Read the direction of association in a scatter plot.",
+        "sv": "Använd variationsbredd och kvartilavstånd för att beskriva spridningen. Se åt vilket håll punkterna drar i ett spridningsdiagram."
+      },
+      "beats": [
+        {
+          "id": "spread-and-scatter-model",
+          "type": "explainer",
+          "skill": "data.statistics.spreadAssociation",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "(1, 2)",
+                  "sv": "(1, 2)"
+                },
+                {
+                  "en": "(2, 4)",
+                  "sv": "(2, 4)"
+                },
+                {
+                  "en": "(3, 3)",
+                  "sv": "(3, 3)"
+                },
+                {
+                  "en": "(4, 6)",
+                  "sv": "(4, 6)"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each pair is one player’s record. The first number counts practice sessions and the last counts successful shots.",
+                "sv": "Varje talpar visar en spelares resultat. Det första talet visar antalet träningspass. Det andra visar antalet träffar."
+              },
+              "duration": 7
+            },
+            {
+              "at": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "As sessions increase from 1 to 4, successful shots go from 2 to 4 to 3 to 6. The shot count tends to rise.",
+                "sv": "Spelarna har tränat 1 till 4 gånger. Antalet träffar är 2, 4, 3 och 6 i den ordningen. I stort sett ökar antalet träffar."
+              },
+              "duration": 7
+            },
+            {
+              "at": 14,
+              "action": "highlight",
+              "target": "tiles",
+              "duration": 7,
+              "caption": {
+                "en": "This is a positive association. If you plot the pairs with sessions on the horizontal axis, the points tend to be higher farther right.",
+                "sv": "Det här är ett positivt samband. Markera talparen med antalet träningspass på den vågräta axeln. Längre åt höger brukar punkterna ligga högre upp."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Spread and association",
+                "sv": "Spridning och samband"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A list of results can hide a pattern. Pick out numbers that show what is typical and how much the results vary.",
+                "sv": "Det kan vara svårt att se ett mönster i en lång lista. Välj tal som visar vad som är vanligt och hur mycket resultaten varierar."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "How it works",
+                "sv": "Så fungerar det"
+              },
+              "quickCheck": "confirm",
+              "frame": 2
+            },
+            {
+              "heading": {
+                "en": "Worked example",
+                "sv": "Ett löst exempel"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "As practice sessions go from 1 to 2 to 3, scores rise from 4 to 7 to 8. Both go up, so the association is positive.",
+                "sv": "När antalet träningspass ökar från 1 till 2 till 3 stiger poängen från 4 till 7 till 8. Båda ökar, så sambandet är positivt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "1 → 4, 2 → 7, 3 → 8",
+                      "sv": "1 → 4, 2 → 7, 3 → 8"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "data.statistics.spreadAssociation",
+            "range"
+          ]
+        },
+        {
+          "id": "spread-and-scatter-model-check",
+          "type": "check",
+          "skill": "data.statistics.spreadAssociation",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Each pair shows practice sessions and hits. What link does the pattern suggest?",
+              "sv": "Varje talpar visar träningspass och träffar. Vilket samband tyder mönstret på?"
+            },
+            "options": [
+              {
+                "en": "More practice always causes more hits.",
+                "sv": "Mer träning leder alltid till fler träffar."
+              },
+              {
+                "en": "More practice tends to go with more hits.",
+                "sv": "Mer träning hänger ofta ihop med fler träffar."
+              },
+              {
+                "en": "More practice tends to go with fewer hits.",
+                "sv": "Mer träning hänger ofta ihop med färre träffar."
+              }
+            ],
+            "answer": 1
+          },
+          "why": "spread-and-scatter-model",
+          "feedback": {
+            "en": "The pairs show an association. Other factors could also affect the shot counts.",
+            "sv": "Talparen visar ett samband. Andra faktorer kan också påverka antalet träffar."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "(1, 2)",
+                  "sv": "(1, 2)"
+                },
+                {
+                  "en": "(2, 4)",
+                  "sv": "(2, 4)"
+                },
+                {
+                  "en": "(3, 3)",
+                  "sv": "(3, 3)"
+                },
+                {
+                  "en": "(4, 6)",
+                  "sv": "(4, 6)"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "data.statistics.spreadAssociation"
+          ]
+        },
+        {
+          "id": "spread-and-scatter-try",
+          "type": "dragSort",
+          "skill": "data.statistics.spreadAssociation",
+          "text": {
+            "en": "Open each set. Read the pairs in order of their first number. What tends to happen to the last number?",
+            "sv": "Öppna varje grupp. Följ talparen från det minsta till det största första talet. Hur brukar det andra talet förändras?"
+          },
+          "items": [
+            {
+              "en": "Set A",
+              "sv": "Grupp A"
+            },
+            {
+              "en": "Set B",
+              "sv": "Grupp B"
+            },
+            {
+              "en": "Set C",
+              "sv": "Grupp C"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Tends to fall",
+              "sv": "Tenderar att minska"
+            },
+            {
+              "en": "Tends to rise",
+              "sv": "Tenderar att öka"
+            },
+            {
+              "en": "No clear trend",
+              "sv": "Inget tydligt mönster"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            2
+          ],
+          "itemScenes": [
+            {
+              "kit": "sentenceTiles",
+              "props": {
+                "tiles": [
+                  {
+                    "en": "(1, 6)",
+                    "sv": "(1, 6)"
+                  },
+                  {
+                    "en": "(2, 4)",
+                    "sv": "(2, 4)"
+                  },
+                  {
+                    "en": "(3, 5)",
+                    "sv": "(3, 5)"
+                  },
+                  {
+                    "en": "(4, 2)",
+                    "sv": "(4, 2)"
+                  }
+                ]
+              }
+            },
+            {
+              "kit": "sentenceTiles",
+              "props": {
+                "tiles": [
+                  {
+                    "en": "(1, 3)",
+                    "sv": "(1, 3)"
+                  },
+                  {
+                    "en": "(2, 4)",
+                    "sv": "(2, 4)"
+                  },
+                  {
+                    "en": "(3, 5)",
+                    "sv": "(3, 5)"
+                  },
+                  {
+                    "en": "(4, 6)",
+                    "sv": "(4, 6)"
+                  }
+                ]
+              }
+            },
+            {
+              "kit": "sentenceTiles",
+              "props": {
+                "tiles": [
+                  {
+                    "en": "(1, 3)",
+                    "sv": "(1, 3)"
+                  },
+                  {
+                    "en": "(2, 6)",
+                    "sv": "(2, 6)"
+                  },
+                  {
+                    "en": "(3, 6)",
+                    "sv": "(3, 6)"
+                  },
+                  {
+                    "en": "(4, 3)",
+                    "sv": "(4, 3)"
+                  }
+                ]
+              }
+            }
+          ],
+          "feedback": {
+            "en": "As the first numbers increase, compare the last numbers for an overall trend.",
+            "sv": "Följ talparen när det första talet ökar. Jämför de andra talen och leta efter ett mönster i hela gruppen."
+          },
+          "uses": [
+            "data.statistics.spreadAssociation"
+          ]
+        },
+        {
+          "id": "spread-and-scatter-worked",
+          "type": "worked",
+          "skill": "data.statistics.spreadAssociation",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Q3 − Q1",
+                  "sv": "Q3 − Q1"
+                },
+                {
+                  "en": "13 − 5",
+                  "sv": "13 − 5"
+                },
+                {
+                  "en": "= 8",
+                  "sv": "= 8"
+                },
+                {
+                  "en": "Max = 30",
+                  "sv": "Max = 30"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The IQR is 8. The extreme score of 30 affects the range directly.",
+            "sv": "Kvartilavståndet är 8. Det avvikande resultatet på 30 poäng påverkar variationsbredden direkt."
+          },
+          "steps": [
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2, 4, 6, 8",
+                      "sv": "2, 4, 6, 8"
+                    },
+                    {
+                      "en": "10, 12, 14, 30",
+                      "sv": "10, 12, 14, 30"
+                    },
+                    {
+                      "en": "30 − 2",
+                      "sv": "30 − 2"
+                    },
+                    {
+                      "en": "= 28",
+                      "sv": "= 28"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Here are the sorted scores in two halves. The range is 30 minus 2, which is 28.",
+                "sv": "Poängen ligger i storleksordning i två halvor. Variationsbredden är 30 minus 2, alltså 28."
+              },
+              "card": {
+                "heading": {
+                  "en": "Worked example",
+                  "sv": "Räkneexempel"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "2, 4, 6, 8",
+                      "sv": "2, 4, 6, 8"
+                    },
+                    {
+                      "en": "10, 12, 14, 30",
+                      "sv": "10, 12, 14, 30"
+                    },
+                    {
+                      "en": "Q1 = 5",
+                      "sv": "Q1 = 5"
+                    },
+                    {
+                      "en": "Q3 = 13",
+                      "sv": "Q3 = 13"
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "Find each half’s median. Average 4 and 6 for Q1. Average 12 and 14 for Q3.",
+                "sv": "Räkna ut medianen i varje halva. Q1 är medelvärdet av 4 och 6. Q3 är medelvärdet av 12 och 14."
+              }
+            }
+          ]
+        },
+        {
+          "id": "spread-and-scatter-worked-check",
+          "type": "check",
+          "skill": "data.statistics.spreadAssociation",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "The lower quartile is 5 and the upper quartile is 13. What is the interquartile range (IQR)?",
+              "sv": "Den undre kvartilen är 5 och den övre är 13. Hur stort är kvartilavståndet?"
+            },
+            "answer": 8,
+            "hint": {
+              "en": "Subtract the lower quartile from the upper quartile.",
+              "sv": "Dra bort den undre kvartilen från den övre kvartilen."
+            }
+          },
+          "why": "spread-and-scatter-worked",
+          "feedback": {
+            "en": "Subtract Q1 from Q3 to measure the spread of the middle half.",
+            "sv": "Subtrahera Q1 från Q3 för att mäta spridningen bland den mittersta hälften av värdena."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2, 4, 6, 8",
+                  "sv": "2, 4, 6, 8"
+                },
+                {
+                  "en": "10, 12, 14, 30",
+                  "sv": "10, 12, 14, 30"
+                },
+                {
+                  "en": "Q1 = 5",
+                  "sv": "Q1 = 5"
+                },
+                {
+                  "en": "Q3 = 13",
+                  "sv": "Q3 = 13"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "data.statistics.spreadAssociation"
+          ]
+        },
+        {
+          "id": "spread-and-scatter-worked-2",
+          "type": "worked",
+          "skill": "data.statistics.spreadAssociation",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Q3 − Q1",
+                  "sv": "Q3 − Q1"
+                },
+                {
+                  "en": "13 − 5",
+                  "sv": "13 − 5"
+                },
+                {
+                  "en": "= 8",
+                  "sv": "= 8"
+                },
+                {
+                  "en": "Max = 30",
+                  "sv": "Max = 30"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The IQR is 8. The extreme score of 30 affects the range directly.",
+            "sv": "Kvartilavståndet är 8. Det avvikande resultatet på 30 poäng påverkar variationsbredden direkt."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The IQR is 8. The extreme score of 30 affects the range directly.",
+                "sv": "Kvartilavståndet är 8. Det avvikande resultatet på 30 poäng påverkar variationsbredden direkt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "spread-and-scatter-check",
+          "type": "check",
+          "skill": "data.statistics.spreadAssociation",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "1, 3, 5, 7",
+                  "sv": "1, 3, 5, 7"
+                },
+                {
+                  "en": "9, 11, 13, 25",
+                  "sv": "9, 11, 13, 25"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The sorted data are split into halves. What are the range and IQR?",
+              "sv": "Värdena ligger i storleksordning i två halvor. Vad är variationsbredden och kvartilavståndet?"
+            },
+            "options": [
+              {
+                "en": "Range 24, IQR 12",
+                "sv": "Variationsbredd 24, kvartilavstånd 12"
+              },
+              {
+                "en": "Range 8, IQR 24",
+                "sv": "Variationsbredd 8, kvartilavstånd 24"
+              },
+              {
+                "en": "Range 24, IQR 8",
+                "sv": "Variationsbredd 24, kvartilavstånd 8"
+              }
+            ],
+            "answer": 2
+          },
+          "feedback": {
+            "en": "The smallest value is 1 and the largest is 25. The medians of the two halves are 4 and 12.",
+            "sv": "Det minsta värdet är 1 och det största är 25. Medianerna i de två halvorna är 4 och 12."
+          },
+          "uses": [
+            "data.statistics.spreadAssociation",
+            "range"
+          ]
+        },
+        {
+          "id": "spread-and-scatter-reflect",
+          "type": "reflect",
+          "skill": "data.statistics.spreadAssociation",
+          "prompt": {
+            "en": "Imagine only the largest value increases. How would range and IQR change?",
+            "sv": "Tänk dig att bara det största värdet ökar. Hur ändras variationsbredden och kvartilavståndet?"
+          },
+          "mode": "text",
+          "uses": [
+            "data.statistics.spreadAssociation",
+            "range"
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "100-19",
+      "lessons": [
+        "maths.data.spread-and-scatter.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

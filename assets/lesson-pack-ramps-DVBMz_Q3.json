@@ -1,0 +1,2863 @@
+{
+  "unit": "day2.maths",
+  "lessons": [
+    {
+      "id": "day2.maths.geometry.ramps",
+      "subject": "maths",
+      "unit": "day2.maths",
+      "level": 7,
+      "minutes": 40,
+      "skills": [
+        "geometry.angles.types",
+        "geometry.angles.measure",
+        "geometry.angles.triangle180",
+        "measurement.perimeter.calculate",
+        "measurement.area.calculate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Ramp Geometry",
+        "sv": "Rampgeometri"
+      },
+      "summary": {
+        "en": "Read angles and measure space for a skate park.",
+        "sv": "Läs av vinklar och mät ytor till en skatepark."
+      },
+      "beats": [
+        {
+          "id": "day2.maths.geometry.ramps.angle-types",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "angle": 35,
+              "ramp": true,
+              "typeColors": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "arc",
+              "caption": {
+                "en": "We’re planning a skate park. We’ll measure how steep a ramp is and how much space it needs.",
+                "sv": "Vi planerar en skatepark. Vi ska mäta hur brant en ramp är och hur mycket plats den behöver."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "arc",
+              "caption": {
+                "en": "An angle is the opening between two arms. We measure it in degrees (°). Here the ramp meets the ground at 35°.",
+                "sv": "En vinkel är öppningen mellan två vinkelben. Vi mäter den i grader (°). Här bildar rampen en vinkel på 35° mot marken."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Angle and degrees",
+                "sv": "Vinkel och grader"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An angle is the opening between two arms. We measure it in degrees (°). Here the ramp meets the ground at 35°.",
+                "sv": "En vinkel är öppningen mellan två vinkelben. Vi mäter den i grader (°). Här bildar rampen en vinkel på 35° mot marken."
+              },
+              "visual": {
+                "type": "angle-open",
+                "params": {
+                  "angle": 35
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "angle",
+            "degree"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 35
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.right-angle",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "angle": 90,
+              "typeColors": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "arc",
+              "caption": {
+                "en": "A right angle is exactly 90°. The little square marks a right angle.",
+                "sv": "En rät vinkel är exakt 90°. Den lilla rutan markerar en rät vinkel."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "pulse",
+              "target": "arc",
+              "caption": {
+                "en": "A wall goes straight up from a flat floor. The corner measures 90°, so it’s a right angle.",
+                "sv": "En vägg går rakt upp från ett plant golv. Hörnet är 90°, så vinkeln är rät."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Right angle",
+                "sv": "Rät vinkel"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A right angle is exactly 90°. The small square marks a corner like the one between a wall and a flat floor.",
+                "sv": "En rät vinkel är exakt 90°. Den lilla rutan markerar ett hörn som det mellan en vägg och ett plant golv."
+              },
+              "visual": {
+                "type": "angle-open",
+                "params": {
+                  "angle": 90
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "right"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 90
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.acute-angle",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "angle": 40,
+              "typeColors": true,
+              "referenceAngle": 90
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "arc",
+              "caption": {
+                "en": "An acute angle is less than 90°. The dotted line shows where a right angle would end.",
+                "sv": "En spetsig vinkel är mindre än 90°. Den streckade linjen visar var en rät vinkel skulle sluta."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "rotate",
+              "target": "arm",
+              "params": {
+                "value": 25,
+                "ms": 850
+              },
+              "caption": {
+                "en": "The arm moves closer to the ground. Now the angle is 25°. That’s less than 90°, so it’s acute.",
+                "sv": "Vinkelbenet rör sig närmare marken. Nu är vinkeln 25°. Det är mindre än 90°, så vinkeln är spetsig."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Acute angle",
+                "sv": "Spetsig vinkel"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An acute angle is less than 90°. The arm stops at 25°, before the dotted line that marks a right angle.",
+                "sv": "En spetsig vinkel är mindre än 90°. Vinkelbenet stannar vid 25°, före den streckade linjen som visar en rät vinkel."
+              },
+              "visual": {
+                "type": "angle-open",
+                "params": {
+                  "angle": 25
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "acute"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 25
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.obtuse-angle",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "angle": 110,
+              "typeColors": true,
+              "referenceAngle": 90
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "arc",
+              "caption": {
+                "en": "An obtuse angle is more than 90° but less than 180°. A straight line makes a 180° angle.",
+                "sv": "En trubbig vinkel är större än 90° men mindre än 180°. En rak linje bildar en vinkel på 180°."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "rotate",
+              "target": "arm",
+              "params": {
+                "value": 135,
+                "ms": 850
+              },
+              "caption": {
+                "en": "The opening grows to 135°. That’s past the dotted line but short of 180°. It’s obtuse.",
+                "sv": "Öppningen ökar till 135°. Vinkelbenet har passerat den streckade linjen men inte nått 180°. Vinkeln är trubbig."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Obtuse angle",
+                "sv": "Trubbig vinkel"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "An obtuse angle is more than 90° but less than 180°. At 135° the arm has passed the dotted line without reaching a straight line.",
+                "sv": "En trubbig vinkel är större än 90° men mindre än 180°. Vid 135° har vinkelbenet passerat den streckade linjen men ännu inte bildat en rak vinkel."
+              },
+              "visual": {
+                "type": "angle-open",
+                "params": {
+                  "angle": 135
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "obtuse"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 135
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.measure-angle",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "protractor",
+              "angle": 30
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "protractor",
+              "caption": {
+                "en": "A protractor measures angles. Put its centre on the corner. Line up the bottom arm with zero on the right.",
+                "sv": "En gradskiva mäter vinklar. Lägg mitten på hörnet. Låt det undre vinkelbenet peka mot nollan till höger."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "protractor",
+              "caption": {
+                "en": "Follow the green numbers from that zero. The other arm meets 30 on this scale, so the angle is 30°.",
+                "sv": "Följ de gröna talen från den nollan. Det andra vinkelbenet pekar på 30 på den skalan. Vinkeln är alltså 30°."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read a protractor",
+                "sv": "Läs av en gradskiva"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Place the centre on the corner and line up the bottom arm with zero on the right. Follow the green numbers from zero to the other arm to read 30°.",
+                "sv": "Lägg mitten på vinkelspetsen och rikta in det nedre vinkelbenet mot noll till höger. Följ de gröna talen från noll till det andra vinkelbenet och läs av 30°."
+              },
+              "visual": {
+                "type": "angle-open",
+                "params": {
+                  "angle": 30,
+                  "scale": true
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "protractor"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 30,
+              "scale": true
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.triangles",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "triangle",
+              "angle": 35
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "triangle",
+              "caption": {
+                "en": "A brace holds up the ramp. A triangular brace has three sides and three inside angles.",
+                "sv": "Ett stöd håller upp rampen. Ett trekantigt stöd har tre sidor och tre vinklar inuti."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "countUp",
+              "target": "corner0",
+              "params": {
+                "value": 1,
+                "ms": 850
+              },
+              "caption": {
+                "en": "Imagine cutting off each corner. Slide the first one onto a line.",
+                "sv": "Tänk dig att du klipper av hörnen. Flytta det första hörnet till en linje."
+              }
+            },
+            {
+              "at": 3600,
+              "action": "countUp",
+              "target": "corner1",
+              "params": {
+                "value": 1,
+                "ms": 850
+              },
+              "caption": {
+                "en": "The next corner fits beside it. The angles keep their size when they move.",
+                "sv": "Nästa hörn passar intill det första. Vinklarna är lika stora som förut."
+              }
+            },
+            {
+              "at": 5400,
+              "action": "countUp",
+              "target": "corner2",
+              "params": {
+                "value": 1,
+                "ms": 850
+              },
+              "caption": {
+                "en": "Together the corners make a straight line. The three angles in any triangle always add up to 180°.",
+                "sv": "Tillsammans bildar hörnen en rak linje. Vinklarna i en triangel blir alltid 180° tillsammans."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Three corners",
+                "sv": "Tre hörn"
+              },
+              "quickCheck": "confirm",
+              "frame": 3,
+              "explanation": {
+                "en": "A triangle has three inside angles. Fit its corners together and they make a straight line, so the angles always add up to 180°.",
+                "sv": "En triangel har tre vinklar. Lägg hörnen intill varandra så bildar de en rak linje, alltså är vinkelsumman alltid 180°."
+              },
+              "visual": {
+                "type": "angle-open",
+                "params": {
+                  "angle": 60,
+                  "second": 60
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "triangle",
+            "angle-sum"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 60,
+              "second": 60
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.triangle-sum",
+          "type": "explainer",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "sum",
+              "angle": 40,
+              "parts": [
+                40,
+                60,
+                80
+              ],
+              "total": 180,
+              "filled": 40
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "sum",
+              "caption": {
+                "en": "This bar stands for all 180°. The first angle takes up 40°.",
+                "sv": "Hela stapeln motsvarar 180°. Den första vinkeln tar upp 40°."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "countUp",
+              "target": "sum",
+              "params": {
+                "value": 100,
+                "ms": 850
+              },
+              "caption": {
+                "en": "The next angle is 60°. Add the two known angles. 40° + 60° = 100°.",
+                "sv": "Den andra vinkeln är 60°. Lägg ihop de två kända vinklarna. 40° + 60° = 100°."
+              }
+            },
+            {
+              "at": 3600,
+              "action": "countUp",
+              "target": "sum",
+              "params": {
+                "value": 180,
+                "ms": 850
+              },
+              "caption": {
+                "en": "Subtract that sum from 180°. The missing angle is 180° − 100° = 80°.",
+                "sv": "Dra bort summan från 180°. Den saknade vinkeln är 180° − 100° = 80°."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find the missing angle",
+                "sv": "Hitta vinkeln som saknas"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "The bar stands for 180°. Add the known angles to get 40° + 60° = 100°. The missing angle is 180° − 100° = 80°.",
+                "sv": "Stapeln står för 180°. Lägg ihop de kända vinklarna så får du 40° + 60° = 100°. Vinkeln som saknas är 180° − 100° = 80°."
+              },
+              "example": true,
+              "visual": {
+                "type": "angle-open",
+                "params": {
+                  "angle": 40,
+                  "second": 60
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "missing-angle"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 40,
+              "second": 60
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.floor-plan",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "outline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "shape",
+              "caption": {
+                "en": "The deck is a rectangle. Its opposite sides are equally long. Perimeter means the distance around the outside, measured here in metres (m).",
+                "sv": "Plattformen är en rektangel. Sidorna mitt emot varandra är lika långa. Omkretsen är sträckan runt kanten, här mätt i meter (m)."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "shape",
+              "caption": {
+                "en": "Area tells us how much surface we can paint. Each square here covers one square metre (m²).",
+                "sv": "Arean visar hur stor yta vi kan måla. Varje ruta här är en kvadratmeter (m²)."
+              }
+            },
+            {
+              "at": 3600,
+              "action": "highlight",
+              "target": "shape",
+              "caption": {
+                "en": "Each row has four squares. Three rows give 4 × 3 squares. For a rectangle, multiply length by width.",
+                "sv": "Varje rad har fyra rutor. Tre rader ger 4 × 3 rutor. För en rektangel multiplicerar vi längden med bredden."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Edge and surface",
+                "sv": "Kant och yta"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "Perimeter is the distance around the rectangle, so add all four sides in metres. Area measures the surface in square metres (m²). Multiply length by width to count the squares.",
+                "sv": "Omkretsen är sträckan runt rektangeln, så lägg ihop alla fyra sidorna i meter. Arean visar hur stor ytan är i kvadratmeter (m²). Multiplicera längden med bredden för att räkna rutorna."
+              },
+              "visual": {
+                "type": "deck-area",
+                "params": {
+                  "mode": "perimeter",
+                  "a": 4,
+                  "b": 3
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "rectangle",
+            "perimeter",
+            "area"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "perimeter",
+              "a": 4,
+              "b": 3
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.triangle-plan",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "outline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "shape",
+              "caption": {
+                "en": "A diagonal runs from one corner to the opposite corner. It cuts the rectangle into two equal triangles.",
+                "sv": "En diagonal går från ett hörn till hörnet mitt emot. Den delar rektangeln i två lika stora trianglar."
+              }
+            },
+            {
+              "at": 1800,
+              "action": "highlight",
+              "target": "shape",
+              "caption": {
+                "en": "The bottom edge is the base. The height meets the base at a right angle. We call that perpendicular.",
+                "sv": "Sidan längst ner är basen. Höjden bildar en rät vinkel mot basen. Vi säger att höjden är vinkelrät mot basen."
+              }
+            },
+            {
+              "at": 3600,
+              "action": "highlight",
+              "target": "shape",
+              "caption": {
+                "en": "For area, multiply base by height and divide by two. For perimeter, add all three sides, including the sloping one.",
+                "sv": "Räkna ut arean genom att multiplicera basen med höjden och dela med två. För omkretsen lägger du ihop alla tre sidorna, även den sneda."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Half a rectangle",
+                "sv": "En halv rektangel"
+              },
+              "quickCheck": "confirm",
+              "frame": 2,
+              "explanation": {
+                "en": "A diagonal cuts a rectangle into two equal triangles. Multiply the base by the perpendicular height, measured at a right angle, and divide by two for the area. For perimeter, add all three sides.",
+                "sv": "En diagonal delar rektangeln i två lika stora trianglar. Multiplicera basen med höjden, som mäts i rät vinkel mot basen, och dela med två för att få arean. Lägg ihop alla tre sidor för att få omkretsen."
+              },
+              "visual": {
+                "type": "deck-area",
+                "params": {
+                  "mode": "triangle",
+                  "a": 4,
+                  "b": 3
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "base",
+            "perpendicular-height",
+            "triangle-area"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "triangle",
+              "a": 4,
+              "b": 3
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.example",
+          "type": "worked",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "outline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 3
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Each square measures 1 m by 1 m. The deck is 4 m long and 3 m wide.",
+                "sv": "Varje ruta är 1 m gånger 1 m. Ytan är 4 m lång och 3 m bred."
+              }
+            },
+            {
+              "show": {
+                "en": "Walk around all four sides: 4 + 3 + 4 + 3 = 14 m.",
+                "sv": "Följ de fyra sidorna: 4 + 3 + 4 + 3 = 14 m."
+              }
+            },
+            {
+              "show": {
+                "en": "The deck covers 4 × 3 = 12 m². That’s how much we need to paint.",
+                "sv": "Plattformens area är 4 × 3 = 12 m². Så stor yta ska vi måla."
+              }
+            },
+            {
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 5,
+                  "outline": [
+                    {
+                      "x": 0,
+                      "y": 0
+                    },
+                    {
+                      "x": 4,
+                      "y": 0
+                    },
+                    {
+                      "x": 4,
+                      "y": 3
+                    }
+                  ]
+                }
+              },
+              "show": {
+                "en": "The triangle covers half the deck. Its area is 4 × 3 ÷ 2 = 6 m².",
+                "sv": "Triangeln täcker halva plattformen. Arean är 4 × 3 ÷ 2 = 6 m²."
+              }
+            }
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "area",
+              "a": 4,
+              "b": 3
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.ready",
+          "type": "worked",
+          "ready": true,
+          "text": {
+            "en": "Ready?",
+            "sv": "Redo?"
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Ready? First you’ll sort angles. Then you’ll work out the measurements for the park.",
+                "sv": "Redo? Först ska du sortera vinklar. Sedan får du räkna ut måtten för parken."
+              }
+            }
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 55
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.measure-room",
+          "type": "dragSort",
+          "items": [
+            {
+              "en": "55°",
+              "sv": "55°"
+            },
+            {
+              "en": "90°",
+              "sv": "90°"
+            },
+            {
+              "en": "120°",
+              "sv": "120°"
+            },
+            {
+              "en": "15°",
+              "sv": "15°"
+            },
+            {
+              "en": "145°",
+              "sv": "145°"
+            }
+          ],
+          "buckets": [
+            {
+              "en": "Acute",
+              "sv": "Spetsig",
+              "rule": {
+                "en": "less than 90 degrees",
+                "sv": "mindre än 90°"
+              },
+              "visual": "acute"
+            },
+            {
+              "en": "Right",
+              "sv": "Rät",
+              "rule": {
+                "en": "exactly 90 degrees",
+                "sv": "exakt 90°"
+              },
+              "visual": "right"
+            },
+            {
+              "en": "Obtuse",
+              "sv": "Trubbig",
+              "rule": {
+                "en": "more than 90 degrees",
+                "sv": "mer än 90°"
+              },
+              "visual": "obtuse"
+            }
+          ],
+          "assignments": [
+            0,
+            1,
+            2,
+            0,
+            2
+          ],
+          "feedback": {
+            "en": "The ramp angles are sorted.",
+            "sv": "Rampvinklarna är sorterade."
+          },
+          "itemScenes": [
+            {
+              "kit": "angles",
+              "props": {
+                "mode": "rays",
+                "angle": 55
+              }
+            },
+            {
+              "kit": "angles",
+              "props": {
+                "mode": "rays",
+                "angle": 90
+              }
+            },
+            {
+              "kit": "angles",
+              "props": {
+                "mode": "rays",
+                "angle": 120
+              }
+            },
+            {
+              "kit": "angles",
+              "props": {
+                "mode": "rays",
+                "angle": 15
+              }
+            },
+            {
+              "kit": "angles",
+              "props": {
+                "mode": "rays",
+                "angle": 145
+              }
+            }
+          ],
+          "text": {
+            "en": "Sort each angle: acute, right or obtuse.",
+            "sv": "Sortera varje vinkel: spetsig, rät eller trubbig."
+          },
+          "hints": [
+            {
+              "en": "Picture the corner of a square.",
+              "sv": "Tänk på hörnet av en kvadrat."
+            },
+            {
+              "en": "Compare the opening with 90°.",
+              "sv": "Jämför öppningen med 90°."
+            },
+            {
+              "en": "Is it smaller, exactly the same or larger?",
+              "sv": "Är den mindre, precis lika stor eller större?"
+            }
+          ],
+          "uses": [
+            "angle",
+            "degree",
+            "acute",
+            "right",
+            "obtuse"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 55
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.brace-shop",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Choose a missing angle to finish each triangular brace.",
+            "sv": "Välj den saknade vinkeln för att göra klart varje trekantigt stöd."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 45° and 55°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 45° och 55°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "80°",
+                    "sv": "80°"
+                  },
+                  {
+                    "en": "100°",
+                    "sv": "100°"
+                  },
+                  {
+                    "en": "10°",
+                    "sv": "10°"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Add the two angles you know.",
+                  "sv": "Lägg ihop vinklarna du känner till."
+                },
+                "scene": {
+                  "kit": "angles",
+                  "props": {
+                    "mode": "sum",
+                    "angle": 45,
+                    "parts": [
+                      45,
+                      55,
+                      80
+                    ],
+                    "total": 180,
+                    "filled": 100
+                  }
+                },
+                "visual": {
+                  "type": "angle-open",
+                  "params": {
+                    "angle": 45,
+                    "second": 55
+                  }
+                },
+                "hint": {
+                  "en": "A triangle has three inside angles.",
+                  "sv": "En triangel har tre vinklar inuti."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 90° and 35°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 90° och 35°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "125°",
+                    "sv": "125°"
+                  },
+                  {
+                    "en": "55°",
+                    "sv": "55°"
+                  },
+                  {
+                    "en": "65°",
+                    "sv": "65°"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "Add the two angles you know.",
+                  "sv": "Lägg ihop vinklarna du känner till."
+                },
+                "scene": {
+                  "kit": "angles",
+                  "props": {
+                    "mode": "sum",
+                    "angle": 90,
+                    "parts": [
+                      90,
+                      35,
+                      55
+                    ],
+                    "total": 180,
+                    "filled": 125
+                  }
+                },
+                "visual": {
+                  "type": "angle-open",
+                  "params": {
+                    "angle": 90,
+                    "second": 35
+                  }
+                },
+                "hint": {
+                  "en": "A triangle has three inside angles.",
+                  "sv": "En triangel har tre vinklar inuti."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 65° and 65°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 65° och 65°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "130°",
+                    "sv": "130°"
+                  },
+                  {
+                    "en": "0°",
+                    "sv": "0°"
+                  },
+                  {
+                    "en": "50°",
+                    "sv": "50°"
+                  }
+                ],
+                "answer": 2,
+                "feedback": {
+                  "en": "Add the two angles you know.",
+                  "sv": "Lägg ihop vinklarna du känner till."
+                },
+                "scene": {
+                  "kit": "angles",
+                  "props": {
+                    "mode": "sum",
+                    "angle": 65,
+                    "parts": [
+                      65,
+                      65,
+                      50
+                    ],
+                    "total": 180,
+                    "filled": 130
+                  }
+                },
+                "visual": {
+                  "type": "angle-open",
+                  "params": {
+                    "angle": 65,
+                    "second": 65
+                  }
+                },
+                "hint": {
+                  "en": "A triangle has three inside angles.",
+                  "sv": "En triangel har tre vinklar inuti."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 28° and 72°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 28° och 72°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "80°",
+                    "sv": "80°"
+                  },
+                  {
+                    "en": "100°",
+                    "sv": "100°"
+                  },
+                  {
+                    "en": "44°",
+                    "sv": "44°"
+                  }
+                ],
+                "answer": 0,
+                "feedback": {
+                  "en": "Add the two angles you know.",
+                  "sv": "Lägg ihop vinklarna du känner till."
+                },
+                "scene": {
+                  "kit": "angles",
+                  "props": {
+                    "mode": "sum",
+                    "angle": 28,
+                    "parts": [
+                      28,
+                      72,
+                      80
+                    ],
+                    "total": 180,
+                    "filled": 100
+                  }
+                },
+                "visual": {
+                  "type": "angle-open",
+                  "params": {
+                    "angle": 28,
+                    "second": 72
+                  }
+                },
+                "hint": {
+                  "en": "A triangle has three inside angles.",
+                  "sv": "En triangel har tre vinklar inuti."
+                }
+              },
+              {
+                "kind": "mcq",
+                "prompt": {
+                  "en": "Two angles on a triangular brace are 25° and 40°. What is the third?",
+                  "sv": "Två vinklar i ett trekantigt stöd är 25° och 40°. Hur stor är den tredje?"
+                },
+                "options": [
+                  {
+                    "en": "65°",
+                    "sv": "65°"
+                  },
+                  {
+                    "en": "115°",
+                    "sv": "115°"
+                  },
+                  {
+                    "en": "15°",
+                    "sv": "15°"
+                  }
+                ],
+                "answer": 1,
+                "feedback": {
+                  "en": "Add the two angles you know.",
+                  "sv": "Lägg ihop vinklarna du känner till."
+                },
+                "scene": {
+                  "kit": "angles",
+                  "props": {
+                    "mode": "sum",
+                    "angle": 25,
+                    "parts": [
+                      25,
+                      40,
+                      115
+                    ],
+                    "total": 180,
+                    "filled": 65
+                  }
+                },
+                "visual": {
+                  "type": "angle-open",
+                  "params": {
+                    "angle": 25,
+                    "second": 40
+                  }
+                },
+                "hint": {
+                  "en": "A triangle has three inside angles.",
+                  "sv": "En triangel har tre vinklar inuti."
+                }
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "A triangle has three inside angles.",
+              "sv": "En triangel har tre vinklar inuti."
+            },
+            {
+              "en": "Add the two angles you know.",
+              "sv": "Lägg ihop vinklarna du känner till."
+            },
+            {
+              "en": "Subtract that sum from 180°.",
+              "sv": "Dra bort summan från 180°."
+            }
+          ],
+          "uses": [
+            "triangle",
+            "angle-sum",
+            "missing-angle"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 45,
+              "second": 55
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.english-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the type of angle shown at 20°.",
+              "sv": "Välj vilken sorts vinkel 20° är."
+            },
+            "options": [
+              {
+                "en": "Acute",
+                "sv": "Spetsig"
+              },
+              {
+                "en": "Obtuse",
+                "sv": "Trubbig"
+              },
+              {
+                "en": "Right",
+                "sv": "Rät"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Picture the corner of a square.",
+              "sv": "Tänk på hörnet av en kvadrat."
+            },
+            {
+              "en": "Compare the opening with 90°.",
+              "sv": "Jämför öppningen med 90°."
+            },
+            {
+              "en": "Is it smaller, exactly the same or larger?",
+              "sv": "Är den mindre, precis lika stor eller större?"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "angle": 20
+            }
+          },
+          "uses": [
+            "angle",
+            "degree",
+            "acute",
+            "right",
+            "obtuse"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 20
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.geography-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the type of angle shown at 90°.",
+              "sv": "Välj vilken sorts vinkel 90° är."
+            },
+            "options": [
+              {
+                "en": "Acute",
+                "sv": "Spetsig"
+              },
+              {
+                "en": "Obtuse",
+                "sv": "Trubbig"
+              },
+              {
+                "en": "Right",
+                "sv": "Rät"
+              }
+            ],
+            "answer": 2
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Picture the corner of a square.",
+              "sv": "Tänk på hörnet av en kvadrat."
+            },
+            {
+              "en": "Compare the opening with 90°.",
+              "sv": "Jämför öppningen med 90°."
+            },
+            {
+              "en": "Is it smaller, exactly the same or larger?",
+              "sv": "Är den mindre, precis lika stor eller större?"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "angle": 90
+            }
+          },
+          "uses": [
+            "angle",
+            "degree",
+            "acute",
+            "right",
+            "obtuse"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 90,
+              "scale": true
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.acute",
+          "type": "check",
+          "tier": "warm-up",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which type of angle is 35°?",
+              "sv": "Vilken typ av vinkel är 35°?"
+            },
+            "answer": 1,
+            "options": [
+              {
+                "en": "Obtuse",
+                "sv": "Trubbig"
+              },
+              {
+                "en": "Acute",
+                "sv": "Spetsig"
+              },
+              {
+                "en": "Right",
+                "sv": "Rät"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Picture the corner of a square.",
+              "sv": "Tänk på hörnet av en kvadrat."
+            },
+            {
+              "en": "Compare the opening with 90°.",
+              "sv": "Jämför öppningen med 90°."
+            },
+            {
+              "en": "Is it smaller, exactly the same or larger?",
+              "sv": "Är den mindre, precis lika stor eller större?"
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.acute-angle",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "angle": 35
+            }
+          },
+          "uses": [
+            "angle",
+            "degree",
+            "acute",
+            "right",
+            "obtuse"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 35
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.english-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the type of angle shown at 140°.",
+              "sv": "Välj vilken sorts vinkel 140° är."
+            },
+            "options": [
+              {
+                "en": "Right",
+                "sv": "Rät"
+              },
+              {
+                "en": "Obtuse",
+                "sv": "Trubbig"
+              },
+              {
+                "en": "Acute",
+                "sv": "Spetsig"
+              }
+            ],
+            "answer": 1
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Picture the corner of a square.",
+              "sv": "Tänk på hörnet av en kvadrat."
+            },
+            {
+              "en": "Compare the opening with 90°.",
+              "sv": "Jämför öppningen med 90°."
+            },
+            {
+              "en": "Is it smaller, exactly the same or larger?",
+              "sv": "Är den mindre, precis lika stor eller större?"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "angle": 140
+            }
+          },
+          "uses": [
+            "angle",
+            "degree",
+            "acute",
+            "right",
+            "obtuse"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 140
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.geography-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Choose the type of angle shown at 85°.",
+              "sv": "Välj vilken sorts vinkel 85° är."
+            },
+            "options": [
+              {
+                "en": "Acute",
+                "sv": "Spetsig"
+              },
+              {
+                "en": "Right",
+                "sv": "Rät"
+              },
+              {
+                "en": "Obtuse",
+                "sv": "Trubbig"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "warm-up",
+          "hints": [
+            {
+              "en": "Picture the corner of a square.",
+              "sv": "Tänk på hörnet av en kvadrat."
+            },
+            {
+              "en": "Compare the opening with 90°.",
+              "sv": "Jämför öppningen med 90°."
+            },
+            {
+              "en": "Is it smaller, exactly the same or larger?",
+              "sv": "Är den mindre, precis lika stor eller större?"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "rays",
+              "angle": 85
+            }
+          },
+          "uses": [
+            "angle",
+            "degree",
+            "acute",
+            "right",
+            "obtuse"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 85
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.maths-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular deck is 6 m long and 5 m wide. Find its perimeter in metres.",
+              "sv": "En rektangulär plattform är 6 m lång och 5 m bred. Räkna ut omkretsen i meter."
+            },
+            "answer": 22,
+            "hint": {
+              "en": "For the perimeter, add every outside edge once. Count both pairs of equal sides on a rectangle.",
+              "sv": "För att få omkretsen adderar du alla ytterkanter. En rektangel har två par lika långa sidor."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Imagine walking around the edge.",
+              "sv": "Tänk dig att du går längs kanten."
+            },
+            {
+              "en": "Keep going until you reach your start.",
+              "sv": "Fortsätt tills du är tillbaka där du började."
+            },
+            {
+              "en": "Add each side length once.",
+              "sv": "Lägg ihop alla sidlängder. Ta med varje sida en gång."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Length 6 m",
+                  "sv": "Längd 6 m"
+                },
+                {
+                  "en": "Width 5 m",
+                  "sv": "Bredd 5 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "rectangle",
+            "perimeter"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "perimeter",
+              "a": 6,
+              "b": 5
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.swedish-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Start at zero on the right. How many degrees does the protractor show?",
+              "sv": "Börja vid nollan till höger. Hur många grader visar gradskivan?"
+            },
+            "options": [
+              {
+                "en": "60°",
+                "sv": "60°"
+              },
+              {
+                "en": "120°",
+                "sv": "120°"
+              },
+              {
+                "en": "90°",
+                "sv": "90°"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "en": "Find the zero touched by the starting ray. Follow that scale.",
+              "sv": "Börja på nollan vid vinkelbenet. Följ den skalan på gradskivan."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Find the point where both arms meet.",
+              "sv": "Hitta punkten där vinkelbenen möts."
+            },
+            {
+              "en": "Start from zero on the flat arm.",
+              "sv": "Börja vid nollan på det vågräta vinkelbenet."
+            },
+            {
+              "en": "Follow the same row of numbers to the other arm.",
+              "sv": "Följ samma talrad till det andra vinkelbenet."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "protractor",
+              "angle": 120,
+              "hideDegrees": true
+            }
+          },
+          "uses": [
+            "degree",
+            "protractor"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 120,
+              "scale": true
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.logic-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "The deck is 8 m long and 6 m wide. Find its area in square metres.",
+              "sv": "Plattformen är 8 m lång och 6 m bred. Räkna ut arean i kvadratmeter."
+            },
+            "answer": 48,
+            "hint": {
+              "en": "To find the area in square metres, multiply the length by the width.",
+              "sv": "Multiplicera längden med bredden för att få arean i kvadratmeter."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Think about the squares inside the shape.",
+              "sv": "Tänk på rutorna inuti figuren."
+            },
+            {
+              "en": "Count how many squares fit in one row.",
+              "sv": "Räkna hur många rutor som får plats på en rad."
+            },
+            {
+              "en": "Multiply that by the number of rows.",
+              "sv": "Multiplicera det med antalet rader."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Length 8 m",
+                  "sv": "Längd 8 m"
+                },
+                {
+                  "en": "Width 6 m",
+                  "sv": "Bredd 6 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "rectangle",
+            "area"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "area",
+              "a": 8,
+              "b": 6
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.protractor",
+          "type": "check",
+          "tier": "core",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "Read the angle in degrees. Start at the zero on the right.",
+              "sv": "Läs av vinkeln i grader. Börja vid nollan till höger."
+            },
+            "answer": 60,
+            "hint": {
+              "en": "Start from zero on the flat arm.",
+              "sv": "Börja vid nollan på det vågräta vinkelbenet."
+            }
+          },
+          "hints": [
+            {
+              "en": "Find the point where both arms meet.",
+              "sv": "Hitta punkten där vinkelbenen möts."
+            },
+            {
+              "en": "Start from zero on the flat arm.",
+              "sv": "Börja vid nollan på det vågräta vinkelbenet."
+            },
+            {
+              "en": "Follow the same row of numbers to the other arm.",
+              "sv": "Följ samma talrad till det andra vinkelbenet."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.measure-angle",
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "angle": 60,
+              "mode": "protractor",
+              "hideDegrees": true
+            }
+          },
+          "uses": [
+            "degree",
+            "protractor"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 60,
+              "scale": true
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.maths-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A rectangular deck is 7 m long and 5 m wide. Find its perimeter in metres.",
+              "sv": "En rektangulär plattform är 7 m lång och 5 m bred. Räkna ut omkretsen i meter."
+            },
+            "answer": 24,
+            "hint": {
+              "en": "For the perimeter, add every outside edge once. Count both pairs of equal sides on a rectangle.",
+              "sv": "För att få omkretsen adderar du alla ytterkanter. En rektangel har två par lika långa sidor."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Imagine walking around the edge.",
+              "sv": "Tänk dig att du går längs kanten."
+            },
+            {
+              "en": "Keep going until you reach your start.",
+              "sv": "Fortsätt tills du är tillbaka där du började."
+            },
+            {
+              "en": "Add each side length once.",
+              "sv": "Lägg ihop alla sidlängder. Ta med varje sida en gång."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Length 7 m",
+                  "sv": "Längd 7 m"
+                },
+                {
+                  "en": "Width 5 m",
+                  "sv": "Bredd 5 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "rectangle",
+            "perimeter"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "perimeter",
+              "a": 7,
+              "b": 5
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.swedish-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the protractor from the zero on the right. How many degrees does it show?",
+              "sv": "Läs av gradskivan från nollan till höger. Hur många grader visar den?"
+            },
+            "options": [
+              {
+                "en": "30°",
+                "sv": "30°"
+              },
+              {
+                "en": "120°",
+                "sv": "120°"
+              },
+              {
+                "en": "150°",
+                "sv": "150°"
+              }
+            ],
+            "answer": 2,
+            "hint": {
+              "en": "Find the zero touched by the starting ray. Follow that scale.",
+              "sv": "Börja på nollan vid vinkelbenet. Följ den skalan på gradskivan."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Find the point where both arms meet.",
+              "sv": "Hitta punkten där vinkelbenen möts."
+            },
+            {
+              "en": "Start from zero on the flat arm.",
+              "sv": "Börja vid nollan på det vågräta vinkelbenet."
+            },
+            {
+              "en": "Follow the same row of numbers to the other arm.",
+              "sv": "Följ samma talrad till det andra vinkelbenet."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "angles",
+            "props": {
+              "mode": "protractor",
+              "angle": 150,
+              "hideDegrees": true
+            }
+          },
+          "uses": [
+            "degree",
+            "protractor"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 150,
+              "scale": true
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.logic-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "The deck is 8 m long and 8 m wide. Find its area in square metres.",
+              "sv": "Plattformen är 8 m lång och 8 m bred. Räkna ut arean i kvadratmeter."
+            },
+            "answer": 64,
+            "hint": {
+              "en": "To find the area in square metres, multiply the length by the width.",
+              "sv": "Multiplicera längden med bredden för att få arean i kvadratmeter."
+            }
+          },
+          "tier": "core",
+          "hints": [
+            {
+              "en": "Think about the squares inside the shape.",
+              "sv": "Tänk på rutorna inuti figuren."
+            },
+            {
+              "en": "Count how many squares fit in one row.",
+              "sv": "Räkna hur många rutor som får plats på en rad."
+            },
+            {
+              "en": "Multiply that by the number of rows.",
+              "sv": "Multiplicera det med antalet rader."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Length 8 m",
+                  "sv": "Längd 8 m"
+                },
+                {
+                  "en": "Width 8 m",
+                  "sv": "Bredd 8 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "rectangle",
+            "area"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "area",
+              "a": 8,
+              "b": 8
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.reading-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A deck measures 5 m by 3 m. How much tape goes around its edge?",
+              "sv": "En plattform är 5 m lång och 3 m bred. Hur mycket tejp behövs runt kanten?"
+            },
+            "options": [
+              {
+                "en": "8 m",
+                "sv": "8 m"
+              },
+              {
+                "en": "15 m",
+                "sv": "15 m"
+              },
+              {
+                "en": "16 m",
+                "sv": "16 m"
+              }
+            ],
+            "answer": 2,
+            "hint": {
+              "en": "Imagine walking around the edge.",
+              "sv": "Tänk dig att du går längs kanten."
+            }
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Imagine walking around the edge.",
+              "sv": "Tänk dig att du går längs kanten."
+            },
+            {
+              "en": "Keep going until you reach your start.",
+              "sv": "Fortsätt tills du är tillbaka där du började."
+            },
+            {
+              "en": "Add each side length once.",
+              "sv": "Lägg ihop alla sidlängder. Ta med varje sida en gång."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "outline": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 5,
+                  "y": 0
+                },
+                {
+                  "x": 5,
+                  "y": 3
+                },
+                {
+                  "x": 0,
+                  "y": 3
+                }
+              ]
+            }
+          },
+          "uses": [
+            "rectangle",
+            "perimeter"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "perimeter",
+              "a": 5,
+              "b": 3
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.science-pair-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A triangular brace has angles of 30° and 40°. Choose the missing angle.",
+              "sv": "Ett trekantigt stöd har vinklarna 30° och 40°. Välj vinkeln som saknas."
+            },
+            "options": [
+              {
+                "en": "70°",
+                "sv": "70°"
+              },
+              {
+                "en": "90°",
+                "sv": "90°"
+              },
+              {
+                "en": "110°",
+                "sv": "110°"
+              }
+            ],
+            "answer": 2,
+            "hint": {
+              "en": "A triangle has three inside angles.",
+              "sv": "En triangel har tre vinklar inuti."
+            }
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "A triangle has three inside angles.",
+              "sv": "En triangel har tre vinklar inuti."
+            },
+            {
+              "en": "Add the two angles you know.",
+              "sv": "Lägg ihop vinklarna du känner till."
+            },
+            {
+              "en": "Subtract that sum from 180°.",
+              "sv": "Dra bort summan från 180°."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "30°",
+                  "sv": "30°"
+                },
+                {
+                  "en": "40°",
+                  "sv": "40°"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "triangle",
+            "angle-sum",
+            "missing-angle"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 30,
+              "second": 40
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.missing-angle",
+          "type": "check",
+          "tier": "stretch",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A triangle has angles of 35° and 65°. Find the third angle in degrees.",
+              "sv": "En triangel har vinklarna 35° och 65°. Räkna ut den tredje vinkeln i grader."
+            },
+            "answer": 80,
+            "hint": {
+              "en": "All three angles together make a straight angle. Subtract the two known angles.",
+              "sv": "Alla tre vinklar bildar tillsammans en rak vinkel. Dra bort de två kända vinklarna."
+            }
+          },
+          "hints": [
+            {
+              "en": "A triangle has three inside angles.",
+              "sv": "En triangel har tre vinklar inuti."
+            },
+            {
+              "en": "Add the two angles you know.",
+              "sv": "Lägg ihop vinklarna du känner till."
+            },
+            {
+              "en": "Subtract that sum from 180°.",
+              "sv": "Dra bort summan från 180°."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.triangle-sum",
+          "uses": [
+            "triangle",
+            "angle-sum",
+            "missing-angle"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 35,
+              "second": 65
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.reading-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A deck measures 7 m by 3 m. How much surface needs paint?",
+              "sv": "En plattform är 7 m lång och 3 m bred. Hur stor yta ska målas?"
+            },
+            "options": [
+              {
+                "en": "21 m²",
+                "sv": "21 m²"
+              },
+              {
+                "en": "20 m²",
+                "sv": "20 m²"
+              },
+              {
+                "en": "10 m²",
+                "sv": "10 m²"
+              }
+            ],
+            "answer": 0
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "Think about the squares inside the shape.",
+              "sv": "Tänk på rutorna inuti figuren."
+            },
+            {
+              "en": "Count how many squares fit in one row.",
+              "sv": "Räkna hur många rutor som får plats på en rad."
+            },
+            {
+              "en": "Multiply that by the number of rows.",
+              "sv": "Multiplicera det med antalet rader."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Length 7 m",
+                  "sv": "Längd 7 m"
+                },
+                {
+                  "en": "Width 3 m",
+                  "sv": "Bredd 3 m"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "rectangle",
+            "area"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "area",
+              "a": 7,
+              "b": 3
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.science-pair-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A triangular brace has angles of 70° and 50°. Choose the missing angle.",
+              "sv": "Ett trekantigt stöd har vinklarna 70° och 50°. Välj vinkeln som saknas."
+            },
+            "options": [
+              {
+                "en": "60°",
+                "sv": "60°"
+              },
+              {
+                "en": "120°",
+                "sv": "120°"
+              },
+              {
+                "en": "80°",
+                "sv": "80°"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "en": "A triangle has three inside angles.",
+              "sv": "En triangel har tre vinklar inuti."
+            }
+          },
+          "tier": "stretch",
+          "hints": [
+            {
+              "en": "A triangle has three inside angles.",
+              "sv": "En triangel har tre vinklar inuti."
+            },
+            {
+              "en": "Add the two angles you know.",
+              "sv": "Lägg ihop vinklarna du känner till."
+            },
+            {
+              "en": "Subtract that sum from 180°.",
+              "sv": "Dra bort summan från 180°."
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "70°",
+                  "sv": "70°"
+                },
+                {
+                  "en": "50°",
+                  "sv": "50°"
+                },
+                {
+                  "en": "?",
+                  "sv": "?"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "triangle",
+            "angle-sum",
+            "missing-angle"
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 70,
+              "second": 50
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.rectangle-area",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A deck is 5 m by 4 m. What is its area in square metres?",
+              "sv": "En plattform är 5 m gånger 4 m. Vilken area har den i kvadratmeter?"
+            },
+            "answer": 20,
+            "hint": {
+              "en": "To find the area in square metres, multiply the length by the width.",
+              "sv": "Multiplicera längden med bredden för att få arean i kvadratmeter."
+            }
+          },
+          "hints": [
+            {
+              "en": "Think about the squares inside the shape.",
+              "sv": "Tänk på rutorna inuti figuren."
+            },
+            {
+              "en": "Count how many squares fit in one row.",
+              "sv": "Räkna hur många rutor som får plats på en rad."
+            },
+            {
+              "en": "Multiply that by the number of rows.",
+              "sv": "Multiplicera det med antalet rader."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.example",
+          "uses": [
+            "rectangle",
+            "area"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "area",
+              "a": 5,
+              "b": 4
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.triangle-area",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "A triangle has base 6 m and perpendicular height 4 m. Find its area in square metres.",
+              "sv": "En triangel har basen 6 m och vinkelrät höjd 4 m. Räkna ut arean i kvadratmeter."
+            },
+            "answer": 12,
+            "hint": {
+              "en": "Multiply the base by the height and take half.",
+              "sv": "Multiplicera basen med höjden och ta hälften."
+            }
+          },
+          "hints": [
+            {
+              "en": "Picture a rectangle with the same base and height.",
+              "sv": "Tänk dig en rektangel med samma bas och höjd."
+            },
+            {
+              "en": "Find the area of that rectangle.",
+              "sv": "Räkna ut rektangelns area."
+            },
+            {
+              "en": "A diagonal splits it into two equal parts.",
+              "sv": "En diagonal delar den i två lika stora delar."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.example",
+          "uses": [
+            "triangle",
+            "area",
+            "triangle-area",
+            "base",
+            "perpendicular-height"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "triangle",
+              "a": 6,
+              "b": 4
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.triangle-edge",
+          "type": "check",
+          "tier": "boss",
+          "question": {
+            "kind": "number",
+            "prompt": {
+              "en": "The sides of a triangular ramp are 3 m, 4 m and 5 m. Find its perimeter in metres.",
+              "sv": "En triangelformad ramp har sidor på 3 m, 4 m och 5 m. Räkna ut omkretsen i meter."
+            },
+            "answer": 12,
+            "hint": {
+              "en": "For the perimeter of a triangle, add all three sides.",
+              "sv": "Addera alla tre sidor för att få en triangels omkrets."
+            }
+          },
+          "hints": [
+            {
+              "en": "Imagine walking around the edge.",
+              "sv": "Tänk dig att du går längs kanten."
+            },
+            {
+              "en": "Keep going until you reach your start.",
+              "sv": "Fortsätt tills du är tillbaka där du började."
+            },
+            {
+              "en": "Add each side length once.",
+              "sv": "Lägg ihop alla sidlängder. Ta med varje sida en gång."
+            }
+          ],
+          "why": "day2.maths.geometry.ramps.example",
+          "uses": [
+            "triangle",
+            "perimeter"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "triangle-edge",
+              "a": 4,
+              "b": 3,
+              "c": 5
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.apply-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A triangular brace has angles of 35° and 55°. Choose the type of the third angle.",
+              "sv": "Ett trekantigt stöd har vinklarna 35° och 55°. Välj vilken sorts vinkel den tredje är."
+            },
+            "options": [
+              {
+                "en": "Right",
+                "sv": "Rät"
+              },
+              {
+                "en": "Acute",
+                "sv": "Spetsig"
+              },
+              {
+                "en": "Obtuse",
+                "sv": "Trubbig"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "en": "Add the two angles you know.",
+              "sv": "Lägg ihop vinklarna du känner till."
+            }
+          },
+          "why": "day2.maths.geometry.ramps.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Add the two angles you know.",
+              "sv": "Lägg ihop vinklarna du känner till."
+            },
+            {
+              "en": "Subtract that sum from 180°.",
+              "sv": "Dra bort summan från 180°."
+            },
+            {
+              "en": "Compare the opening with 90°.",
+              "sv": "Jämför öppningen med 90°."
+            }
+          ],
+          "uses": [
+            "angle",
+            "degree",
+            "acute",
+            "right",
+            "obtuse",
+            "angle-sum",
+            "missing-angle"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day2/maths/ramps-3-three-corners.webp",
+              "alt": {
+                "en": "A triangular brace",
+                "sv": "Ett triangelformat stöd"
+              }
+            }
+          }
+        },
+        {
+          "id": "day2.maths.geometry.ramps.apply-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A 4 m by 6 m ramp pad needs tape around its edge and paint across its surface. Choose the amounts.",
+              "sv": "En rampyta på 4 m gånger 6 m ska få tejp runt kanten och färg över ytan. Välj mängderna."
+            },
+            "options": [
+              {
+                "en": "20 m tape, 24 m² paint",
+                "sv": "20 m tejp, 24 m² färg"
+              },
+              {
+                "en": "24 m tape, 20 m² paint",
+                "sv": "24 m tejp, 20 m² färg"
+              },
+              {
+                "en": "10 m tape, 24 m² paint",
+                "sv": "10 m tejp, 24 m² färg"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "en": "Work out the tape and paint separately.",
+              "sv": "Räkna på tejpen och färgen var för sig."
+            }
+          },
+          "why": "day2.maths.geometry.ramps.example",
+          "tier": "boss",
+          "hints": [
+            {
+              "en": "Work out the tape and paint separately.",
+              "sv": "Räkna på tejpen och färgen var för sig."
+            },
+            {
+              "en": "The tape goes around all four sides.",
+              "sv": "Tejpen ska räcka runt alla fyra sidorna."
+            },
+            {
+              "en": "Measure the paint coverage in square metres.",
+              "sv": "Räkna ut hur många kvadratmeter färgen ska täcka."
+            }
+          ],
+          "uses": [
+            "rectangle",
+            "perimeter",
+            "area"
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "perimeter",
+              "a": 4,
+              "b": 6
+            }
+          }
+        }
+      ],
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day2.maths.geometry.ramps.angle-types",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day2.maths.geometry.ramps.measure-room",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day2.maths.geometry.ramps.english-pair-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day2.maths.geometry.ramps.rectangle-area",
+          "minutes": 10
+        }
+      ],
+      "cards": [
+        {
+          "beats": [
+            "day2.maths.geometry.ramps.angle-types",
+            "day2.maths.geometry.ramps.right-angle",
+            "day2.maths.geometry.ramps.acute-angle",
+            "day2.maths.geometry.ramps.obtuse-angle"
+          ],
+          "heading": {
+            "en": "How steep is the ramp?",
+            "sv": "Hur brant är rampen?"
+          },
+          "explanation": {
+            "en": "An angle measures the opening between two arms in degrees (°). A small square marks the right angle between wall and floor.",
+            "sv": "En vinkel är öppningen mellan två vinkelben och mäts i grader (°). En liten kvadrat markerar den räta vinkeln mellan vägg och golv."
+          },
+          "examples": [
+            {
+              "en": "Acute · less than 90°",
+              "sv": "Spetsig · mindre än 90°",
+              "visual": "acute"
+            },
+            {
+              "en": "Right · exactly 90°",
+              "sv": "Rät · exakt 90°",
+              "visual": "right"
+            },
+            {
+              "en": "Obtuse · more than 90° but less than 180°",
+              "sv": "Trubbig · större än 90° men mindre än 180°",
+              "visual": "obtuse"
+            },
+            {
+              "en": "Straight · 180°",
+              "sv": "Rak · 180°"
+            }
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 35
+            }
+          }
+        },
+        {
+          "beats": [
+            "day2.maths.geometry.ramps.measure-angle"
+          ],
+          "heading": {
+            "en": "Read a protractor",
+            "sv": "Läs av en gradskiva"
+          },
+          "explanation": {
+            "en": "Put the centre on the corner. Line up the lower arm with zero on the right, then follow the green scale from that zero.",
+            "sv": "Lägg mitten på vinkelspetsen. Lägg det undre vinkelbenet längs nollan till höger och följ den gröna skalan därifrån."
+          },
+          "examples": [
+            {
+              "en": "The other arm crosses 30 → 30°, an acute angle.",
+              "sv": "Det andra vinkelbenet går genom 30 → 30°, en spetsig vinkel."
+            }
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 30,
+              "scale": true
+            }
+          }
+        },
+        {
+          "beats": [
+            "day2.maths.geometry.ramps.triangles"
+          ],
+          "heading": {
+            "en": "Three corners make 180°",
+            "sv": "Tre hörn bildar 180°"
+          },
+          "explanation": {
+            "en": "A triangular ramp brace has three sides and three inside angles. Cut off the corners and slide them side by side without changing their angles.",
+            "sv": "Ett triangelformat rampstöd har tre sidor och tre inre vinklar. Klipp av hörnen och lägg dem bredvid varandra utan att ändra vinklarna."
+          },
+          "examples": [
+            {
+              "en": "They form a straight line → every triangle totals 180°.",
+              "sv": "De bildar en rak linje → vinkelsumman är alltid 180°."
+            }
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 60,
+              "second": 60
+            }
+          }
+        },
+        {
+          "beats": [
+            "day2.maths.geometry.ramps.triangle-sum"
+          ],
+          "heading": {
+            "en": "Find the missing angle",
+            "sv": "Hitta vinkeln som saknas"
+          },
+          "explanation": {
+            "en": "Add the two known angles. Subtract their sum from 180° to find the third.",
+            "sv": "Addera de två kända vinklarna. Ta 180° minus summan för att få den tredje."
+          },
+          "examples": [
+            {
+              "en": "40° + 60° = 100°",
+              "sv": "40° + 60° = 100°"
+            },
+            {
+              "en": "180° − 100° = 80°",
+              "sv": "180° − 100° = 80°"
+            }
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 40,
+              "second": 60
+            }
+          }
+        },
+        {
+          "beats": [
+            "day2.maths.geometry.ramps.floor-plan"
+          ],
+          "heading": {
+            "en": "Around or across the deck?",
+            "sv": "Runt eller över hela plattformen?"
+          },
+          "explanation": {
+            "en": "Opposite sides of a rectangle are equal. Perimeter measures the distance around it in metres (m). Area counts the square metres (m²) you can paint.",
+            "sv": "Motstående sidor i en rektangel är lika långa. Omkretsen är sträckan runt den i meter (m). Arean visar hur många kvadratmeter (m²) du kan måla."
+          },
+          "examples": [
+            {
+              "en": "Perimeter → 4 + 3 + 4 + 3 = 14 m",
+              "sv": "Omkrets → 4 + 3 + 4 + 3 = 14 m"
+            },
+            {
+              "en": "Area → length × width → 3 rows of 4 squares = 12 m²",
+              "sv": "Area → längd × bredd → 3 rader med 4 rutor = 12 m²"
+            }
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "perimeter",
+              "a": 4,
+              "b": 3
+            }
+          }
+        },
+        {
+          "beats": [
+            "day2.maths.geometry.ramps.triangle-plan",
+            "day2.maths.geometry.ramps.example"
+          ],
+          "heading": {
+            "en": "Half a rectangle",
+            "sv": "En halv rektangel"
+          },
+          "explanation": {
+            "en": "A diagonal joins opposite corners, making equal triangles. Height meets the base perpendicularly at 90°. Perimeter includes all three sides, even the slope.",
+            "sv": "En diagonal förenar motsatta hörn och ger lika stora trianglar. Höjden möter basen vinkelrätt i 90°. Omkretsen omfattar alla tre sidor, även den sneda."
+          },
+          "examples": [
+            {
+              "en": "Deck → 4 m × 3 m = 12 m²",
+              "sv": "Plattform → 4 m × 3 m = 12 m²"
+            },
+            {
+              "en": "Triangle → base × height ÷ 2 = 4 × 3 ÷ 2 = 6 m²",
+              "sv": "Triangel → bas × höjd ÷ 2 = 4 × 3 ÷ 2 = 6 m²"
+            }
+          ],
+          "visual": {
+            "type": "deck-area",
+            "params": {
+              "mode": "triangle",
+              "a": 4,
+              "b": 3
+            }
+          }
+        },
+        {
+          "beats": [
+            "day2.maths.geometry.ramps.ready"
+          ],
+          "heading": {
+            "en": "Ready?",
+            "sv": "Redo?"
+          },
+          "explanation": {
+            "en": "Sort angles by comparing them with a right angle. Then measure the park.",
+            "sv": "Jämför vinklarna med en rät vinkel och sortera dem. Mät sedan parken."
+          },
+          "examples": [
+            {
+              "en": "35° < 90° → acute",
+              "sv": "35° < 90° → spetsig"
+            }
+          ],
+          "visual": {
+            "type": "angle-open",
+            "params": {
+              "angle": 55
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [],
+  "questionLinks": []
+}
