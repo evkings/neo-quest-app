@@ -1,0 +1,836 @@
+{
+  "unit": "maths.statistics-ks3.pairs",
+  "lessons": [
+    {
+      "id": "maths.statistics-ks3.pairs.lesson",
+      "subject": "maths",
+      "unit": "maths.statistics-ks3.pairs",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "data.tables.pairs"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Statistics and probability"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "data.chance.simple"
+      ],
+      "title": {
+        "en": "Sails and sample spaces",
+        "sv": "Segel och utfallsrum"
+      },
+      "summary": {
+        "en": "Read two-way tables and list all possible pairs to calculate chances.",
+        "sv": "Läs korstabeller och lista alla möjliga par för att beräkna sannolikheter."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "stats.pairs-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "stats.pairs-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "stats.pairs-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "stats.pairs-q5",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "stats.pairs-card0",
+          "skill": "data.tables.pairs",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "table",
+              "values": [
+                3,
+                2,
+                1,
+                4,
+                2,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "two-labels-per-boat"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Two labels per boat",
+                "sv": "Två uppgifter per båt"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "table",
+                  "values": [
+                    3,
+                    2,
+                    1,
+                    4,
+                    2,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A two-way table sorts boats by sail letter and dock number. Each cell counts boats with both labels. Add across a row for one sail or down a column for one dock.",
+                "sv": "En korstabell sorterar båtar efter seglets bokstav och bryggans nummer. Varje ruta räknar båtar som passar in på båda. Summera en rad för ett segel eller en kolumn för en brygga."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.pairs-card1",
+          "skill": "data.tables.pairs",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "row",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "a-new-game"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A new game",
+                "sv": "Ett nytt spel"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "row",
+                  "values": [
+                    2,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Now draw a sail letter and a dock number at random. An outcome is one possible result, such as A2. A sample space lists every possible outcome once.",
+                "sv": "Dra nu en segelbokstav och ett bryggnummer på måfå. Ett utfall är ett möjligt resultat, som A2. Ett utfallsrum innehåller alla möjliga utfall en gång var."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.pairs-card2",
+          "skill": "data.tables.pairs",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "space",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "every-combination"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Every combination",
+                "sv": "Alla kombinationer"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "space",
+                  "values": [
+                    2,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Pair A with every dock before starting B. Multiply rows by columns to count all pairs. These cells show possible outcomes, unlike the boat counts in the earlier table.",
+                "sv": "Para ihop A med varje brygga innan du börjar med B. Multiplicera antalet rader med antalet kolumner för att räkna paren. Rutorna visar möjliga utfall i stället för antal båtar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.pairs-card3",
+          "skill": "data.tables.pairs",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "space",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "count-matches"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Count matches",
+                "sv": "Räkna träffar"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "space",
+                  "values": [
+                    2,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each letter is equally likely and each dock is equally likely, regardless of the letter. For these equally likely pairs, probability is matching pairs divided by all pairs. For “or”, count shared cells only once.",
+                "sv": "Alla bokstäver är lika troliga och varje brygga är lika trolig oavsett bokstav. Sannolikheten är antalet passande par delat med alla lika troliga par. Vid ”eller” räknas gemensamma rutor bara en gång."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.pairs-card4",
+          "skill": "data.tables.pairs",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "space",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "A1, A2, A3 and B2 match A or dock 2. A2 counts once, so the probability is 4/6 = 2/3.",
+                "sv": "A1, A2, A3 och B2 passar för A eller brygga 2. A2 räknas en gång, så sannolikheten är 4/6 = 2/3."
+              },
+              "card": {
+                "heading": {
+                  "en": "A or dock 2",
+                  "sv": "A eller brygga 2"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "space",
+                    "values": [
+                      2,
+                      3
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.pairs-card5",
+          "skill": "data.tables.pairs",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "space",
+              "values": [
+                3,
+                3
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Three sails and three docks give 3 × 3 = 9 equally likely pairs. Dock 1 has A1, B1 and C1, giving …/9.",
+                "sv": "Tre segel och tre bryggor ger 3 × 3 = 9 lika troliga par. Brygga 1 har A1, B1 och C1, alltså …/9."
+              },
+              "card": {
+                "heading": {
+                  "en": "Add sail C",
+                  "sv": "Lägg till segel C"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "space",
+                    "values": [
+                      3,
+                      3
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.pairs-explore",
+          "skill": "data.tables.pairs",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "type": "tapReveal",
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "table",
+              "values": [
+                3,
+                2,
+                1,
+                4,
+                2,
+                3
+              ]
+            }
+          },
+          "uses": [
+            "two-labels-per-boat",
+            "a-new-game",
+            "every-combination",
+            "count-matches"
+          ],
+          "hotspots": [
+            {
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "table",
+                  "values": [
+                    3,
+                    2,
+                    1,
+                    4,
+                    2,
+                    3
+                  ]
+                }
+              },
+              "label": {
+                "en": "Count boats",
+                "sv": "Räkna båtar"
+              },
+              "reveal": {
+                "en": "One cell can contain several boats.",
+                "sv": "En ruta kan innehålla flera båtar."
+              }
+            },
+            {
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "space",
+                  "values": [
+                    2,
+                    3
+                  ]
+                }
+              },
+              "label": {
+                "en": "List possible pairs",
+                "sv": "Lista möjliga par"
+              },
+              "reveal": {
+                "en": "Each cell now names one possible result of the draw.",
+                "sv": "Varje ruta visar nu ett möjligt resultat av dragningen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.pairs-q1",
+          "skill": "data.tables.pairs",
+          "type": "check",
+          "uses": [
+            "two-labels-per-boat",
+            "a-new-game",
+            "every-combination",
+            "count-matches"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "table",
+              "values": [
+                3,
+                2,
+                1,
+                4,
+                2,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "How many boats with sail B are at dock 2 in the table?",
+              "sv": "Hur många båtar med segel B finns vid brygga 2 i tabellen?"
+            },
+            "kind": "number",
+            "answer": 2,
+            "hint": {
+              "en": "Use both labels in the table.",
+              "sv": "Använd båda rubrikerna i tabellen."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use both labels in the table.",
+              "sv": "Använd båda rubrikerna i tabellen."
+            },
+            {
+              "en": "Find the crossing of the row and column.",
+              "sv": "Leta där raden och kolumnen möts."
+            },
+            {
+              "en": "The B row and dock 2 column meet at 2 boats.",
+              "sv": "Rad B och kolumnen för brygga 2 möts vid 2 båtar."
+            }
+          ],
+          "feedback": {
+            "en": "The B row and dock 2 column meet at 2 boats.",
+            "sv": "Rad B och kolumnen för brygga 2 möts vid 2 båtar."
+          },
+          "why": "stats.pairs-card0"
+        },
+        {
+          "id": "stats.pairs-q2",
+          "skill": "data.tables.pairs",
+          "type": "check",
+          "uses": [
+            "two-labels-per-boat",
+            "a-new-game",
+            "every-combination",
+            "count-matches"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "table",
+              "values": [
+                3,
+                2,
+                1,
+                4,
+                2,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "How many boats are at dock 1 altogether in the table?",
+              "sv": "Hur många båtar finns sammanlagt vid brygga 1 i tabellen?"
+            },
+            "kind": "number",
+            "answer": 7,
+            "hint": {
+              "en": "A dock can hold boats with different sails.",
+              "sv": "En brygga kan ha båtar med olika segel."
+            }
+          },
+          "hints": [
+            {
+              "en": "A dock can hold boats with different sails.",
+              "sv": "En brygga kan ha båtar med olika segel."
+            },
+            {
+              "en": "Add down the requested column.",
+              "sv": "Addera nedåt i rätt kolumn."
+            },
+            {
+              "en": "Dock 1 has 3 + 4 = 7 boats.",
+              "sv": "Vid brygga 1 finns 3 + 4 = 7 båtar."
+            }
+          ],
+          "feedback": {
+            "en": "Dock 1 has 3 + 4 = 7 boats.",
+            "sv": "Vid brygga 1 finns 3 + 4 = 7 båtar."
+          },
+          "why": "stats.pairs-card0"
+        },
+        {
+          "id": "stats.pairs-q3",
+          "skill": "data.tables.pairs",
+          "type": "check",
+          "uses": [
+            "two-labels-per-boat",
+            "a-new-game",
+            "every-combination",
+            "count-matches"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "row",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Pair sails A and B with docks 1, 2 and 3. Which list completes the sample space after row A?",
+              "sv": "Para ihop segel A och B med bryggorna 1, 2 och 3. Vilken lista fullbordar utfallsrummet efter rad A?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "hint": {
+              "en": "Check the list for repeated pairs.",
+              "sv": "Kontrollera att varje par i din lista är unikt."
+            },
+            "options": [
+              {
+                "en": "B1, B2, B2",
+                "sv": "B1, B2 och B2"
+              },
+              {
+                "en": "B1, B2, B3",
+                "sv": "B1, B2 och B3"
+              },
+              {
+                "en": "A1, A2, A3",
+                "sv": "A1, A2 och A3"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Check the list for repeated pairs.",
+              "sv": "Kontrollera att varje par i din lista är unikt."
+            },
+            {
+              "en": "Use each dock once with the unused sail.",
+              "sv": "Kombinera det återstående seglet med varje brygga en gång."
+            },
+            {
+              "en": "B must pair with each dock once.",
+              "sv": "B måste bilda par med varje brygga en gång."
+            }
+          ],
+          "feedback": {
+            "en": "B must pair with each dock once.",
+            "sv": "B måste bilda par med varje brygga en gång."
+          },
+          "why": "stats.pairs-card2"
+        },
+        {
+          "id": "stats.pairs-q4",
+          "skill": "data.tables.pairs",
+          "type": "check",
+          "uses": [
+            "two-labels-per-boat",
+            "a-new-game",
+            "every-combination",
+            "count-matches"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "space",
+              "values": [
+                3,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Three sails and three docks are available. How many different sail and dock pairs are possible?",
+              "sv": "Det finns tre segel och tre bryggor. Hur många olika par av segel och brygga är möjliga?"
+            },
+            "kind": "number",
+            "answer": 9,
+            "hint": {
+              "en": "Pair each sail with every dock.",
+              "sv": "Varje segel kan kombineras med varje brygga."
+            }
+          },
+          "hints": [
+            {
+              "en": "Pair each sail with every dock.",
+              "sv": "Varje segel kan kombineras med varje brygga."
+            },
+            {
+              "en": "Count rows and columns, then multiply.",
+              "sv": "Räkna rader och kolumner och multiplicera sedan."
+            },
+            {
+              "en": "Three rows of three give nine different pairs.",
+              "sv": "Tre rader med tre i varje ger nio olika par."
+            }
+          ],
+          "feedback": {
+            "en": "Three rows of three give nine different pairs.",
+            "sv": "Tre rader med tre i varje ger nio olika par."
+          },
+          "why": "stats.pairs-card2"
+        },
+        {
+          "id": "stats.pairs-q5",
+          "skill": "data.tables.pairs",
+          "type": "check",
+          "uses": [
+            "two-labels-per-boat",
+            "a-new-game",
+            "every-combination",
+            "count-matches"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "space",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Each pair in the grid is equally likely. What is the probability of B and dock 3 as a fraction a/b?",
+              "sv": "Varje par i rutnätet är lika troligt. Ange sannolikheten för B och brygga 3 som ett bråk a/b."
+            },
+            "kind": "typed",
+            "hint": {
+              "en": "Both labels must match the pair.",
+              "sv": "Båda villkoren ska gälla för samma par."
+            },
+            "answers": [
+              "1/6"
+            ]
+          },
+          "hints": [
+            {
+              "en": "Both labels must match the pair.",
+              "sv": "Båda villkoren ska gälla för samma par."
+            },
+            {
+              "en": "Use the entire grid for the denominator.",
+              "sv": "Använd hela rutnätet för nämnaren."
+            },
+            {
+              "en": "Only B3 matches both labels among six pairs, giving 1/6.",
+              "sv": "Bara B3 uppfyller båda villkoren bland sex par, vilket ger 1/6."
+            }
+          ],
+          "feedback": {
+            "en": "Only B3 matches both labels among six pairs, giving 1/6.",
+            "sv": "Bara B3 uppfyller båda villkoren bland sex par, vilket ger 1/6."
+          },
+          "why": "stats.pairs-card3"
+        },
+        {
+          "id": "stats.pairs-q6",
+          "skill": "data.tables.pairs",
+          "type": "check",
+          "uses": [
+            "two-labels-per-boat",
+            "a-new-game",
+            "every-combination",
+            "count-matches"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "space",
+              "values": [
+                3,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Each pair is equally likely. What is the probability of dock 1 as a fraction a/b?",
+              "sv": "Varje par är lika troligt. Ange sannolikheten för brygga 1 som ett bråk a/b."
+            },
+            "kind": "typed",
+            "hint": {
+              "en": "More than one pair can use that dock.",
+              "sv": "Flera par kan ha samma brygga."
+            },
+            "answers": [
+              "1/3"
+            ]
+          },
+          "hints": [
+            {
+              "en": "More than one pair can use that dock.",
+              "sv": "Flera par kan ha samma brygga."
+            },
+            {
+              "en": "Count the matching column over the full grid.",
+              "sv": "Jämför antalet rutor i rätt kolumn med hela rutnätet."
+            },
+            {
+              "en": "Three of nine pairs use dock 1, giving 3/9 = 1/3.",
+              "sv": "Tre av nio par har brygga 1, vilket ger 3/9 = 1/3."
+            }
+          ],
+          "feedback": {
+            "en": "Three of nine pairs use dock 1, giving 3/9 = 1/3.",
+            "sv": "Tre av nio par har brygga 1, vilket ger 3/9 = 1/3."
+          },
+          "why": "stats.pairs-card3"
+        },
+        {
+          "id": "stats.pairs-q7",
+          "skill": "data.tables.pairs",
+          "type": "check",
+          "uses": [
+            "two-labels-per-boat",
+            "a-new-game",
+            "every-combination",
+            "count-matches"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "space",
+              "values": [
+                3,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "How many different pairs have sail C or dock 2, including both?",
+              "sv": "Hur många olika par i rutnätet har segel C eller brygga 2 eller båda?"
+            },
+            "kind": "number",
+            "answer": 5,
+            "hint": {
+              "en": "A pair may have both sail C and dock 2.",
+              "sv": "Ett par kan ha både segel C och brygga 2."
+            }
+          },
+          "hints": [
+            {
+              "en": "A pair may have both sail C and dock 2.",
+              "sv": "Ett par kan ha både segel C och brygga 2."
+            },
+            {
+              "en": "Count the row and then only new cells in the column.",
+              "sv": "Räkna raden och sedan bara nya rutor i kolumnen."
+            },
+            {
+              "en": "C1, C2, C3, A2 and B2 give five pairs.",
+              "sv": "C1, C2, C3, A2 och B2 ger fem par."
+            }
+          ],
+          "feedback": {
+            "en": "C1, C2, C3, A2 and B2 give five pairs.",
+            "sv": "C1, C2, C3, A2 och B2 ger fem par."
+          },
+          "why": "stats.pairs-card3"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "181-5",
+      "lessons": [
+        "maths.statistics-ks3.pairs.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}
