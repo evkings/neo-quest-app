@@ -1,0 +1,800 @@
+{
+  "unit": "maths.geometry-ks3.harbour-plan",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.harbour-plan.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.harbour-plan",
+      "level": 7,
+      "minutes": 16,
+      "skills": [
+        "geometry.drawing.tools"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "geometry.angles.measure"
+      ],
+      "title": {
+        "en": "Chart a sailing route",
+        "sv": "Rita en seglingsrutt"
+      },
+      "summary": {
+        "en": "Read scale drawings and clockwise bearings from north.",
+        "sv": "Tolka skalenliga ritningar och bäringar mätta medurs från norr."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.harbour-plan-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.harbour-plan-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.harbour-plan-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.harbour-plan-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.harbour-plan-card0",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "plan",
+              "values": [
+                4,
+                20
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "scale-plan"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "From paper to sea",
+                "sv": "Från papper till hav"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "plan",
+                  "values": [
+                    4,
+                    20
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A scale drawing uses the same multiplier for all lengths. The key on this harbour plan means 1 cm on paper represents 20 m at sea. Multiply the centimetres by 20 to get metres.",
+                "sv": "På en skalenlig ritning ändras alla längder med samma faktor. På hamnkartan motsvarar 1 cm på papperet 20 m till sjöss. Multiplicera antalet centimeter med 20 för att få meter."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.harbour-plan-card1",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "plan",
+              "values": [
+                3,
+                20
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "scale-back"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "From sea to paper",
+                "sv": "Från hav till papper"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "plan",
+                  "values": [
+                    3,
+                    20
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "To draw a real distance, divide the metres by the metres per centimetre. The ruler shows the length from zero to the required mark. The straight segment joins these marks.",
+                "sv": "För att rita en verklig sträcka delar du antalet meter med antalet meter per centimeter. Längden på linjalen räknas från noll till rätt markering. En rak sträcka förbinder markeringarna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.harbour-plan-card2",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bearing",
+              "values": [
+                90
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "bearing"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Face north first",
+                "sv": "Börja mot norr"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bearing",
+                  "values": [
+                    90
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A bearing is an angle measured clockwise from north at the starting point. Use three digits for north 000°, east 090°, south 180° and west 270°. The arrow shows east.",
+                "sv": "En bäring är en vinkel som mäts medurs från norr vid startpunkten. Skriv tre siffror för norr 000°, öster 090°, söder 180° och väster 270°. Pilen pekar österut."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.harbour-plan-card3",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bearing",
+              "values": [
+                225
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "reverse-bearing"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Turn for home",
+                "sv": "Vänd hemåt"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bearing",
+                  "values": [
+                    225
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A full turn is 360°. Going back along the same route changes the bearing by half a turn. Add 180° for bearings below 180°, otherwise subtract 180°.",
+                "sv": "Ett helt varv är 360°. När du åker tillbaka samma väg ändras bäringen ett halvt varv. Lägg till 180° om bäringen är under 180°, annars drar du bort 180°."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.harbour-plan-card4",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "plan",
+              "values": [
+                4,
+                20
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The buoy is 4 cm away on paper. At sea that’s 4 × 20 = 80 m. Drawing it again gives 80 ÷ 20 = 4 cm.",
+                "sv": "På kartan är det 4 cm till bojen. Det blir 4 × 20 = 80 m. Omvänt får vi 80 ÷ 20 = 4 cm."
+              },
+              "card": {
+                "heading": {
+                  "en": "Reach the buoy",
+                  "sv": "Ta dig till bojen"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "plan",
+                    "values": [
+                      4,
+                      20
+                    ],
+                    "detail": "buoy",
+                    "alt": {
+                      "en": "A boat and buoy above a four-centimetre map scale",
+                      "sv": "En båt och en boj ovanför en fyra centimeter lång skalstock"
+                    }
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.harbour-plan-card5",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bearing",
+              "values": [
+                45
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Halfway from north to east is 090° ÷ 2 = 045°. The return bearing is 45° + 180° = …",
+                "sv": "Mitt mellan norr och öster blir bäringen 090° ÷ 2 = 045°. Bäringen tillbaka är 45° + 180° = …"
+              },
+              "card": {
+                "heading": {
+                  "en": "Between north and east",
+                  "sv": "Mellan norr och öster"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "bearing",
+                    "values": [
+                      45
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.harbour-plan-explore",
+          "type": "tapReveal",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "plan",
+              "values": [
+                4,
+                20
+              ]
+            }
+          },
+          "uses": [
+            "scale-plan",
+            "scale-back",
+            "bearing",
+            "reverse-bearing"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Sail south",
+                "sv": "Segla söderut"
+              },
+              "reveal": {
+                "en": "South is half a turn clockwise from north, so its bearing is 180°.",
+                "sv": "Söder ligger ett halvt varv medurs från norr, så bäringen är 180°."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bearing",
+                  "values": [
+                    180
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Sail west",
+                "sv": "Segla västerut"
+              },
+              "reveal": {
+                "en": "Turn clockwise past east and south to reach west at 270°.",
+                "sv": "Vrid medurs förbi öster och söder för att nå väster vid 270°."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bearing",
+                  "values": [
+                    270
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.harbour-plan-q1",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "scale-plan",
+            "scale-back",
+            "bearing",
+            "reverse-bearing"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bearing",
+              "values": [
+                45
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A boat sails out on bearing 045°. What is the return bearing in degrees?",
+              "sv": "En båt seglar ut med bäringen 045°. Hur många grader är bäringen tillbaka?"
+            },
+            "kind": "number",
+            "answer": 225,
+            "hint": {
+              "en": "The arrow shows the outward bearing of the boat.",
+              "sv": "Pilen visar bäringen på vägen ut."
+            }
+          },
+          "hints": [
+            {
+              "en": "The arrow shows the outward bearing of the boat.",
+              "sv": "Pilen visar bäringen på vägen ut."
+            },
+            {
+              "en": "Turn through half a circle from the outward direction.",
+              "sv": "Vänd ett halvt varv från riktningen på utresan."
+            },
+            {
+              "en": "A half turn from 045° gives 225°.",
+              "sv": "Ett halvt varv från 045° ger 225°."
+            }
+          ],
+          "feedback": {
+            "en": "A half turn from 045° gives 225°.",
+            "sv": "Ett halvt varv från 045° ger 225°."
+          }
+        },
+        {
+          "id": "geom.harbour-plan-q2",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "scale-plan",
+            "scale-back",
+            "bearing",
+            "reverse-bearing"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "plan",
+              "values": [
+                6,
+                20
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "On a plan 1 cm represents 20 m. A route measures 6 cm. How long is it in metres?",
+              "sv": "På en karta motsvarar 1 cm i bilden 20 m. Rutten är 6 cm på kartan. Hur lång är den i meter?"
+            },
+            "kind": "number",
+            "answer": 120,
+            "hint": {
+              "en": "The plan gives a number of metres for each centimetre.",
+              "sv": "Räkna hur många meter varje centimeter motsvarar."
+            }
+          },
+          "hints": [
+            {
+              "en": "The plan gives a number of metres for each centimetre.",
+              "sv": "Räkna hur många meter varje centimeter motsvarar."
+            },
+            {
+              "en": "Count one group of metres for each centimetre.",
+              "sv": "Räkna en grupp meter för varje centimeter."
+            },
+            {
+              "en": "The route is 6 × 20 = 120 m.",
+              "sv": "Rutten är 6 × 20 = 120 m."
+            }
+          ],
+          "feedback": {
+            "en": "The route is 6 × 20 = 120 m.",
+            "sv": "Rutten är 6 × 20 = 120 m."
+          }
+        },
+        {
+          "id": "geom.harbour-plan-q3",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "scale-plan",
+            "scale-back",
+            "bearing",
+            "reverse-bearing"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "plan",
+              "values": [
+                1,
+                50
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A chart uses 1 cm for 50 m. How many centimetres should represent a 200 m pier?",
+              "sv": "På ett sjökort motsvarar 1 cm i bilden 50 m. Hur många centimeter ska en brygga på 200 m bli?"
+            },
+            "kind": "number",
+            "answer": 4,
+            "hint": {
+              "en": "Use the chart scale to divide the pier length into equal groups.",
+              "sv": "Du ska rita en mindre bild."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use the chart scale to divide the pier length into equal groups.",
+              "sv": "Du ska rita en mindre bild."
+            },
+            {
+              "en": "Count how many scale lengths fit in the real distance.",
+              "sv": "Räkna hur många gånger skalans sträcka ryms i den verkliga längden."
+            },
+            {
+              "en": "Divide 200 by 50 to draw 4 cm.",
+              "sv": "Dela 200 med 50 och rita 4 cm."
+            }
+          ],
+          "feedback": {
+            "en": "Divide 200 by 50 to draw 4 cm.",
+            "sv": "Dela 200 med 50 och rita 4 cm."
+          }
+        },
+        {
+          "id": "geom.harbour-plan-q4",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "scale-plan",
+            "scale-back",
+            "bearing",
+            "reverse-bearing"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bearing",
+              "values": [
+                90
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which three-digit bearing in degrees means due east?",
+              "sv": "Vilken tresiffrig bäring i grader betyder rakt österut?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "options": [
+              {
+                "en": "009°",
+                "sv": "009 grader"
+              },
+              {
+                "en": "090°",
+                "sv": "090 grader"
+              },
+              {
+                "en": "270°",
+                "sv": "270 grader"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Start at north.",
+              "sv": "Börja i norr."
+            },
+            {
+              "en": "Turn clockwise through a right angle and check the zeroes.",
+              "sv": "Vrid medurs en rät vinkel och kontrollera nollorna."
+            },
+            {
+              "en": "East is a quarter turn clockwise, written 090°.",
+              "sv": "Öster ligger ett kvarts varv medurs och skrivs 090°."
+            }
+          ],
+          "feedback": {
+            "en": "East is a quarter turn clockwise, written 090°.",
+            "sv": "Öster ligger ett kvarts varv medurs och skrivs 090°."
+          }
+        },
+        {
+          "id": "geom.harbour-plan-q5",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "scale-plan",
+            "scale-back",
+            "bearing",
+            "reverse-bearing"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bearing",
+              "values": [
+                270
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A buoy is due west. What is its bearing in degrees?",
+              "sv": "En boj ligger rakt västerut. Hur många grader är bäringen till bojen?"
+            },
+            "kind": "number",
+            "answer": 270,
+            "hint": {
+              "en": "Start from north even when going west.",
+              "sv": "Börja i norr även när du ska västerut."
+            }
+          },
+          "hints": [
+            {
+              "en": "Start from north even when going west.",
+              "sv": "Börja i norr även när du ska västerut."
+            },
+            {
+              "en": "Measure clockwise past south.",
+              "sv": "Mät medurs förbi söder."
+            },
+            {
+              "en": "Three clockwise quarter turns give 270°.",
+              "sv": "Tre kvartsvarv medurs ger 270°."
+            }
+          ],
+          "feedback": {
+            "en": "Three clockwise quarter turns give 270°.",
+            "sv": "Tre kvartsvarv medurs ger 270°."
+          }
+        },
+        {
+          "id": "geom.harbour-plan-q6",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "scale-plan",
+            "scale-back",
+            "bearing",
+            "reverse-bearing"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bearing",
+              "values": [
+                315
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A boat leaves on bearing 315°. Which three-digit bearing takes it straight back?",
+              "sv": "En båt åker ut med bäringen 315°. Vilken tresiffrig bäring leder rakt tillbaka?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "options": [
+              {
+                "en": "045°",
+                "sv": "045 grader"
+              },
+              {
+                "en": "225°",
+                "sv": "225 grader"
+              },
+              {
+                "en": "135°",
+                "sv": "135 grader"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "A return trip faces the opposite way.",
+              "sv": "På hemvägen åker du åt motsatt håll."
+            },
+            {
+              "en": "The outward angle exceeds a half turn, so subtract a half turn.",
+              "sv": "Vinkeln ut är större än ett halvt varv. Dra bort ett halvt varv."
+            },
+            {
+              "en": "Subtracting half a turn from 315° gives 135°.",
+              "sv": "Ett halvt varv mindre än 315° ger 135°."
+            }
+          ],
+          "feedback": {
+            "en": "Subtracting half a turn from 315° gives 135°.",
+            "sv": "Ett halvt varv mindre än 315° ger 135°."
+          }
+        },
+        {
+          "id": "geom.harbour-plan-q7",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "scale-plan",
+            "scale-back",
+            "bearing",
+            "reverse-bearing"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "plan",
+              "values": [
+                5,
+                30
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A chart uses 1 cm for 30 m. The outward route measures 5 cm. How many metres out and back?",
+              "sv": "På sjökortet motsvarar 1 cm i bilden 30 m. Utresan mäter 5 cm på kartan. Hur många meter blir det tur och retur?"
+            },
+            "kind": "number",
+            "answer": 300,
+            "hint": {
+              "en": "Count the outward route and the trip back.",
+              "sv": "Räkna med både utresan och hemresan."
+            }
+          },
+          "hints": [
+            {
+              "en": "Count the outward route and the trip back.",
+              "sv": "Räkna med både utresan och hemresan."
+            },
+            {
+              "en": "Convert the outward distance, then double it.",
+              "sv": "Räkna om sträckan ut och dubbla den sedan."
+            },
+            {
+              "en": "Twice the outward distance gives 300 m.",
+              "sv": "Dubbla sträckan ut ger 300 m."
+            }
+          ],
+          "feedback": {
+            "en": "Twice the outward distance gives 300 m.",
+            "sv": "Dubbla sträckan ut ger 300 m."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-10",
+      "lessons": [
+        "maths.geometry-ks3.harbour-plan.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}
