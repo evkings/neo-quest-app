@@ -1,0 +1,875 @@
+{
+  "unit": "maths.geometry-ks3.bisectors",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.bisectors.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.bisectors",
+      "level": 7,
+      "minutes": 16,
+      "skills": [
+        "geometry.drawing.tools"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "geometry.angles.measure"
+      ],
+      "title": {
+        "en": "Build a bisector",
+        "sv": "Dela mitt itu"
+      },
+      "summary": {
+        "en": "Construct perpendicular and angle bisectors with a ruler and compasses.",
+        "sv": "Konstruera mittpunktsnormaler och bisektriser med linjal och passare."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.bisectors-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.bisectors-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.bisectors-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.bisectors-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.bisectors-card0",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "compasses"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Set the opening",
+                "sv": "Ställ in passaren"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bisect",
+                  "values": [
+                    1,
+                    1
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The straight part from A to B is a line segment. Compasses draw circular arcs at a fixed distance from their point. From A draw arcs above and below, opening wider than half of AB.",
+                "sv": "Den raka linjen mellan A och B kallas sträckan AB. En passare ritar cirkelbågar på samma avstånd från spetsen. Öppna passaren mer än halva sträckan AB och rita bågar ovanför och nedanför med spetsen i A."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.bisectors-card1",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                2
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "perpendicular-bisector"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Keep the opening",
+                "sv": "Behåll öppningen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bisect",
+                  "values": [
+                    1,
+                    2
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Move the point to B without changing the opening. Draw arcs again to cross the first ones at P and Q. Both crossings are equally far from A and B.",
+                "sv": "Flytta spetsen till B utan att ändra öppningen. Rita nya bågar som skär de första i P och Q. Båda skärningspunkterna ligger lika långt från A som från B."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.bisectors-card2",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "shortest"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Join the crossings",
+                "sv": "Förbind skärningspunkterna"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bisect",
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A straight line passes through P and Q. This perpendicular bisector cuts AB at its midpoint M at 90°. PM is the shortest distance from P to the line AB because it meets it at a right angle.",
+                "sv": "En rät linje går genom P och Q. Den här mittpunktsnormalen skär AB i mittpunkten M i 90°. PM är kortaste vägen från P till linjen AB eftersom den är vinkelrät mot AB."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.bisectors-card3",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "angle-bisector"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Split an angle",
+                "sv": "Dela en vinkel"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bisect",
+                  "values": [
+                    2,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An angle bisector makes two equal angles. From corner O draw one arc cutting both arms at A and B. Draw equal arcs from A and B meeting inside at P, then join O to P.",
+                "sv": "En bisektris delar en vinkel i två lika stora vinklar. Rita en båge från hörnet O som skär vinkelbenen i A och B. Rita lika stora bågar från A och B som möts i P och dra OP."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.bisectors-card4",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                3
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "A rail AB is 12 m long. Joining P and Q finds M, so AM = MB = 12 ÷ 2 = 6 m.",
+                "sv": "Räcket AB är 12 m långt. Linjen genom P och Q ger mittpunkten M, så AM = MB = 12 ÷ 2 = 6 m."
+              },
+              "card": {
+                "heading": {
+                  "en": "Centre a skate rail",
+                  "sv": "Hitta mitten av räcket"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "bisect",
+                    "values": [
+                      1,
+                      3
+                    ],
+                    "detail": "rail",
+                    "alt": {
+                      "en": "A 12 m rail with two 6 m sections meeting at M",
+                      "sv": "Ett 12 m långt räcke. Två delar på 6 m möts vid M."
+                    }
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.bisectors-card5",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "OP bisects a 90° angle. Each smaller angle is 90° ÷ 2 = …",
+                "sv": "OP delar en vinkel på 90° mitt itu. Varje mindre vinkel är 90° ÷ 2 = …"
+              },
+              "card": {
+                "heading": {
+                  "en": "Split a right angle",
+                  "sv": "Dela en rät vinkel"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "bisect",
+                    "values": [
+                      2,
+                      3
+                    ],
+                    "detail": "halves",
+                    "alt": {
+                      "en": "A right angle at O divided by OP into two unlabelled angles",
+                      "sv": "En rät vinkel vid O delas av OP i två vinklar utan gradtal"
+                    }
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.bisectors-explore",
+          "type": "tapReveal",
+          "skill": "geometry.drawing.tools",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                1
+              ]
+            }
+          },
+          "uses": [
+            "compasses",
+            "perpendicular-bisector",
+            "shortest",
+            "angle-bisector"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Arc from O",
+                "sv": "Båge från O"
+              },
+              "reveal": {
+                "en": "The first arc marks equal distances OA and OB.",
+                "sv": "Den första bågen ger lika långa sträckor OA och OB."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bisect",
+                  "values": [
+                    2,
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Arcs from A and B",
+                "sv": "Bågar från A och B"
+              },
+              "reveal": {
+                "en": "The two arcs meet at P. A ruler can now connect O to P.",
+                "sv": "Bågarna möts i P. Nu kan du dra en linje från O till P med linjalen."
+              },
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "bisect",
+                  "values": [
+                    2,
+                    2
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.bisectors-q1",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "compasses",
+            "perpendicular-bisector",
+            "shortest",
+            "angle-bisector"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                2,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "OP bisects a right angle of 90°. How many degrees is each new angle?",
+              "sv": "OP delar en rät vinkel på 90° mitt itu. Hur många grader är varje ny vinkel?"
+            },
+            "kind": "number",
+            "answer": 45,
+            "hint": {
+              "en": "Divide the right angle into equal parts.",
+              "sv": "Dela den räta vinkeln i lika stora delar."
+            }
+          },
+          "hints": [
+            {
+              "en": "Divide the right angle into equal parts.",
+              "sv": "Dela den räta vinkeln i lika stora delar."
+            },
+            {
+              "en": "Share the original angle equally.",
+              "sv": "Dela den ursprungliga vinkeln lika."
+            },
+            {
+              "en": "Half a right angle is 45°.",
+              "sv": "En halv rät vinkel är 45°."
+            }
+          ],
+          "feedback": {
+            "en": "Half a right angle is 45°.",
+            "sv": "En halv rät vinkel är 45°."
+          }
+        },
+        {
+          "id": "geom.bisectors-q2",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "compasses",
+            "perpendicular-bisector",
+            "shortest",
+            "angle-bisector"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                1
+              ],
+              "detail": "AB",
+              "alt": {
+                "en": "A segment with endpoints A and B",
+                "sv": "En sträcka med ändpunkterna A och B"
+              }
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Order the steps for the perpendicular bisector of AB. Start at A.",
+              "sv": "Ordna stegen för att konstruera mittpunktsnormalen till AB. Börja i A."
+            },
+            "kind": "drag",
+            "items": [
+              {
+                "en": "Repeat from B with the same opening",
+                "sv": "Upprepa från B med samma öppning"
+              },
+              {
+                "en": "Join the two crossings with a ruler",
+                "sv": "Dra en linje genom skärningspunkterna"
+              },
+              {
+                "en": "Draw arcs from A wider than half AB",
+                "sv": "Rita bågar från A med radie större än halva AB"
+              }
+            ],
+            "order": [
+              2,
+              0,
+              1
+            ]
+          },
+          "hints": [
+            {
+              "en": "What has to exist before you use the ruler?",
+              "sv": "Vad måste finnas innan du använder linjalen?"
+            },
+            {
+              "en": "Keep the compass width fixed as you change ends.",
+              "sv": "Behåll passarens öppning när du byter ändpunkt."
+            },
+            {
+              "en": "Equal arcs from both endpoints give the two points for the ruler.",
+              "sv": "Lika stora bågar från båda ändpunkterna ger två punkter att lägga linjalen längs."
+            }
+          ],
+          "feedback": {
+            "en": "Equal arcs from both endpoints give the two points for the ruler.",
+            "sv": "Lika stora bågar från båda ändpunkterna ger två punkter att lägga linjalen längs."
+          }
+        },
+        {
+          "id": "geom.bisectors-q3",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "compasses",
+            "perpendicular-bisector",
+            "shortest",
+            "angle-bisector"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                2
+              ],
+              "detail": "radii",
+              "alt": {
+                "en": "Dashed segments from A and B to the intersection of two arcs",
+                "sv": "Streckade sträckor från A och B till bågarnas skärningspunkt"
+              }
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Why use the same compass opening at A and B for a perpendicular bisector?",
+              "sv": "Varför behåller du passarens öppning vid A och B när du konstruerar en mittpunktsnormal?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "options": [
+              {
+                "en": "To make AB longer",
+                "sv": "För att göra AB längre"
+              },
+              {
+                "en": "To make P equally far from both ends",
+                "sv": "För att P ska ligga lika långt från båda ändarna"
+              },
+              {
+                "en": "To put P on AB",
+                "sv": "För att P ska hamna på AB"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Think about what the opening measures.",
+              "sv": "Tänk på vad öppningen mäter."
+            },
+            {
+              "en": "Compare the distances from the two compass points to one crossing.",
+              "sv": "Jämför avstånden från de två ändpunkterna till samma skärningspunkt."
+            },
+            {
+              "en": "Matching radii make PA and PB equal.",
+              "sv": "Lika långa radier gör PA och PB lika långa."
+            }
+          ],
+          "feedback": {
+            "en": "Matching radii make PA and PB equal.",
+            "sv": "Lika långa radier gör PA och PB lika långa."
+          }
+        },
+        {
+          "id": "geom.bisectors-q4",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "compasses",
+            "perpendicular-bisector",
+            "shortest",
+            "angle-bisector"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                3
+              ],
+              "detail": "segment",
+              "alt": {
+                "en": "A 14 cm segment with M marked between A and B",
+                "sv": "En 14 cm lång sträcka med M markerad mellan A och B"
+              }
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "The perpendicular bisector meets a 14 cm segment AB at M. How long is AM in cm?",
+              "sv": "Mittpunktsnormalen skär sträckan AB i M. AB är 14 cm. Hur lång är AM i cm?"
+            },
+            "kind": "number",
+            "answer": 7,
+            "hint": {
+              "en": "Check what a bisector does to the segment length.",
+              "sv": "Tänk på hur mittpunktsnormalen delar sträckan."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check what a bisector does to the segment length.",
+              "sv": "Tänk på hur mittpunktsnormalen delar sträckan."
+            },
+            {
+              "en": "The two pieces must have equal lengths.",
+              "sv": "Båda delarna ska vara lika långa."
+            },
+            {
+              "en": "Half of 14 cm gives AM = 7 cm.",
+              "sv": "Hälften av 14 cm ger AM = 7 cm."
+            }
+          ],
+          "feedback": {
+            "en": "Half of 14 cm gives AM = 7 cm.",
+            "sv": "Hälften av 14 cm ger AM = 7 cm."
+          }
+        },
+        {
+          "id": "geom.bisectors-q5",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "compasses",
+            "perpendicular-bisector",
+            "shortest",
+            "angle-bisector"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                2,
+                1
+              ],
+              "detail": "vertex",
+              "alt": {
+                "en": "Two rays meeting at O",
+                "sv": "Två strålar som möts i O"
+              }
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Order the steps to bisect an angle at O using compasses and a ruler.",
+              "sv": "Ordna stegen för att dela vinkeln vid O mitt itu med passare och linjal."
+            },
+            "kind": "drag",
+            "items": [
+              {
+                "en": "Draw the line from O through P",
+                "sv": "Dra linjen från O genom P"
+              },
+              {
+                "en": "Mark A and B with one arc from O",
+                "sv": "Markera A och B med en båge från O"
+              },
+              {
+                "en": "Cross equal arcs from A and B at P",
+                "sv": "Låt lika stora bågar från A och B mötas i P"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          "hints": [
+            {
+              "en": "Check which points you already have.",
+              "sv": "Kontrollera vilka punkter du redan har."
+            },
+            {
+              "en": "A point must be marked before it can guide the next stroke.",
+              "sv": "En punkt måste vara markerad innan den kan styra nästa drag."
+            },
+            {
+              "en": "Mark the arms, find the crossing, then join it to the corner.",
+              "sv": "Markera vinkelbenen, hitta skärningspunkten och dra en linje till hörnet."
+            }
+          ],
+          "feedback": {
+            "en": "Mark the arms, find the crossing, then join it to the corner.",
+            "sv": "Markera vinkelbenen, hitta skärningspunkten och dra en linje till hörnet."
+          }
+        },
+        {
+          "id": "geom.bisectors-q6",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "compasses",
+            "perpendicular-bisector",
+            "shortest",
+            "angle-bisector"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                3
+              ],
+              "detail": "distances",
+              "alt": {
+                "en": "Several segments from P to the line AB",
+                "sv": "Flera sträckor från P till linjen AB"
+              }
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "PM meets AB at a right angle. Which segment is shortest from P to the line AB?",
+              "sv": "PM möter AB i rät vinkel. Vilken sträcka är kortast från P till linjen AB?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "options": [
+              {
+                "en": "Segment PA",
+                "sv": "Sträckan PA"
+              },
+              {
+                "en": "Segment PB",
+                "sv": "Sträckan PB"
+              },
+              {
+                "en": "Segment PM",
+                "sv": "Sträckan PM"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Look for the right-angle marker.",
+              "sv": "Leta efter markeringen för rät vinkel."
+            },
+            {
+              "en": "A sloping route adds sideways travel.",
+              "sv": "En sned väg går också en bit i sidled."
+            },
+            {
+              "en": "PM goes straight to the line at a right angle.",
+              "sv": "PM går vinkelrätt mot linjen och är därför kortast."
+            }
+          ],
+          "feedback": {
+            "en": "PM goes straight to the line at a right angle.",
+            "sv": "PM går vinkelrätt mot linjen och är därför kortast."
+          }
+        },
+        {
+          "id": "geom.bisectors-q7",
+          "skill": "geometry.drawing.tools",
+          "type": "check",
+          "uses": [
+            "compasses",
+            "perpendicular-bisector",
+            "shortest",
+            "angle-bisector"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "bisect",
+              "values": [
+                1,
+                3
+              ],
+              "detail": "crossing",
+              "alt": {
+                "en": "Two lines crossing at M with an unknown angle marked",
+                "sv": "Två linjer som korsas vid M med en okänd vinkel markerad"
+              }
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "How many degrees is the angle between a segment and its perpendicular bisector?",
+              "sv": "Hur många grader är vinkeln mellan en sträcka och dess mittpunktsnormal?"
+            },
+            "kind": "number",
+            "answer": 90,
+            "hint": {
+              "en": "Look for a square corner where the perpendicular bisector crosses the segment.",
+              "sv": "Leta efter en rät vinkel där linjerna möts."
+            }
+          },
+          "hints": [
+            {
+              "en": "Look for a square corner where the perpendicular bisector crosses the segment.",
+              "sv": "Leta efter en rät vinkel där linjerna möts."
+            },
+            {
+              "en": "Recall what perpendicular means.",
+              "sv": "Tänk på vad vinkelrät betyder."
+            },
+            {
+              "en": "A perpendicular crossing makes a right angle of 90°.",
+              "sv": "En vinkelrät skärning bildar en rät vinkel på 90°."
+            }
+          ],
+          "feedback": {
+            "en": "A perpendicular crossing makes a right angle of 90°.",
+            "sv": "En vinkelrät skärning bildar en rät vinkel på 90°."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-7",
+      "lessons": [
+        "maths.geometry-ks3.bisectors.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

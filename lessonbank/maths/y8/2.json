@@ -44,7 +44,7 @@
   ],
   "review": {
     "verdict": "approved",
-    "digest": "7c6cd178c81294cac632a0744a3c4eff0c66e308cf42691a0d7aef966bea330f"
+    "digest": "893a4b0107b7b9ca8254c256d19acb443471b06186f3c48106a3c23d1effcfcd"
   },
   "content": {
     "slug": "securing-understanding-of-rounding",
@@ -53,157 +53,160 @@
       "Vilket kan mätvärdet ha varit?"
     ],
     "term": [
-      "Degree of accuracy",
-      "Noggrannhet"
+      "How much detail?",
+      "Hur mycket behöver vi veta?"
     ],
     "definition": [
-      "The degree of accuracy describes how precisely a value is given, for example to the nearest metre.",
-      "Noggrannheten anger hur exakt ett värde anges, till exempel till närmaste meter."
+      "Rounding makes a measurement easier to use. The step size tells you how precise the answer is. Smaller steps show more detail. A millimetre helps when cutting ribbon. A kilometre can be enough for a long trip.",
+      "Avrundning gör ett mått lättare att använda. Stegets storlek visar hur exakt måttet anges. Mindre steg ger fler detaljer. När du klipper band kan en millimeter spela roll. För en lång resa kan hela kilometer räcka."
     ],
     "idea": [
-      "For positive measurements, go half a rounding unit below and above the reported value. Include the lower end and exclude the upper end because ties round up. Choose smaller units for finer detail. Final zeros alone cannot tell you the rounding unit. 1 m = 100 cm and 1 cm = 10 mm.",
-      "Gå en halv avrundningsenhet åt varje håll från det angivna positiva värdet. Ta med den nedre gränsen men uteslut den övre eftersom mittpunkter avrundas uppåt. Mindre enheter ger fler detaljer. Slutnollor avslöjar inte säkert avrundningsenheten. 1 m = 100 cm och 1 cm = 10 mm."
+      "A path measures 596 m. Rounding gives 600 m (10 m steps) or 600 m (100 m steps). 596 m is only 4 m from 600 m. The two zeros alone cannot tell you the step size. To check a guess about the original length, round your guess. Halfway between two marks, round up.",
+      "En stig är 596 m lång. Avrundning ger 600 m (steg på 10 m) eller 600 m (steg på 100 m). Det är bara 4 m från 596 m till 600 m. De två nollorna visar inte hur stort steget är. Gissa hur lång stigen var och avrunda för att se om gissningen passar. Mitt emellan två streck avrundar du uppåt."
     ],
     "example": [
-      "A walk rounds to 600 m to the nearest 100 m. Half of 100 is 50. Include 550 m but exclude 650 m, which rounds to 700 m. For 6 m to the nearest metre, halve 1 m to get 0.5 m. Include 5.5 m but exclude 6.5 m. Both 42 mm and 43 mm round to 4 cm. Millimetres show the difference.",
-      "En sträcka avrundas till 600 m till närmaste hundratal meter. Hälften av 100 är 50. Ta med 550 m men uteslut 650 m som ger 700 m. För 6 m till närmaste meter är halva steget 0,5 m. Ta med 5,5 m men uteslut 6,5 m. Både 42 mm och 43 mm avrundas till 4 cm. Millimeter visar skillnaden."
+      "Which lengths round to 600 m in steps of 100 m? Go half a step each way. Half of 100 m is 50 m. Start at 550 m, which rounds up to 600 m. Stop before 650 m, which rounds up to 700 m. For 6 m to the nearest metre, half a step is 0.5 m. Start at 5.5 m and stop before 6.5 m.",
+      "Vilka längder blir 600 m med steg på 100 m? Gå ett halvt steg åt varje håll. Hälften av 100 m är 50 m. Börja vid 550 m som avrundas uppåt till 600 m. Stanna före 650 m som blir 700 m. För 6 m avrundat till närmaste meter är ett halvt steg 0,5 m. Börja vid 5,5 m och stanna före 6,5 m."
     ],
     "questions": [
       [
-        "A measurement rounds to 80 cm to the nearest 10 cm. Which original value is possible?",
-        "Ett mått avrundas till 80 cm med noggrannheten 10 cm. Vilket ursprungligt värde är möjligt?",
-        "75 cm",
-        "75 cm",
+        "A board is 90 cm to the nearest 10 cm. Which length could the board be?",
+        "En bräda är 90 cm avrundat till närmaste tiotal centimeter. Hur lång kan brädan vara?",
         "85 cm",
         "85 cm",
-        "74 cm",
-        "74 cm",
-        "Half a step is 5 cm. Values from 75 cm up to but excluding 85 cm work.",
-        "Ett halvt steg är 5 cm. Värden från och med 75 cm men under 85 cm fungerar."
+        "95 cm",
+        "95 cm",
+        "84 cm",
+        "84 cm",
+        "Half a step is 5 cm. Start at 85 cm and stop before 95 cm.",
+        "Ett halvt steg är 5 cm. Börja vid 85 cm och stanna före 95 cm."
       ],
       [
-        "A route map gives 300 km to the nearest 100 km. Which distance could the map describe?",
-        "En karta anger 300 km avrundat till närmaste hundratal kilometer. Vilken sträcka kan kartan visa?",
-        "340 km",
-        "340 km",
-        "350 km",
-        "350 km",
-        "240 km",
-        "240 km",
-        "340 km falls below the 350 km cutoff and above 250 km.",
-        "340 km ligger under gränsen 350 km och över 250 km."
+        "A trip is 800 km to the nearest 100 km. Which distance fits?",
+        "En resa är 800 km avrundat till närmaste hundratal kilometer. Vilken sträcka passar?",
+        "847 km",
+        "847 km",
+        "850 km",
+        "850 km",
+        "749 km",
+        "749 km",
+        "847 km is closer to 800 km than to 900 km. At 850 km we round up to 900 km.",
+        "847 km ligger närmare 800 km än 900 km. Vid 850 km avrundar vi uppåt till 900 km."
       ],
       [
-        "A path measures 14 m to the nearest metre. What is the shortest possible length?",
-        "En stig är 14 m avrundat till närmaste meter. Hur kort kan stigen vara?",
-        "13.5 m",
-        "13,5 m",
-        "13.4 m",
-        "13,4 m",
-        "13.9 m",
-        "13,9 m",
-        "The lower endpoint is half a metre under 14 m and is included.",
-        "Den nedre gränsen ligger en halv meter under 14 m och ingår."
+        "A rope is 12 m to the nearest metre. What is the shortest possible length?",
+        "Ett rep är 12 m avrundat till närmaste meter. Vilken är den kortaste möjliga längden?",
+        "11.5 m",
+        "11,5 m",
+        "11.4 m",
+        "11,4 m",
+        "12.5 m",
+        "12,5 m",
+        "Go back half a metre from 12 m. Exactly 11.5 m rounds up to 12 m.",
+        "Gå en halv meter bakåt från 12 m. Precis 11,5 m avrundas uppåt till 12 m."
       ],
       [
-        "A parcel weighs 1200 g to the nearest 100 g. Which mass is just outside the range at its upper end?",
-        "Ett paket väger 1200 g avrundat till närmaste hundratal gram. Vilken vikt ligger precis utanför intervallets övre gräns?",
-        "1250 g",
-        "1250 g",
-        "1249 g",
-        "1249 g",
-        "1150 g",
-        "1150 g",
-        "The upper endpoint rounds up to 1300 g.",
-        "Den övre gränsen avrundas uppåt till 1300 g."
+        "A bag weighs 700 g to the nearest 100 g. Which weight is too heavy to fit?",
+        "En påse väger 700 g avrundat till närmaste hundratal gram. Vilken vikt är för hög för att passa?",
+        "750 g",
+        "750 g",
+        "749 g",
+        "749 g",
+        "650 g",
+        "650 g",
+        "750 g is halfway to 800 g, so we round up to 800 g.",
+        "750 g ligger mitt emellan 700 g och 800 g. Vi avrundar uppåt till 800 g."
       ],
       [
-        "A bottle label shows 50 ml to the nearest 10 ml. What is the least possible volume?",
-        "En flaska är märkt med 50 ml avrundat till närmaste tiotal milliliter. Vilken är minsta möjliga volym?",
-        "45 ml",
-        "45 ml",
-        "55 ml",
-        "55 ml",
-        "44 ml",
-        "44 ml",
-        "The lower limit counts. Subtract 5 ml from 50 ml.",
-        "Den nedre gränsen ingår. Dra bort 5 ml från 50 ml."
+        "A walk is 3 000 m to the nearest 1 000 m. Which distance rounds to a different number?",
+        "En promenad är 3 000 m avrundat till närmaste tusental meter. Vilken sträcka ger ett annat tal efter avrundning?",
+        "2 490 m",
+        "2 490 m",
+        "2 500 m",
+        "2 500 m",
+        "3 490 m",
+        "3 490 m",
+        "Half a step is 500 m. The distances start at 2 500 m, so 2 490 m rounds to 2 000 m.",
+        "Ett halvt steg är 500 m. Sträckorna börjar vid 2 500 m, så 2 490 m avrundas till 2 000 m."
       ],
       [
-        "Which pair of masses both round to 9 kg to the nearest kilogram?",
-        "Vilka två vikter avrundas båda till 9 kg vid avrundning till närmaste kilogram?",
-        "8.5 kg and 9.4 kg",
-        "8,5 kg och 9,4 kg",
-        "8.4 kg and 9.4 kg",
-        "8,4 kg och 9,4 kg",
-        "8.5 kg and 9.5 kg",
-        "8,5 kg och 9,5 kg",
-        "Start at 8.5 kg and stop just short of 9.5 kg.",
-        "Börja vid 8,5 kg och stanna strax före 9,5 kg."
+        "Which two lengths both round to 8 m to the nearest metre?",
+        "Vilka två längder blir båda 8 m avrundat till närmaste meter?",
+        "7.5 m and 8.4 m",
+        "7,5 m och 8,4 m",
+        "7.4 m and 8.4 m",
+        "7,4 m och 8,4 m",
+        "7.5 m and 8.5 m",
+        "7,5 m och 8,5 m",
+        "Start at 7.5 m. Stop before 8.5 m because 8.5 m rounds to 9 m.",
+        "Börja vid 7,5 m. Stanna före 8,5 m eftersom 8,5 m avrundas till 9 m."
       ],
       [
-        "Which rounding unit gives the most detail for a pencil length?",
-        "Vilken avrundningsenhet ger störst noggrannhet för en pennas längd?",
+        "Which step shows the most detail when measuring a strip of paper?",
+        "Vilket steg ger flest detaljer när du mäter en pappersremsa?",
         "1 mm",
         "1 mm",
         "1 cm",
         "1 cm",
         "1 m",
         "1 m",
-        "A millimetre is the smallest of these units.",
-        "En millimeter är minst av enheterna."
+        "A millimetre is the smallest step here. Two strips can differ by just a millimetre.",
+        "En millimeter är det minsta steget här. Två remsor kan skilja sig åt med bara en millimeter."
       ],
       [
-        "What rounding unit can be inferred from the number 400 alone?",
-        "Vilken avrundningsenhet kan du avgöra enbart av talet 400?",
-        "Cannot be determined",
-        "Går inte att avgöra",
-        "Definitely 100",
-        "Säkert 100",
-        "Definitely 10",
-        "Säkert 10",
-        "The value 400 could even be exact.",
-        "Värdet 400 kan till och med vara exakt."
+        "A 797 m walk was rounded to 800 m. Which step sizes could give that answer?",
+        "En promenad på 797 m avrundades till 800 m. Vilka steg kan ge det svaret?",
+        "Both 10 m and 100 m",
+        "Både 10 m och 100 m",
+        "Only 100 m",
+        "Bara 100 m",
+        "Only 10 m",
+        "Bara 10 m",
+        "797 m is only 3 m from 800 m. Both steps work, so the two zeros cannot tell us which was used.",
+        "Det är bara 3 m från 797 m till 800 m. Båda stegen fungerar, så nollorna visar inte vilket steg som användes.",
+        "Try 10 m steps too. 797 m is closer to 800 m than to 790 m.",
+        "Prova också steg på 10 m. 797 m ligger närmare 800 m än 790 m.",
+        "Try 100 m steps too. 797 m is closer to 800 m than to 700 m.",
+        "Prova också steg på 100 m. 797 m ligger närmare 800 m än 700 m."
       ]
     ],
     "uses": [
       [
-        "half a rounding unit",
-        "lower end",
-        "upper end"
+        "half a step each way",
+        "round your guess",
+        "round up"
       ],
       [
-        "half a rounding unit",
-        "lower end",
-        "upper end"
+        "half a step each way",
+        "round your guess",
+        "round up"
       ],
       [
-        "half a rounding unit",
-        "lower end",
-        "upper end"
+        "half a step each way",
+        "round your guess",
+        "round up"
       ],
       [
-        "half a rounding unit",
-        "lower end",
-        "upper end"
+        "half a step each way",
+        "round your guess",
+        "round up"
       ],
       [
-        "half a rounding unit",
-        "lower end",
-        "upper end"
+        "half a step each way",
+        "round your guess",
+        "round up"
       ],
       [
-        "half a rounding unit",
-        "lower end",
-        "upper end"
+        "half a step each way",
+        "round your guess",
+        "round up"
       ],
       [
-        "smaller units",
-        "1 cm = 10 mm",
-        "1 m = 100 cm"
+        "smaller steps"
       ],
       [
-        "final zeros"
+        "two zeros alone",
+        "10 m steps"
       ]
     ]
   }
