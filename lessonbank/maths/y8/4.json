@@ -46,7 +46,7 @@
   ],
   "review": {
     "verdict": "approved",
-    "digest": "6cb86a5aee99af40ca79ec131490978fe3cd0eb4c0297338ccd22d62c02003aa"
+    "digest": "9315d7019de7a6795439fd9ccadce39d989b5c734dfa89411d3a4409e6fde42b"
   },
   "content": {
     "slug": "rounding-to-any-number-of-decimal-places",
@@ -55,20 +55,20 @@
       "Välj antal decimaler"
     ],
     "term": [
-      "Rounding unit",
-      "Avrundningsenhet"
+      "How big is one step?",
+      "Hur stort är ett steg?"
     ],
     "definition": [
-      "The rounding unit is the value of one step at the last place kept. Count decimal places up to and including the 1 in the rounding unit.",
-      "Avrundningsenheten är värdet av ett steg på den sista plats du behåller. Räkna decimalerna till och med ettan i avrundningsenheten."
+      "A step of 0.01 means two decimal places. Count to the 1 after the point. In 0.001 you count three places. Keep the requested digits after the point, even final zeros.",
+      "Ett steg på 0,01 betyder två decimaler. Räkna till ettan efter kommatecknet. I 0,001 räknar du tre platser. Behåll så många decimaler som behövs, även nollor på slutet."
     ],
     "idea": [
-      "Keep the requested digits after the point, including final zeros. Check the next original digit directly. Never round in stages. For 5 or more, raise the last kept digit by one. Carry through nines. Positive results cover half a unit each way, including only the lower endpoint.",
-      "Behåll önskat antal decimaler, även slutnollor. Läs nästa ursprungliga siffra direkt. Avrunda aldrig i flera steg. Vid minst 5 höjer du sista behållna siffran med ett. Växla vid nior. För positiva resultat går intervallet en halv enhet åt varje håll. Bara den nedre gränsen ingår."
+      "Check the next original digit just once. At 5 or more, raise the last kept digit. Carry through nines. To four places, 3.199956 becomes 3.2000. To two places, 1.2949 becomes 1.29 because the next digit is 4.",
+      "Titta bara en gång på nästa siffra i ursprungstalet. Vid 5 eller mer höjer du sista siffran du behåller. Gå vidare förbi niorna. Med fyra decimaler blir 3,199956 till 3,2000. Med två decimaler blir 1,2949 till 1,29 eftersom nästa siffra är 4."
     ],
     "example": [
-      "In 0.01 the 1 is two places after the point. In 1.2949 the third digit 4 gives 1.29. Subtract half the step for the lower endpoint. 1.29 − 0.005 = 1.285. Add half for the upper endpoint. 1.29 + 0.005 = 1.295. To four places, the fifth digit 5 in 3.199956 carries through three nines to give 3.2000.",
-      "I 0,01 står ettan som andra decimal. I 1,2949 ger fyran 1,29. Dra bort halva steget för nedre gränsen. 1,29 − 0,005 = 1,285. Lägg till halva steget för övre gränsen. 1,29 + 0,005 = 1,295. I 3,199956 gör femte decimalen 5 att tre nior växlas. Med fyra decimaler blir det 3,2000."
+      "Which numbers round to 1.29? Half a step is 0.005. Subtract half a step to find the start. Include 1.29 − 0.005 = 1.285. Add half a step to find the end. Stop before 1.29 + 0.005 = 1.295 because that rounds up to 1.30.",
+      "Vilka tal avrundas till 1,29? Ett halvt steg är 0,005. Dra bort ett halvt steg för att hitta början. Ta med 1,29 − 0,005 = 1,285. Lägg till ett halvt steg för att hitta slutet. Stanna före 1,29 + 0,005 = 1,295 som avrundas uppåt till 1,30."
     ],
     "questions": [
       [
@@ -152,8 +152,8 @@
         "4,50 m",
         "4.59 m",
         "4,59 m",
-        "Go half a step of 0.1 m down from 4.6 m.",
-        "Gå ett halvt steg på 0,1 m nedåt från 4,6 m."
+        "One step is 0.1 m. Go back half a step from 4.6 m to reach 4.55 m.",
+        "Ett steg är 0,1 m. Gå ett halvt steg bakåt från 4,6 m till 4,55 m."
       ],
       [
         "Which reading rounds to 6.24 at two decimal places?",
@@ -194,18 +194,14 @@
         "final zeros"
       ],
       [
-        "count decimal places up to and including the 1 in the rounding unit"
+        "count to the 1"
       ],
       [
-        "lower endpoint",
-        "rounding unit",
-        "subtract half the step"
+        "subtract half a step",
+        "include"
       ],
       [
-        "rounding unit",
-        "subtract half the step for the lower endpoint",
-        "add half for the upper endpoint",
-        "including only the lower endpoint",
+        "stop before",
         "next original digit"
       ]
     ]

@@ -47,7 +47,7 @@
   ],
   "review": {
     "verdict": "approved",
-    "digest": "da951f36cf7555e76141c88e727add1a81419cecaa079f1de48372123966fa45"
+    "digest": "e3d00d45a31c7930ed0b9e4939d7ce23a75487de08bb543d46871f4908628945"
   },
   "content": {
     "slug": "place-value-in-decimals",
@@ -56,20 +56,20 @@
       "Läs av decimalernas positionsvärden"
     ],
     "term": [
-      "Decimal place value",
-      "Positionsvärde i decimaltal"
+      "What is the digit worth?",
+      "Vad är siffran värd?"
     ],
     "definition": [
-      "Decimal place value depends on position. An exponent is the raised number in a power. In 10⁻ⁿ, n counts steps right from ones. The ones digit sits immediately before the decimal point.",
-      "Positionsvärdet i ett decimaltal beror på siffrans plats. En exponent är det upphöjda talet i en potens. I 10⁻ⁿ anger n antalet steg åt höger från entalen. Entalssiffran står precis före kommatecknet."
+      "The ones digit sits just before the decimal point under 10⁰. To the right, the little raised number with a minus sign counts steps. Read tenths as 10⁻¹ = 1/10, hundredths as 10⁻² = 1/100 and thousandths as 10⁻³ = 1/1000.",
+      "Entalssiffran står precis före kommatecknet under 10⁰. Åt höger räknar den lilla upphöjda siffran med minustecken stegen. Läs tiondelar som 10⁻¹ = 1/10, hundradelar som 10⁻² = 1/100 och tusendelar som 10⁻³ = 1/1000."
     ],
     "idea": [
-      "Ones have heading 10⁰. Go right through tenths, hundredths and thousandths. Each step lowers the exponent by one. For 10⁻ⁿ write 1 over a 1 followed by n zeros. Multiply the digit by the heading. A zero holds an empty place. Combine place values by adding them.",
-      "Ental har rubriken 10⁰. Gå åt höger genom tiondelar, hundradelar och tusendelar. Varje steg sänker exponenten med ett. För 10⁻ⁿ skriver du 1 delat med en etta följd av n nollor. Multiplicera siffran med positionsvärdet. Noll markerar en tom plats. Addera positionsvärdena för att få talet."
+      "Multiply the digit by the column value. In 6.037 a zero holds the empty tenths place. Count two steps to 3 hundredths. At three steps, 7 × 1/1000 = 0.007. Add the parts to get 6 + 0.03 + 0.007.",
+      "Multiplicera siffran med kolumnens värde. I 6,037 håller nollan platsen för tiondelar. Räkna två steg till 3 hundradelar. Vid tre steg får du 7 × 1/1000 = 0,007. Lägg ihop delarna så får du 6 + 0,03 + 0,007."
     ],
     "example": [
-      "In 6.037, combine 6 ones, 3 hundredths and 7 thousandths. Since 7 × 1/1000 = 7/1000 = 0.007, the sum is 6 + 0.03 + 0.007. Four steps right of ones give 10⁻⁴ = 1/10000 = 0.0001. A 6 there adds 6 × 0.0001 = 0.0006, making 6.0376.",
-      "I 6,037 finns 6 ental, 3 hundradelar och 7 tusendelar. Eftersom 7 × 1/1000 = 7/1000 = 0,007 blir summan 6 + 0,03 + 0,007. Fyra steg åt höger från entalen ger 10⁻⁴ = 1/10000 = 0,0001. En sexa där bidrar med 6 × 0,0001 = 0,0006 så att talet blir 6,0376."
+      "Add one more digit to make 6.0376. Four steps right give 10⁻⁴ = 1/10000 = 0.0001. The last 6 adds 6 × 0.0001 = 0.0006. The first 6 still means six whole ones.",
+      "Lägg till en siffra så att talet blir 6,0376. Fyra steg åt höger ger 10⁻⁴ = 1/10000 = 0,0001. Sista sexan lägger till 6 × 0,0001 = 0,0006. Första sexan betyder fortfarande sex hela ental."
     ],
     "questions": [
       [
@@ -171,10 +171,8 @@
     ],
     "uses": [
       [
-        "ones have heading 10⁰",
-        "immediately before the decimal point",
-        "in 10⁻ⁿ, n counts steps right from ones",
-        "each step lowers the exponent by one"
+        "hundredths",
+        "two steps"
       ],
       [
         "thousandths",
@@ -182,35 +180,26 @@
       ],
       [
         "tenths",
-        "in 10⁻ⁿ, n counts steps right from ones",
-        "for 10⁻ⁿ write 1 over a 1 followed by n zeros",
-        "multiply the digit by the heading"
+        "multiply the digit"
       ],
       [
         "hundredths",
-        "1 over a 1 followed by n zeros",
-        "lowers the exponent"
+        "two steps"
       ],
       [
-        "four steps right of ones",
-        "multiply the digit",
-        "lowers the exponent"
+        "four steps right",
+        "multiply the digit"
       ],
       [
-        "empty place",
-        "lowers the exponent",
+        "empty tenths place",
         "hundredths"
       ],
       [
-        "ones have heading 10⁰",
-        "the ones digit sits immediately before the decimal point"
+        "ones digit"
       ],
       [
-        "combine place values",
-        "ones",
-        "tenths",
-        "thousandths",
-        "empty place"
+        "add the parts",
+        "empty tenths place"
       ]
     ]
   }

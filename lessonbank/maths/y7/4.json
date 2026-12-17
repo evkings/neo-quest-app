@@ -46,7 +46,7 @@
   ],
   "review": {
     "verdict": "approved",
-    "digest": "c8b5ff1fda38f9ed6e60e81bdd03fefbd2bceb3190ac338805adfed38c62a6d8"
+    "digest": "c8aabff9033df51791f1a561cd8cf417a53479c8230fd34298b16c1ae79bb865"
   },
   "content": {
     "slug": "exponential-and-fractional-column-headings",
@@ -55,25 +55,25 @@
       "Sätt rubriker på positionerna"
     ],
     "term": [
-      "Power of ten",
-      "Tiopotens"
+      "Steps from ones",
+      "Steg från entalen"
     ],
     "definition": [
-      "A power of ten has base 10. The exponent is the raised number in a power. It counts steps from ones, left for positive values and right for negative values. The denominator is the bottom number of a fraction.",
-      "En tiopotens har basen 10. Exponenten är det upphöjda talet i en potens. Den anger antalet steg från entalen, åt vänster för positiva värden och åt höger för negativa värden. Nämnaren är talet under bråkstrecket."
+      "Start at ones, marked 10⁰ = 1. The little raised number counts steps. Move left to multiply by ten each time. One step gives 10¹ = 10. Two steps give 10² = 10 × 10 = 100. Three give 10³ = 1000.",
+      "Börja på entalen där 10⁰ = 1. Den lilla upphöjda siffran räknar steg. Gå åt vänster och multiplicera med tio varje gång. Ett steg ger 10¹ = 10. Två steg ger 10² = 10 × 10 = 100. Tre ger 10³ = 1000."
     ],
     "idea": [
-      "Start at ones, labelled 10⁰ = 1. Each step left multiplies by ten and raises the exponent by one. Each step right divides by ten and lowers the exponent by one. For negative exponents write 1 over the matching positive power. Four steps right give exponent −4.",
-      "Börja på entalsplatsen där 10⁰ = 1. Varje steg åt vänster multiplicerar värdet med tio och höjer exponenten med ett. Åt höger delar du med tio och sänker exponenten med ett. Vid negativ exponent skriver du 1 delat med motsvarande positiva tiopotens. Fyra steg åt höger ger exponenten −4."
+      "From ones, move right to divide by ten. The minus sign shows the direction. Each step adds a zero under the 1 in the fraction. Tenths are 10⁻¹ = 1/10. Hundredths are 10⁻² = 1/100.",
+      "Från entalen går du åt höger och delar med tio. Minustecknet visar riktningen. Varje steg lägger till en nolla under ettan i bråket. Tiondelar är 10⁻¹ = 1/10. Hundradelar är 10⁻² = 1/100."
     ],
     "example": [
-      "Two steps left give 10 × 10 = 100, labelled 10². Two steps right from ones give tenths then hundredths. Label hundredths 10⁻² = 1/100. Reverse the rule for 1/1000. Since 1000 = 10³, write 1/1000 as 10⁻³. From ones, each step right adds one zero to the denominator. Three steps give 1000.",
-      "Två steg åt vänster ger 10 × 10 = 100, alltså 10². Två steg åt höger från entalen ger tiondelar och sedan hundradelar. Skriv 10⁻² = 1/100 för hundradelar. Eftersom 1000 = 10³ skriver du 1/1000 som 10⁻³. Varje steg åt höger från entalen ger en nolla till i nämnaren. Tre steg ger 1000."
+      "Read 1/1000 from the bottom. Three zeros mean three steps right, so write 10⁻³. Four steps right give 10⁻⁴ = 1/10000. Try the other direction. Four steps left give 10⁴ = 10000. Go back two columns to reach 100.",
+      "Läs 1/1000 nedifrån. Tre nollor betyder tre steg åt höger så skriv 10⁻³. Fyra steg åt höger ger 10⁻⁴ = 1/10000. Prova andra hållet. Fyra steg åt vänster ger 10⁴ = 10000. Gå tillbaka två kolumner till 100."
     ],
     "questions": [
       [
-        "Which power labels the thousands column?",
-        "Vilken potens hör till tusentalen?",
+        "Which label belongs over the thousands column?",
+        "Vilken rubrik hör till tusentalen?",
         "10³",
         "10³",
         "10²",
@@ -116,8 +116,8 @@
         "1/3",
         "1/100",
         "1/100",
-        "Three divisions by ten put three zeros after the denominator’s 1.",
-        "Tre divisioner med tio ger tre nollor efter ettan i nämnaren."
+        "Three steps right give three zeros under the line.",
+        "Tre steg åt höger ger tre nollor under strecket."
       ],
       [
         "Which heading sits immediately left of 10³?",
@@ -128,12 +128,12 @@
         "10²",
         "10⁻³",
         "10⁻³",
-        "Raise the exponent from 3 to 4.",
-        "Höj exponenten från 3 till 4."
+        "Move one step farther left. The little 3 becomes 4.",
+        "Gå ett steg till åt vänster. Den lilla trean blir en fyra."
       ],
       [
-        "Which power matches 1/10000?",
-        "Vilken tiopotens motsvarar 1/10000?",
+        "Which label matches 1/10000?",
+        "Vilken rubrik passar till 1/10000?",
         "10⁻⁴",
         "10⁻⁴",
         "10⁴",
@@ -164,44 +164,35 @@
         "1000",
         "1000000",
         "1000000",
-        "Lower the exponent twice to reach 10².",
-        "Sänk exponenten två steg till 10²."
+        "Move two steps back towards ones, from 10⁴ to 10².",
+        "Gå två steg tillbaka mot entalen, från 10⁴ till 10²."
       ]
     ],
     "uses": [
       [
-        "step left",
-        "raises the exponent",
-        "since 1000 = 10³"
+        "three give"
       ],
       [
-        "ones, labelled 10⁰ = 1",
-        "each step right divides by ten"
+        "tenths"
       ],
       [
-        "ones, labelled 10⁰ = 1"
+        "ones"
       ],
       [
-        "right for negative values",
-        "each step right divides by ten",
-        "for negative exponents write 1 over the matching positive power",
-        "each step right adds one zero to the denominator"
+        "three zeros"
       ],
       [
-        "raises the exponent"
+        "four steps left"
       ],
       [
-        "each step right adds one zero to the denominator",
-        "Four steps right give exponent −4"
+        "four steps right"
       ],
       [
-        "divides by ten",
-        "tenths then hundredths"
+        "hundredths",
+        "three zeros"
       ],
       [
-        "lowers the exponent",
-        "step right",
-        "10 × 10 = 100, labelled 10²"
+        "go back two columns"
       ]
     ]
   }
