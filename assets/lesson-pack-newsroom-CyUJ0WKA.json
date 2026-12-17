@@ -1,0 +1,2251 @@
+{
+  "unit": "day4.newsroom",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day4.english.reading.newsroom",
+      "subject": "reading",
+      "unit": "day4.newsroom",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "read-comp.claims.evaluate",
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "reading"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Newsroom: Fact or Opinion?",
+        "sv": "Nyhetsredaktionen: fakta eller åsikt?"
+      },
+      "summary": {
+        "en": "Check claims before they reach the harbour news board.",
+        "sv": "Granska påståenden innan de hamnar på hamnens nyhetstavla."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day4.english.reading.newsroom.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day4.english.reading.newsroom.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day4.english.reading.newsroom.practice-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day4.english.reading.newsroom.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day4.english.reading.newsroom.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "The gate opened at noon.",
+                  "sv": "The gate opened at noon."
+                },
+                {
+                  "en": "The gate looks amazing.",
+                  "sv": "The gate looks amazing."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A factual claim can be checked against evidence.",
+                "sv": "Ett faktapåstående går att kontrollera med hjälp av belägg."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An opinion tells you what someone thinks or feels.",
+                "sv": "En åsikt visar vad någon tycker eller känner."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Check a headline",
+                "sv": "Granska en rubrik"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Before a story goes in the paper, a reporter checks what can be proved. Separating facts from opinions helps readers tell what happened and what someone thinks about it.",
+                "sv": "Innan en nyhet går i tryck granskar reportern vad som går att bevisa. När du skiljer fakta från åsikter ser läsaren vad som hänt och vad någon tycker om det."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Eight boats",
+                      "sv": "Åtta båtar"
+                    },
+                    {
+                      "en": "Beautiful boats",
+                      "sv": "Vackra båtar"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/newsroom/nr-newsroom.webp",
+                  "alt": {
+                    "en": "A busy school newsroom",
+                    "sv": "En livlig skolredaktion"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Fact or opinion?",
+                "sv": "Fakta eller åsikt?"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A factual claim can be checked against evidence. An opinion tells you what someone thinks or feels.",
+                "sv": "Ett faktapåstående går att kontrollera med hjälp av belägg. En åsikt visar vad någon tycker eller känner."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/newsroom/nr-source.webp",
+                  "tiles": [
+                    {
+                      "en": "Recorded detail",
+                      "sv": "Dokumenterad uppgift"
+                    },
+                    {
+                      "en": "Personal view",
+                      "sv": "Personlig åsikt"
+                    }
+                  ],
+                  "alt": {
+                    "en": "A reader compares a book and a photograph",
+                    "sv": "En läsare jämför en bok med ett foto"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "clue",
+            "claim",
+            "opinion"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Harbour log",
+                  "sv": "Hamnlogg"
+                },
+                {
+                  "en": "I think…",
+                  "sv": "I think…"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "Use a record, a count or a reliable source to check a claim.",
+                "sv": "Kolla i en loggbok, räkna själv eller använd en källa du kan lita på."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Words like “best” can signal a judgment.",
+                "sv": "Ord som ”best” kan signalera ett omdöme."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Check a source",
+                "sv": "Granska en källa"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Evidence is a clue that helps check a claim. Match the source to the question, like a timetable for departure times or a rain log for weather. Words like “best” suggest a personal judgment.",
+                "sv": "Belägg är sådant som hjälper dig att kontrollera ett påstående. Välj en källa som passar frågan, som en tidtabell för avgångar eller en regnrapport för vädret. Ord som ”bäst” tyder på en personlig åsikt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Departure → timetable",
+                      "sv": "Avgång → tidtabell"
+                    },
+                    {
+                      "en": "Rain → log",
+                      "sv": "Regn → mätning"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/newsroom/nr-source.webp",
+                  "alt": {
+                    "en": "Checking a fact in a book and on a tablet",
+                    "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "evidence"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "“The pier is too narrow,” says Kim.",
+                  "sv": "“The pier is too narrow,” says Kim."
+                },
+                {
+                  "en": "Kim spoke to the reporter.",
+                  "sv": "Kim spoke to the reporter."
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "tiles",
+              "caption": {
+                "en": "A report can quote an opinion inside a factual sentence.",
+                "sv": "En nyhet kan återge någons åsikt i en mening som går att faktakolla."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Separate what happened from what the speaker thinks.",
+                "sv": "Skilj mellan vad som hände och vad personen tycker."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Quoted opinions",
+                "sv": "Citerade åsikter"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A quotation gives someone’s exact words. In “Ava said, ‘The route is easy’”, we can check that Ava said it. Whether the route feels easy is her opinion.",
+                "sv": "Ett citat återger någons exakta ord. När Ava säger ”Vägen är lätt” kan vi kontrollera att hon sa så. Att vägen känns lätt är hennes åsikt."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Ava",
+                      "sv": "Ava"
+                    },
+                    {
+                      "en": "“The route is easy”",
+                      "sv": "”Vägen är lätt”"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/newsroom/nr-interview.webp",
+                  "alt": {
+                    "en": "Interviewing someone for a quote",
+                    "sv": "Intervjuar någon för ett citat"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "quotation"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-interview.webp",
+              "alt": {
+                "en": "Interviewing someone for a quote",
+                "sv": "Intervjuar någon för ett citat"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.example",
+          "type": "worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Eight boats",
+                  "sv": "Åtta båtar"
+                },
+                {
+                  "en": "Count the entries",
+                  "sv": "Räkna posterna"
+                },
+                {
+                  "en": "Prettiest?",
+                  "sv": "Finast?"
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Count the boats in the log to check “eight boats”. The log cannot settle which boat is prettiest. That is an opinion.",
+                "sv": "Räkna båtarna i loggboken för att kontrollera ”åtta båtar”. Loggboken avgör inte vilken båt som är finast. Det är en åsikt."
+              },
+              "card": {
+                "heading": {
+                  "en": "Two lines about boats",
+                  "sv": "Två meningar om båtar"
+                },
+                "quickCheck": "confirm",
+                "example": true,
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/newsroom/nr-ferry.webp",
+                    "alt": {
+                      "en": "A ferry at the harbour",
+                      "sv": "En färja i hamnen"
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-ferry.webp",
+              "alt": {
+                "en": "A ferry at the harbour",
+                "sv": "En färja i hamnen"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Open each card to inspect the clues.",
+            "sv": "Öppna varje kort och granska ledtrådarna."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Log",
+                  "sv": "Logg"
+                },
+                {
+                  "en": "Review",
+                  "sv": "Recension"
+                },
+                {
+                  "en": "Caption",
+                  "sv": "Bildtext"
+                },
+                {
+                  "en": "Quote",
+                  "sv": "Citat"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Log",
+                "sv": "Logg"
+              },
+              "reveal": {
+                "en": "The ferry arrived before lunch. A harbour log can support the claim.",
+                "sv": "Färjan kom fram före lunch. Du kan kolla uppgiften i hamnloggen."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/newsroom/nr-ferry.webp",
+                  "alt": {
+                    "en": "A ferry at the harbour",
+                    "sv": "En färja i hamnen"
+                  }
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Review",
+                "sv": "Recension"
+              },
+              "reveal": {
+                "en": "“The festival was brilliant” tells us the writer’s opinion.",
+                "sv": "”The festival was brilliant” berättar vad skribenten tyckte."
+              },
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "The festival was",
+                      "brilliant."
+                    ]
+                  ],
+                  "alt": {
+                    "en": "A reviewer’s words. The festival was brilliant.",
+                    "sv": "En recensents ord. The festival was brilliant."
+                  }
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Caption",
+                "sv": "Bildtext"
+              },
+              "reveal": {
+                "en": "A photo can show a red sail. It cannot settle which sail looks best.",
+                "sv": "Ett foto kan visa ett rött segel. Vilket som är snyggast är en åsikt."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/newsroom/nr-newsroom.webp",
+                  "alt": {
+                    "en": "A busy school newsroom",
+                    "sv": "En livlig skolredaktion"
+                  }
+                }
+              }
+            },
+            {
+              "label": {
+                "en": "Quote",
+                "sv": "Citat"
+              },
+              "reveal": {
+                "en": "“It felt crowded” tells us how someone experienced the event.",
+                "sv": "”It felt crowded” berättar hur någon upplevde evenemanget."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day4/newsroom/nr-interview.webp",
+                  "alt": {
+                    "en": "Interviewing someone for a quote",
+                    "sv": "Intervjuar någon för ett citat"
+                  }
+                }
+              }
+            }
+          ],
+          "uses": [
+            "evidence",
+            "clue",
+            "claim",
+            "opinion",
+            "quotation"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "text": {
+            "en": "Use the clues in each round.",
+            "sv": "Använd ledtrådarna i varje omgång."
+          },
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Fact desk",
+                    "sv": "Faktakoll"
+                  },
+                  {
+                    "en": "Opinion desk",
+                    "sv": "Åsikter"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "“Three ferries left the port.” Which desk should check this?",
+                  "sv": "”Three ferries left the port.” Vilken redaktion ska granska det?"
+                },
+                "feedback": {
+                  "en": "A departure log can verify the count.",
+                  "sv": "En avgångslogg kan styrka antalet."
+                },
+                "passageId": "day4.english.reading.newsroom.text",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/newsroom/nr-ferry.webp",
+                    "alt": {
+                      "en": "A ferry at the harbour",
+                      "sv": "En färja i hamnen"
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "A measured result",
+                    "sv": "Ett mätresultat"
+                  },
+                  {
+                    "en": "An opinion",
+                    "sv": "En åsikt"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "“The old ferry looks better.” What does this express?",
+                  "sv": "”The old ferry looks better.” Vad uttrycker meningen?"
+                },
+                "feedback": {
+                  "en": "“Better” expresses a judgment here.",
+                  "sv": "”Better” uttrycker ett omdöme här."
+                },
+                "passageId": "day4.english.reading.newsroom.text",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/newsroom/nr-newsroom.webp",
+                    "alt": {
+                      "en": "A busy school newsroom",
+                      "sv": "En livlig skolredaktion"
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "A visitor’s favourite gate",
+                    "sv": "A visitor’s favourite gate"
+                  },
+                  {
+                    "en": "A sketch of a boat",
+                    "sv": "A sketch of a boat"
+                  },
+                  {
+                    "en": "A gate log",
+                    "sv": "A gate log"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "Which is stronger evidence that a gate closed?",
+                  "sv": "Vad styrker bäst att en grind stängdes?"
+                },
+                "feedback": {
+                  "en": "The gate log records what happened.",
+                  "sv": "Grindloggen dokumenterar händelsen."
+                },
+                "passageId": "day4.english.reading.newsroom.text",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/newsroom/nr-source.webp",
+                    "alt": {
+                      "en": "Checking a fact in a book and on a tablet",
+                      "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "The route felt easy",
+                    "sv": "The route felt easy"
+                  },
+                  {
+                    "en": "Ava said something",
+                    "sv": "Ava said something"
+                  },
+                  {
+                    "en": "The route exists",
+                    "sv": "The route exists"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "“Ava said the route felt easy.” Which part is her opinion?",
+                  "sv": "”Ava said the route felt easy.” Vilken del är hennes åsikt?"
+                },
+                "feedback": {
+                  "en": "“Felt easy” describes Ava’s experience.",
+                  "sv": "”Felt easy” beskriver hur Ava upplevde vägen."
+                },
+                "passageId": "day4.english.reading.newsroom.text",
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day4/newsroom/nr-interview.webp",
+                    "alt": {
+                      "en": "Interviewing someone for a quote",
+                      "sv": "Intervjuar någon för ett citat"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "uses": [
+            "evidence",
+            "clue",
+            "opinion",
+            "quotation"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-1",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Claim: The race had 38 starters. Which source could verify this claim?",
+              "sv": "Påstående: 38 personer startade i loppet. Vilken källa kan bekräfta påståendet?"
+            },
+            "options": [
+              {
+                "en": "The bus timetable",
+                "sv": "Busstidtabellen"
+              },
+              {
+                "en": "The list of confirmed starters",
+                "sv": "Loppets startlista med avprickade deltagare"
+              },
+              {
+                "en": "The final match report",
+                "sv": "Slutresultatet i matchprotokollet"
+              }
+            ],
+            "answer": 1,
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The race had 38 starters. → The list of confirmed starters",
+              "sv": "38 personer startade i loppet. → Loppets startlista med avprickade deltagare"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-2",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Claim: The bus is due at noon. Which source could verify this claim?",
+              "sv": "Påstående: Bussen ska komma klockan tolv. Vilken källa kan bekräfta påståendet?"
+            },
+            "options": [
+              {
+                "en": "The bus timetable",
+                "sv": "Busstidtabellen"
+              },
+              {
+                "en": "The daily rainfall log",
+                "sv": "Mätningarna av nederbörd varje dag"
+              },
+              {
+                "en": "The ferry fare list",
+                "sv": "Färjans prislista"
+              }
+            ],
+            "answer": 0,
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The bus is due at noon. → The bus timetable",
+              "sv": "Bussen ska komma klockan tolv. → Busstidtabellen"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-3",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Claim: It rained on Monday. Which source could verify this claim?",
+              "sv": "Påstående: Det regnade i måndags. Vilken källa kan bekräfta påståendet?"
+            },
+            "options": [
+              {
+                "en": "The library inventory",
+                "sv": "Bibliotekets bokförteckning"
+              },
+              {
+                "en": "A survey of building heights",
+                "sv": "En mätning av byggnadernas höjd"
+              },
+              {
+                "en": "The daily rainfall log",
+                "sv": "Mätningarna av nederbörd varje dag"
+              }
+            ],
+            "answer": 2,
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "It rained on Monday. → The daily rainfall log",
+              "sv": "Det regnade i måndags. → Mätningarna av nederbörd varje dag"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The helmets look cool",
+                "sv": "The helmets look cool"
+              },
+              {
+                "en": "Four helmets hang by the gate",
+                "sv": "Four helmets hang by the gate"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "Which line can you check by counting?",
+              "sv": "Vilken rad kan du kontrollera genom att räkna?"
+            },
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "A count can check the number of helmets.",
+              "sv": "Antalet hjälmar går att kontrollera."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "evidence"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Checkable fact claim",
+                "sv": "Faktapåstående"
+              },
+              {
+                "en": "Opinion",
+                "sv": "Åsikt"
+              }
+            ],
+            "answer": 1,
+            "prompt": {
+              "en": "“The new path is boring.” What kind of claim is this?",
+              "sv": "”The new path is boring.” Vilken sorts påstående är det?"
+            },
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "“Boring” is a personal judgment.",
+              "sv": "”Boring” är ett personligt omdöme."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "evidence",
+            "claim",
+            "opinion"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "The new path",
+                  "is boring."
+                ]
+              ],
+              "alt": {
+                "en": "The claim about a path. The new path is boring.",
+                "sv": "Påståendet om en stig. The new path is boring."
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-4",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Claim: The library has 400 books. Which source could verify this claim?",
+              "sv": "Påstående: Biblioteket har 400 böcker. Vilken källa kan bekräfta påståendet?"
+            },
+            "options": [
+              {
+                "en": "The final match report",
+                "sv": "Slutresultatet i matchprotokollet"
+              },
+              {
+                "en": "The library inventory",
+                "sv": "Bibliotekets bokförteckning"
+              },
+              {
+                "en": "The list of confirmed starters",
+                "sv": "Loppets startlista med avprickade deltagare"
+              }
+            ],
+            "answer": 1,
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The library has 400 books. → The library inventory",
+              "sv": "Biblioteket har 400 böcker. → Bibliotekets bokförteckning"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 1
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-5",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Claim: The team won 3–1. Which source could verify this claim?",
+              "sv": "Påstående: Laget vann med 3–1. Vilken källa kan bekräfta påståendet?"
+            },
+            "options": [
+              {
+                "en": "The final match report",
+                "sv": "Slutresultatet i matchprotokollet"
+              },
+              {
+                "en": "The ferry fare list",
+                "sv": "Färjans prislista"
+              },
+              {
+                "en": "The bus timetable",
+                "sv": "Busstidtabellen"
+              }
+            ],
+            "answer": 0,
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The team won 3–1. → The final match report",
+              "sv": "Laget vann med 3–1. → Slutresultatet i matchprotokollet"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-6",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Claim: The ferry ticket costs €5. Which source could verify this claim?",
+              "sv": "Påstående: Färjebiljetten kostar 5 euro. Vilken källa kan bekräfta påståendet?"
+            },
+            "options": [
+              {
+                "en": "A survey of building heights",
+                "sv": "En mätning av byggnadernas höjd"
+              },
+              {
+                "en": "The daily rainfall log",
+                "sv": "Mätningarna av nederbörd varje dag"
+              },
+              {
+                "en": "The ferry fare list",
+                "sv": "Färjans prislista"
+              }
+            ],
+            "answer": 2,
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The ferry ticket costs €5. → The ferry fare list",
+              "sv": "Färjebiljetten kostar 5 euro. → Färjans prislista"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-ferry.webp",
+              "alt": {
+                "en": "A ferry at the harbour",
+                "sv": "En färja i hamnen"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-7",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Claim: The tower is 12 metres tall. Which source could verify this claim?",
+              "sv": "Påstående: Tornet är 12 meter högt. Vilken källa kan bekräfta påståendet?"
+            },
+            "options": [
+              {
+                "en": "The list of confirmed starters",
+                "sv": "Loppets startlista med avprickade deltagare"
+              },
+              {
+                "en": "A survey of building heights",
+                "sv": "En mätning av byggnadernas höjd"
+              },
+              {
+                "en": "The library inventory",
+                "sv": "Bibliotekets bokförteckning"
+              }
+            ],
+            "answer": 1,
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Which choice fits every detail?",
+              "sv": "Vilket svar stämmer med alla detaljer?"
+            },
+            {
+              "en": "The tower is 12 metres tall. → A survey of building heights",
+              "sv": "Tornet är 12 meter högt. → En mätning av byggnadernas höjd"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/topic/tower.webp",
+              "alt": {
+                "en": "A tower with a proposed height of 12 m",
+                "sv": "Ett torn med den föreslagna höjden 12 m"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-8",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Source: the list of confirmed starters. Which claim can you check using this source?",
+              "sv": "Källa: loppets startlista med avprickade deltagare. Vilket påstående kan du kontrollera med den här källan?"
+            },
+            "options": [
+              {
+                "en": "The race had 38 starters.",
+                "sv": "38 personer startade i loppet."
+              },
+              {
+                "en": "It rained on Monday.",
+                "sv": "Det regnade i måndags."
+              },
+              {
+                "en": "The ferry ticket costs €5.",
+                "sv": "Färjebiljetten kostar 5 euro."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day4.english.reading.newsroom.text",
+            "hint": {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            }
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The race had 38 starters. → The list of confirmed starters",
+              "sv": "38 personer startade i loppet. → Loppets startlista med avprickade deltagare"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.core-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The market’s schedule",
+                "sv": "The market’s schedule"
+              },
+              {
+                "en": "A review of the snacks",
+                "sv": "A review of the snacks"
+              },
+              {
+                "en": "A photo of a kite",
+                "sv": "A photo of a kite"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which source could verify “The market opens on Friday”?",
+              "sv": "Vilken källa kan styrka ”The market opens on Friday”?"
+            },
+            "passageId": "day4.english.reading.newsroom.text",
+            "hint": {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "The schedule lists opening days.",
+              "sv": "Schemat anger öppetdagarna."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "evidence"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.core-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "I think the quay looks great",
+                "sv": "I think the quay looks great"
+              },
+              {
+                "en": "The quay has a gate",
+                "sv": "The quay has a gate"
+              },
+              {
+                "en": "The ferry stopped at the quay",
+                "sv": "The ferry stopped at the quay"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Read the passage. Which wording makes the author’s judgment clear?",
+              "sv": "Läs i texten. Vilken formulering markerar skribentens åsikt?"
+            },
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "“I think” introduces the judgment.",
+              "sv": "”I think” inleder omdömet."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "evidence",
+            "opinion"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-interview.webp",
+              "alt": {
+                "en": "Interviewing someone for a quote",
+                "sv": "Intervjuar någon för ett citat"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-9",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Source: the bus timetable. Which claim can you check using this source?",
+              "sv": "Källa: busstidtabellen. Vilket påstående kan du kontrollera med den här källan?"
+            },
+            "options": [
+              {
+                "en": "The library has 400 books.",
+                "sv": "Biblioteket har 400 böcker."
+              },
+              {
+                "en": "The tower is 12 metres tall.",
+                "sv": "Tornet är 12 meter högt."
+              },
+              {
+                "en": "The bus is due at noon.",
+                "sv": "Bussen ska komma klockan tolv."
+              }
+            ],
+            "answer": 2,
+            "passageId": "day4.english.reading.newsroom.text",
+            "hint": {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            }
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The bus is due at noon. → The bus timetable",
+              "sv": "Bussen ska komma klockan tolv. → Busstidtabellen"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 2
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-10",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Source: the daily rainfall log. Which claim can you check using this source?",
+              "sv": "Källa: mätningarna av nederbörd varje dag. Vilket påstående kan du kontrollera med den här källan?"
+            },
+            "options": [
+              {
+                "en": "The team won 3–1.",
+                "sv": "Laget vann med 3–1."
+              },
+              {
+                "en": "It rained on Monday.",
+                "sv": "Det regnade i måndags."
+              },
+              {
+                "en": "The race had 38 starters.",
+                "sv": "38 personer startade i loppet."
+              }
+            ],
+            "answer": 1,
+            "passageId": "day4.english.reading.newsroom.text",
+            "hint": {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            }
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "It rained on Monday. → The daily rainfall log",
+              "sv": "Det regnade i måndags. → Mätningarna av nederbörd varje dag"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-11",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Source: the library inventory. Which claim can you check using this source?",
+              "sv": "Källa: bibliotekets bokförteckning. Vilket påstående kan du kontrollera med den här källan?"
+            },
+            "options": [
+              {
+                "en": "The library has 400 books.",
+                "sv": "Biblioteket har 400 böcker."
+              },
+              {
+                "en": "The ferry ticket costs €5.",
+                "sv": "Färjebiljetten kostar 5 euro."
+              },
+              {
+                "en": "The bus is due at noon.",
+                "sv": "Bussen ska komma klockan tolv."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day4.english.reading.newsroom.text",
+            "hint": {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            }
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The library has 400 books. → The library inventory",
+              "sv": "Biblioteket har 400 böcker. → Bibliotekets bokförteckning"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-12",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Source: the final match report. Which claim can you check using this source?",
+              "sv": "Källa: slutresultatet i matchprotokollet. Vilket påstående kan du kontrollera med den här källan?"
+            },
+            "options": [
+              {
+                "en": "The tower is 12 metres tall.",
+                "sv": "Tornet är 12 meter högt."
+              },
+              {
+                "en": "It rained on Monday.",
+                "sv": "Det regnade i måndags."
+              },
+              {
+                "en": "The team won 3–1.",
+                "sv": "Laget vann med 3–1."
+              }
+            ],
+            "answer": 2,
+            "passageId": "day4.english.reading.newsroom.text",
+            "hint": {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            }
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The team won 3–1. → The final match report",
+              "sv": "Laget vann med 3–1. → Slutresultatet i matchprotokollet"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim",
+            "quotation"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "What Lee said",
+                "sv": "What Lee said"
+              },
+              {
+                "en": "The climb’s measured slope",
+                "sv": "The climb’s measured slope"
+              },
+              {
+                "en": "A comparison of all climbs",
+                "sv": "A comparison of all climbs"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "“Lee called this the hardest climb.” What is directly reported?",
+              "sv": "”Lee called this the hardest climb.” Vad återger texten direkt?"
+            },
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "The sentence reports Lee’s words.",
+              "sv": "Meningen återger Lees ord."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "evidence",
+            "quotation"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-interview.webp",
+              "alt": {
+                "en": "Interviewing someone for a quote",
+                "sv": "Intervjuar någon för ett citat"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "A measurement",
+                "sv": "En mätning"
+              },
+              {
+                "en": "A favourite colour",
+                "sv": "En favoritfärg"
+              },
+              {
+                "en": "A guess",
+                "sv": "En gissning"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "A report claims the ramp is 2 m wide. What should the editor ask for?",
+              "sv": "En text säger att rampen är 2 m bred. Vad bör redaktören be om?"
+            },
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "A width can be measured.",
+              "sv": "Bredd går att mäta."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "evidence",
+            "claim",
+            "quotation"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-13",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Source: the ferry fare list. Which claim can you check using this source?",
+              "sv": "Källa: färjans prislista. Vilket påstående kan du kontrollera med den här källan?"
+            },
+            "options": [
+              {
+                "en": "The race had 38 starters.",
+                "sv": "38 personer startade i loppet."
+              },
+              {
+                "en": "The ferry ticket costs €5.",
+                "sv": "Färjebiljetten kostar 5 euro."
+              },
+              {
+                "en": "The library has 400 books.",
+                "sv": "Biblioteket har 400 böcker."
+              }
+            ],
+            "answer": 1,
+            "passageId": "day4.english.reading.newsroom.text",
+            "hint": {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            }
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The ferry ticket costs €5. → The ferry fare list",
+              "sv": "Färjebiljetten kostar 5 euro. → Färjans prislista"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-ferry.webp",
+              "alt": {
+                "en": "A ferry at the harbour",
+                "sv": "En färja i hamnen"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.practice-14",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Source: a survey of building heights. Which claim can you check using this source?",
+              "sv": "Källa: en mätning av byggnadernas höjd. Vilket påstående kan du kontrollera med den här källan?"
+            },
+            "options": [
+              {
+                "en": "The tower is 12 metres tall.",
+                "sv": "Tornet är 12 meter högt."
+              },
+              {
+                "en": "The bus is due at noon.",
+                "sv": "Bussen ska komma klockan tolv."
+              },
+              {
+                "en": "The team won 3–1.",
+                "sv": "Laget vann med 3–1."
+              }
+            ],
+            "answer": 0,
+            "passageId": "day4.english.reading.newsroom.text",
+            "hint": {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            }
+          },
+          "hints": [
+            {
+              "en": "Match what the claim says to what the source records.",
+              "sv": "Fundera på vilka uppgifter som finns i källan."
+            },
+            {
+              "en": "Compare each choice with the clue in the question.",
+              "sv": "Jämför varje alternativ med ledtråden i frågan."
+            },
+            {
+              "en": "The tower is 12 metres tall. → A survey of building heights",
+              "sv": "Tornet är 12 meter högt. → En mätning av byggnadernas höjd"
+            }
+          ],
+          "placement": {
+            "zone": "reading",
+            "band": 3
+          },
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          },
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text"
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "beautiful",
+                "sv": "beautiful"
+              },
+              {
+                "en": "deck",
+                "sv": "deck"
+              },
+              {
+                "en": "blue",
+                "sv": "blue"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "“The blue deck is beautiful.” Which word signals a judgment?",
+              "sv": "Vilket ord signalerar ett omdöme i ”The blue deck is beautiful”?"
+            },
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "“Beautiful” tells us what someone thinks of its looks.",
+              "sv": "”Beautiful” berättar vad någon tycker om utseendet."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "evidence",
+            "opinion"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "The bridge reopened",
+                "sv": "The bridge reopened"
+              },
+              {
+                "en": "The greatest bridge ever",
+                "sv": "The greatest bridge ever"
+              },
+              {
+                "en": "Our coolest bridge",
+                "sv": "Our coolest bridge"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which heading reports a checkable claim?",
+              "sv": "Vilken rubrik gör ett påstående som går att kontrollera?"
+            },
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "Opening records can confirm a reopening.",
+              "sv": "Öppningsuppgifter kan bekräfta att bron öppnade igen."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "evidence",
+            "claim",
+            "quotation"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-source.webp",
+              "alt": {
+                "en": "Checking a fact in a book and on a tablet",
+                "sv": "Kontrollerar ett faktum i en bok och på en surfplatta"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "Its route map",
+                "sv": "Its route map"
+              },
+              {
+                "en": "A snack menu",
+                "sv": "A snack menu"
+              },
+              {
+                "en": "A passenger’s favourite seat",
+                "sv": "A passenger’s favourite seat"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which evidence best checks a claim about a ferry’s route?",
+              "sv": "Vad ger bäst belägg för en uppgift om färjans rutt?"
+            },
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "The route map lists stops along the journey.",
+              "sv": "Ruttkartan visar stoppen längs vägen."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "evidence",
+            "claim"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-ferry.webp",
+              "alt": {
+                "en": "A ferry at the harbour",
+                "sv": "En färja i hamnen"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "How the harbour feels to him",
+                "sv": "How the harbour feels to him"
+              },
+              {
+                "en": "How many boats arrived",
+                "sv": "How many boats arrived"
+              },
+              {
+                "en": "When the harbour opened",
+                "sv": "When the harbour opened"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "“Noah says the harbour is lovely.” What does Noah judge?",
+              "sv": "Vad bedömer Noah i ”Noah says the harbour is lovely”?"
+            },
+            "passageId": "day4.english.reading.newsroom.text"
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "“Lovely” expresses Noah’s personal view.",
+              "sv": "”Lovely” uttrycker Noahs personliga åsikt."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "evidence",
+            "opinion"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-interview.webp",
+              "alt": {
+                "en": "Interviewing someone for a quote",
+                "sv": "Intervjuar någon för ett citat"
+              }
+            }
+          }
+        },
+        {
+          "id": "day4.english.reading.newsroom.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              { "en": "Factual claim", "sv": "Faktapåstående" },
+              { "en": "Opinion", "sv": "Åsikt" }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "“Five reporters visited.” Is it a factual claim or an opinion?",
+              "sv": "Är ”Five reporters visited” ett faktapåstående eller en åsikt?"
+            },
+            "passageId": "day4.english.reading.newsroom.text",
+            "hint": {
+              "en": "Could someone check how many reporters visited?",
+              "sv": "Kan någon kontrollera hur många som kom i ”Five reporters visited”?"
+            }
+          },
+          "why": "day4.english.reading.newsroom.example",
+          "hints": [
+            {
+              "en": "Find the words that carry the claim.",
+              "sv": "Leta efter orden som säger vad någon påstår."
+            },
+            {
+              "en": "Ask whether a record or measurement could settle it.",
+              "sv": "Fundera på om en källa eller mätning kan avgöra saken."
+            },
+            {
+              "en": "A visitor list could confirm the count.",
+              "sv": "En besökslista kan styrka antalet."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "evidence",
+            "claim",
+            "opinion",
+            "quotation"
+          ],
+          "passageId": "day4.english.reading.newsroom.text",
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day4/newsroom/nr-newsroom.webp",
+              "alt": {
+                "en": "A busy school newsroom",
+                "sv": "En livlig skolredaktion"
+              }
+            }
+          }
+        }
+      ],
+      "passage": {
+        "id": "day4.english.reading.newsroom.text",
+        "en": "Our paper sent five reporters to cover the harbour festival. How would visitors get there? The log showed three ferries leaving before lunch. A route map showed where they went. “The old ferry looks better,” a passenger said. The fare list showed €5 and the bus timetable listed a noon departure.\n\nMonday’s rain had delayed the race. A time-stamped photo showed the gate closed, with four helmets beside it. When the bridge reopened, we measured the ramp at two metres wide. The starter list named 38 runners.\n\nAva said the route felt easy. Lee called it the hardest climb. “The new path is boring, but the blue deck is beautiful,” said Kim. Noah thought the harbour was lovely.\n\nOur editor checked the festival guide before printing it. The market schedule confirmed a Friday opening. The library had listed 400 books for its stall. A survey put the lookout tower at 12 metres. The last item to arrive was the match report. The harbour team had won 3–1.",
+        "sv": "Vår tidning skickade fem reportrar till hamnfesten. Hur skulle besökarna ta sig dit? Enligt loggboken avgick tre färjor före lunch. En karta visade färdvägarna. ”Den gamla färjan är snyggare”, sa en passagerare. Enligt prislistan kostade resan 5 euro och enligt tidtabellen gick bussen klockan tolv.\n\nMåndagens regn hade försenat loppet. Ett foto med tidsstämpel visade den stängda grinden med fyra hjälmar intill. När bron öppnade igen mätte vi rampen. Den var två meter bred. På startlistan stod 38 löpare.\n\nAva tyckte att vägen var lätt. Lee kallade det den svåraste klättringen. ”Den nya stigen är tråkig, men det blå däcket är vackert”, sa Kim. Noah tyckte att hamnen var fin.\n\nRedaktören granskade festguiden före tryckning. Enligt schemat öppnade marknaden på fredagen. Biblioteket hade listat 400 böcker till sitt stånd. En mätning visade att utsiktstornet var 12 meter högt. Sist kom matchrapporten. Hamnlaget hade vunnit med 3–1."
+      }
+    }
+  ]
+}

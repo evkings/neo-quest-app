@@ -1,0 +1,390 @@
+{
+  "unit": "reading.read-comp.weigh-persuasive-evidence",
+  "lessons": [
+    {
+      "id": "reading.read-comp.weigh-persuasive-evidence.lesson",
+      "subject": "reading",
+      "unit": "reading.read-comp.weigh-persuasive-evidence",
+      "skills": [
+        "read-comp.rhetoric.evaluate"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "phaseOrYear": "MYP4",
+        "strand": "Reading comprehension"
+      },
+      "level": 11,
+      "prerequisites": [],
+      "title": {
+        "en": "Weigh persuasive evidence",
+        "sv": "Bedöm beläggen"
+      },
+      "summary": {
+        "en": "Identify who the writer wants to persuade. Then check whose views the evidence represents.",
+        "sv": "Fundera på vem skribenten vill övertyga och vems åsikter som kommer fram i underlaget."
+      },
+      "beats": [
+        {
+          "id": "weigh-persuasive-evidence-explainer",
+          "type": "explainer",
+          "skill": "read-comp.rhetoric.evaluate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Claim: the whole district agrees",
+                  "sv": "Påstående: hela stadsdelen håller med"
+                },
+                {
+                  "en": "Evidence: a poll of club members",
+                  "sv": "Belägg: en enkät bland föreningens medlemmar"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Identify who the writer wants to persuade. Then check whose views the evidence represents.",
+                "sv": "Fundera på vem skribenten vill övertyga och vems åsikter som kommer fram i underlaget."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The claim covers the district. The evidence comes from club members alone.",
+                "sv": "Påståendet gäller hela stadsdelen. Bara föreningens medlemmar fick svara på enkäten."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Weigh persuasive evidence",
+                "sv": "Bedöm beläggen"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Who made this record, and what could they know? Check the source before deciding what to believe.",
+                "sv": "Vem ligger bakom uppgiften och vad kunde den personen veta? Granska källan innan du bestämmer vad du kan lita på."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Claim and evidence",
+                "sv": "Påstående och belägg"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The new wheel rolls farther” is a claim. A record showing 8 metres instead of 5 in the same test is evidence that supports it.",
+                "sv": "”Det nya hjulet rullar längre” är ett påstående. Ett resultat på 8 meter i stället för 5 i samma test är ett belägg som stöder det."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Old wheel · 5 m",
+                      "sv": "Gammalt hjul · 5 m"
+                    },
+                    {
+                      "en": "New wheel · 8 m",
+                      "sv": "Nytt hjul · 8 m"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.rhetoric.evaluate",
+            "evidence",
+            "claim"
+          ]
+        },
+        {
+          "id": "weigh-persuasive-evidence-model-check",
+          "type": "check",
+          "skill": "read-comp.rhetoric.evaluate",
+          "why": "weigh-persuasive-evidence-explainer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Claim: the whole district agrees",
+                  "sv": "Påstående: hela stadsdelen håller med"
+                },
+                {
+                  "en": "Evidence: a poll of club members",
+                  "sv": "Belägg: en enkät bland föreningens medlemmar"
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A club survey is used to claim that the whole district agrees.\nWhat evidence is missing?",
+              "sv": "En förening frågar sina medlemmar i en enkät. Svaren används för att hävda att hela stadsdelen håller med.\nVad saknas i underlaget?"
+            },
+            "options": [
+              {
+                "en": "Views from outside the club",
+                "sv": "Åsikter från andra än medlemmarna"
+              },
+              {
+                "en": "The name of the polling tool",
+                "sv": "Namnet på enkätverktyget"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.weigh-persuasive-evidence.lesson.text"
+          },
+          "feedback": {
+            "en": "Views from one club cannot stand for an entire district.",
+            "sv": "Vad medlemmarna tycker räcker inte för att avgöra vad hela stadsdelen tycker."
+          },
+          "uses": [
+            "read-comp.rhetoric.evaluate",
+            "evidence",
+            "claim"
+          ],
+          "passageId": "reading.read-comp.weigh-persuasive-evidence.lesson.text"
+        },
+        {
+          "id": "weigh-persuasive-evidence-match",
+          "type": "match",
+          "skill": "read-comp.rhetoric.evaluate",
+          "pairs": [
+            [
+              {
+                "en": "Reported evidence",
+                "sv": "Belägg från en enkät"
+              },
+              {
+                "en": "The club polled its members.",
+                "sv": "Föreningen frågade sina medlemmar."
+              }
+            ],
+            [
+              {
+                "en": "Generalisation",
+                "sv": "Generalisering"
+              },
+              {
+                "en": "Everyone in the district agrees.",
+                "sv": "Alla i stadsdelen håller med."
+              }
+            ],
+            [
+              {
+                "en": "Appeal to popularity",
+                "sv": "”Alla andra håller med”"
+              },
+              {
+                "en": "Join the plan everyone supports.",
+                "sv": "Ställ dig bakom förslaget som alla stöder."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.rhetoric.evaluate",
+            "evidence"
+          ],
+          "passageId": "reading.read-comp.weigh-persuasive-evidence.lesson.text"
+        },
+        {
+          "id": "weigh-persuasive-evidence-worked",
+          "type": "worked",
+          "skill": "read-comp.rhetoric.evaluate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A shop owner asks customers about a street redesign. A survey team contacts homes across the district.",
+                  "sv": "En butiksägare frågar sina kunder om ett förslag att bygga om gatan. En grupp som gör en enkät kontaktar hushåll i hela stadsdelen."
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Compare how the two speakers collected their evidence. Check who had a chance to respond.",
+            "sv": "Jämför hur svaren samlades in. Lägg märke till vilka som fick chans att svara."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A shop owner asks customers about a street redesign. A survey team contacts homes across the district.",
+                "sv": "En butiksägare frågar sina kunder om ett förslag att bygga om gatan. En grupp som gör en enkät kontaktar hushåll i hela stadsdelen."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Compare how the two speakers collected their evidence. Check who had a chance to respond.",
+                "sv": "Jämför hur svaren samlades in. Lägg märke till vilka som fick chans att svara."
+              }
+            }
+          ]
+        },
+        {
+          "id": "weigh-persuasive-evidence-worked-check",
+          "type": "check",
+          "skill": "read-comp.rhetoric.evaluate",
+          "why": "weigh-persuasive-evidence-worked",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A shop owner asks customers about a street redesign. A survey team contacts homes across the district.",
+                  "sv": "En butiksägare frågar sina kunder om ett förslag att bygga om gatan. En grupp som gör en enkät kontaktar hushåll i hela stadsdelen."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which survey reaches a wider range of residents?",
+              "sv": "Vilken enkät når fler olika grupper av boende?"
+            },
+            "options": [
+              {
+                "en": "The customer survey",
+                "sv": "Kundenkäten"
+              },
+              {
+                "en": "The household survey",
+                "sv": "Hushållsenkäten"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.weigh-persuasive-evidence.lesson.text"
+          },
+          "feedback": {
+            "en": "The household survey reaches beyond people who use one shop.",
+            "sv": "Med hushållsenkäten kan också de som aldrig handlar i butiken svara."
+          },
+          "uses": [
+            "read-comp.rhetoric.evaluate"
+          ],
+          "passageId": "reading.read-comp.weigh-persuasive-evidence.lesson.text"
+        },
+        {
+          "id": "weigh-persuasive-evidence-check",
+          "type": "check",
+          "skill": "read-comp.rhetoric.evaluate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "A leaflet quotes tenants who welcome new windows. It uses their praise to promise lower bills.",
+                  "sv": "Ett flygblad citerar hyresgäster som gillar de nya fönstren. Flygbladet använder deras beröm för att lova lägre räkningar."
+                }
+              ]
+            }
+          },
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A leaflet quotes tenants who welcome new windows. It uses their praise to promise lower bills.\nWhat would best support the promise?",
+              "sv": "Ett flygblad citerar hyresgäster som gillar de nya fönstren. Flygbladet använder deras beröm för att lova lägre räkningar.\nVad skulle ge bäst stöd för löftet?"
+            },
+            "options": [
+              {
+                "en": "More quotes about design",
+                "sv": "Fler citat om utseendet"
+              },
+              {
+                "en": "Measurements of energy use under comparable conditions",
+                "sv": "Mätningar av energianvändning under jämförbara förhållanden"
+              },
+              {
+                "en": "A photo of the windows",
+                "sv": "Ett foto av fönstren"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.weigh-persuasive-evidence.lesson.text"
+          },
+          "feedback": {
+            "en": "Praise shows approval. Comparable measurements can address the claim about bills.",
+            "sv": "Berömmet visar att hyresgästerna gillar fönstren. Jämförbara mätningar kan ge stöd för påståendet om lägre räkningar."
+          },
+          "uses": [
+            "read-comp.rhetoric.evaluate",
+            "evidence"
+          ],
+          "passageId": "reading.read-comp.weigh-persuasive-evidence.lesson.text"
+        },
+        {
+          "id": "weigh-persuasive-evidence-reflect",
+          "type": "reflect",
+          "skill": "read-comp.rhetoric.evaluate",
+          "prompt": {
+            "en": "What evidence would help you judge a claim that most people support a proposal?",
+            "sv": "Vilket underlag behövs för att bedöma om de flesta stöder ett förslag?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.rhetoric.evaluate",
+            "evidence",
+            "claim"
+          ],
+          "passageId": "reading.read-comp.weigh-persuasive-evidence.lesson.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.weigh-persuasive-evidence.lesson.text",
+        "en": "Who speaks for our street? A club survey is used to claim that the whole district agrees.\n\nBefore voting on the plans we compare two more sources. A shop owner asks customers about a street redesign. A survey team contacts homes across the district.\n\nThe plans also include work on the flats. A leaflet quotes tenants who welcome new windows. It uses their praise to promise lower bills. Nobody has measured energy use yet.",
+        "sv": "Vem talar för vår gata? En förening frågar sina medlemmar i en enkät. Svaren används för att hävda att hela stadsdelen håller med.\n\nFöre omröstningen om planerna jämför vi två andra källor. En butiksägare frågar sina kunder om ett förslag att bygga om gatan. En grupp som gör en enkät kontaktar hushåll i hela stadsdelen.\n\nÄven lägenheterna ska renoveras. Ett flygblad citerar hyresgäster som gillar de nya fönstren. Flygbladet använder deras beröm för att lova lägre räkningar. Ingen har mätt energiförbrukningen än."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "102-5",
+      "lessons": [
+        "reading.read-comp.weigh-persuasive-evidence.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

@@ -1,0 +1,1736 @@
+{
+  "unit": "reading.read-comp.cardboard-derby",
+  "lessons": [
+    {
+      "id": "reading.read-comp.cardboard-derby.design-stages",
+      "subject": "reading",
+      "unit": "reading.read-comp.cardboard-derby",
+      "skills": [
+        "read-comp.events.sequence"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Following a design story",
+        "sv": "Från idé till test"
+      },
+      "summary": {
+        "en": "Follow the events in order. Observing users is one kind of design research.",
+        "sv": "Följ händelserna i ordning. Ett sätt att undersöka vad som behöver ändras är att se hur människor använder det du har byggt."
+      },
+      "beats": [
+        {
+          "id": "cardboard-derby-design-stages-model",
+          "type": "explainer",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Observe",
+                  "sv": "Observera"
+                },
+                {
+                  "en": "Draw",
+                  "sv": "Rita"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Testa"
+                },
+                {
+                  "en": "Improve",
+                  "sv": "Förbättra"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Follow the events in order. Observing users is one kind of design research.",
+                "sv": "Följ händelserna i ordning. Ett sätt att undersöka vad som behöver ändras är att se hur människor använder det du har byggt."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "Liv watched a wheel catch on a join. She drew a smoother join.",
+                "sv": "Liv såg hur ett hjul fastnade i en skarv. Hon ritade en jämnare skarv."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Following a design story",
+                "sv": "Från idé till test"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Put the events in order. Then you can tell what happened first and what changed next.",
+                "sv": "Ordna händelserna i tur och ordning. Då ser du vad som hände först och vad som ändrades sedan."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Sequence",
+                "sv": "Händelsernas ordning"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“Before we left, we packed.” Packing happened first, even though the sentence mentions leaving first.",
+                "sv": "”Innan vi gick packade vi.” Vi packade först, trots att meningen börjar med att vi gick."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Pack",
+                      "sv": "Packa"
+                    },
+                    {
+                      "en": "Leave",
+                      "sv": "Gå i väg"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.events.sequence"
+          ]
+        },
+        {
+          "id": "cardboard-derby-design-stages-model-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Read the passage. What came before the drawing?",
+              "sv": "Läs i texten. Vad gjorde Liv innan hon ritade?"
+            },
+            "options": [
+              {
+                "en": "Liv observed a problem.",
+                "sv": "Liv såg ett problem."
+              },
+              {
+                "en": "Liv tested her new join.",
+                "sv": "Liv testade den nya skarven."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.cardboard-derby.design-stages.text"
+          },
+          "why": "cardboard-derby-design-stages-model",
+          "feedback": {
+            "en": "Look for an action verb. Watching, trying and changing point to different stages.",
+            "sv": "Leta efter ett verb som visar vad personen gör. Att titta, prova och ändra är olika steg."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Observe",
+                  "sv": "Observera"
+                },
+                {
+                  "en": "Draw",
+                  "sv": "Rita"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Testa"
+                },
+                {
+                  "en": "Improve",
+                  "sv": "Förbättra"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.events.sequence"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.design-stages.text"
+        },
+        {
+          "id": "cardboard-derby-design-stages-connect",
+          "skill": "read-comp.events.sequence",
+          "type": "dragSort",
+          "text": {
+            "en": "Put the design stages in order for this prototype.",
+            "sv": "Ordna stegen för den här prototypen."
+          },
+          "items": [
+            {
+              "en": "Observe the join.",
+              "sv": "Undersök skarven."
+            },
+            {
+              "en": "Draw a smoother design.",
+              "sv": "Rita en jämnare skarv."
+            },
+            {
+              "en": "Build the new join.",
+              "sv": "Bygg den nya skarven."
+            },
+            {
+              "en": "Test it with a toy car.",
+              "sv": "Testa den med en leksaksbil."
+            }
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "feedback": {
+            "en": "The test comes after a design is built. Results can give you another idea.",
+            "sv": "Testa när prototypen är byggd. Resultaten kan ge en ny idé."
+          },
+          "uses": [
+            "read-comp.events.sequence"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.design-stages.text"
+        },
+        {
+          "id": "cardboard-derby-design-stages-work",
+          "type": "worked",
+          "skill": "read-comp.events.sequence",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Observe",
+                  "sv": "Observera"
+                },
+                {
+                  "en": "Draw",
+                  "sv": "Rita"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Testa"
+                },
+                {
+                  "en": "Improve",
+                  "sv": "Förbättra"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Liv watched a wheel catch on a join. She drew a smoother join.",
+            "sv": "Liv såg hur ett hjul fastnade i en skarv. Hon ritade en jämnare skarv."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Liv watched a wheel catch on a join. She drew a smoother join.",
+                "sv": "Liv såg hur ett hjul fastnade i en skarv. Hon ritade en jämnare skarv."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Liv rolled a toy car over her new join. She wrote down what happened.",
+                "sv": "Liv lät en leksaksbil rulla över den nya skarven. Hon skrev ner vad som hände."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cardboard-derby-design-stages-work-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which stage is Liv at when she rolls the car over the new join?",
+              "sv": "Vilket steg är Liv på när hon låter bilen rulla över den nya skarven?"
+            },
+            "options": [
+              {
+                "en": "Drawing",
+                "sv": "Ritning"
+              },
+              {
+                "en": "Testing",
+                "sv": "Test"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.cardboard-derby.design-stages.text"
+          },
+          "why": "cardboard-derby-design-stages-work",
+          "feedback": {
+            "en": "Look for an action verb. Watching, trying and changing point to different stages.",
+            "sv": "Leta efter ett verb som visar vad personen gör. Att titta, prova och ändra är olika steg."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Observe",
+                  "sv": "Observera"
+                },
+                {
+                  "en": "Test",
+                  "sv": "Testa"
+                },
+                {
+                  "en": "Improve",
+                  "sv": "Förbättra"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.events.sequence"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.design-stages.text"
+        },
+        {
+          "id": "cardboard-derby-design-stages-check",
+          "type": "check",
+          "skill": "read-comp.events.sequence",
+          "why": "cardboard-derby-design-stages-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "“Ari tested a paper bridge. It bent, so Ari folded a support.” Which action improved it?",
+              "sv": "”Ari testade en pappersbro. Den böjde sig, så Ari vek ett stöd.” Vad förbättrade bron?"
+            },
+            "options": [
+              {
+                "en": "Adding the folded support",
+                "sv": "Att lägga till det vikta stödet"
+              },
+              {
+                "en": "Seeing it bend",
+                "sv": "Att se den böjas"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.cardboard-derby.design-stages.text"
+          },
+          "feedback": {
+            "en": "Look for an action verb. Watching, trying and changing point to different stages.",
+            "sv": "Leta efter ett verb som visar vad personen gör. Att titta, prova och ändra är olika steg."
+          },
+          "uses": [
+            "read-comp.events.sequence"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.design-stages.text"
+        },
+        {
+          "id": "cardboard-derby-design-stages-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What did Ari add after the paper bridge bent in the test? (e.g. a folded support)",
+            "sv": "Vad lade Ari till när pappersbron böjde sig under testet? (t.ex. ett vikt stöd)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.events.sequence"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.design-stages.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.cardboard-derby.design-stages.text",
+        "en": "Liv and Ari built a paper bridge for a toy car. Liv watched a wheel catch on a join. She drew a smoother join.\n\nLiv rolled a toy car over her new join. She wrote down what happened. The join held, but the middle sagged. Liv added one last note to her log.\n\n“Ari tested a paper bridge. It bent, so Ari folded a support.”",
+        "sv": "Liv och Ari byggde en pappersbro för en leksaksbil. Liv såg hur ett hjul fastnade i en skarv. Hon ritade en jämnare skarv.\n\nLiv lät en leksaksbil rulla över den nya skarven. Hon skrev ner vad som hände. Skarven höll men mitten sjönk. Liv skrev en sista rad i sin loggbok.\n\n”Ari testade en pappersbro. Den böjde sig, så Ari vek ett stöd.”"
+      }
+    },
+    {
+      "id": "reading.read-comp.cardboard-derby.criteria",
+      "subject": "reading",
+      "unit": "reading.read-comp.cardboard-derby",
+      "skills": [
+        "read-comp.evidence.support"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Judging a design with evidence",
+        "sv": "Bedöm konstruktionen"
+      },
+      "summary": {
+        "en": "Use a clear criterion. Compare each design with the same test or observation.",
+        "sv": "Använd ett tydligt kriterium. Testa eller observera varje konstruktion på samma sätt, så att du kan jämföra dem."
+      },
+      "beats": [
+        {
+          "id": "cardboard-derby-criteria-model",
+          "type": "explainer",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Criterion",
+                  "sv": "Kriterium"
+                },
+                {
+                  "en": "Measurement",
+                  "sv": "Mätning"
+                },
+                {
+                  "en": "Decision",
+                  "sv": "Beslut"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Use a clear criterion. Compare each design with the same test or observation.",
+                "sv": "Använd ett tydligt kriterium. Testa eller observera varje konstruktion på samma sätt, så att du kan jämföra dem."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A shelf must hold four books. Count the books it supports without bending.",
+                "sv": "En hylla ska bära fyra böcker. Räkna hur många den klarar utan att böjas."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Judging a design with evidence",
+                "sv": "Bedöm konstruktionen"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A reader may ask how you know. Match each point you make to a detail someone can check.",
+                "sv": "Den som läser kan undra hur du vet det. Koppla varje påstående till en detalj som går att kontrollera."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Claim and evidence",
+                "sv": "Påstående och belägg"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "“The new wheel rolls farther” is a claim. A record showing 8 metres instead of 5 in the same test is evidence that supports it.",
+                "sv": "”Det nya hjulet rullar längre” är ett påstående. Ett resultat på 8 meter i stället för 5 i samma test är ett belägg som stöder det."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Old wheel · 5 m",
+                      "sv": "Gammalt hjul · 5 m"
+                    },
+                    {
+                      "en": "New wheel · 8 m",
+                      "sv": "Nytt hjul · 8 m"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.evidence.support"
+          ]
+        },
+        {
+          "id": "cardboard-derby-criteria-model-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which result could you record for the shelf?",
+              "sv": "Vilket resultat från testet av hyllan kan du skriva ner?"
+            },
+            "options": [
+              {
+                "en": "Whether it looks nice",
+                "sv": "Om den ser fin ut"
+              },
+              {
+                "en": "Number of books held",
+                "sv": "Antal böcker den bar"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.cardboard-derby.criteria.text"
+          },
+          "why": "cardboard-derby-criteria-model",
+          "feedback": {
+            "en": "Test results can tell you different things. Which result shows whether the design meets the requirement?",
+            "sv": "Testresultat kan visa olika saker. Se vilket resultat som hjälper dig att avgöra om konstruktionen uppfyller kravet."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Criterion",
+                  "sv": "Kriterium"
+                },
+                {
+                  "en": "Measurement",
+                  "sv": "Mätning"
+                },
+                {
+                  "en": "Decision",
+                  "sv": "Beslut"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.evidence.support"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.criteria.text"
+        },
+        {
+          "id": "cardboard-derby-criteria-connect",
+          "type": "match",
+          "skill": "read-comp.evidence.support",
+          "pairs": [
+            [
+              {
+                "en": "Criterion",
+                "sv": "Kriterium"
+              },
+              {
+                "en": "Holds five blocks",
+                "sv": "Bär fem klossar"
+              }
+            ],
+            [
+              {
+                "en": "Result",
+                "sv": "Resultat"
+              },
+              {
+                "en": "Held six blocks",
+                "sv": "Bar sex klossar"
+              }
+            ],
+            [
+              {
+                "en": "Decision",
+                "sv": "Beslut"
+              },
+              {
+                "en": "It meets the criterion.",
+                "sv": "Det uppfyller kriteriet."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.evidence.support"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.criteria.text"
+        },
+        {
+          "id": "cardboard-derby-criteria-work",
+          "type": "worked",
+          "skill": "read-comp.evidence.support",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Criterion",
+                  "sv": "Kriterium"
+                },
+                {
+                  "en": "Measurement",
+                  "sv": "Mätning"
+                },
+                {
+                  "en": "Decision",
+                  "sv": "Beslut"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "A shelf must hold four books. Count the books it supports without bending.",
+            "sv": "En hylla ska bära fyra böcker. Räkna hur många den klarar utan att böjas."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A shelf must hold four books. Count the books it supports without bending.",
+                "sv": "En hylla ska bära fyra böcker. Räkna hur många den klarar utan att böjas."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "A bridge must hold five blocks. Bridge A held six. Bridge B held three.",
+                "sv": "En bro ska bära fem klossar. Bro A bar sex. Bro B bar tre."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cardboard-derby-criteria-work-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "The bridge must hold five blocks. Bridge A held six and Bridge B held three. Which meets the criterion?",
+              "sv": "Bron ska hålla för fem klossar. Bro A höll för sex och bro B för tre. Vilken uppfyller kravet?"
+            },
+            "options": [
+              {
+                "en": "Bridge B",
+                "sv": "Bro B"
+              },
+              {
+                "en": "Both bridges",
+                "sv": "Båda broarna"
+              },
+              {
+                "en": "Bridge A",
+                "sv": "Bro A"
+              }
+            ],
+            "answer": 2,
+            "passageId": "reading.read-comp.cardboard-derby.criteria.text"
+          },
+          "why": "cardboard-derby-criteria-work",
+          "feedback": {
+            "en": "Compare each result with the minimum of five blocks.",
+            "sv": "Jämför varje resultat med kravet på minst fem klossar."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Criterion",
+                  "sv": "Kriterium"
+                },
+                {
+                  "en": "Measurement",
+                  "sv": "Mätning"
+                },
+                {
+                  "en": "Decision",
+                  "sv": "Beslut"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.evidence.support"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.criteria.text"
+        },
+        {
+          "id": "cardboard-derby-criteria-check",
+          "type": "check",
+          "skill": "read-comp.evidence.support",
+          "why": "cardboard-derby-criteria-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A ramp must stay firm for three runs. One gave a longer run once. Another stayed firm throughout. Which met the requirement?",
+              "sv": "En ramp ska klara tre försök utan att böjas. En gav längre sträcka en gång. Den andra höll formen hela tiden. Vilken klarade kravet?"
+            },
+            "options": [
+              {
+                "en": "The ramp that gave a longer run once",
+                "sv": "Rampen som gav en längre sträcka vid ett försök"
+              },
+              {
+                "en": "The ramp that stayed firm",
+                "sv": "Rampen som höll formen"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.cardboard-derby.criteria.text"
+          },
+          "feedback": {
+            "en": "Test results can tell you different things. Which result shows whether the design meets the requirement?",
+            "sv": "Testresultat kan visa olika saker. Se vilket resultat som hjälper dig att avgöra om konstruktionen uppfyller kravet."
+          },
+          "uses": [
+            "read-comp.evidence.support"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.criteria.text"
+        },
+        {
+          "id": "cardboard-derby-criteria-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "What would you watch during three test runs to see if the ramp holds? (e.g. whether the ramp bends)",
+            "sv": "Vad skulle du titta efter under tre körningar för att se om rampen håller? (t.ex. om rampen böjer sig)"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.evidence.support"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.criteria.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.cardboard-derby.criteria.text",
+        "en": "Our cardboard course needs a starting shelf, a bridge and a ramp. Here are the load tests.\n\nA shelf must hold four books. Count the books it supports without bending.\n\nA bridge must hold five blocks. Bridge A held six. Bridge B held three.\n\nA ramp must stay firm for three runs. One gave a longer run once. Another stayed firm throughout. We chose the ramp that stayed firm.",
+        "sv": "Vår kartongbana behöver en starthylla, en bro och en ramp. Här är belastningsproven.\n\nEn hylla ska bära fyra böcker. Räkna hur många den klarar utan att böjas.\n\nEn bro ska bära fem klossar. Bro A bar sex. Bro B bar tre.\n\nEn ramp ska klara tre försök utan att böjas. En gav längre sträcka en gång. Den andra höll formen hela tiden. Vi valde den andra rampen till banan."
+      }
+    },
+    {
+      "id": "reading.read-comp.cardboard-derby.character",
+      "subject": "reading",
+      "unit": "reading.read-comp.cardboard-derby",
+      "skills": [
+        "read-comp.clues.infer"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "What a character's choices show",
+        "sv": "Vad valen visar"
+      },
+      "summary": {
+        "en": "Link a character's actions to what they might feel or value.",
+        "sv": "Lägg märke till vad personen gör. Det kan ge en ledtråd till hur personen känner sig eller vad som är viktigt för personen."
+      },
+      "beats": [
+        {
+          "id": "cardboard-derby-character-model",
+          "type": "explainer",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Setback",
+                  "sv": "Motgång"
+                },
+                {
+                  "en": "Choice",
+                  "sv": "Val"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Link a character's actions to what they might feel or value.",
+                "sv": "Lägg märke till vad personen gör. Det kan ge en ledtråd till hur personen känner sig eller vad som är viktigt för personen."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "The model bent. Asha wrote down a change and built again. She kept going.",
+                "sv": "Modellen böjde sig. Asha skrev ner vad hon ville ändra och byggde om. Hon gav inte upp."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "What a character's choices show",
+                "sv": "Vad valen visar"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A character can show a feeling without naming it. Look at what the person does and ask what could explain it.",
+                "sv": "En person kan visa en känsla utan att säga vad den heter. Se vad personen gör och fundera på varför."
+              }
+            },
+            {
+              "heading": {
+                "en": "Start here",
+                "sv": "Börja här"
+              },
+              "quickCheck": "confirm",
+              "frame": 0
+            },
+            {
+              "heading": {
+                "en": "Look closer",
+                "sv": "Titta närmare"
+              },
+              "quickCheck": "confirm",
+              "frame": 1
+            },
+            {
+              "heading": {
+                "en": "Clue and inference",
+                "sv": "Ledtråd och slutsats"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "A clue is a detail that helps you work something out. Wet footprints lead inside, so you might infer that someone just came in from the rain.",
+                "sv": "En ledtråd är en detalj som hjälper dig att förstå något. Våta fotspår leder in, så du kan dra slutsatsen att någon just kom in från regnet."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "Wet footprints",
+                      "sv": "Våta fotspår"
+                    },
+                    {
+                      "en": "Rain outside",
+                      "sv": "Regn ute"
+                    },
+                    {
+                      "en": "Someone came in",
+                      "sv": "Någon kom in"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.clues.infer",
+            "inference"
+          ]
+        },
+        {
+          "id": "cardboard-derby-character-model-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which action shows Asha kept going?",
+              "sv": "Vilken handling visar att Asha fortsatte?"
+            },
+            "options": [
+              {
+                "en": "She built again.",
+                "sv": "Hon byggde om."
+              },
+              {
+                "en": "The model bent.",
+                "sv": "Modellen böjde sig."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.cardboard-derby.character.text"
+          },
+          "why": "cardboard-derby-character-model",
+          "feedback": {
+            "en": "Use what the character does after the setback. That choice supports your inference.",
+            "sv": "Se vad personen gör efter motgången. Det valet ger stöd åt din slutsats."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Setback",
+                  "sv": "Motgång"
+                },
+                {
+                  "en": "Choice",
+                  "sv": "Val"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer",
+            "inference"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.character.text"
+        },
+        {
+          "id": "cardboard-derby-character-connect",
+          "type": "match",
+          "skill": "read-comp.clues.infer",
+          "pairs": [
+            [
+              {
+                "en": "Setback",
+                "sv": "Motgång"
+              },
+              {
+                "en": "The model bent.",
+                "sv": "Modellen böjde sig."
+              }
+            ],
+            [
+              {
+                "en": "Choice",
+                "sv": "Val"
+              },
+              {
+                "en": "Asha built again.",
+                "sv": "Asha byggde om."
+              }
+            ],
+            [
+              {
+                "en": "Inference",
+                "sv": "Slutsats"
+              },
+              {
+                "en": "Asha persisted.",
+                "sv": "Asha gav inte upp."
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.clues.infer",
+            "inference"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.character.text"
+        },
+        {
+          "id": "cardboard-derby-character-work",
+          "type": "worked",
+          "skill": "read-comp.clues.infer",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Setback",
+                  "sv": "Motgång"
+                },
+                {
+                  "en": "Choice",
+                  "sv": "Val"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "The model bent. Asha wrote down a change and built again. She kept going.",
+            "sv": "Modellen böjde sig. Asha skrev ner vad hon ville ändra och byggde om. Hon gav inte upp."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "The model bent. Asha wrote down a change and built again. She kept going.",
+                "sv": "Modellen böjde sig. Asha skrev ner vad hon ville ändra och byggde om. Hon gav inte upp."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "Mina frowned at a torn drawing. Then she redrew the part that tore.",
+                "sv": "Mina rynkade pannan när hon såg att ritningen hade rivits sönder. Sedan ritade hon om den del som hade gått sönder."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cardboard-derby-character-work-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Mina frowns at a torn drawing, then redraws the torn part. What does her choice show?",
+              "sv": "Mina rynkar pannan åt en trasig teckning och ritar sedan om den del som gick sönder. Vad visar hennes val?"
+            },
+            "options": [
+              {
+                "en": "She never felt frustrated.",
+                "sv": "Hon blev aldrig frustrerad."
+              },
+              {
+                "en": "She can respond to a setback.",
+                "sv": "Hon kan ta sig vidare efter en motgång."
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.cardboard-derby.character.text"
+          },
+          "why": "cardboard-derby-character-work",
+          "feedback": {
+            "en": "She responds to the setback by redrawing the damaged part.",
+            "sv": "Hon hanterar motgången genom att rita om den trasiga delen."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Setback",
+                  "sv": "Motgång"
+                },
+                {
+                  "en": "Choice",
+                  "sv": "Val"
+                },
+                {
+                  "en": "Inference",
+                  "sv": "Slutsats"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.clues.infer",
+            "inference"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.character.text"
+        },
+        {
+          "id": "cardboard-derby-character-check",
+          "type": "check",
+          "skill": "read-comp.clues.infer",
+          "why": "cardboard-derby-character-work",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "A model fails. The builder changes it and tries again. What theme fits?",
+              "sv": "En modell fungerar inte. Byggaren ändrar den och provar igen. Vilket tema passar?"
+            },
+            "options": [
+              {
+                "en": "A setback can guide your next attempt.",
+                "sv": "En motgång kan ge dig en idé om vad du ska prova nästa gång."
+              },
+              {
+                "en": "Every design works on the first attempt.",
+                "sv": "Alla konstruktioner fungerar på första försöket."
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.cardboard-derby.character.text"
+          },
+          "feedback": {
+            "en": "Use what the character does after the setback. That choice supports your inference.",
+            "sv": "Se vad personen gör efter motgången. Det valet ger stöd åt din slutsats."
+          },
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.character.text"
+        },
+        {
+          "id": "cardboard-derby-character-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which action in a story might show curiosity?",
+            "sv": "Vilken handling i en berättelse kan visa nyfikenhet?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.clues.infer"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.character.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.cardboard-derby.character.text",
+        "en": "Asha and Mina had one afternoon to finish their model. The model bent. Asha wrote down a change and built again. She kept going.\n\nWhile Asha worked, Mina frowned at a torn drawing. Then she redrew the part that tore. They taped the new plan above the bench. This time the model held.",
+        "sv": "Asha och Mina hade en eftermiddag på sig att göra klart sin modell. Modellen böjde sig. Asha skrev ner vad hon ville ändra och byggde om. Hon gav inte upp.\n\nUnder tiden arbetade Mina med ritningen. Mina rynkade pannan när hon såg att ritningen hade rivits sönder. Sedan ritade hon om den del som hade gått sönder. De satte upp den nya ritningen över bänken. Den här gången höll modellen."
+      }
+    },
+    {
+      "id": "reading.read-comp.cardboard-derby.mean",
+      "subject": "reading",
+      "unit": "reading.read-comp.cardboard-derby",
+      "skills": [
+        "read-comp.detail.locate",
+        "data.summary.centre"
+      ],
+      "ib": {
+        "programme": "PYP",
+        "strand": "Reading comprehension"
+      },
+      "level": 6,
+      "prerequisites": [],
+      "title": {
+        "en": "Reading a test report",
+        "sv": "Läs en testrapport"
+      },
+      "summary": {
+        "en": "Follow the report. Match each result to the right test.",
+        "sv": "Följ försöken i rapporten. Koppla varje resultat till rätt test."
+      },
+      "beats": [
+        {
+          "id": "cardboard-derby-mean-model",
+          "type": "explainer",
+          "skill": "read-comp.detail.locate",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "First set",
+                  "sv": "Första serien"
+                },
+                {
+                  "en": "Next set",
+                  "sv": "Nästa serie"
+                },
+                {
+                  "en": "Last set",
+                  "sv": "Sista serien"
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 7,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Follow the report. Match each result to the right test.",
+                "sv": "Följ försöken i rapporten. Koppla varje resultat till rätt test."
+              }
+            },
+            {
+              "at": 7,
+              "duration": 7,
+              "action": "pulse",
+              "target": "tiles",
+              "caption": {
+                "en": "A total combines all the runs. A mean is the amount each run would have if the total were shared equally.",
+                "sv": "En summa räknar ihop alla försök. Medelvärdet visar hur långt varje försök skulle vara om summan delades lika."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Reading a test report",
+                "sv": "Läs en testrapport"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Follow the report. Match each result to the right test.",
+                "sv": "Följ försöken i rapporten. Koppla varje resultat till rätt test."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "First set",
+                      "sv": "Första serien"
+                    },
+                    {
+                      "en": "Next set",
+                      "sv": "Nästa serie"
+                    },
+                    {
+                      "en": "Last set",
+                      "sv": "Sista serien"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Total or mean?",
+                "sv": "Summa eller medelvärde?"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A total combines all the runs. A mean is the amount each run would have if the total were shared equally.",
+                "sv": "En summa räknar ihop alla försök. Medelvärdet visar hur långt varje försök skulle vara om summan delades lika."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "All together → total",
+                      "sv": "Sammanlagt → summa"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "A change of group",
+                "sv": "En ny grupp"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "A new paragraph can start a new set of results. Watch for the word “next” before you pick a detail.",
+                "sv": "Ett nytt stycke kan beskriva en ny serie försök. Leta efter ordet ”nästa” innan du väljer en uppgift."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "First set",
+                      "sv": "Första serien"
+                    },
+                    {
+                      "en": "Next set",
+                      "sv": "Nästa serie"
+                    },
+                    {
+                      "en": "Last set",
+                      "sv": "Sista serien"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Follow the clue",
+                "sv": "Följ ledtråden"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "“The first two runs total 8 metres. The next two total 6 metres.” “Next” links 6 metres to the later pair.",
+                "sv": "”De två första försöken gav totalt 8 meter. Nästa två gav totalt 6 meter.” Ordet ”nästa” kopplar 6 meter till det andra paret."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "First → 8 m",
+                      "sv": "Första → 8 m"
+                    },
+                    {
+                      "en": "Next → 6 m",
+                      "sv": "Nästa → 6 m"
+                    }
+                  ]
+                }
+              },
+              "example": true
+            }
+          ],
+          "teaches": [
+            "read-comp.detail.locate"
+          ]
+        },
+        {
+          "id": "cardboard-derby-mean-model-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which word signals a new set of runs in paragraph two?",
+              "sv": "Vilket ord visar att en ny serie försök börjar i andra stycket?"
+            },
+            "options": [
+              {
+                "en": "Next",
+                "sv": "Nästa"
+              },
+              {
+                "en": "Metres",
+                "sv": "Meter"
+              },
+              {
+                "en": "Three",
+                "sv": "Tre"
+              }
+            ],
+            "answer": 0,
+            "passageId": "reading.read-comp.cardboard-derby.mean.text"
+          },
+          "why": "cardboard-derby-mean-model",
+          "feedback": {
+            "en": "“Next” moves the report on to another group.",
+            "sv": "”Nästa” visar att rapporten går vidare till en ny grupp."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "First set",
+                  "sv": "Första serien"
+                },
+                {
+                  "en": "Next set",
+                  "sv": "Nästa serie"
+                },
+                {
+                  "en": "Last set",
+                  "sv": "Sista serien"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.mean.text",
+          "visual": {
+            "type": "reading",
+            "params": {
+              "motif": "📋"
+            }
+          }
+        },
+        {
+          "id": "cardboard-derby-mean-connect",
+          "type": "match",
+          "skill": "read-comp.detail.locate",
+          "pairs": [
+            [
+              {
+                "en": "First paragraph",
+                "sv": "Första stycket"
+              },
+              {
+                "en": "A mean of three",
+                "sv": "Medelvärdet tre"
+              }
+            ],
+            [
+              {
+                "en": "Paragraph two",
+                "sv": "Andra stycket"
+              },
+              {
+                "en": "The next three runs",
+                "sv": "Nästa tre försök"
+              }
+            ],
+            [
+              {
+                "en": "Last paragraph",
+                "sv": "Sista stycket"
+              },
+              {
+                "en": "A list with decimals",
+                "sv": "En lista med decimaltal"
+              }
+            ]
+          ],
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.mean.text",
+          "feedback": {
+            "en": "Follow the order of the paragraphs.",
+            "sv": "Följ styckena i ordning."
+          }
+        },
+        {
+          "id": "cardboard-derby-mean-work",
+          "type": "worked",
+          "skill": "data.summary.centre",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "2 m",
+                  "sv": "2 m"
+                },
+                {
+                  "en": "3 m",
+                  "sv": "3 m"
+                },
+                {
+                  "en": "4 m",
+                  "sv": "4 m"
+                }
+              ]
+            }
+          },
+          "previewText": {
+            "en": "Two, three and four metres total nine metres. Divide by three for a mean of three.",
+            "sv": "Två, tre och fyra meter blir nio meter sammanlagt. Dela nio med tre. Medelvärdet blir tre."
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "Two, three and four metres total nine metres. Divide by three for a mean of three.",
+                "sv": "Två, tre och fyra meter blir nio meter sammanlagt. Dela nio med tre. Medelvärdet blir tre."
+              },
+              "card": {
+                "heading": {
+                  "en": "See how it works",
+                  "sv": "Så här går det till"
+                },
+                "quickCheck": "confirm"
+              }
+            },
+            {
+              "show": {
+                "en": "The next three runs total 12 metres. Share the total equally.",
+                "sv": "Nästa tre försök ger 12 meter sammanlagt. Dela summan i lika stora delar."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "3 m",
+                      "sv": "3 m"
+                    },
+                    {
+                      "en": "4 m",
+                      "sv": "4 m"
+                    },
+                    {
+                      "en": "5 m",
+                      "sv": "5 m"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "cardboard-derby-mean-work-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "What does the report call the 12 metres?",
+              "sv": "Vad står de 12 metrarna för i rapporten?"
+            },
+            "options": [
+              {
+                "en": "One run",
+                "sv": "Ett enda försök"
+              },
+              {
+                "en": "The total for the next three runs",
+                "sv": "Summan för nästa tre försök"
+              },
+              {
+                "en": "The first mean",
+                "sv": "Det första medelvärdet"
+              }
+            ],
+            "answer": 1,
+            "passageId": "reading.read-comp.cardboard-derby.mean.text"
+          },
+          "why": "cardboard-derby-mean-model",
+          "feedback": {
+            "en": "Read the whole sentence around 12 metres. It joins three runs.",
+            "sv": "Läs hela meningen om 12 meter. Den handlar om tre försök tillsammans."
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "First set",
+                  "sv": "Första serien"
+                },
+                {
+                  "en": "Next set",
+                  "sv": "Nästa serie"
+                },
+                {
+                  "en": "Last set",
+                  "sv": "Sista serien"
+                }
+              ]
+            }
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.mean.text",
+          "visual": {
+            "type": "reading",
+            "params": {
+              "motif": "📋"
+            }
+          }
+        },
+        {
+          "id": "cardboard-derby-mean-check",
+          "type": "check",
+          "skill": "read-comp.detail.locate",
+          "why": "cardboard-derby-mean-model",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Which detail comes only from the last paragraph?",
+              "sv": "Vilken detalj finns bara i sista stycket?"
+            },
+            "options": [
+              {
+                "en": "A total of nine metres",
+                "sv": "Sammanlagt nio meter"
+              },
+              {
+                "en": "A total of twelve metres",
+                "sv": "Sammanlagt tolv meter"
+              },
+              {
+                "en": "A run of 2.4 metres",
+                "sv": "Ett försök på 2,4 meter"
+              }
+            ],
+            "answer": 2,
+            "passageId": "reading.read-comp.cardboard-derby.mean.text"
+          },
+          "feedback": {
+            "en": "The final list gives each distance separately.",
+            "sv": "Den sista listan visar varje sträcka för sig."
+          },
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.mean.text",
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "First set",
+                  "sv": "Första serien"
+                },
+                {
+                  "en": "Next set",
+                  "sv": "Nästa serie"
+                },
+                {
+                  "en": "Last set",
+                  "sv": "Sista serien"
+                }
+              ]
+            }
+          },
+          "visual": {
+            "type": "reading",
+            "params": {
+              "motif": "📋"
+            }
+          }
+        },
+        {
+          "id": "cardboard-derby-mean-reflect",
+          "type": "reflect",
+          "prompt": {
+            "en": "Which words helped you find the next group of runs?",
+            "sv": "Vilka ord hjälpte dig att hitta den andra serien försök?"
+          },
+          "mode": "text",
+          "uses": [
+            "read-comp.detail.locate"
+          ],
+          "passageId": "reading.read-comp.cardboard-derby.mean.text"
+        }
+      ],
+      "passage": {
+        "id": "reading.read-comp.cardboard-derby.mean.text",
+        "en": "We measured how far our car rolled down the ramp. Two, three and four metres total nine metres. Divide by three for a mean of three.\n\nThe next three runs total 12 metres. Share the total equally.\n\nFor the last test we lowered the ramp. The runs measure 2.2, 2.4 and 2.6 metres.",
+        "sv": "Vi mätte hur långt vår bil rullade nerför rampen. Två, tre och fyra meter blir nio meter sammanlagt. Dela nio med tre. Medelvärdet blir tre.\n\nNästa tre försök ger 12 meter sammanlagt. Dela summan i lika stora delar.\n\nInför sista provet sänkte vi rampen. Sträckorna är 2,2, 2,4 och 2,6 meter."
+      }
+    }
+  ],
+  "missions": [
+    {
+      "mission": "9-3",
+      "lessons": [
+        "reading.read-comp.cardboard-derby.design-stages",
+        "reading.read-comp.cardboard-derby.criteria",
+        "reading.read-comp.cardboard-derby.character",
+        "reading.read-comp.cardboard-derby.mean"
+      ]
+    }
+  ],
+  "questionLinks": [
+    {
+      "mission": "9-3",
+      "q": 0,
+      "beat": "cardboard-derby-design-stages-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "9-3",
+      "q": 1,
+      "beat": "cardboard-derby-design-stages-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "9-3",
+      "q": 2,
+      "beat": "cardboard-derby-design-stages-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "9-3",
+      "q": 3,
+      "beat": "cardboard-derby-criteria-work",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "9-3",
+      "q": 4,
+      "beat": "cardboard-derby-criteria-work",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "9-3",
+      "q": 5,
+      "beat": "cardboard-derby-design-stages-work",
+      "skill": "read-comp.events.sequence"
+    },
+    {
+      "mission": "9-3",
+      "q": 6,
+      "beat": "cardboard-derby-mean-work",
+      "skill": "data.summary.centre"
+    },
+    {
+      "mission": "9-3",
+      "q": 7,
+      "beat": "cardboard-derby-criteria-work",
+      "skill": "read-comp.evidence.support"
+    },
+    {
+      "mission": "9-3",
+      "q": 8,
+      "beat": "cardboard-derby-character-work",
+      "skill": "read-comp.clues.infer"
+    },
+    {
+      "mission": "9-3",
+      "q": 9,
+      "beat": "cardboard-derby-character-work",
+      "skill": "read-comp.clues.infer"
+    }
+  ]
+}
