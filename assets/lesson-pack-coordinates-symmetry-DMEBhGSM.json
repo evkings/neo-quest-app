@@ -1,0 +1,2621 @@
+{
+  "unit": "day5.coordinates-symmetry",
+  "missions": [],
+  "questionLinks": [],
+  "lessons": [
+    {
+      "id": "day5.maths.coordinates-symmetry",
+      "subject": "maths",
+      "unit": "day5.coordinates-symmetry",
+      "level": 6,
+      "minutes": 40,
+      "skills": [
+        "geometry.coordinates.plot",
+        "geometry.shape.properties"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "maths"
+      },
+      "prerequisites": [],
+      "title": {
+        "en": "Coordinates & Symmetry",
+        "sv": "Koordinater och symmetri"
+      },
+      "summary": {
+        "en": "Plot points and reflect shapes across grid lines.",
+        "sv": "Markera punkter och spegla figurer i linjerna i rutnätet."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "day5.maths.coordinates-symmetry.concept-1",
+          "minutes": 10
+        },
+        {
+          "kind": "game",
+          "startsAt": "day5.maths.coordinates-symmetry.discover",
+          "minutes": 10
+        },
+        {
+          "kind": "practice",
+          "startsAt": "day5.maths.coordinates-symmetry.practice-1",
+          "minutes": 10
+        },
+        {
+          "kind": "boss",
+          "startsAt": "day5.maths.coordinates-symmetry.boss-1",
+          "minutes": 10
+        }
+      ],
+      "beats": [
+        {
+          "id": "day5.maths.coordinates-symmetry.concept-1",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "coordinates": "both",
+              "points": [
+                {
+                  "x": 2,
+                  "y": 3,
+                  "label": {
+                    "en": "P",
+                    "sv": "P"
+                  },
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "Read x first, then y.",
+                "sv": "Läs först x och sedan y."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "Move across first, then up or down.",
+                "sv": "Gå först i sidled och sedan uppåt eller nedåt."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Draw the other half",
+                "sv": "Rita andra halvan"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Coordinates give each point an address on a grid. Use those addresses to draw a mirror image and check whether two halves match.",
+                "sv": "Koordinater ger varje punkt en adress i ett rutnät. Använd adresserna för att rita en spegelbild och se om halvorna passar ihop."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "P (2, 3)",
+                      "sv": "P (2, 3)"
+                    },
+                    {
+                      "en": "x = 2",
+                      "sv": "x = 2"
+                    },
+                    {
+                      "en": "y = 3",
+                      "sv": "y = 3"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day5/coordinates-symmetry/cs-butterfly.webp",
+                  "alt": {
+                    "en": "A butterfly is symmetrical",
+                    "sv": "En fjäril är symmetrisk"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Read a point",
+                "sv": "Läs av en punkt"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "The horizontal x-axis runs sideways and the vertical y-axis runs up and down. From zero, move 2 right and 3 up to reach (2, 3). On the x-axis the height y is zero.",
+                "sv": "Den vågräta x-axeln går i sidled och den lodräta y-axeln går upp och ner. Från noll går du 2 steg åt höger och 3 upp till (2, 3). På x-axeln är höjden y noll."
+              },
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      2,
+                      3
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Negative coordinates",
+                "sv": "Negativa koordinater"
+              },
+              "quickCheck": "confirm",
+              "frame": 0,
+              "explanation": {
+                "en": "Start at zero. In (−2, −1) the minus signs send you two steps left and one down.",
+                "sv": "Börja i nollpunkten. I (−2, −1) visar minustecknen att du ska gå två steg åt vänster och ett nedåt."
+              },
+              "scene": {
+                "kit": "coordGrid",
+                "props": {
+                  "max": 3,
+                  "coordinates": "both",
+                  "points": [
+                    {
+                      "x": -2,
+                      "y": -1,
+                      "label": {
+                        "en": "P",
+                        "sv": "P"
+                      },
+                      "highlight": true
+                    }
+                  ],
+                  "negatives": true
+                }
+              },
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      -2,
+                      -1
+                    ]
+                  ]
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "coordinates"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day5/coordinates-symmetry/cs-butterfly.webp",
+              "alt": {
+                "en": "A butterfly is symmetrical",
+                "sv": "En fjäril är symmetrisk"
+              }
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.concept-2",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "coordinates": "both",
+              "points": [
+                {
+                  "x": -2,
+                  "y": 1,
+                  "label": {
+                    "en": "P",
+                    "sv": "P"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 2,
+                  "y": 1,
+                  "label": {
+                    "en": "P′",
+                    "sv": "P′"
+                  },
+                  "highlight": true
+                }
+              ],
+              "negatives": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "Reflection pairs are equally far from the mirror line.",
+                "sv": "En punkt och dess spegelbild ligger lika långt från spegellinjen."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "Across the y-axis, x changes sign and y stays the same.",
+                "sv": "Vid spegling i y-axeln byter x tecken medan y är oförändrat."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Across the y-axis",
+                "sv": "Spegla i y-axeln"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Reflection pairs are equally far from the mirror line. Across the y-axis, x changes sign and y stays the same.",
+                "sv": "En punkt och dess spegelbild ligger lika långt från spegellinjen. Vid spegling i y-axeln byter x tecken medan y är oförändrat."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day5/coordinates-symmetry/cs-face-mirror.webp",
+                  "alt": {
+                    "en": "A kid with a mirror showing symmetry",
+                    "sv": "Ett barn med en spegel som visar symmetri"
+                  }
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day5/coordinates-symmetry/cs-face-mirror.webp",
+              "alt": {
+                "en": "A kid with a mirror showing symmetry",
+                "sv": "Ett barn med en spegel som visar symmetri"
+              }
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.concept-3",
+          "type": "explainer",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "coordinates": "both",
+              "points": [
+                {
+                  "x": 1,
+                  "y": 2,
+                  "label": {
+                    "en": "Q",
+                    "sv": "Q"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 1,
+                  "y": -2,
+                  "label": {
+                    "en": "Q′",
+                    "sv": "Q′"
+                  },
+                  "highlight": true
+                }
+              ],
+              "negatives": true
+            }
+          },
+          "timeline": [
+            {
+              "at": 0,
+              "action": "show",
+              "target": "points",
+              "caption": {
+                "en": "Across the x-axis, y changes sign and x stays the same.",
+                "sv": "Vid spegling i x-axeln byter y tecken medan x är oförändrat."
+              }
+            },
+            {
+              "at": 300,
+              "action": "highlight",
+              "target": "points",
+              "caption": {
+                "en": "A point on the mirror line stays in place.",
+                "sv": "En punkt på spegellinjen ligger kvar."
+              }
+            }
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Across the x-axis",
+                "sv": "Spegla i x-axeln"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "Across the x-axis, y changes sign and x stays the same. A point on the mirror line stays in place.",
+                "sv": "Vid spegling i x-axeln byter y tecken medan x är oförändrat. En punkt på spegellinjen ligger kvar."
+              },
+              "visual": {
+                "type": "image",
+                "params": {
+                  "src": "visuals/day5/coordinates-symmetry/cs-mirror-lake.webp",
+                  "alt": {
+                    "en": "Mountains reflected in a still lake",
+                    "sv": "Berg som speglas i en stilla sjö"
+                  }
+                }
+              }
+            },
+            {
+              "heading": {
+                "en": "Other mirror lines",
+                "sv": "Andra spegellinjer"
+              },
+              "quickCheck": "confirm",
+              "frame": 1,
+              "explanation": {
+                "en": "The line x = 2 runs straight up through 2 on the x-axis. A point one step left lands one step right. For y = 2, count up and down instead.",
+                "sv": "Linjen x = 2 går rakt upp genom 2 på x-axeln. En punkt ett steg till vänster hamnar ett steg till höger. Vid y = 2 räknar du uppåt och nedåt i stället."
+              },
+              "scene": {
+                "kit": "sentenceTiles",
+                "props": {
+                  "tiles": [
+                    {
+                      "en": "One step left",
+                      "sv": "Ett steg åt vänster"
+                    },
+                    {
+                      "en": "Mirror line",
+                      "sv": "Spegellinje"
+                    },
+                    {
+                      "en": "One step right",
+                      "sv": "Ett steg åt höger"
+                    }
+                  ]
+                }
+              },
+              "visual": {
+                "type": "mirror-grid",
+                "params": {
+                  "points": [
+                    [
+                      1,
+                      2
+                    ]
+                  ],
+                  "mirror": "x",
+                  "offset": 2
+                }
+              }
+            }
+          ],
+          "teaches": [
+            "x-reflection",
+            "mirror-line"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day5/coordinates-symmetry/cs-mirror-lake.webp",
+              "alt": {
+                "en": "Mountains reflected in a still lake",
+                "sv": "Berg som speglas i en stilla sjö"
+              }
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.example",
+          "type": "worked",
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 5,
+              "coordinates": "both",
+              "points": [
+                {
+                  "x": 1,
+                  "y": 2,
+                  "label": {
+                    "en": "A",
+                    "sv": "A"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 2,
+                  "y": 1,
+                  "label": {
+                    "en": "B",
+                    "sv": "B"
+                  },
+                  "highlight": true
+                },
+                {
+                  "x": 3,
+                  "y": 2,
+                  "label": {
+                    "en": "C",
+                    "sv": "C"
+                  },
+                  "highlight": true
+                }
+              ],
+              "outline": [
+                {
+                  "x": 1,
+                  "y": 2
+                },
+                {
+                  "x": 2,
+                  "y": 1
+                },
+                {
+                  "x": 3,
+                  "y": 2
+                }
+              ]
+            }
+          },
+          "steps": [
+            {
+              "show": {
+                "en": "A and C are each one step from x = 2. B sits on that line. Fold there and the halves match.",
+                "sv": "A och C ligger ett steg från x = 2. B ligger på linjen. Vik längs linjen så passar halvorna ihop."
+              },
+              "card": {
+                "heading": {
+                  "en": "Find the line of symmetry",
+                  "sv": "Hitta symmetrilinjen"
+                },
+                "quickCheck": "confirm",
+                "example": true,
+                "visual": {
+                  "type": "mirror-grid",
+                  "params": {
+                    "points": [
+                      [
+                        1,
+                        2
+                      ],
+                      [
+                        2,
+                        1
+                      ],
+                      [
+                        3,
+                        2
+                      ]
+                    ],
+                    "mirror": "x",
+                    "offset": 2
+                  }
+                }
+              }
+            }
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "mirror": "x",
+              "offset": 2
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.discover",
+          "type": "tapReveal",
+          "text": {
+            "en": "Which coordinate changes when you reflect a point across each axis?",
+            "sv": "Vilken koordinat ändras när du speglar en punkt i respektive axel?"
+          },
+          "scene": {
+            "kit": "sentenceTiles",
+            "props": {
+              "tiles": [
+                {
+                  "en": "Read horizontal",
+                  "sv": "Läs vågrätt"
+                },
+                {
+                  "en": "Read vertical",
+                  "sv": "Läs lodrätt"
+                },
+                {
+                  "en": "Mirror left and right",
+                  "sv": "Spegla vänster och höger"
+                },
+                {
+                  "en": "Mirror up and down",
+                  "sv": "Spegla uppåt och nedåt"
+                }
+              ]
+            }
+          },
+          "hotspots": [
+            {
+              "label": {
+                "en": "Read horizontal",
+                "sv": "Läs vågrätt"
+              },
+              "reveal": {
+                "en": "In (3, 1), x is 3.",
+                "sv": "I (3, 1) är x lika med 3."
+              }
+            },
+            {
+              "label": {
+                "en": "Read vertical",
+                "sv": "Läs lodrätt"
+              },
+              "reveal": {
+                "en": "In (3, 1), y is 1.",
+                "sv": "I (3, 1) är y lika med 1."
+              }
+            },
+            {
+              "label": {
+                "en": "Mirror left and right",
+                "sv": "Spegla vänster och höger"
+              },
+              "reveal": {
+                "en": "Across the y-axis, (2, 1) becomes (−2, 1).",
+                "sv": "Vid spegling i y-axeln blir (2, 1) till (−2, 1)."
+              }
+            },
+            {
+              "label": {
+                "en": "Mirror up and down",
+                "sv": "Spegla uppåt och nedåt"
+              },
+              "reveal": {
+                "en": "Across the x-axis, (2, 1) becomes (2, −1).",
+                "sv": "Vid spegling i x-axeln blir (2, 1) till (2, −1)."
+              }
+            }
+          ],
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "x-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day5/coordinates-symmetry/cs-treasure-grid.webp",
+              "alt": {
+                "en": "An island marked on a treasure map",
+                "sv": "En ö på en skattkarta"
+              }
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.rounds",
+          "type": "miniGame",
+          "game": "pickValue",
+          "config": {
+            "rounds": [
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "4",
+                    "sv": "4"
+                  },
+                  {
+                    "en": "2",
+                    "sv": "2"
+                  },
+                  {
+                    "en": "0",
+                    "sv": "0"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "Which coordinate is horizontal in (4, 2)?",
+                  "sv": "Vilken koordinat är vågrät i (4, 2)?"
+                },
+                "feedback": {
+                  "en": "The horizontal coordinate is first.",
+                  "sv": "Den vågräta koordinaten står först."
+                },
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day5/coordinates-symmetry/cs-treasure-grid.webp",
+                    "alt": {
+                      "en": "An island marked on a treasure map",
+                      "sv": "En ö på en skattkarta"
+                    }
+                  }
+                },
+                "hint": {
+                  "en": "Read the pair in order. Which coordinate tells you how far to move sideways?",
+                  "sv": "Läs talparet i ordning. Vilken koordinat visar hur långt du går i sidled?"
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "Right of the y-axis",
+                    "sv": "Till höger om y-axeln"
+                  },
+                  {
+                    "en": "Left of the y-axis",
+                    "sv": "Till vänster om y-axeln"
+                  },
+                  {
+                    "en": "Above the x-axis",
+                    "sv": "Ovanför x-axeln"
+                  }
+                ],
+                "answer": 1,
+                "prompt": {
+                  "en": "Where on the coordinate grid are the x-values negative?",
+                  "sv": "Var i koordinatsystemet är x-värdena negativa?"
+                },
+                "feedback": {
+                  "en": "Negative x-values lie left of zero.",
+                  "sv": "Negativa x-värden ligger till vänster om noll."
+                },
+                "visual": {
+                  "type": "image",
+                  "params": {
+                    "src": "visuals/day5/coordinates-symmetry/cs-face-mirror.webp",
+                    "alt": {
+                      "en": "A kid with a mirror showing symmetry",
+                      "sv": "Ett barn med en spegel som visar symmetri"
+                    }
+                  }
+                },
+                "hint": {
+                  "en": "Start at zero on the horizontal axis. Which way do the numbers decrease?",
+                  "sv": "Börja på noll på den vågräta axeln. Åt vilket håll minskar talen?"
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "(1, −3)",
+                    "sv": "(1, −3)"
+                  },
+                  {
+                    "en": "(3, 1)",
+                    "sv": "(3, 1)"
+                  },
+                  {
+                    "en": "(−1, 3)",
+                    "sv": "(−1, 3)"
+                  }
+                ],
+                "answer": 2,
+                "prompt": {
+                  "en": "Reflect (1, 3) across the y-axis.",
+                  "sv": "Spegla (1, 3) i y-axeln."
+                },
+                "feedback": {
+                  "en": "The x-value changes sign.",
+                  "sv": "X-värdet byter tecken."
+                },
+                "visual": {
+                  "type": "mirror-grid",
+                  "params": {
+                    "points": [
+                      [
+                        1,
+                        3
+                      ]
+                    ],
+                    "mirror": "x"
+                  }
+                },
+                "hint": {
+                  "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+                  "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+                }
+              },
+              {
+                "kind": "mcq",
+                "options": [
+                  {
+                    "en": "(2, −3)",
+                    "sv": "(2, −3)"
+                  },
+                  {
+                    "en": "(−2, 3)",
+                    "sv": "(−2, 3)"
+                  },
+                  {
+                    "en": "(3, 2)",
+                    "sv": "(3, 2)"
+                  }
+                ],
+                "answer": 0,
+                "prompt": {
+                  "en": "Reflect (2, 3) across the x-axis.",
+                  "sv": "Spegla (2, 3) i x-axeln."
+                },
+                "feedback": {
+                  "en": "The y-value changes sign.",
+                  "sv": "Y-värdet byter tecken."
+                },
+                "visual": {
+                  "type": "mirror-grid",
+                  "params": {
+                    "points": [
+                      [
+                        2,
+                        3
+                      ]
+                    ],
+                    "mirror": "y"
+                  }
+                },
+                "hint": {
+                  "en": "Keep the horizontal position. Count equal distances above and below the horizontal axis.",
+                  "sv": "Behåll läget i sidled. Räkna lika många rutor över och under den vågräta axeln."
+                }
+              }
+            ]
+          },
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection",
+            "x-reflection"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day5/coordinates-symmetry/cs-face-mirror.webp",
+              "alt": {
+                "en": "A kid with a mirror showing symmetry",
+                "sv": "Ett barn med en spegel som visar symmetri"
+              }
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-1",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (1, -1) across the y-axis. Where does it land?",
+              "sv": "Spegla (1, -1) i y-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(-1, 1)",
+                "sv": "(-1, 1)"
+              },
+              {
+                "en": "(-1, -1)",
+                "sv": "(-1, -1)"
+              },
+              {
+                "en": "(1, -1)",
+                "sv": "(1, -1)"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+              "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the y-coordinate.",
+              "sv": "Behåll y-koordinaten."
+            },
+            {
+              "en": "(1, -1) → (-1, -1)",
+              "sv": "(1, -1) → (-1, -1)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": 1,
+                  "y": -1,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  1,
+                  -1
+                ]
+              ],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-2",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (-2, -1) across the x-axis. Where does it land?",
+              "sv": "Spegla (-2, -1) i x-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(2, 1)",
+                "sv": "(2, 1)"
+              },
+              {
+                "en": "(-2, -1)",
+                "sv": "(-2, -1)"
+              },
+              {
+                "en": "(-2, 1)",
+                "sv": "(-2, 1)"
+              }
+            ],
+            "answer": 2,
+            "hint": {
+              "en": "Keep the horizontal position. Count equal distances above and below the horizontal axis.",
+              "sv": "Behåll läget i sidled. Räkna lika många rutor över och under den vågräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the x-coordinate.",
+              "sv": "Behåll x-koordinaten."
+            },
+            {
+              "en": "(-2, -1) → (-2, 1)",
+              "sv": "(-2, -1) → (-2, 1)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": -2,
+                  "y": -1,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "x-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -2,
+                  -1
+                ]
+              ],
+              "mirror": "y"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-3",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (3, 1) across the y-axis. Where does it land?",
+              "sv": "Spegla (3, 1) i y-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(-3, 1)",
+                "sv": "(-3, 1)"
+              },
+              {
+                "en": "(-3, -1)",
+                "sv": "(-3, -1)"
+              },
+              {
+                "en": "(3, 1)",
+                "sv": "(3, 1)"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+              "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the y-coordinate.",
+              "sv": "Behåll y-koordinaten."
+            },
+            {
+              "en": "(3, 1) → (-3, 1)",
+              "sv": "(3, 1) → (-3, 1)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": 3,
+                  "y": 1,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.warm-up-1",
+          "type": "check",
+          "question": {
+            "kind": "gridTap",
+            "prompt": {
+              "en": "Tap (2, 3).",
+              "sv": "Tryck på (2, 3)."
+            },
+            "scene": {
+              "kit": "coordGrid",
+              "props": {
+                "max": 5,
+                "coordinates": "both",
+                "points": []
+              }
+            },
+            "answer": {
+              "x": 2,
+              "y": 3
+            },
+            "hint": {
+              "en": "Start at the origin. Move right first, then up.",
+              "sv": "Börja i origo. Gå först åt höger och sedan uppåt."
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "Go 2 right, then 3 up.",
+              "sv": "Gå 2 steg åt höger och sedan 3 upp."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "coordinates"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day5/coordinates-symmetry/cs-treasure-grid.webp",
+              "alt": {
+                "en": "An island marked on a treasure map",
+                "sv": "En ö på en skattkarta"
+              }
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.warm-up-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "(3, 0)",
+                "sv": "(3, 0)"
+              },
+              {
+                "en": "(0, 3)",
+                "sv": "(0, 3)"
+              },
+              {
+                "en": "(3, 3)",
+                "sv": "(3, 3)"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which point is on the x-axis?",
+              "sv": "Vilken punkt ligger på x-axeln?"
+            },
+            "hint": {
+              "en": "On the horizontal axis there is no movement up or down.",
+              "sv": "På den vågräta axeln går du varken uppåt eller nedåt."
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "A point on the x-axis has y = 0.",
+              "sv": "En punkt på x-axeln har y = 0."
+            }
+          ],
+          "tier": "warm-up",
+          "uses": [
+            "coordinates",
+            "x-reflection"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day5/coordinates-symmetry/cs-face-mirror.webp",
+              "alt": {
+                "en": "A kid with a mirror showing symmetry",
+                "sv": "Ett barn med en spegel som visar symmetri"
+              }
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-4",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (-1, 2) across the x-axis. Where does it land?",
+              "sv": "Spegla (-1, 2) i x-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(1, -2)",
+                "sv": "(1, -2)"
+              },
+              {
+                "en": "(-1, -2)",
+                "sv": "(-1, -2)"
+              },
+              {
+                "en": "(-1, 2)",
+                "sv": "(-1, 2)"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "en": "Keep the horizontal position. Count equal distances above and below the horizontal axis.",
+              "sv": "Behåll läget i sidled. Räkna lika många rutor över och under den vågräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the x-coordinate.",
+              "sv": "Behåll x-koordinaten."
+            },
+            {
+              "en": "(-1, 2) → (-1, -2)",
+              "sv": "(-1, 2) → (-1, -2)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 1
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": -1,
+                  "y": 2,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "x-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "mirror": "y"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-5",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (2, -2) across the y-axis. Where does it land?",
+              "sv": "Spegla (2, -2) i y-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(-2, 2)",
+                "sv": "(-2, 2)"
+              },
+              {
+                "en": "(2, -2)",
+                "sv": "(2, -2)"
+              },
+              {
+                "en": "(-2, -2)",
+                "sv": "(-2, -2)"
+              }
+            ],
+            "answer": 2,
+            "hint": {
+              "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+              "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the y-coordinate.",
+              "sv": "Behåll y-koordinaten."
+            },
+            {
+              "en": "(2, -2) → (-2, -2)",
+              "sv": "(2, -2) → (-2, -2)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": 2,
+                  "y": -2,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  2,
+                  -2
+                ]
+              ],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-6",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (-3, -2) across the x-axis. Where does it land?",
+              "sv": "Spegla (-3, -2) i x-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(-3, 2)",
+                "sv": "(-3, 2)"
+              },
+              {
+                "en": "(3, 2)",
+                "sv": "(3, 2)"
+              },
+              {
+                "en": "(-3, -2)",
+                "sv": "(-3, -2)"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "en": "Keep the horizontal position. Count equal distances above and below the horizontal axis.",
+              "sv": "Behåll läget i sidled. Räkna lika många rutor över och under den vågräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the x-coordinate.",
+              "sv": "Behåll x-koordinaten."
+            },
+            {
+              "en": "(-3, -2) → (-3, 2)",
+              "sv": "(-3, -2) → (-3, 2)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": -3,
+                  "y": -2,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "x-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -3,
+                  -2
+                ]
+              ],
+              "mirror": "y"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-7",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (1, 3) across the y-axis. Where does it land?",
+              "sv": "Spegla (1, 3) i y-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(-1, -3)",
+                "sv": "(-1, -3)"
+              },
+              {
+                "en": "(-1, 3)",
+                "sv": "(-1, 3)"
+              },
+              {
+                "en": "(1, 3)",
+                "sv": "(1, 3)"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+              "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the y-coordinate.",
+              "sv": "Behåll y-koordinaten."
+            },
+            {
+              "en": "(1, 3) → (-1, 3)",
+              "sv": "(1, 3) → (-1, 3)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": 1,
+                  "y": 3,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  1,
+                  3
+                ]
+              ],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-8",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (-2, 3) across the x-axis. Where does it land?",
+              "sv": "Spegla (-2, 3) i x-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(2, -3)",
+                "sv": "(2, -3)"
+              },
+              {
+                "en": "(-2, 3)",
+                "sv": "(-2, 3)"
+              },
+              {
+                "en": "(-2, -3)",
+                "sv": "(-2, -3)"
+              }
+            ],
+            "answer": 2,
+            "hint": {
+              "en": "Keep the horizontal position. Count equal distances above and below the horizontal axis.",
+              "sv": "Behåll läget i sidled. Räkna lika många rutor över och under den vågräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the x-coordinate.",
+              "sv": "Behåll x-koordinaten."
+            },
+            {
+              "en": "(-2, 3) → (-2, -3)",
+              "sv": "(-2, 3) → (-2, -3)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": -2,
+                  "y": 3,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "x-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -2,
+                  3
+                ]
+              ],
+              "mirror": "y"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.core-1",
+          "type": "check",
+          "question": {
+            "kind": "gridTap",
+            "prompt": {
+              "en": "Tap the reflection of (−2, 1) across the y-axis.",
+              "sv": "Tryck på spegelbilden av (−2, 1) i y-axeln."
+            },
+            "scene": {
+              "kit": "coordGrid",
+              "props": {
+                "max": 3,
+                "coordinates": "both",
+                "points": [
+                  {
+                    "x": -2,
+                    "y": 1,
+                    "label": {
+                      "en": "P",
+                      "sv": "P"
+                    },
+                    "highlight": true
+                  }
+                ],
+                "negatives": true
+              }
+            },
+            "answer": {
+              "x": 2,
+              "y": 1
+            },
+            "hint": {
+              "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+              "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "Move the same distance to the other side. The result is (2, 1).",
+              "sv": "Gå lika långt åt andra sidan. Resultatet är (2, 1)."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -2,
+                  1
+                ]
+              ],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.core-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "(0, 2)",
+                "sv": "(0, 2)"
+              },
+              {
+                "en": "(2, 0)",
+                "sv": "(2, 0)"
+              },
+              {
+                "en": "(2, 2)",
+                "sv": "(2, 2)"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which point stays put when reflected across the y-axis?",
+              "sv": "Vilken punkt ligger kvar vid spegling i y-axeln?"
+            },
+            "hint": {
+              "en": "A point on the mirror line is its own reflection.",
+              "sv": "En punkt på spegellinjen ligger kvar när du speglar den."
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "The point lies on the mirror line x = 0.",
+              "sv": "Punkten ligger på spegellinjen x = 0."
+            }
+          ],
+          "tier": "core",
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-9",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (3, -3) across the y-axis. Where does it land?",
+              "sv": "Spegla (3, -3) i y-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(-3, -3)",
+                "sv": "(-3, -3)"
+              },
+              {
+                "en": "(-3, 3)",
+                "sv": "(-3, 3)"
+              },
+              {
+                "en": "(3, -3)",
+                "sv": "(3, -3)"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+              "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the y-coordinate.",
+              "sv": "Behåll y-koordinaten."
+            },
+            {
+              "en": "(3, -3) → (-3, -3)",
+              "sv": "(3, -3) → (-3, -3)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 2
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": 3,
+                  "y": -3,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  3,
+                  -3
+                ]
+              ],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-10",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (-1, -1) across the x-axis. Where does it land?",
+              "sv": "Spegla (-1, -1) i x-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(1, 1)",
+                "sv": "(1, 1)"
+              },
+              {
+                "en": "(-1, 1)",
+                "sv": "(-1, 1)"
+              },
+              {
+                "en": "(-1, -1)",
+                "sv": "(-1, -1)"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "en": "Keep the horizontal position. Count equal distances above and below the horizontal axis.",
+              "sv": "Behåll läget i sidled. Räkna lika många rutor över och under den vågräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the x-coordinate.",
+              "sv": "Behåll x-koordinaten."
+            },
+            {
+              "en": "(-1, -1) → (-1, 1)",
+              "sv": "(-1, -1) → (-1, 1)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": -1,
+                  "y": -1,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "x-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -1,
+                  -1
+                ]
+              ],
+              "mirror": "y"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-11",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (2, 1) across the y-axis. Where does it land?",
+              "sv": "Spegla (2, 1) i y-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(-2, -1)",
+                "sv": "(-2, -1)"
+              },
+              {
+                "en": "(2, 1)",
+                "sv": "(2, 1)"
+              },
+              {
+                "en": "(-2, 1)",
+                "sv": "(-2, 1)"
+              }
+            ],
+            "answer": 2,
+            "hint": {
+              "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+              "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the y-coordinate.",
+              "sv": "Behåll y-koordinaten."
+            },
+            {
+              "en": "(2, 1) → (-2, 1)",
+              "sv": "(2, 1) → (-2, 1)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": 2,
+                  "y": 1,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-12",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (-3, 1) across the x-axis. Where does it land?",
+              "sv": "Spegla (-3, 1) i x-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(-3, -1)",
+                "sv": "(-3, -1)"
+              },
+              {
+                "en": "(3, -1)",
+                "sv": "(3, -1)"
+              },
+              {
+                "en": "(-3, 1)",
+                "sv": "(-3, 1)"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "en": "Keep the horizontal position. Count equal distances above and below the horizontal axis.",
+              "sv": "Behåll läget i sidled. Räkna lika många rutor över och under den vågräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the x-coordinate.",
+              "sv": "Behåll x-koordinaten."
+            },
+            {
+              "en": "(-3, 1) → (-3, -1)",
+              "sv": "(-3, 1) → (-3, -1)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": -3,
+                  "y": 1,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "x-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -3,
+                  1
+                ]
+              ],
+              "mirror": "y"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.stretch-1",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "(5, 2)",
+                "sv": "(5, 2)"
+              },
+              {
+                "en": "(3, 2)",
+                "sv": "(3, 2)"
+              },
+              {
+                "en": "(1, 4)",
+                "sv": "(1, 4)"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Reflect (1, 2) across x = 3.",
+              "sv": "Spegla (1, 2) i linjen x = 3."
+            },
+            "hint": {
+              "en": "Count sideways from the point to the vertical mirror line. Go just as far beyond it.",
+              "sv": "Räkna rutorna i sidled fram till spegellinjen. Fortsätt lika långt på andra sidan."
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "The point is 2 units left of the line. Reflect it 2 units right.",
+              "sv": "Punkten ligger 2 steg till vänster om linjen. Spegla den 2 steg åt höger."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "coordinates",
+            "mirror-line",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "mirror": "x",
+              "offset": 3
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.stretch-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "(2, 3)",
+                "sv": "(2, 3)"
+              },
+              {
+                "en": "(3, 2)",
+                "sv": "(3, 2)"
+              },
+              {
+                "en": "(2, 2)",
+                "sv": "(2, 2)"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Reflect (2, 1) across y = 2.",
+              "sv": "Spegla (2, 1) i linjen y = 2."
+            },
+            "hint": {
+              "en": "Count upwards to the horizontal mirror. Continue the same distance above it.",
+              "sv": "Räkna rutorna upp till spegellinjen. Fortsätt lika långt ovanför den."
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "The point moves from 1 below the line to 1 above.",
+              "sv": "Punkten flyttas från 1 steg nedanför linjen till 1 steg ovanför."
+            }
+          ],
+          "tier": "stretch",
+          "uses": [
+            "coordinates",
+            "reflection",
+            "mirror-line"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "mirror": "y",
+              "offset": 2
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-13",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (1, -2) across the y-axis. Where does it land?",
+              "sv": "Spegla (1, -2) i y-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(-1, 2)",
+                "sv": "(-1, 2)"
+              },
+              {
+                "en": "(-1, -2)",
+                "sv": "(-1, -2)"
+              },
+              {
+                "en": "(1, -2)",
+                "sv": "(1, -2)"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+              "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the y-coordinate.",
+              "sv": "Behåll y-koordinaten."
+            },
+            {
+              "en": "(1, -2) → (-1, -2)",
+              "sv": "(1, -2) → (-1, -2)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": 1,
+                  "y": -2,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  1,
+                  -2
+                ]
+              ],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.practice-14",
+          "type": "check",
+          "skill": "geometry.coordinates.plot",
+          "question": {
+            "kind": "mcq",
+            "prompt": {
+              "en": "Reflect (-2, -2) across the x-axis. Where does it land?",
+              "sv": "Spegla (-2, -2) i x-axeln. Var hamnar punkten?"
+            },
+            "options": [
+              {
+                "en": "(2, 2)",
+                "sv": "(2, 2)"
+              },
+              {
+                "en": "(-2, -2)",
+                "sv": "(-2, -2)"
+              },
+              {
+                "en": "(-2, 2)",
+                "sv": "(-2, 2)"
+              }
+            ],
+            "answer": 2,
+            "hint": {
+              "en": "Keep the horizontal position. Count equal distances above and below the horizontal axis.",
+              "sv": "Behåll läget i sidled. Räkna lika många rutor över och under den vågräta axeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "One coordinate stays the same.",
+              "sv": "Den ena koordinaten är oförändrad."
+            },
+            {
+              "en": "Keep the x-coordinate.",
+              "sv": "Behåll x-koordinaten."
+            },
+            {
+              "en": "(-2, -2) → (-2, 2)",
+              "sv": "(-2, -2) → (-2, 2)"
+            }
+          ],
+          "placement": {
+            "zone": "maths",
+            "band": 3
+          },
+          "scene": {
+            "kit": "coordGrid",
+            "props": {
+              "max": 3,
+              "negatives": true,
+              "points": [
+                {
+                  "x": -2,
+                  "y": -2,
+                  "highlight": true
+                }
+              ]
+            }
+          },
+          "uses": [
+            "coordinates",
+            "x-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -2,
+                  -2
+                ]
+              ],
+              "mirror": "y"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.boss-1",
+          "type": "check",
+          "question": {
+            "kind": "number",
+            "answer": 3,
+            "prompt": {
+              "en": "Read the y-coordinate of (−2, 3).",
+              "sv": "Läs av y-koordinaten för (−2, 3)."
+            },
+            "hint": {
+              "en": "Read the number after the comma. Keep its sign.",
+              "sv": "Läs det andra talet i talparet. Behåll tecknet."
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "The y-coordinate is 3.",
+              "sv": "Y-koordinaten är 3."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "coordinates"
+          ],
+          "visual": {
+            "type": "image",
+            "params": {
+              "src": "visuals/day5/coordinates-symmetry/cs-treasure-grid.webp",
+              "alt": {
+                "en": "An island marked on a treasure map",
+                "sv": "En ö på en skattkarta"
+              }
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.boss-2",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "(1, 2)",
+                "sv": "(1, 2)"
+              },
+              {
+                "en": "(−1, −2)",
+                "sv": "(−1, −2)"
+              },
+              {
+                "en": "(2, −1)",
+                "sv": "(2, −1)"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Reflect (−1, 2) across the y-axis.",
+              "sv": "Spegla (−1, 2) i y-axeln."
+            },
+            "hint": {
+              "en": "Keep the height. Move the same distance to the other side of the vertical axis.",
+              "sv": "Behåll höjden. Gå lika långt ut på andra sidan av den lodräta axeln."
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "Only x changes sign.",
+              "sv": "Bara x byter tecken."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "coordinates",
+            "y-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "mirror": "x"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.boss-3",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "(3, 2)",
+                "sv": "(3, 2)"
+              },
+              {
+                "en": "(−3, −2)",
+                "sv": "(−3, −2)"
+              },
+              {
+                "en": "(2, 3)",
+                "sv": "(2, 3)"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Reflect (3, −2) across the x-axis.",
+              "sv": "Spegla (3, −2) i x-axeln."
+            },
+            "hint": {
+              "en": "Keep the horizontal position. Count equal distances above and below the horizontal axis.",
+              "sv": "Behåll läget i sidled. Räkna lika många rutor över och under den vågräta axeln."
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "Only y changes sign.",
+              "sv": "Bara y byter tecken."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "coordinates",
+            "x-reflection",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  3,
+                  -2
+                ]
+              ],
+              "mirror": "y"
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.boss-4",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "x = 3",
+                "sv": "x = 3"
+              },
+              {
+                "en": "x = 2",
+                "sv": "x = 2"
+              },
+              {
+                "en": "y = 2",
+                "sv": "y = 2"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "Which line mirrors (1, 2) onto (5, 2)?",
+              "sv": "Vilken linje speglar (1, 2) till (5, 2)?"
+            },
+            "hint": {
+              "en": "The mirror line runs halfway between the two points. Which coordinate differs?",
+              "sv": "Vilken linje ligger mitt emellan punkterna? Vilken koordinat skiljer sig åt?"
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "The x-values are equally far from 3.",
+              "sv": "X-värdena ligger lika långt från 3."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "coordinates",
+            "mirror-line",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  2
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "day5.maths.coordinates-symmetry.boss-5",
+          "type": "check",
+          "question": {
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "At the same point",
+                "sv": "I samma punkt"
+              },
+              {
+                "en": "One unit up",
+                "sv": "Ett steg upp"
+              },
+              {
+                "en": "On the x-axis",
+                "sv": "På x-axeln"
+              }
+            ],
+            "answer": 0,
+            "prompt": {
+              "en": "A point lies on y = 1. Where is its reflection across y = 1?",
+              "sv": "En punkt ligger på y = 1. Var hamnar spegelbilden vid spegling i y = 1?"
+            },
+            "hint": {
+              "en": "How far is the point from the mirror line to begin with?",
+              "sv": "Hur långt är det från punkten till spegellinjen från början?"
+            }
+          },
+          "why": "day5.maths.coordinates-symmetry.example",
+          "hints": [
+            {
+              "en": "Read x first and locate the mirror line if there is one.",
+              "sv": "Läs x först och hitta spegellinjen om det finns en."
+            },
+            {
+              "en": "For a reflection, count equal distances perpendicular to the mirror.",
+              "sv": "Räkna lika långt vinkelrätt mot spegellinjen när du speglar."
+            },
+            {
+              "en": "Points on the mirror line stay fixed.",
+              "sv": "Punkter på spegellinjen ligger kvar."
+            }
+          ],
+          "tier": "boss",
+          "uses": [
+            "coordinates",
+            "mirror-line",
+            "reflection"
+          ],
+          "visual": {
+            "type": "mirror-grid",
+            "params": {
+              "points": [],
+              "mirror": "y",
+              "offset": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

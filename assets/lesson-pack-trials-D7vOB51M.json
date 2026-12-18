@@ -1,0 +1,859 @@
+{
+  "unit": "maths.statistics-ks3.trials",
+  "lessons": [
+    {
+      "id": "maths.statistics-ks3.trials.lesson",
+      "subject": "maths",
+      "unit": "maths.statistics-ks3.trials",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "data.chance.frequency"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Statistics and probability"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "data.chance.simple"
+      ],
+      "title": {
+        "en": "Test a weather spinner",
+        "sv": "Testa ett väderhjul"
+      },
+      "summary": {
+        "en": "Compare theoretical probability with results from repeated spins on a weather wheel.",
+        "sv": "Jämför teoretisk sannolikhet med resultat från upprepade snurr på ett väderhjul."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "stats.trials-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "stats.trials-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "stats.trials-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "stats.trials-q5",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "stats.trials-card0",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "weather",
+              "values": [
+                2,
+                4
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "a-cyprus-weather-game"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A Cyprus weather game",
+                "sv": "Ett väderspel på Cypern"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "weather",
+                  "values": [
+                    2,
+                    4
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A game spinner picks sun or rain at random. Probability measures chance from 0 (impossible) to 1 (certain). Halfway is 1/2, an even chance, like sun on this fair spinner.",
+                "sv": "Ett hjul i ett spel väljer sol eller regn slumpmässigt. Sannolikhet går från 0 (omöjligt) till 1 (säkert). Mitt emellan ligger 1/2, lika stor chans som för sol på det här hjulet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.trials-card1",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "weather",
+              "values": [
+                3,
+                4
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "predict-from-the-wheel"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Predict from the wheel",
+                "sv": "Förutsäg med hjulet"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "weather",
+                  "values": [
+                    3,
+                    4
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Each equal sector is equally likely on a fair spinner. Theoretical probability uses the design. Three sun sectors out of four give 3/4, so sun is more likely than rain.",
+                "sv": "På ett rättvist hjul är alla lika stora fält lika troliga. Teoretisk sannolikhet bygger på hur hjulet ser ut. Tre solfält av fyra ger 3/4, så sol är troligare än regn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.trials-card2",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "weather",
+              "values": [
+                3,
+                4
+              ],
+              "detail": "complement"
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "all-possibilities"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "All possibilities",
+                "sv": "Alla möjligheter"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "weather",
+                  "values": [
+                    3,
+                    4
+                  ],
+                  "detail": "complement"
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Sun and rain cannot happen on the same spin in this game. Together their probabilities add to 1. Subtract the chance of sun from 1 to get the chance of rain.",
+                "sv": "I spelet kan ett snurr inte ge både sol och regn. Sannolikheterna blir tillsammans 1. Dra sannolikheten för sol från 1 för att få sannolikheten för regn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.trials-card3",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "trials",
+              "values": [
+                7,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "record-every-spin"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Record every spin",
+                "sv": "Anteckna varje snurr"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "trials",
+                  "values": [
+                    7,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Record one mark for each spin. Experimental probability is the number of hits divided by all spins. Longer runs usually give steadier estimates, but random results can still differ from theory.",
+                "sv": "Gör ett streck för varje snurr. Experimentell sannolikhet är antalet träffar delat med antalet snurr. Fler försök brukar ge stabilare uppskattningar men slumpen kan ändå ge andra resultat än teorin."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.trials-card4",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "trials",
+              "values": [
+                7,
+                3
+              ],
+              "detail": "sunCount"
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Seven suns and three rains give 7/10 for sun. That is below the predicted 3/4 because 14/20 is less than 15/20.",
+                "sv": "Sju solträffar och tre regnträffar ger 7/10 för sol. Det är under förutsägelsen 3/4 eftersom 14/20 är mindre än 15/20."
+              },
+              "card": {
+                "heading": {
+                  "en": "Check the prediction",
+                  "sv": "Kontrollera förutsägelsen"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "trials",
+                    "values": [
+                      7,
+                      3
+                    ],
+                    "detail": "sunCount"
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.trials-card5",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "trials",
+              "values": [
+                6,
+                4
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Six suns and four rains make ten spins. For rain, use the rain count over all spins, giving …/10.",
+                "sv": "Sex solträffar och fyra regnträffar ger tio snurr. För regn delar du antalet regnträffar med alla snurr och får …/10."
+              },
+              "card": {
+                "heading": {
+                  "en": "Another batch",
+                  "sv": "En ny omgång"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "trials",
+                    "values": [
+                      6,
+                      4
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.trials-explore",
+          "skill": "data.chance.frequency",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "type": "tapReveal",
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "weather",
+              "values": [
+                2,
+                4
+              ],
+              "detail": "wheel"
+            }
+          },
+          "uses": [
+            "a-cyprus-weather-game",
+            "predict-from-the-wheel",
+            "all-possibilities",
+            "record-every-spin"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Split evenly",
+                "sv": "Dela lika"
+              },
+              "reveal": {
+                "en": "Equal areas give the two weather symbols equal chances.",
+                "sv": "Lika stora ytor ger de två vädersymbolerna samma chans."
+              }
+            },
+            {
+              "label": {
+                "en": "Add more sun",
+                "sv": "Öka solytan"
+              },
+              "reveal": {
+                "en": "Sun is now more likely but rain is still possible.",
+                "sv": "Sol är nu troligare men regn är fortfarande möjligt."
+              }
+            },
+            {
+              "label": {
+                "en": "See ten spins",
+                "sv": "Visa tio snurr"
+              },
+              "reveal": {
+                "en": "This run gave eight suns. Another run might differ.",
+                "sv": "Den här omgången gav åtta solträffar. Nästa kan bli annorlunda."
+              }
+            }
+          ],
+          "text": {
+            "en": "How does the size of the sun sector affect your chance of spinning sunshine?",
+            "sv": "Hur påverkar solfältets storlek chansen att få sol när du snurrar på hjulet?"
+          }
+        },
+        {
+          "id": "stats.trials-q1",
+          "skill": "data.chance.frequency",
+          "type": "check",
+          "uses": [
+            "a-cyprus-weather-game",
+            "predict-from-the-wheel",
+            "all-possibilities",
+            "record-every-spin"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "trials",
+              "values": [
+                6,
+                4
+              ],
+              "detail": "rainCount"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "The tally shows ten spins. Give the experimental probability of rain as a fraction a/b.",
+              "sv": "Tabellen visar tio snurr. Ange den experimentella sannolikheten för regn som ett bråk a/b."
+            },
+            "kind": "typed",
+            "hint": {
+              "en": "Count rain rather than sun.",
+              "sv": "Räkna träffar för regn i stället för sol."
+            },
+            "answers": [
+              "2/5"
+            ]
+          },
+          "hints": [
+            {
+              "en": "Count rain rather than sun.",
+              "sv": "Räkna träffar för regn i stället för sol."
+            },
+            {
+              "en": "Use all spins as the denominator.",
+              "sv": "Använd alla snurr som nämnare."
+            },
+            {
+              "en": "Four rain results out of ten give 4/10 = 2/5.",
+              "sv": "Fyra regnträffar av tio ger 4/10 = 2/5."
+            }
+          ],
+          "feedback": {
+            "en": "Four rain results out of ten give 4/10 = 2/5.",
+            "sv": "Fyra regnträffar av tio ger 4/10 = 2/5."
+          },
+          "why": "stats.trials-card3"
+        },
+        {
+          "id": "stats.trials-q2",
+          "skill": "data.chance.frequency",
+          "type": "check",
+          "uses": [
+            "a-cyprus-weather-game",
+            "predict-from-the-wheel",
+            "all-possibilities",
+            "record-every-spin"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "weather",
+              "values": [
+                3,
+                4
+              ],
+              "detail": "scaleEnds"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which point on the probability scale describes snow on this sun and rain spinner?",
+              "sv": "Vilket värde på sannolikhetsskalan beskriver snö på hjulet med sol och regn?"
+            },
+            "kind": "mcq",
+            "answer": 0,
+            "hint": {
+              "en": "Look for snow among the sectors.",
+              "sv": "Leta efter snö bland fälten."
+            },
+            "options": [
+              {
+                "en": "0, impossible",
+                "sv": "0, omöjligt"
+              },
+              {
+                "en": "1/2, even chance",
+                "sv": "1/2, lika stor chans"
+              },
+              {
+                "en": "1, certain",
+                "sv": "1, säkert"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Look for snow among the sectors.",
+              "sv": "Leta efter snö bland fälten."
+            },
+            {
+              "en": "Consider whether the wheel can ever show that result.",
+              "sv": "Fundera på om hjulet kan ge det resultatet."
+            },
+            {
+              "en": "Snow has no sector, so its probability is zero.",
+              "sv": "Snö saknar ett eget fält och har därför sannolikheten noll."
+            }
+          ],
+          "feedback": {
+            "en": "Snow has no sector, so its probability is zero.",
+            "sv": "Snö saknar ett eget fält och har därför sannolikheten noll."
+          },
+          "why": "stats.trials-card0"
+        },
+        {
+          "id": "stats.trials-q3",
+          "skill": "data.chance.frequency",
+          "type": "check",
+          "uses": [
+            "a-cyprus-weather-game",
+            "predict-from-the-wheel",
+            "all-possibilities",
+            "record-every-spin"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "weather",
+              "values": [
+                2,
+                6
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "The fair wheel has six equal sectors. Give the theoretical probability of sun as a fraction a/b.",
+              "sv": "Hjulet är rättvist och har sex lika stora fält. Ange den teoretiska sannolikheten för sol som ett bråk a/b."
+            },
+            "kind": "typed",
+            "hint": {
+              "en": "Count sun sectors, not different weather types.",
+              "sv": "Räkna fält för sol, inte olika sorters väder."
+            },
+            "answers": [
+              "1/3"
+            ]
+          },
+          "hints": [
+            {
+              "en": "Count sun sectors, not different weather types.",
+              "sv": "Räkna fält för sol, inte olika sorters väder."
+            },
+            {
+              "en": "Include every equal sector in the denominator.",
+              "sv": "Ta med alla lika stora fält i nämnaren."
+            },
+            {
+              "en": "Two sun sectors out of six give 2/6 = 1/3.",
+              "sv": "Två solfält av sex ger 2/6 = 1/3."
+            }
+          ],
+          "feedback": {
+            "en": "Two sun sectors out of six give 2/6 = 1/3.",
+            "sv": "Två solfält av sex ger 2/6 = 1/3."
+          },
+          "why": "stats.trials-card1"
+        },
+        {
+          "id": "stats.trials-q4",
+          "skill": "data.chance.frequency",
+          "type": "check",
+          "uses": [
+            "a-cyprus-weather-game",
+            "predict-from-the-wheel",
+            "all-possibilities",
+            "record-every-spin"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "weather",
+              "values": [
+                3,
+                8
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Only sun and rain are possible. Sun has probability 3/8. Give the probability of rain as a fraction a/b.",
+              "sv": "Bara sol och regn är möjliga. Sol har sannolikheten 3/8. Ange sannolikheten för regn som ett bråk a/b."
+            },
+            "kind": "typed",
+            "hint": {
+              "en": "Rain and sun cover the whole wheel.",
+              "sv": "Regn och sol täcker hela hjulet."
+            },
+            "answers": [
+              "5/8"
+            ]
+          },
+          "hints": [
+            {
+              "en": "Rain and sun cover the whole wheel.",
+              "sv": "Regn och sol täcker hela hjulet."
+            },
+            {
+              "en": "Write one whole using eighths before subtracting.",
+              "sv": "Skriv en hel som åttondelar innan du subtraherar."
+            },
+            {
+              "en": "8/8 − 3/8 leaves 5/8 for rain.",
+              "sv": "8/8 − 3/8 ger 5/8 för regn."
+            }
+          ],
+          "feedback": {
+            "en": "8/8 − 3/8 leaves 5/8 for rain.",
+            "sv": "8/8 − 3/8 ger 5/8 för regn."
+          },
+          "why": "stats.trials-card2"
+        },
+        {
+          "id": "stats.trials-q5",
+          "skill": "data.chance.frequency",
+          "type": "check",
+          "uses": [
+            "a-cyprus-weather-game",
+            "predict-from-the-wheel",
+            "all-possibilities",
+            "record-every-spin"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "trials",
+              "values": [
+                7,
+                3
+              ],
+              "detail": "totals"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A wheel has equal areas for sun and rain. Ten spins give seven suns. What can we conclude?",
+              "sv": "Sol och regn har lika stora ytor. Tio snurr ger sju solträffar. Vad kan vi dra för slutsats?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "hint": {
+              "en": "Ten spins are a small sample.",
+              "sv": "Tio snurr är ett litet urval."
+            },
+            "options": [
+              {
+                "en": "The wheel must be unfair",
+                "sv": "Hjulet måste vara orättvist"
+              },
+              {
+                "en": "Rain must come next",
+                "sv": "Nästa snurr måste ge regn"
+              },
+              {
+                "en": "More trials would help",
+                "sv": "Fler försök skulle hjälpa"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Ten spins are a small sample.",
+              "sv": "Tio snurr är ett litet urval."
+            },
+            {
+              "en": "A random run can differ from a prediction.",
+              "sv": "En slumpmässig omgång kan avvika från en förutsägelse."
+            },
+            {
+              "en": "Seven suns are possible on a fair wheel. Collect more results to check.",
+              "sv": "Sju solträffar är möjliga på ett rättvist hjul. Samla fler resultat för att undersöka saken."
+            }
+          ],
+          "feedback": {
+            "en": "Seven suns are possible on a fair wheel. Collect more results to check.",
+            "sv": "Sju solträffar är möjliga på ett rättvist hjul. Samla fler resultat för att undersöka saken."
+          },
+          "why": "stats.trials-card3"
+        },
+        {
+          "id": "stats.trials-q6",
+          "skill": "data.chance.frequency",
+          "type": "check",
+          "uses": [
+            "a-cyprus-weather-game",
+            "predict-from-the-wheel",
+            "all-possibilities",
+            "record-every-spin"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "trials",
+              "values": [
+                5,
+                5
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Rain came up five times in ten spins. Which value is the experimental probability of rain?",
+              "sv": "Det blev regn fem gånger på tio snurr. Vilket värde är den experimentella sannolikheten för regn?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "hint": {
+              "en": "Compare rain with all spins.",
+              "sv": "Jämför regn med alla snurr."
+            },
+            "options": [
+              {
+                "en": "5, the count",
+                "sv": "5, antalet"
+              },
+              {
+                "en": "1/2, the share",
+                "sv": "1/2, andelen"
+              },
+              {
+                "en": "1, a certainty",
+                "sv": "1, ett säkert utfall"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Compare rain with all spins.",
+              "sv": "Jämför regn med alla snurr."
+            },
+            {
+              "en": "A count alone is not a share.",
+              "sv": "Ett antal är inte samma sak som en andel."
+            },
+            {
+              "en": "Five out of ten is half, the middle of the scale.",
+              "sv": "Fem av tio är hälften, mitt på skalan."
+            }
+          ],
+          "feedback": {
+            "en": "Five out of ten is half, the middle of the scale.",
+            "sv": "Fem av tio är hälften, mitt på skalan."
+          },
+          "why": "stats.trials-card3"
+        },
+        {
+          "id": "stats.trials-q7",
+          "skill": "data.chance.frequency",
+          "type": "check",
+          "uses": [
+            "a-cyprus-weather-game",
+            "predict-from-the-wheel",
+            "all-possibilities",
+            "record-every-spin"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "trials",
+              "values": [
+                8,
+                2
+              ],
+              "detail": "allSpins"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A fair wheel has 3 sun sectors among 4 equal sectors. We record 8 suns in 10 spins. Which probability is higher for sun?",
+              "sv": "Ett rättvist hjul har 3 solfält av 4 lika stora fält. Det blev 8 solträffar på 10 snurr. Vilken sannolikhet för sol är högre?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "hint": {
+              "en": "Keep the sectors separate from the spins.",
+              "sv": "Skilj på fält och snurr."
+            },
+            "options": [
+              {
+                "en": "The theoretical probability",
+                "sv": "Den teoretiska sannolikheten"
+              },
+              {
+                "en": "The experimental probability",
+                "sv": "Den experimentella sannolikheten"
+              },
+              {
+                "en": "Both are equal",
+                "sv": "De är lika stora"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Keep the sectors separate from the spins.",
+              "sv": "Skilj på fält och snurr."
+            },
+            {
+              "en": "Rewrite both shares with the same denominator.",
+              "sv": "Skriv båda andelarna med samma nämnare."
+            },
+            {
+              "en": "Eight tenths is more than three quarters, so the recorded share is higher.",
+              "sv": "Åtta tiondelar är mer än tre fjärdedelar, så den uppmätta andelen är högre."
+            }
+          ],
+          "feedback": {
+            "en": "Eight tenths is more than three quarters, so the recorded share is higher.",
+            "sv": "Åtta tiondelar är mer än tre fjärdedelar, så den uppmätta andelen är högre."
+          },
+          "why": "stats.trials-card3"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "181-6",
+      "lessons": [
+        "maths.statistics-ks3.trials.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

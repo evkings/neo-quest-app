@@ -1,0 +1,821 @@
+{
+  "unit": "maths.geometry-ks3.moving-sails",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.moving-sails.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.moving-sails",
+      "level": 7,
+      "minutes": 16,
+      "skills": [
+        "geometry.shape.transform"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "geometry.coordinates.plot"
+      ],
+      "title": {
+        "en": "Move a sail",
+        "sv": "Flytta ett segel"
+      },
+      "summary": {
+        "en": "Describe translations, reflections, rotations and symmetry on a grid.",
+        "sv": "Beskriv förskjutning, spegling, rotation och symmetri i ett rutnät."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.moving-sails-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.moving-sails-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.moving-sails-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.moving-sails-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.moving-sails-card0",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "translation"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Slide without turning",
+                "sv": "Flytta utan att vrida"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "move",
+                  "values": [
+                    1
+                  ],
+                  "detail": "slide",
+                  "alt": {
+                    "en": "An arrow between the tips of two sails on a grid",
+                    "sv": "En pil mellan två segeltoppar i ett rutnät"
+                  }
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A transformation changes a shape’s position, size or direction. A translation slides every corner equally far in one direction. Count gaps from each gold corner to its green partner.",
+                "sv": "Vid en förskjutning flyttas alla hörn lika långt åt samma håll. Räkna rutor från ett gult hörn till motsvarande gröna hörn. Här flyttas varje punkt åt höger och nedåt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.moving-sails-card1",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                2
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "reflection"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Fold across a line",
+                "sv": "Vik längs en linje"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "move",
+                  "values": [
+                    2
+                  ],
+                  "detail": "mirror",
+                  "alt": {
+                    "en": "Two sails with guides joining corresponding corners",
+                    "sv": "Två segel med hjälplinjer mellan motsvarande hörn"
+                  }
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A reflection flips a shape across a mirror line. Matching points sit equally far from the line on opposite sides. Measure at right angles to that line.",
+                "sv": "Vid spegling vänds figuren över en spegellinje. Motsvarande punkter ligger lika långt från linjen på var sin sida. Mät vinkelrätt mot linjen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.moving-sails-card2",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "rotation"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Pivot around O",
+                "sv": "Vrid runt O"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "move",
+                  "values": [
+                    3
+                  ],
+                  "detail": "turn",
+                  "alt": {
+                    "en": "An arc tracing one corner of a sail around O",
+                    "sv": "En båge som visar hur ett segelhörn rör sig runt O"
+                  }
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A rotation turns every point around a fixed centre by the same angle. The gold sail makes a clockwise quarter turn of 90° around O. A half turn is 180° and a full turn is 360°.",
+                "sv": "Vid rotation vrids varje punkt lika många grader runt samma punkt. Det gula seglet vrids ett kvarts varv medurs, alltså 90° runt O. Ett halvt varv är 180° och ett helt varv är 360°."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.moving-sails-card3",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                4
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "symmetry"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "When a shape fits itself",
+                "sv": "När figuren passar på sig själv"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "move",
+                  "values": [
+                    4
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A line of symmetry folds a shape onto itself. The order of rotational symmetry counts exact fits in one full turn, including the final position. A square fits every quarter turn.",
+                "sv": "En symmetrilinje delar figuren så att halvorna täcker varandra när du viker. Rotationsordningen anger hur många gånger figuren passar på sig själv under ett helt varv, inklusive slutläget. En kvadrat passar efter varje kvarts varv."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.moving-sails-card4",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                1
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "From the gold right angle count six gaps right and two down. The tip follows. This translation is 6 right, 2 down.",
+                "sv": "Från det gula räta hörnet går du sex rutor åt höger och två nedåt. Spetsen följer. Förskjutningen är 6 rutor åt höger och 2 nedåt."
+              },
+              "card": {
+                "heading": {
+                  "en": "Track the right angle",
+                  "sv": "Följ den räta vinkeln"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "move",
+                    "values": [
+                      1
+                    ],
+                    "detail": "steps",
+                    "alt": {
+                      "en": "A dashed path across and down between two sails",
+                      "sv": "En streckad väg åt höger och nedåt mellan två segel"
+                    }
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.moving-sails-card5",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                2
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The gold right angle is four squares from the mirror. Its green partner is equally far beyond it, so the gap is 4 + 4 = … squares.",
+                "sv": "Det gula räta hörnet ligger fyra rutor från spegellinjen. Det gröna ligger lika långt på andra sidan, så avståndet är 4 + 4 = … rutor."
+              },
+              "card": {
+                "heading": {
+                  "en": "Across the mirror",
+                  "sv": "Över spegellinjen"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "move",
+                    "values": [
+                      2
+                    ],
+                    "detail": "gaps",
+                    "alt": {
+                      "en": "Four squares on either side of a mirror line",
+                      "sv": "Fyra rutor på var sida om en spegellinje"
+                    }
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.moving-sails-explore",
+          "type": "tapReveal",
+          "skill": "geometry.shape.transform",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                4
+              ],
+              "detail": "fold",
+              "alt": {
+                "en": "A square with fold lines and one triangular half shaded",
+                "sv": "En kvadrat med viklinjer och en skuggad triangelformad halva"
+              }
+            }
+          },
+          "uses": [
+            "translation",
+            "reflection",
+            "rotation",
+            "symmetry"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Square",
+                "sv": "Kvadrat"
+              },
+              "reveal": {
+                "en": "A square folds across both diagonals and both centre lines.",
+                "sv": "En kvadrat kan vikas längs båda diagonalerna och båda mittlinjerna."
+              }
+            },
+            {
+              "label": {
+                "en": "Stretch sideways",
+                "sv": "Dra ut åt sidorna"
+              },
+              "reveal": {
+                "en": "A longer rectangle loses the diagonal folds. A half turn still fits.",
+                "sv": "En avlång rektangel kan inte längre vikas längs diagonalerna. Den passar fortfarande efter ett halvt varv."
+              }
+            }
+          ],
+          "text": {
+            "en": "Which lines of symmetry remain when you stretch a square sideways?",
+            "sv": "Vilka symmetrilinjer finns kvar när du drar ut en kvadrat i sidled?"
+          }
+        },
+        {
+          "id": "geom.moving-sails-q1",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "translation",
+            "reflection",
+            "rotation",
+            "symmetry"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A point is four squares from a mirror line. How many squares separate it from its reflection?",
+              "sv": "En punkt ligger fyra rutor från en spegellinje. Hur många rutor skiljer punkten från spegelbilden?"
+            },
+            "kind": "number",
+            "answer": 8,
+            "hint": {
+              "en": "The mirror line lies between the points.",
+              "sv": "Spegellinjen ligger mellan punkterna."
+            }
+          },
+          "hints": [
+            {
+              "en": "The mirror line lies between the points.",
+              "sv": "Spegellinjen ligger mellan punkterna."
+            },
+            {
+              "en": "Count the gap on both sides.",
+              "sv": "Räkna rutorna på båda sidor."
+            },
+            {
+              "en": "Two gaps of four squares give eight squares.",
+              "sv": "Två avstånd på fyra rutor blir åtta rutor."
+            }
+          ],
+          "feedback": {
+            "en": "Two gaps of four squares give eight squares.",
+            "sv": "Två avstånd på fyra rutor blir åtta rutor."
+          }
+        },
+        {
+          "id": "geom.moving-sails-q2",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "translation",
+            "reflection",
+            "rotation",
+            "symmetry"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Every sail corner moves six squares right and two down. Which transformation is this?",
+              "sv": "Varje hörn på seglet flyttas sex rutor åt höger och två nedåt. Vilken förändring är det?"
+            },
+            "kind": "mcq",
+            "answer": 0,
+            "options": [
+              {
+                "en": "A translation",
+                "sv": "En förskjutning"
+              },
+              {
+                "en": "A rotation",
+                "sv": "En rotation"
+              },
+              {
+                "en": "A reflection",
+                "sv": "En spegling"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Compare the way each sail faces.",
+              "sv": "Jämför åt vilket håll seglen pekar."
+            },
+            {
+              "en": "Look for a slide, a turn or a flip.",
+              "sv": "Se om figuren glider, vrids eller vänds."
+            },
+            {
+              "en": "All points slide together, so this is a translation.",
+              "sv": "Alla punkter glider åt samma håll. Det är en förskjutning."
+            }
+          ],
+          "feedback": {
+            "en": "All points slide together, so this is a translation.",
+            "sv": "Alla punkter glider åt samma håll. Det är en förskjutning."
+          }
+        },
+        {
+          "id": "geom.moving-sails-q3",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "translation",
+            "reflection",
+            "rotation",
+            "symmetry"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "From gold to green, how many squares does the sail move down?",
+              "sv": "Hur många rutor nedåt flyttas seglet från gult till grönt?"
+            },
+            "kind": "number",
+            "answer": 2,
+            "hint": {
+              "en": "Compare the two top corners of the sail.",
+              "sv": "Jämför den gula spetsen med den gröna."
+            }
+          },
+          "hints": [
+            {
+              "en": "Compare the two top corners of the sail.",
+              "sv": "Jämför den gula spetsen med den gröna."
+            },
+            {
+              "en": "Count only the vertical gaps.",
+              "sv": "Räkna bara rutorna i höjdled."
+            },
+            {
+              "en": "The green tip is two rows below the gold tip.",
+              "sv": "Den gröna spetsen ligger två rader under den gula."
+            }
+          ],
+          "feedback": {
+            "en": "The green tip is two rows below the gold tip.",
+            "sv": "Den gröna spetsen ligger två rader under den gula."
+          }
+        },
+        {
+          "id": "geom.moving-sails-q4",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "translation",
+            "reflection",
+            "rotation",
+            "symmetry"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which move takes the gold sail to the green sail about O?",
+              "sv": "Vilken rörelse runt O tar det gula seglet till det gröna?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "options": [
+              {
+                "en": "A half turn",
+                "sv": "Ett halvt varv"
+              },
+              {
+                "en": "A clockwise quarter turn",
+                "sv": "Ett kvarts varv medurs"
+              },
+              {
+                "en": "A clockwise full turn",
+                "sv": "Ett helt varv medurs"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Follow the corner nearest O.",
+              "sv": "Följ hörnet närmast O."
+            },
+            {
+              "en": "Compare where the long upright side ends up.",
+              "sv": "Se var den långa lodräta sidan hamnar."
+            },
+            {
+              "en": "The sail turns through a right angle clockwise around O.",
+              "sv": "Seglet vrids en rät vinkel medurs runt O."
+            }
+          ],
+          "feedback": {
+            "en": "The sail turns through a right angle clockwise around O.",
+            "sv": "Seglet vrids en rät vinkel medurs runt O."
+          }
+        },
+        {
+          "id": "geom.moving-sails-q5",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "translation",
+            "reflection",
+            "rotation",
+            "symmetry"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                4
+              ],
+              "detail": "plain",
+              "alt": {
+                "en": "A square without fold lines",
+                "sv": "En kvadrat utan viklinjer"
+              }
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "How many lines of symmetry does a square have?",
+              "sv": "Hur många symmetrilinjer har en kvadrat?"
+            },
+            "kind": "number",
+            "answer": 4,
+            "hint": {
+              "en": "Check the folds through opposite corners too.",
+              "sv": "Kontrollera även vikningar genom motsatta hörn."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check the folds through opposite corners too.",
+              "sv": "Kontrollera även vikningar genom motsatta hörn."
+            },
+            {
+              "en": "Count each fold just once.",
+              "sv": "Räkna varje vikning bara en gång."
+            },
+            {
+              "en": "Two diagonals and two centre lines give four folds.",
+              "sv": "Två diagonaler och två mittlinjer ger fyra vikningar."
+            }
+          ],
+          "feedback": {
+            "en": "Two diagonals and two centre lines give four folds.",
+            "sv": "Två diagonaler och två mittlinjer ger fyra vikningar."
+          }
+        },
+        {
+          "id": "geom.moving-sails-q6",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "translation",
+            "reflection",
+            "rotation",
+            "symmetry"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                5
+              ],
+              "detail": "plain",
+              "alt": {
+                "en": "A wide rectangle without fold lines",
+                "sv": "En bred rektangel utan viklinjer"
+              }
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A rectangle is wider than it is tall. What is its order of rotational symmetry?",
+              "sv": "En rektangel är bredare än den är hög. Vilken rotationsordning har den?"
+            },
+            "kind": "number",
+            "answer": 2,
+            "hint": {
+              "en": "A quarter turn swaps the width and height.",
+              "sv": "Ett kvarts varv byter plats på bredd och höjd."
+            }
+          },
+          "hints": [
+            {
+              "en": "A quarter turn swaps the width and height.",
+              "sv": "Ett kvarts varv byter plats på bredd och höjd."
+            },
+            {
+              "en": "Include the fit at the end of one full turn.",
+              "sv": "Räkna med läget efter ett helt varv."
+            },
+            {
+              "en": "It fits after a half turn and a full turn, giving order two.",
+              "sv": "Den passar efter ett halvt och ett helt varv. Rotationsordningen är två."
+            }
+          ],
+          "feedback": {
+            "en": "It fits after a half turn and a full turn, giving order two.",
+            "sv": "Den passar efter ett halvt och ett helt varv. Rotationsordningen är två."
+          }
+        },
+        {
+          "id": "geom.moving-sails-q7",
+          "skill": "geometry.shape.transform",
+          "type": "check",
+          "uses": [
+            "translation",
+            "reflection",
+            "rotation",
+            "symmetry"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "move",
+              "values": [
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which move flips the gold sail across the dashed vertical line?",
+              "sv": "Vilken rörelse vänder det gula seglet över den lodräta streckade linjen?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "options": [
+              {
+                "en": "A translation",
+                "sv": "En förskjutning"
+              },
+              {
+                "en": "A half turn",
+                "sv": "Ett halvt varv"
+              },
+              {
+                "en": "A reflection",
+                "sv": "En spegling"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Compare the left and right sides.",
+              "sv": "Jämför vänster och höger sida."
+            },
+            {
+              "en": "Imagine folding the grid along the dashed line.",
+              "sv": "Tänk dig att du viker rutnätet längs den streckade linjen."
+            },
+            {
+              "en": "The sail faces the other way across the mirror line. That is a reflection.",
+              "sv": "Seglet byter sida och blir spegelvänt vid spegellinjen."
+            }
+          ],
+          "feedback": {
+            "en": "The sail faces the other way across the mirror line. That is a reflection.",
+            "sv": "Seglet byter sida och blir spegelvänt vid spegellinjen."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-8",
+      "lessons": [
+        "maths.geometry-ks3.moving-sails.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

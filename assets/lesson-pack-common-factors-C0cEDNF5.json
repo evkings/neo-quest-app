@@ -1,0 +1,911 @@
+{
+  "unit": "maths.algebra.common-factors",
+  "lessons": [
+    {
+      "id": "maths.algebra.common-factors.lesson",
+      "subject": "maths",
+      "unit": "maths.algebra.common-factors",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "operations.algebra.linear"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "number.factors.classify"
+      ],
+      "title": {
+        "en": "Factorise an expression",
+        "sv": "Bryt ut en gemensam faktor"
+      },
+      "summary": {
+        "en": "Split every term into equal groups and check by expanding.",
+        "sv": "Dela varje term i lika stora grupper och kontrollera genom att multiplicera tillbaka."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "algebra.common-factors-idea-0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "algebra.common-factors-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "algebra.common-factors-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "algebra.common-factors-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "algebra.common-factors-idea-0",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "12"
+                ],
+                [
+                  "2 × 6",
+                  "3 × 4"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "factor"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Factors make a product",
+                "sv": "Faktorer ger en produkt"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "12"
+                    ],
+                    [
+                      "2 × 6",
+                      "3 × 4"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Whole numbers that multiply to make 12 are factors of 12. A common factor divides two numbers exactly, with no remainder.",
+                "sv": "Heltal som multipliceras till 12 är faktorer i 12. En gemensam faktor delar båda talen utan rest."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.common-factors-idea-1",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "6x",
+                  "+ 9"
+                ],
+                [
+                  "3 × 2x",
+                  "+ 3 × 3"
+                ],
+                [
+                  "3",
+                  "(2x + 3)"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "common-factor"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Pack equal sets",
+                "sv": "Gör lika stora paket"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "6x",
+                      "+ 9"
+                    ],
+                    [
+                      "3 × 2x",
+                      "+ 3 × 3"
+                    ],
+                    [
+                      "3",
+                      "(2x + 3)"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Factorising reverses expanding. To pack 6x bolts and 9 clips into three identical sets, divide both terms by 3. The brackets show one set.",
+                "sv": "Att bryta ut en faktor är motsatsen till att multiplicera in den. Dela båda termerna med 3 för att fördela 6x bultar och 9 clips på tre likadana paket. Parentesen visar ett paket."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.common-factors-idea-2",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "8x",
+                  "− 12"
+                ],
+                [
+                  "2",
+                  "(4x − 6)"
+                ],
+                [
+                  "4",
+                  "(2x − 3)"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "divide-terms"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find the greatest factor",
+                "sv": "Hitta den största faktorn"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "8x",
+                      "− 12"
+                    ],
+                    [
+                      "2",
+                      "(4x − 6)"
+                    ],
+                    [
+                      "4",
+                      "(2x − 3)"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "For the greatest positive common factor, find the biggest whole number dividing both numbers. Keep the minus sign when dividing. If the numbers inside still share a factor above 1, you can go further.",
+                "sv": "Hitta det största positiva heltal som delar båda talen utan rest. Behåll minustecknet när du delar. Om talen i parentesen har en gemensam faktor större än 1 kan du fortsätta."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.common-factors-idea-3",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "5",
+                  "(x + 1)"
+                ],
+                [
+                  "5 × x",
+                  "+ 5 × 1"
+                ],
+                [
+                  "5x",
+                  "+ 5"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "expand-check"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Check by expanding",
+                "sv": "Kontrollera genom att multiplicera"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "5",
+                      "(x + 1)"
+                    ],
+                    [
+                      "5 × x",
+                      "+ 5 × 1"
+                    ],
+                    [
+                      "5x",
+                      "+ 5"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Multiply every term inside by the outside factor to recover the original expression. When you divide a number by itself, leave a 1 in its place.",
+                "sv": "Multiplicera varje term i parentesen med faktorn utanför för att få tillbaka ursprungsuttrycket. När du delar ett tal med sig självt blir det 1 kvar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.common-factors-idea-4",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "12x",
+                  "+ 18"
+                ],
+                [
+                  "12x ÷ 6",
+                  "+ 18 ÷ 6"
+                ],
+                [
+                  "6",
+                  "(2x + 3)"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The greatest common factor of 12 and 18 is 6. Dividing gives 2x and 3 per set, so 12x + 18 = 6(2x + 3).",
+                "sv": "Den största gemensamma faktorn i 12 och 18 är 6. Divisionen ger 2x och 3 per paket, så 12x + 18 = 6(2x + 3)."
+              },
+              "card": {
+                "heading": {
+                  "en": "Six identical sets",
+                  "sv": "Sex likadana paket"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "12x",
+                        "+ 18"
+                      ],
+                      [
+                        "12x ÷ 6",
+                        "+ 18 ÷ 6"
+                      ],
+                      [
+                        "6",
+                        "(2x + 3)"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.common-factors-idea-5",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "15x",
+                  "− 10"
+                ],
+                [
+                  "5",
+                  "(3x − ?)"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "For 15x − 10 take out 5. Dividing 15x by 5 leaves 3x, and the subtraction stays inside.",
+                "sv": "Bryt ut 5 ur 15x − 10. När du delar 15x med 5 får du 3x och minustecknet står kvar i parentesen."
+              },
+              "card": {
+                "heading": {
+                  "en": "One division left",
+                  "sv": "En division kvar"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "15x",
+                        "− 10"
+                      ],
+                      [
+                        "5",
+                        "(3x − ?)"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.common-factors-explore",
+          "type": "tapReveal",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "8x",
+                  "+ 16"
+                ]
+              ]
+            }
+          },
+          "uses": [
+            "factor",
+            "common-factor",
+            "divide-terms",
+            "expand-check"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "÷ 2",
+                "sv": "÷ 2"
+              },
+              "reveal": {
+                "en": "Two sets still have a common factor inside.",
+                "sv": "I två paket finns en gemensam faktor kvar i parentesen."
+              }
+            },
+            {
+              "label": {
+                "en": "÷ 8",
+                "sv": "÷ 8"
+              },
+              "reveal": {
+                "en": "Eight is the greatest common factor.",
+                "sv": "Åtta är den största gemensamma faktorn."
+              }
+            }
+          ],
+          "text": {
+            "en": "Which factor leaves no further common factor inside the brackets?",
+            "sv": "Vilken är den största gemensamma faktorn du kan bryta ut?"
+          }
+        },
+        {
+          "id": "algebra.common-factors-q1",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "factor",
+            "common-factor",
+            "divide-terms",
+            "expand-check"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "15x",
+                  "− 10"
+                ],
+                [
+                  "5",
+                  "(3x − ?)"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "In 15x − 10 = 5(3x − ?), which positive number is missing?",
+              "sv": "Vilket positivt tal saknas i 15x − 10 = 5(3x − ?)?"
+            },
+            "kind": "number",
+            "answer": 2,
+            "hint": {
+              "en": "The missing number times 5 must give 10. Try dividing 10 by 5.",
+              "sv": "Talet som saknas ska ge 10 när du multiplicerar det med 5. Prova att dela 10 med 5."
+            }
+          },
+          "hints": [
+            {
+              "en": "The minus sign is already shown.",
+              "sv": "Minustecknet står redan där."
+            },
+            {
+              "en": "Divide the plain number by the outside factor.",
+              "sv": "Dela talet utan x med faktorn utanför."
+            },
+            {
+              "en": "10 ÷ 5 = 2, giving 5(3x − 2).",
+              "sv": "10 delat med 5 blir 2, så du får 5(3x − 2)."
+            }
+          ],
+          "feedback": {
+            "en": "10 ÷ 5 = 2, giving 5(3x − 2).",
+            "sv": "10 delat med 5 blir 2, så du får 5(3x − 2)."
+          }
+        },
+        {
+          "id": "algebra.common-factors-q2",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "factor",
+            "common-factor",
+            "divide-terms",
+            "expand-check"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "12",
+                  "20"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "What is the greatest positive common factor of 12 and 20?",
+              "sv": "Vilken är den största gemensamma positiva faktorn i 12 och 20?"
+            },
+            "kind": "number",
+            "answer": 4,
+            "hint": {
+              "en": "List the factors of 12. Start with the greatest and check which also divide 20 exactly.",
+              "sv": "Skriv upp alla faktorer i 12. Börja med den största och se vilka som också delar 20 jämnt."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check both numbers for a remainder.",
+              "sv": "Kontrollera att båda divisionerna går jämnt upp."
+            },
+            {
+              "en": "Try the factors of the smaller number from largest to smallest.",
+              "sv": "Pröva faktorerna i det mindre talet från störst till minst."
+            },
+            {
+              "en": "Four divides both numbers exactly. No larger factor of twelve divides twenty.",
+              "sv": "Fyra delar båda talen jämnt. Ingen större faktor i tolv delar tjugo."
+            }
+          ],
+          "feedback": {
+            "en": "Four divides both numbers exactly. No larger factor of twelve divides twenty.",
+            "sv": "Fyra delar båda talen jämnt. Ingen större faktor i tolv delar tjugo."
+          }
+        },
+        {
+          "id": "algebra.common-factors-q3",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "factor",
+            "common-factor",
+            "divide-terms",
+            "expand-check"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "8x",
+                  "+ 12"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Take 4 out of 8x + 12. Which expression do you get?",
+              "sv": "Bryt ut 4 ur 8x + 12. Vilket uttryck får du?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "4(2x + 12)",
+                "sv": "4(2x + 12)"
+              },
+              {
+                "en": "4(2x + 3)",
+                "sv": "4(2x + 3)"
+              },
+              {
+                "en": "4(4x + 8)",
+                "sv": "4(4x + 8)"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Use division, not subtraction.",
+              "sv": "Dela i stället för att subtrahera."
+            },
+            {
+              "en": "Check both products by expanding.",
+              "sv": "Multiplicera tillbaka och kontrollera båda produkterna."
+            },
+            {
+              "en": "8x ÷ 4 = 2x and 12 ÷ 4 = 3.",
+              "sv": "8x delat med 4 är 2x och 12 delat med 4 är 3."
+            }
+          ],
+          "feedback": {
+            "en": "8x ÷ 4 = 2x and 12 ÷ 4 = 3.",
+            "sv": "8x delat med 4 är 2x och 12 delat med 4 är 3."
+          }
+        },
+        {
+          "id": "algebra.common-factors-q4",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "factor",
+            "common-factor",
+            "divide-terms",
+            "expand-check"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "7x",
+                  "+ 7"
+                ],
+                [
+                  "7",
+                  "(x + ?)"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "In 7x + 7 = 7(x + ?), what number is missing?",
+              "sv": "Vilket tal saknas i 7x + 7 = 7(x + ?)?"
+            },
+            "kind": "number",
+            "answer": 1,
+            "hint": {
+              "en": "The missing number times 7 must give the 7 without an x.",
+              "sv": "Talet som saknas gånger 7 ska ge den sjua som står utan x."
+            }
+          },
+          "hints": [
+            {
+              "en": "A term cannot just disappear.",
+              "sv": "En term kan inte bara försvinna."
+            },
+            {
+              "en": "Divide the last term by the factor outside.",
+              "sv": "Dela sista termen med faktorn utanför."
+            },
+            {
+              "en": "7 divided by itself leaves 1.",
+              "sv": "7 delat med sig självt blir 1."
+            }
+          ],
+          "feedback": {
+            "en": "7 divided by itself leaves 1.",
+            "sv": "7 delat med sig självt blir 1."
+          }
+        },
+        {
+          "id": "algebra.common-factors-q5",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "factor",
+            "common-factor",
+            "divide-terms",
+            "expand-check"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "18a",
+                  "− 12"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Factorise 18a − 12 using the greatest positive common factor.",
+              "sv": "Bryt ut största gemensamma positiva faktorn ur 18a − 12."
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "6(3a − 2)",
+                "sv": "6(3a − 2)"
+              },
+              {
+                "en": "3(6a − 4)",
+                "sv": "3(6a − 4)"
+              },
+              {
+                "en": "6(3a + 2)",
+                "sv": "6(3a + 2)"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "A correct expansion might still leave a shared factor.",
+              "sv": "Även om produkten stämmer kan en gemensam faktor finnas kvar."
+            },
+            {
+              "en": "Check the sign and the numbers inside.",
+              "sv": "Kontrollera tecknet och talen i parentesen."
+            },
+            {
+              "en": "6 divides both numbers and 3 and 2 have no common factor above 1.",
+              "sv": "6 delar båda talen och 3 och 2 saknar gemensamma faktorer större än 1."
+            }
+          ],
+          "feedback": {
+            "en": "6 divides both numbers and 3 and 2 have no common factor above 1.",
+            "sv": "6 delar båda talen och 3 och 2 saknar gemensamma faktorer större än 1."
+          }
+        },
+        {
+          "id": "algebra.common-factors-q6",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "factor",
+            "common-factor",
+            "divide-terms",
+            "expand-check"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "24x",
+                  "+ 16"
+                ],
+                [
+                  "8",
+                  "(?x + 2)"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Eight identical kits share 24x bolts and 16 clips equally. What is the coefficient of x in the bolt count per kit?",
+              "sv": "24x bultar och 16 clips fördelas jämnt på åtta likadana paket. Vilken koefficient får x i antalet bultar per paket?"
+            },
+            "kind": "number",
+            "answer": 3,
+            "hint": {
+              "en": "Share the 24x bolts equally among eight kits. Leave the clips aside.",
+              "sv": "Fördela 24x bultar jämnt på åtta paket. Vänta med clipsen."
+            }
+          },
+          "hints": [
+            {
+              "en": "Keep clips separate from bolts.",
+              "sv": "Håll isär clips och bultar."
+            },
+            {
+              "en": "Divide the bolt count by the kit count.",
+              "sv": "Dela antalet bultar med antalet paket."
+            },
+            {
+              "en": "24x ÷ 8 = 3x, so the coefficient is 3.",
+              "sv": "24x delat med 8 är 3x, så koefficienten är 3."
+            }
+          ],
+          "feedback": {
+            "en": "24x ÷ 8 = 3x, so the coefficient is 3.",
+            "sv": "24x delat med 8 är 3x, så koefficienten är 3."
+          }
+        },
+        {
+          "id": "algebra.common-factors-q7",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "factor",
+            "common-factor",
+            "divide-terms",
+            "expand-check"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "20x",
+                  "− 5"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which factorisation expands back to 20x − 5?",
+              "sv": "Vilken produkt ger 20x − 5 när du multiplicerar in faktorn?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "5(4x − 5)",
+                "sv": "5(4x − 5)"
+              },
+              {
+                "en": "5(4x + 1)",
+                "sv": "5(4x + 1)"
+              },
+              {
+                "en": "5(4x − 1)",
+                "sv": "5(4x − 1)"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Check the last term carefully.",
+              "sv": "Titta noga på den andra termen."
+            },
+            {
+              "en": "Multiply the outside factor by the signed number inside.",
+              "sv": "Multiplicera faktorn utanför med talet i parentesen och behåll tecknet."
+            },
+            {
+              "en": "Multiplying by five restores the first term and the subtracted amount.",
+              "sv": "Multiplicera båda termerna med fem. Då får du tillbaka det ursprungliga uttrycket."
+            }
+          ],
+          "feedback": {
+            "en": "Multiplying by five restores the first term and the subtracted amount.",
+            "sv": "Multiplicera båda termerna med fem. Då får du tillbaka det ursprungliga uttrycket."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "175-3",
+      "lessons": [
+        "maths.algebra.common-factors.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

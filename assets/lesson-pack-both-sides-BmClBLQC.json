@@ -1,0 +1,898 @@
+{
+  "unit": "maths.algebra.both-sides",
+  "lessons": [
+    {
+      "id": "maths.algebra.both-sides.lesson",
+      "subject": "maths",
+      "unit": "maths.algebra.both-sides",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "operations.algebra.linear"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "operations.inverse.oneStep"
+      ],
+      "title": {
+        "en": "Balance both sides",
+        "sv": "Balansera båda leden"
+      },
+      "summary": {
+        "en": "Compare two park offers and find where the prices match.",
+        "sv": "Jämför två erbjudanden i skateparken och hitta när priserna är lika."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "algebra.both-sides-idea-0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "algebra.both-sides-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "algebra.both-sides-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "algebra.both-sides-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "algebra.both-sides-idea-0",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4x + 2",
+                  "=",
+                  "2x + 14"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "linear-equation"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Two prices, one unknown",
+                "sv": "Två priser och ett okänt tal"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "4x + 2",
+                      "=",
+                      "2x + 14"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "An equation says two amounts are equal. One park charges €4 per visit plus €2 once, another €2 per visit plus €14 once. The same x counts visits on both sides.",
+                "sv": "En ekvation säger att två belopp är lika. En park tar 4 euro per besök plus 2 euro i engångsavgift, den andra 2 euro per besök plus 14 euro. Samma x anger antalet besök i båda leden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.both-sides-idea-1",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4x + 2",
+                  "=",
+                  "2x + 14"
+                ],
+                [
+                  "−2x",
+                  "↔",
+                  "−2x"
+                ],
+                [
+                  "2x + 2",
+                  "=",
+                  "14"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "subtract-variable"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Remove equal groups",
+                "sv": "Ta bort lika många grupper"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "4x + 2",
+                      "=",
+                      "2x + 14"
+                    ],
+                    [
+                      "−2x",
+                      "↔",
+                      "−2x"
+                    ],
+                    [
+                      "2x + 2",
+                      "=",
+                      "14"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "In a linear equation x occurs only to the first power. Subtract the smaller x term from both sides to leave x terms on just one side. The plain numbers stay put.",
+                "sv": "I en linjär ekvation har x bara exponenten ett. Dra bort den mindre x-termen från båda leden så att x bara finns på ena sidan. Talen utan x står kvar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.both-sides-idea-2",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2x + 2 = 14"
+                ],
+                [
+                  "2x = 12"
+                ],
+                [
+                  "x = 6"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "undo-constant"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Undo the rest",
+                "sv": "Fortsätt baklänges"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2x + 2 = 14"
+                    ],
+                    [
+                      "2x = 12"
+                    ],
+                    [
+                      "x = 6"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Subtract 2 from both sides, then divide both by 2. If a number was subtracted, add it back instead. A solution can be negative even though a visit count cannot.",
+                "sv": "Dra bort 2 från båda leden och dela sedan båda med 2. Om ett tal har dragits bort lägger du till det i stället. En lösning kan vara negativ även om antalet besök inte kan det."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.both-sides-idea-3",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x = 6"
+                ],
+                [
+                  "4 × 6 + 2",
+                  "=",
+                  "26"
+                ],
+                [
+                  "2 × 6 + 14",
+                  "=",
+                  "26"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "verify"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Check the original prices",
+                "sv": "Kontrollera ursprungspriserna"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "x = 6"
+                    ],
+                    [
+                      "4 × 6 + 2",
+                      "=",
+                      "26"
+                    ],
+                    [
+                      "2 × 6 + 14",
+                      "=",
+                      "26"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Replace x on both sides with your solution. At six visits both parks cost €26. If the results differ, check the signs and the division.",
+                "sv": "Sätt in lösningen i stället för x i båda leden. Vid sex besök kostar båda parkerna 26 euro. Om värdena skiljer sig åt behöver du kontrollera tecknen och divisionen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.both-sides-idea-4",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3x + 19 = 6x − 2"
+                ],
+                [
+                  "19 = 3x − 2"
+                ],
+                [
+                  "21 = 3x"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Subtract 3x from both sides. Add 2 to both sides to get 21 = 3x. Divide by 3 to find x = 7.",
+                "sv": "Dra bort 3x från båda leden. Lägg till 2 i båda leden så får du 21 = 3x. Dela med 3 så får du x = 7."
+              },
+              "card": {
+                "heading": {
+                  "en": "Keep x on the right",
+                  "sv": "Låt x stå till höger"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "3x + 19 = 6x − 2"
+                      ],
+                      [
+                        "19 = 3x − 2"
+                      ],
+                      [
+                        "21 = 3x"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.both-sides-idea-5",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "5x + 1 = 2x + 16"
+                ],
+                [
+                  "3x + 1 = 16"
+                ],
+                [
+                  "3x = ?"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Subtracting 2x from both sides leaves 3x + 1 = 16. Undo the extra one before dividing.",
+                "sv": "När du drar bort 2x från båda leden återstår 3x + 1 = 16. Ta bort ettan före divisionen."
+              },
+              "card": {
+                "heading": {
+                  "en": "The letters are together",
+                  "sv": "Bokstäverna är samlade"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "5x + 1 = 2x + 16"
+                      ],
+                      [
+                        "3x + 1 = 16"
+                      ],
+                      [
+                        "3x = ?"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.both-sides-explore",
+          "type": "tapReveal",
+          "skill": "operations.algebra.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "6x + 3",
+                  "=",
+                  "4x + 11"
+                ]
+              ]
+            }
+          },
+          "uses": [
+            "linear-equation",
+            "subtract-variable",
+            "undo-constant",
+            "verify"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Remove 4x",
+                "sv": "Ta bort 4x"
+              },
+              "reveal": {
+                "en": "Both sides lose four copies of x.",
+                "sv": "Båda leden minskar med fyra x."
+              }
+            },
+            {
+              "label": {
+                "en": "Remove 3",
+                "sv": "Ta bort 3"
+              },
+              "reveal": {
+                "en": "Both sides lose three units instead.",
+                "sv": "Båda leden minskar i stället med tre enheter."
+              }
+            }
+          ],
+          "text": {
+            "en": "What must you subtract from both sides to isolate x?",
+            "sv": "Vad måste du subtrahera från båda leden för att få x ensamt?"
+          }
+        },
+        {
+          "id": "algebra.both-sides-q1",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "linear-equation",
+            "subtract-variable",
+            "undo-constant",
+            "verify"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "5x + 1 = 2x + 16"
+                ],
+                [
+                  "3x + 1 = 16"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Solve 5x + 1 = 2x + 16 for x.",
+              "sv": "Lös ekvationen 5x + 1 = 2x + 16. Ange x."
+            },
+            "kind": "number",
+            "answer": 5,
+            "hint": {
+              "en": "To solve for x, subtract 2x from both sides, then subtract 1.",
+              "sv": "Börja med att dra bort 2x från båda leden i ekvationen. Dra sedan bort 1 från båda leden."
+            }
+          },
+          "hints": [
+            {
+              "en": "Work from the reduced equation.",
+              "sv": "Utgå från den förenklade ekvationen."
+            },
+            {
+              "en": "Remove the loose unit before sharing.",
+              "sv": "Ta bort den lösa enheten innan du delar."
+            },
+            {
+              "en": "3x = 15, so division by 3 gives x = 5.",
+              "sv": "3x = 15, så division med 3 ger x = 5."
+            }
+          ],
+          "feedback": {
+            "en": "3x = 15, so division by 3 gives x = 5.",
+            "sv": "3x = 15, så division med 3 ger x = 5."
+          }
+        },
+        {
+          "id": "algebra.both-sides-q2",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "linear-equation",
+            "subtract-variable",
+            "undo-constant",
+            "verify"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "7x − 3",
+                  "=",
+                  "2x + 12"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Subtract 2x from both sides of 7x − 3 = 2x + 12. Which equation remains?",
+              "sv": "Dra bort 2x från båda leden i 7x − 3 = 2x + 12. Vilken ekvation återstår?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "5x − 5 = 12",
+                "sv": "5x − 5 = 12"
+              },
+              {
+                "en": "9x − 3 = 12",
+                "sv": "9x − 3 = 12"
+              },
+              {
+                "en": "5x − 3 = 12",
+                "sv": "5x − 3 = 12"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Only like terms combine.",
+              "sv": "Bara likformiga termer kan slås ihop."
+            },
+            {
+              "en": "Keep the plain numbers unchanged.",
+              "sv": "Låt talen utan x stå kvar."
+            },
+            {
+              "en": "7x minus 2x leaves 5x, and the right side loses all its x terms.",
+              "sv": "7x minus 2x ger 5x och alla x försvinner ur högerledet."
+            }
+          ],
+          "feedback": {
+            "en": "7x minus 2x leaves 5x, and the right side loses all its x terms.",
+            "sv": "7x minus 2x ger 5x och alla x försvinner ur högerledet."
+          }
+        },
+        {
+          "id": "algebra.both-sides-q3",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "linear-equation",
+            "subtract-variable",
+            "undo-constant",
+            "verify"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2x + 17",
+                  "=",
+                  "5x + 2"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Solve 2x + 17 = 5x + 2 for x.",
+              "sv": "Lös ekvationen 2x + 17 = 5x + 2. Ange x."
+            },
+            "kind": "number",
+            "answer": 5,
+            "hint": {
+              "en": "Subtract 2x from both sides to leave the x terms on the right.",
+              "sv": "Dra bort 2x från båda leden. Då har du bara x på höger sida av ekvationen."
+            }
+          },
+          "hints": [
+            {
+              "en": "The x terms may stay on the right.",
+              "sv": "Du kan låta x stå kvar till höger."
+            },
+            {
+              "en": "Remove the smaller group of x terms first.",
+              "sv": "Ta bort den mindre gruppen x först."
+            },
+            {
+              "en": "Subtract 2x and then 2 to get 15 = 3x, so x = 5.",
+              "sv": "Dra bort 2x och sedan 2 så får du 15 = 3x. Då är x = 5."
+            }
+          ],
+          "feedback": {
+            "en": "Subtract 2x and then 2 to get 15 = 3x, so x = 5.",
+            "sv": "Dra bort 2x och sedan 2 så får du 15 = 3x. Då är x = 5."
+          }
+        },
+        {
+          "id": "algebra.both-sides-q4",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "linear-equation",
+            "subtract-variable",
+            "undo-constant",
+            "verify"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "4x + 9",
+                  "=",
+                  "2x + 3"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Solve 4x + 9 = 2x + 3 for x.",
+              "sv": "Lös ekvationen 4x + 9 = 2x + 3. Ange x."
+            },
+            "kind": "number",
+            "answer": -3,
+            "hint": {
+              "en": "To solve for x, subtract 2x from both sides. Then take 9 away from each side.",
+              "sv": "Dra bort 2x från båda leden i ekvationen. Dra sedan bort 9 från båda leden."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check the subtraction order.",
+              "sv": "Kontrollera ordningen i subtraktionen."
+            },
+            {
+              "en": "The right side can fall below zero.",
+              "sv": "Högerledet kan bli negativt."
+            },
+            {
+              "en": "2x = 3 − 9 = −6, so x = −3.",
+              "sv": "2x = 3 − 9 = −6, alltså är x = −3."
+            }
+          ],
+          "feedback": {
+            "en": "2x = 3 − 9 = −6, so x = −3.",
+            "sv": "2x = 3 − 9 = −6, alltså är x = −3."
+          }
+        },
+        {
+          "id": "algebra.both-sides-q5",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "linear-equation",
+            "subtract-variable",
+            "undo-constant",
+            "verify"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "x = 4"
+                ],
+                [
+                  "5x − 2",
+                  "=",
+                  "3x + 6"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Test x = 4 in 5x − 2 = 3x + 6. What common value do both sides give?",
+              "sv": "Pröva x = 4 i 5x − 2 = 3x + 6. Vilket gemensamt värde får leden?"
+            },
+            "kind": "number",
+            "answer": 18,
+            "hint": {
+              "en": "Test each side separately. Replace x with 4 and multiply before adding or subtracting.",
+              "sv": "Pröva ett led i taget. Sätt in 4 i stället för x och multiplicera först."
+            }
+          },
+          "hints": [
+            {
+              "en": "Give the result, not the input.",
+              "sv": "Ange resultatet av beräkningen."
+            },
+            {
+              "en": "Replace both copies of x before comparing.",
+              "sv": "Ersätt båda x innan du jämför."
+            },
+            {
+              "en": "20 − 2 and 12 + 6 both give 18.",
+              "sv": "Både 20 − 2 och 12 + 6 blir 18."
+            }
+          ],
+          "feedback": {
+            "en": "20 − 2 and 12 + 6 both give 18.",
+            "sv": "Både 20 − 2 och 12 + 6 blir 18."
+          }
+        },
+        {
+          "id": "algebra.both-sides-q6",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "linear-equation",
+            "subtract-variable",
+            "undo-constant",
+            "verify"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "6 × x",
+                  "+ 3"
+                ],
+                [
+                  "4 × x",
+                  "+ 15"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Park A charges €6 per visit plus €3 once. Park B charges €4 per visit plus €15 once. Which equation equates costs for x visits?",
+              "sv": "Park A tar 6 euro per besök plus 3 i engångsavgift. B tar 4 plus 15 i engångsavgift. Vilken ekvation jämför kostnaderna för x besök?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "6 + 3x = 4 + 15x",
+                "sv": "6 + 3x = 4 + 15x"
+              },
+              {
+                "en": "6x + 15 = 4x + 3",
+                "sv": "6x + 15 = 4x + 3"
+              },
+              {
+                "en": "6x + 3 = 4x + 15",
+                "sv": "6x + 3 = 4x + 15"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "Distinguish each visit from a single fee.",
+              "sv": "Skilj priset per besök från engångsavgiften."
+            },
+            {
+              "en": "Only the charge per visit repeats.",
+              "sv": "Bara priset per besök upprepas."
+            },
+            {
+              "en": "Only the price per visit multiplies x. Add the other amount once.",
+              "sv": "Bara priset per besök multipliceras med x. Lägg till det andra beloppet en gång."
+            }
+          ],
+          "feedback": {
+            "en": "Only the price per visit multiplies x. Add the other amount once.",
+            "sv": "Bara priset per besök multipliceras med x. Lägg till det andra beloppet en gång."
+          }
+        },
+        {
+          "id": "algebra.both-sides-q7",
+          "skill": "operations.algebra.linear",
+          "type": "check",
+          "uses": [
+            "linear-equation",
+            "subtract-variable",
+            "undo-constant",
+            "verify"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "6x + 3",
+                  "=",
+                  "4x + 15"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Park prices in euros are 6x + 3 and 4x + 15. For how many visits x are they equal?",
+              "sv": "Priserna i euro är 6x + 3 och 4x + 15. Vid hur många besök x är de lika?"
+            },
+            "kind": "number",
+            "answer": 6,
+            "hint": {
+              "en": "Set the two prices equal. Subtract 4x from each side, then subtract 3.",
+              "sv": "Sätt priserna lika. Dra bort 4x från båda leden och sedan 3 från båda leden."
+            }
+          },
+          "hints": [
+            {
+              "en": "Set the two expressions equal.",
+              "sv": "Sätt uttrycken lika med varandra."
+            },
+            {
+              "en": "Remove matching visits and then the smaller fee.",
+              "sv": "Ta bort lika många besök och sedan den lägre avgiften."
+            },
+            {
+              "en": "2x + 3 = 15 gives 2x = 12, so six visits cost the same.",
+              "sv": "2x + 3 = 15 ger 2x = 12, så sex besök kostar lika mycket."
+            }
+          ],
+          "feedback": {
+            "en": "2x + 3 = 15 gives 2x = 12, so six visits cost the same.",
+            "sv": "2x + 3 = 15 ger 2x = 12, så sex besök kostar lika mycket."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "175-6",
+      "lessons": [
+        "maths.algebra.both-sides.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

@@ -1,0 +1,826 @@
+{
+  "unit": "maths.statistics-ks3.sectors",
+  "lessons": [
+    {
+      "id": "maths.statistics-ks3.sectors.lesson",
+      "subject": "maths",
+      "unit": "maths.statistics-ks3.sectors",
+      "level": 7,
+      "minutes": 16,
+      "skills": [
+        "data.charts.construct"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Statistics and probability"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "fractions.amount.find",
+        "geometry.angles.degrees"
+      ],
+      "title": {
+        "en": "Sailing club pie charts",
+        "sv": "Segelklubbens cirkeldiagram"
+      },
+      "summary": {
+        "en": "Turn survey counts into angles and draw pie charts.",
+        "sv": "Omvandla svar i en enkät till vinklar och rita cirkeldiagram."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "stats.sectors-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "stats.sectors-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "stats.sectors-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "stats.sectors-q5",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "stats.sectors-card0",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                180,
+                90,
+                90
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "one-vote-each"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "One vote each",
+                "sv": "En röst var"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "pie",
+                  "values": [
+                    180,
+                    90,
+                    90
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Every sailor votes for one bay, A, B or C. The whole pie chart represents all votes. Each slice is a sector with a larger angle at the centre for a larger share.",
+                "sv": "Varje seglare röstar på en vik, A, B eller C. Hela cirkeldiagrammet visar alla röster. Varje bit är en sektor där en större andel ger en större vinkel i mitten."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.sectors-card1",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                180,
+                90,
+                90
+              ],
+              "detail": "turn"
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "a-full-turn"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "A full turn",
+                "sv": "Ett helt varv"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "pie",
+                  "values": [
+                    180,
+                    90,
+                    90
+                  ],
+                  "detail": "turn"
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A full turn is 360°, a half is 180° and a quarter is 90°. Draw sectors clockwise from the top. In drawing tasks, type the angle to fill a sector.",
+                "sv": "Ett helt varv är 360°, ett halvt är 180° och en fjärdedel är 90°. Rita sektorer medurs från toppen. I rituppgifterna skriver du vinkeln för att fylla en sektor."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.sectors-card2",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                120,
+                120,
+                120
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "degrees-per-vote"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Degrees per vote",
+                "sv": "Grader per röst"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "pie",
+                  "values": [
+                    120,
+                    120,
+                    120
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Divide 360° by all votes to find degrees per vote. Multiply by the votes for one bay. With 12 votes, each is worth 30° so four give 120°.",
+                "sv": "Dela 360° med antalet röster för att få grader per röst. Multiplicera med vikens röster. Vid 12 röster ger varje röst 30° så fyra ger 120°."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.sectors-card3",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                90,
+                180,
+                90
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "read-backwards"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Read backwards",
+                "sv": "Räkna baklänges"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "stats-diagram",
+                "params": {
+                  "mode": "pie",
+                  "values": [
+                    90,
+                    180,
+                    90
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "To recover a count, divide the sector angle by 360° and multiply by the total. Equal angles show equal shares. Counts also depend on the totals.",
+                "sv": "För att få antalet delar du sektorns vinkel med 360° och multiplicerar med totalen. Lika vinklar i olika diagram betyder lika andelar men antalen beror också på totalerna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.sectors-card4",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                180,
+                90,
+                90
+              ],
+              "detail": "votes20"
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Of 20 sailors, 10 choose A and 5 each choose B and C. Each vote gives 18°, so 180° + 90° + 90° = 360°.",
+                "sv": "Av 20 seglare väljer 10 vik A och 5 vardera väljer B och C. Varje röst ger 18°, så 180° + 90° + 90° = 360°."
+              },
+              "card": {
+                "heading": {
+                  "en": "Twenty sailors",
+                  "sv": "Tjugo seglare"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "pie",
+                    "values": [
+                      180,
+                      90,
+                      90
+                    ],
+                    "detail": "votes20"
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.sectors-card5",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "drawPie",
+              "values": [
+                0
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "In a new vote, 3 of 12 sailors choose A. Each vote gives 360° ÷ 12 = 30°. The sector for A needs 3 × 30° = …°.",
+                "sv": "I en ny omröstning väljer 3 av 12 seglare vik A. Varje röst ger 360° ÷ 12 = 30°. Sektorn för A behöver 3 × 30° = …°."
+              },
+              "card": {
+                "heading": {
+                  "en": "Start a sector",
+                  "sv": "Börja på en sektor"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "stats-diagram",
+                  "params": {
+                    "mode": "drawPie",
+                    "values": [
+                      0
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stats.sectors-explore",
+          "skill": "data.charts.construct",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "type": "tapReveal",
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                90,
+                90,
+                180
+              ]
+            }
+          },
+          "uses": [
+            "one-vote-each",
+            "a-full-turn",
+            "degrees-per-vote",
+            "read-backwards"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "One quarter",
+                "sv": "En fjärdedel"
+              },
+              "reveal": {
+                "en": "A takes a quarter of the circle.",
+                "sv": "A upptar en fjärdedel av cirkeln."
+              }
+            },
+            {
+              "label": {
+                "en": "Double the share",
+                "sv": "Dubbla andelen"
+              },
+              "reveal": {
+                "en": "A now covers half the circle.",
+                "sv": "A täcker nu halva cirkeln."
+              }
+            }
+          ],
+          "text": {
+            "en": "How does a slice of the pie chart change when its share doubles?",
+            "sv": "Hur ändras en sektor i cirkeldiagrammet när andelen fördubblas?"
+          }
+        },
+        {
+          "id": "stats.sectors-q1",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "one-vote-each",
+            "a-full-turn",
+            "degrees-per-vote",
+            "read-backwards"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "drawPie",
+              "values": [
+                0
+              ],
+              "detail": "votes12"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Draw sector A for 3 of 12 votes. Enter the angle in degrees.",
+              "sv": "Rita sektor A för 3 av 12 röster. Ange vinkeln i grader."
+            },
+            "kind": "number",
+            "answer": 90,
+            "hint": {
+              "en": "The vote count is not an angle.",
+              "sv": "Antalet röster är inte en vinkel."
+            }
+          },
+          "hints": [
+            {
+              "en": "The vote count is not an angle.",
+              "sv": "Antalet röster är inte en vinkel."
+            },
+            {
+              "en": "Find degrees per vote and scale up.",
+              "sv": "Beräkna grader per röst och multiplicera."
+            },
+            {
+              "en": "3 × 30° = 90°.",
+              "sv": "Vinkeln blir 3 × 30° = 90°."
+            }
+          ],
+          "feedback": {
+            "en": "3 × 30° = 90°.",
+            "sv": "Vinkeln blir 3 × 30° = 90°."
+          },
+          "why": "stats.sectors-card2"
+        },
+        {
+          "id": "stats.sectors-q2",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "one-vote-each",
+            "a-full-turn",
+            "degrees-per-vote",
+            "read-backwards"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                120,
+                180,
+                60
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "There are 30 votes. How many votes does the 60° sector C represent?",
+              "sv": "Det finns 30 röster. Hur många röster motsvarar sektor C på 60°?"
+            },
+            "kind": "number",
+            "answer": 5,
+            "hint": {
+              "en": "The sector is part of a full turn.",
+              "sv": "Jämför vinkeln för sektor C med ett helt varv."
+            }
+          },
+          "hints": [
+            {
+              "en": "The sector is part of a full turn.",
+              "sv": "Jämför vinkeln för sektor C med ett helt varv."
+            },
+            {
+              "en": "Multiply the total by the fraction of a turn.",
+              "sv": "Multiplicera totalen med andelen av ett varv."
+            },
+            {
+              "en": "60° is one sixth of a turn. One sixth of 30 is 5.",
+              "sv": "60° är en sjättedel av ett varv. En sjättedel av 30 är 5."
+            }
+          ],
+          "feedback": {
+            "en": "60° is one sixth of a turn. One sixth of 30 is 5.",
+            "sv": "60° är en sjättedel av ett varv. En sjättedel av 30 är 5."
+          },
+          "why": "stats.sectors-card3"
+        },
+        {
+          "id": "stats.sectors-q3",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "one-vote-each",
+            "a-full-turn",
+            "degrees-per-vote",
+            "read-backwards"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                180,
+                90,
+                90
+              ],
+              "detail": "radii"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which pair of bays has the same number of votes in this pie chart?",
+              "sv": "Vilka två vikar har lika många röster i cirkeldiagrammet?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "hint": {
+              "en": "Position does not decide the number of votes.",
+              "sv": "Placeringen avgör inte antalet röster."
+            },
+            "options": [
+              {
+                "en": "A and B",
+                "sv": "A och B"
+              },
+              {
+                "en": "B and C",
+                "sv": "B och C"
+              },
+              {
+                "en": "A and C",
+                "sv": "A och C"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Position does not decide the number of votes.",
+              "sv": "Placeringen avgör inte antalet röster."
+            },
+            {
+              "en": "Compare angles at the centre.",
+              "sv": "Jämför vinklarna i mitten."
+            },
+            {
+              "en": "B and C each cover a quarter.",
+              "sv": "B och C täcker en fjärdedel var."
+            }
+          ],
+          "feedback": {
+            "en": "B and C each cover a quarter.",
+            "sv": "B och C täcker en fjärdedel var."
+          },
+          "why": "stats.sectors-card0"
+        },
+        {
+          "id": "stats.sectors-q4",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "one-vote-each",
+            "a-full-turn",
+            "degrees-per-vote",
+            "read-backwards"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "drawPie",
+              "values": [
+                0
+              ],
+              "detail": "votes15"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Draw sector A for 5 of 15 votes. Enter its angle in degrees.",
+              "sv": "Rita sektor A för 5 av 15 röster. Ange vinkeln i grader."
+            },
+            "kind": "number",
+            "answer": 120,
+            "hint": {
+              "en": "Check how many votes fill the circle.",
+              "sv": "Kontrollera hur många röster som fyller cirkeln."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check how many votes fill the circle.",
+              "sv": "Kontrollera hur många röster som fyller cirkeln."
+            },
+            {
+              "en": "Divide a full turn into equal parts for all votes.",
+              "sv": "Dela ett helt varv i lika delar för alla röster."
+            },
+            {
+              "en": "360 ÷ 15 × 5 = 120°.",
+              "sv": "Vinkeln blir 360 ÷ 15 × 5 = 120°."
+            }
+          ],
+          "feedback": {
+            "en": "360 ÷ 15 × 5 = 120°.",
+            "sv": "Vinkeln blir 360 ÷ 15 × 5 = 120°."
+          },
+          "why": "stats.sectors-card2"
+        },
+        {
+          "id": "stats.sectors-q5",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "one-vote-each",
+            "a-full-turn",
+            "degrees-per-vote",
+            "read-backwards"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                150,
+                90,
+                120
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A covers 150° and B covers 90°. How many degrees remain for C in a three-sector chart?",
+              "sv": "A täcker 150° och B täcker 90°. Hur många grader återstår för C i ett diagram med tre sektorer?"
+            },
+            "kind": "number",
+            "answer": 120,
+            "hint": {
+              "en": "Start with the degrees in a whole turn.",
+              "sv": "Börja med antalet grader i ett helt varv."
+            }
+          },
+          "hints": [
+            {
+              "en": "Start with the degrees in a whole turn.",
+              "sv": "Börja med antalet grader i ett helt varv."
+            },
+            {
+              "en": "Subtract both known angles.",
+              "sv": "Dra bort båda kända vinklarna."
+            },
+            {
+              "en": "360° − 150° − 90° = 120°.",
+              "sv": "Det återstår 360° − 150° − 90° = 120°."
+            }
+          ],
+          "feedback": {
+            "en": "360° − 150° − 90° = 120°.",
+            "sv": "Det återstår 360° − 150° − 90° = 120°."
+          },
+          "why": "stats.sectors-card1"
+        },
+        {
+          "id": "stats.sectors-q6",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "one-vote-each",
+            "a-full-turn",
+            "degrees-per-vote",
+            "read-backwards"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "pie",
+              "values": [
+                180,
+                90,
+                90
+              ],
+              "detail": "clubs"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A fills half of each chart. Club X has 20 votes and club Y has 32. Which club gave A more votes?",
+              "sv": "A fyller halva cirkeln i båda diagrammen. Klubb X har 20 röster och klubb Y har 32. Vilken klubb gav A flest röster?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "hint": {
+              "en": "Equal shares can hide different numbers of votes.",
+              "sv": "Lika andelar kan dölja olika antal röster."
+            },
+            "options": [
+              {
+                "en": "Club X",
+                "sv": "Klubb X"
+              },
+              {
+                "en": "Both gave the same",
+                "sv": "Båda gav lika många"
+              },
+              {
+                "en": "Club Y",
+                "sv": "Klubb Y"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Equal shares can hide different numbers of votes.",
+              "sv": "Lika andelar kan dölja olika antal röster."
+            },
+            {
+              "en": "Halve each total separately.",
+              "sv": "Halvera varje total för sig."
+            },
+            {
+              "en": "Half of the larger vote total gives Y more votes for A.",
+              "sv": "Hälften av det större antalet röster ger Y fler röster på A."
+            }
+          ],
+          "feedback": {
+            "en": "Half of the larger vote total gives Y more votes for A.",
+            "sv": "Hälften av det större antalet röster ger Y fler röster på A."
+          },
+          "why": "stats.sectors-card3"
+        },
+        {
+          "id": "stats.sectors-q7",
+          "skill": "data.charts.construct",
+          "type": "check",
+          "uses": [
+            "one-vote-each",
+            "a-full-turn",
+            "degrees-per-vote",
+            "read-backwards"
+          ],
+          "visual": {
+            "type": "stats-diagram",
+            "params": {
+              "mode": "drawPie",
+              "values": [
+                0
+              ],
+              "detail": "sevenVotes"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Draw sector A for 7 of 12 votes. Enter the angle in degrees.",
+              "sv": "Rita sektor A för 7 av 12 röster. Ange vinkeln i grader."
+            },
+            "kind": "number",
+            "answer": 210,
+            "hint": {
+              "en": "A sector can exceed half a turn.",
+              "sv": "En sektor kan vara större än ett halvt varv."
+            }
+          },
+          "hints": [
+            {
+              "en": "A sector can exceed half a turn.",
+              "sv": "En sektor kan vara större än ett halvt varv."
+            },
+            {
+              "en": "Calculate the angle for one vote first.",
+              "sv": "Beräkna först vinkeln för en röst."
+            },
+            {
+              "en": "7 × 30° = 210°, just over half a turn.",
+              "sv": "7 × 30° = 210°, drygt ett halvt varv."
+            }
+          ],
+          "feedback": {
+            "en": "7 × 30° = 210°, just over half a turn.",
+            "sv": "7 × 30° = 210°, drygt ett halvt varv."
+          },
+          "why": "stats.sectors-card2"
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "181-3",
+      "lessons": [
+        "maths.statistics-ks3.sectors.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

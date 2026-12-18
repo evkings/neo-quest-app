@@ -1,0 +1,979 @@
+{
+  "unit": "maths.algebra.nth-term",
+  "lessons": [
+    {
+      "id": "maths.algebra.nth-term.lesson",
+      "subject": "maths",
+      "unit": "maths.algebra.nth-term",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "number.sequences.linear"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Algebra"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "operations.expressions.substitute"
+      ],
+      "title": {
+        "en": "Find the nth term",
+        "sv": "Hitta det n:te talet"
+      },
+      "summary": {
+        "en": "Build rules for growing and shrinking sequences from position one.",
+        "sv": "Skapa regler för växande och avtagande talföljder från plats ett."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "algebra.nth-term-idea-0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "algebra.nth-term-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "algebra.nth-term-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "algebra.nth-term-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "algebra.nth-term-idea-0",
+          "skill": "number.sequences.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "5",
+                  "8",
+                  "11",
+                  "14"
+                ],
+                [
+                  "+3",
+                  "+3",
+                  "+3"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "difference"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "The same change",
+                "sv": "Samma förändring"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "5",
+                      "8",
+                      "11",
+                      "14"
+                    ],
+                    [
+                      "+3",
+                      "+3",
+                      "+3"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A sequence is an ordered list of terms. Subtract each term from the next to find the difference. A constant difference makes an arithmetic sequence, also called a linear sequence.",
+                "sv": "En talföljd är en ordnad lista av tal. Ta nästa tal minus det förra för att hitta differensen. En talföljd med konstant differens kallas aritmetisk eller linjär."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.nth-term-idea-1",
+          "skill": "number.sequences.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "n",
+                  "1",
+                  "2",
+                  "3",
+                  "4"
+                ],
+                [
+                  "3n",
+                  "3",
+                  "6",
+                  "9",
+                  "12"
+                ],
+                [
+                  "3n + 2",
+                  "5",
+                  "8",
+                  "11",
+                  "14"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "position-rule"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Position starts at one",
+                "sv": "Börja på plats ett"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "n",
+                      "1",
+                      "2",
+                      "3",
+                      "4"
+                    ],
+                    [
+                      "3n",
+                      "3",
+                      "6",
+                      "9",
+                      "12"
+                    ],
+                    [
+                      "3n + 2",
+                      "5",
+                      "8",
+                      "11",
+                      "14"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The nth term gives the value at position n, starting at 1. Multiply n by the difference, here 3. Add 2 to every result to reach 5, 8, 11, 14.",
+                "sv": "Det n:te talet är värdet på plats n med start på 1. Multiplicera n med differensen som här är 3. Lägg till 2 varje gång för att få 5, 8, 11, 14."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.nth-term-idea-2",
+          "skill": "number.sequences.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "2",
+                  "6",
+                  "10",
+                  "14"
+                ],
+                [
+                  "4",
+                  "8",
+                  "12",
+                  "16"
+                ],
+                [
+                  "4n − 2"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "offset"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Find the adjustment",
+                "sv": "Hitta justeringen"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "2",
+                      "6",
+                      "10",
+                      "14"
+                    ],
+                    [
+                      "4",
+                      "8",
+                      "12",
+                      "16"
+                    ],
+                    [
+                      "4n − 2"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Subtract the difference from the first term to find the adjustment. For 2, 6, 10, 14 it is 2 − 4 = −2. The rule is 4n − 2.",
+                "sv": "Ta första talet minus differensen för att hitta justeringen. För 2, 6, 10, 14 blir den 2 − 4 = −2. Regeln är 4n − 2."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.nth-term-idea-3",
+          "skill": "number.sequences.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "10",
+                  "8",
+                  "6",
+                  "4"
+                ],
+                [
+                  "10 − (−2) = 12"
+                ],
+                [
+                  "12 − 2n"
+                ]
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "decreasing"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Count down",
+                "sv": "Räkna nedåt"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "algebra-board",
+                "params": {
+                  "rows": [
+                    [
+                      "10",
+                      "8",
+                      "6",
+                      "4"
+                    ],
+                    [
+                      "10 − (−2) = 12"
+                    ],
+                    [
+                      "12 − 2n"
+                    ]
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "A decreasing linear sequence has a negative difference. Subtracting a negative means adding its opposite. With difference −2, write 12 − 2n and check that n = 1 gives 10.",
+                "sv": "En avtagande linjär talföljd har negativ differens. Att subtrahera ett negativt tal är att addera dess motsats. Med differensen −2 blir regeln 12 − 2n och n = 1 ger 10."
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.nth-term-idea-4",
+          "skill": "number.sequences.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "14",
+                  "11",
+                  "8",
+                  "5"
+                ],
+                [
+                  "14 − (−3) = 17"
+                ],
+                [
+                  "17 − 3n"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Rows lose three tiles each time. The rule is 17 − 3n because 17 − 3 = 14 and 17 − 6 = 11.",
+                "sv": "Varje ny rad har tre plattor färre. Regeln är 17 − 3n eftersom 17 − 3 = 14 och 17 − 6 = 11."
+              },
+              "card": {
+                "heading": {
+                  "en": "Fewer tiles per row",
+                  "sv": "Färre plattor per rad"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "14",
+                        "11",
+                        "8",
+                        "5"
+                      ],
+                      [
+                        "14 − (−3) = 17"
+                      ],
+                      [
+                        "17 − 3n"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.nth-term-idea-5",
+          "skill": "number.sequences.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "9",
+                  "14",
+                  "19",
+                  "24"
+                ],
+                [
+                  "5n",
+                  "+ ?"
+                ]
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The difference is 5, so start with 5n. At position one this gives 5, but the row needs 9.",
+                "sv": "Differensen är 5, så börja med 5n. På plats ett ger det 5 men raden behöver 9."
+              },
+              "card": {
+                "heading": {
+                  "en": "Match the start",
+                  "sv": "Passa in första talet"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "algebra-board",
+                  "params": {
+                    "rows": [
+                      [
+                        "9",
+                        "14",
+                        "19",
+                        "24"
+                      ],
+                      [
+                        "5n",
+                        "+ ?"
+                      ]
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "algebra.nth-term-explore",
+          "type": "tapReveal",
+          "skill": "number.sequences.linear",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "7",
+                  "11",
+                  "15",
+                  "19"
+                ]
+              ]
+            }
+          },
+          "uses": [
+            "difference",
+            "position-rule",
+            "offset",
+            "decreasing"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Next term",
+                "sv": "Nästa tal"
+              },
+              "reveal": {
+                "en": "Add the same difference to reach the next term.",
+                "sv": "Lägg till samma differens för att nå nästa tal."
+              }
+            },
+            {
+              "label": {
+                "en": "Position 5",
+                "sv": "Plats 5"
+              },
+              "reveal": {
+                "en": "The position rule reaches the same tile count directly.",
+                "sv": "Regeln för platsen ger samma antal plattor direkt."
+              }
+            }
+          ],
+          "text": {
+            "en": "How do you find the next term and the fifth term?",
+            "sv": "Hur hittar du nästa tal och det femte talet i talföljden?"
+          }
+        },
+        {
+          "id": "algebra.nth-term-q1",
+          "skill": "number.sequences.linear",
+          "type": "check",
+          "uses": [
+            "difference",
+            "position-rule",
+            "offset",
+            "decreasing"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "9",
+                  "14",
+                  "19",
+                  "24"
+                ],
+                [
+                  "5n + ?"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "The linear sequence 9, 14, 19, 24 starts at n = 1. What number completes 5n + ?",
+              "sv": "Den linjära talföljden 9, 14, 19, 24 börjar vid n = 1. Vilket tal saknas i 5n + ?"
+            },
+            "kind": "number",
+            "answer": 4,
+            "hint": {
+              "en": "Set n = 1. Compare 5n with the first number in the sequence.",
+              "sv": "Jämför det första talet i talföljden med värdet av 5n när n = 1."
+            }
+          },
+          "hints": [
+            {
+              "en": "Position one already contributes something.",
+              "sv": "Plats ett bidrar redan med ett värde."
+            },
+            {
+              "en": "Compare the first term with the difference.",
+              "sv": "Jämför första talet med differensen."
+            },
+            {
+              "en": "9 − 5 = 4, so the rule is 5n + 4.",
+              "sv": "9 − 5 = 4, så regeln är 5n + 4."
+            }
+          ],
+          "feedback": {
+            "en": "9 − 5 = 4, so the rule is 5n + 4.",
+            "sv": "9 − 5 = 4, så regeln är 5n + 4."
+          }
+        },
+        {
+          "id": "algebra.nth-term-q2",
+          "skill": "number.sequences.linear",
+          "type": "check",
+          "uses": [
+            "difference",
+            "position-rule",
+            "offset",
+            "decreasing"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "A",
+                  "2",
+                  "5",
+                  "8",
+                  "11"
+                ],
+                [
+                  "B",
+                  "2",
+                  "4",
+                  "8",
+                  "16"
+                ],
+                [
+                  "C",
+                  "2",
+                  "5",
+                  "9",
+                  "14"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which list of numbers forms an arithmetic sequence?",
+              "sv": "Vilken av följande talföljder är en aritmetisk talföljd?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "2, 4, 8, 16",
+                "sv": "2, 4, 8, 16"
+              },
+              {
+                "en": "2, 5, 8, 11",
+                "sv": "2, 5, 8, 11"
+              },
+              {
+                "en": "2, 5, 9, 14",
+                "sv": "2, 5, 9, 14"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Doubling can look regular too.",
+              "sv": "Även fördubbling kan se regelbunden ut."
+            },
+            {
+              "en": "Check all three differences in each list.",
+              "sv": "Kontrollera alla tre differenserna i varje följd."
+            },
+            {
+              "en": "Only the list starting 2, 5, 8 keeps adding three.",
+              "sv": "Bara följden som börjar med 2, 5, 8 ökar med tre hela vägen."
+            }
+          ],
+          "feedback": {
+            "en": "Only the list starting 2, 5, 8 keeps adding three.",
+            "sv": "Bara följden som börjar med 2, 5, 8 ökar med tre hela vägen."
+          }
+        },
+        {
+          "id": "algebra.nth-term-q3",
+          "skill": "number.sequences.linear",
+          "type": "check",
+          "uses": [
+            "difference",
+            "position-rule",
+            "offset",
+            "decreasing"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "18",
+                  "14",
+                  "10",
+                  "?"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Continue 18, 14, 10 by subtracting 4 each time. What is the next term?",
+              "sv": "Fortsätt 18, 14, 10 genom att dra bort 4 varje gång. Vilket tal kommer sedan?"
+            },
+            "kind": "number",
+            "answer": 6,
+            "hint": {
+              "en": "Start with the last term and repeat the subtraction.",
+              "sv": "Utgå från det sista talet och dra bort lika mycket igen."
+            }
+          },
+          "hints": [
+            {
+              "en": "Watch the direction.",
+              "sv": "Titta på riktningen."
+            },
+            {
+              "en": "Apply the change to the last term shown.",
+              "sv": "Utgå från det sista talet som visas."
+            },
+            {
+              "en": "10 minus 4 gives 6.",
+              "sv": "10 minus 4 blir 6."
+            }
+          ],
+          "feedback": {
+            "en": "10 minus 4 gives 6.",
+            "sv": "10 minus 4 blir 6."
+          }
+        },
+        {
+          "id": "algebra.nth-term-q4",
+          "skill": "number.sequences.linear",
+          "type": "check",
+          "uses": [
+            "difference",
+            "position-rule",
+            "offset",
+            "decreasing"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "3",
+                  "9",
+                  "15",
+                  "21"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A linear sequence starts 3, 9, 15, 21 at n = 1. Which nth term fits?",
+              "sv": "En linjär talföljd börjar med 3, 9, 15, 21 vid n = 1. Vilken regel ger det n:te talet?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "6n − 3",
+                "sv": "6n − 3"
+              },
+              {
+                "en": "3n + 6",
+                "sv": "3n + 6"
+              },
+              {
+                "en": "6n + 3",
+                "sv": "6n + 3"
+              }
+            ],
+            "answer": 0
+          },
+          "hints": [
+            {
+              "en": "The first term need not be the difference.",
+              "sv": "Första talet behöver inte vara differensen."
+            },
+            {
+              "en": "Test the first two positions in each rule.",
+              "sv": "Pröva de två första platserna i varje regel."
+            },
+            {
+              "en": "The change is 6 and 3 − 6 = −3, giving 6n − 3.",
+              "sv": "Förändringen är 6 och 3 − 6 = −3, så regeln blir 6n − 3."
+            }
+          ],
+          "feedback": {
+            "en": "The change is 6 and 3 − 6 = −3, giving 6n − 3.",
+            "sv": "Förändringen är 6 och 3 − 6 = −3, så regeln blir 6n − 3."
+          }
+        },
+        {
+          "id": "algebra.nth-term-q5",
+          "skill": "number.sequences.linear",
+          "type": "check",
+          "uses": [
+            "difference",
+            "position-rule",
+            "offset",
+            "decreasing"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "19",
+                  "15",
+                  "11",
+                  "7"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A linear sequence starts 19, 15, 11, 7 at n = 1. Which nth term fits?",
+              "sv": "En linjär talföljd börjar med 19, 15, 11, 7 vid n = 1. Vilken regel ger det n:te talet?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "19 − 4n",
+                "sv": "19 − 4n"
+              },
+              {
+                "en": "15 + 4n",
+                "sv": "15 + 4n"
+              },
+              {
+                "en": "23 − 4n",
+                "sv": "23 − 4n"
+              }
+            ],
+            "answer": 2
+          },
+          "hints": [
+            {
+              "en": "The list decreases.",
+              "sv": "Talföljden minskar."
+            },
+            {
+              "en": "Work back one step to find the starting adjustment.",
+              "sv": "Gå ett steg bakåt för att hitta justeringen."
+            },
+            {
+              "en": "19 − (−4) = 23, so subtract 4n from 23.",
+              "sv": "19 − (−4) = 23, så dra bort 4n från 23."
+            }
+          ],
+          "feedback": {
+            "en": "19 − (−4) = 23, so subtract 4n from 23.",
+            "sv": "19 − (−4) = 23, så dra bort 4n från 23."
+          }
+        },
+        {
+          "id": "algebra.nth-term-q6",
+          "skill": "number.sequences.linear",
+          "type": "check",
+          "uses": [
+            "difference",
+            "position-rule",
+            "offset",
+            "decreasing"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "27 − 3n"
+                ],
+                [
+                  "n = 8"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Row n has 27 − 3n tiles. How many tiles are in row 8?",
+              "sv": "Rad n har 27 − 3n plattor. Hur många plattor finns på rad 8?"
+            },
+            "kind": "number",
+            "answer": 3,
+            "hint": {
+              "en": "Replace n with the row number before multiplying.",
+              "sv": "Sätt in radnumret först. Räkna sedan ut hur många plattor som ska tas bort."
+            }
+          },
+          "hints": [
+            {
+              "en": "Use the row number as the input.",
+              "sv": "Använd radnumret som värde på n."
+            },
+            {
+              "en": "Multiply before subtracting.",
+              "sv": "Multiplicera före subtraktionen."
+            },
+            {
+              "en": "27 − 24 leaves three tiles.",
+              "sv": "27 − 24 ger tre plattor."
+            }
+          ],
+          "feedback": {
+            "en": "27 − 24 leaves three tiles.",
+            "sv": "27 − 24 ger tre plattor."
+          }
+        },
+        {
+          "id": "algebra.nth-term-q7",
+          "skill": "number.sequences.linear",
+          "type": "check",
+          "uses": [
+            "difference",
+            "position-rule",
+            "offset",
+            "decreasing"
+          ],
+          "visual": {
+            "type": "algebra-board",
+            "params": {
+              "rows": [
+                [
+                  "−5",
+                  "−2",
+                  "1",
+                  "4"
+                ]
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A linear sequence starts −5, −2, 1, 4 at n = 1. Find the nth term.",
+              "sv": "En linjär talföljd börjar med −5, −2, 1, 4 vid n = 1. Vilket är det n:te talet?"
+            },
+            "kind": "mcq",
+            "options": [
+              {
+                "en": "3n − 5",
+                "sv": "3n − 5"
+              },
+              {
+                "en": "3n − 8",
+                "sv": "3n − 8"
+              },
+              {
+                "en": "−3n − 2",
+                "sv": "−3n − 2"
+              }
+            ],
+            "answer": 1
+          },
+          "hints": [
+            {
+              "en": "Negative starting values can still increase.",
+              "sv": "Även negativa startvärden kan öka."
+            },
+            {
+              "en": "Find the change, then subtract it from the first term.",
+              "sv": "Hitta förändringen och dra bort den från första talet."
+            },
+            {
+              "en": "The difference is 3 and −5 − 3 = −8, giving 3n − 8.",
+              "sv": "Differensen är 3 och −5 − 3 = −8, så regeln blir 3n − 8."
+            }
+          ],
+          "feedback": {
+            "en": "The difference is 3 and −5 − 3 = −8, giving 3n − 8.",
+            "sv": "Differensen är 3 och −5 − 3 = −8, så regeln blir 3n − 8."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "175-8",
+      "lessons": [
+        "maths.algebra.nth-term.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}

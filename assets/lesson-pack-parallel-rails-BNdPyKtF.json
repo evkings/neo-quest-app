@@ -1,0 +1,806 @@
+{
+  "unit": "maths.geometry-ks3.parallel-rails",
+  "lessons": [
+    {
+      "id": "maths.geometry-ks3.parallel-rails.lesson",
+      "subject": "maths",
+      "unit": "maths.geometry-ks3.parallel-rails",
+      "level": 8,
+      "minutes": 16,
+      "skills": [
+        "geometry.angles.parallel"
+      ],
+      "ib": {
+        "programme": "MYP",
+        "strand": "Geometry and measures"
+      },
+      "prerequisites": [],
+      "skillPrerequisites": [
+        "geometry.angles.line180"
+      ],
+      "title": {
+        "en": "Angles across rails",
+        "sv": "Vinklar vid parallella räcken"
+      },
+      "summary": {
+        "en": "Find missing angles where a line crosses two parallel rails.",
+        "sv": "Hitta okända vinklar där en linje skär två parallella räcken."
+      },
+      "segments": [
+        {
+          "kind": "teach",
+          "startsAt": "geom.parallel-rails-card0",
+          "minutes": 6
+        },
+        {
+          "kind": "game",
+          "startsAt": "geom.parallel-rails-explore",
+          "minutes": 2
+        },
+        {
+          "kind": "practice",
+          "startsAt": "geom.parallel-rails-q1",
+          "minutes": 5
+        },
+        {
+          "kind": "boss",
+          "startsAt": "geom.parallel-rails-q6",
+          "minutes": 3
+        }
+      ],
+      "beats": [
+        {
+          "id": "geom.parallel-rails-card0",
+          "skill": "geometry.angles.parallel",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                60,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "transversal"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Two rails, one crossing line",
+                "sv": "Två räcken och en linje"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "rails",
+                  "values": [
+                    60,
+                    1
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Parallel skate rails stay the same distance apart. Matching arrows mark them. A line crossing both is called a transversal.",
+                "sv": "Parallella räcken i skejtparken har samma avstånd hela vägen. Likadana pilar visar det. En linje som skär båda kallas transversal."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.parallel-rails-card1",
+          "skill": "geometry.angles.parallel",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                60,
+                1
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "corresponding"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Matching corners",
+                "sv": "Lika stora vinklar"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "rails",
+                  "values": [
+                    60,
+                    1
+                  ],
+                  "detail": "match"
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "The gold and green angles are both below a rail, left of the crossing line. These corresponding angles are equal because the rails are parallel.",
+                "sv": "Båda färgade vinklarna ligger under ett räcke, till vänster om linjen. Sådana likbelägna vinklar är lika stora när räckena är parallella."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.parallel-rails-card2",
+          "skill": "geometry.angles.parallel",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                60,
+                2
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "alternate"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Trace a Z",
+                "sv": "Följ ett Z"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "rails",
+                  "values": [
+                    60,
+                    2
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Alternate interior angles lie between the rails on opposite sides of the crossing line. They are equal too. Follow the three strokes of a Z.",
+                "sv": "Alternatvinklar ligger mellan räckena på var sin sida om linjen. De är också lika stora. Följ strecken i ett Z."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.parallel-rails-card3",
+          "skill": "geometry.angles.parallel",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                60,
+                3
+              ]
+            }
+          },
+          "type": "explainer",
+          "teaches": [
+            "co-interior"
+          ],
+          "cards": [
+            {
+              "heading": {
+                "en": "Inside the bend",
+                "sv": "På samma sida"
+              },
+              "quickCheck": "confirm",
+              "visual": {
+                "type": "geometry-diagram",
+                "params": {
+                  "mode": "rails",
+                  "values": [
+                    60,
+                    3
+                  ]
+                }
+              },
+              "frame": 0
+            }
+          ],
+          "timeline": [
+            {
+              "at": 0,
+              "duration": 5,
+              "action": "highlight",
+              "target": "tiles",
+              "caption": {
+                "en": "Co-interior angles are between the rails on the same side of the crossing line. Together they make a straight angle of 180°. Each sits beside the other’s equal alternate angle.",
+                "sv": "Ensidiga inre vinklar ligger mellan räckena på samma sida om linjen. Tillsammans blir de 180°. Den ena och den andras alternatvinkel bildar en rak vinkel."
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.parallel-rails-card4",
+          "skill": "geometry.angles.parallel",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                65,
+                3
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "Both marks are inside and on the left. The green angle is 180° − 65° = 115°. Check by adding them back together.",
+                "sv": "Båda markeringarna ligger innanför räckena till vänster. Den gröna vinkeln är 180° − 65° = 115°. Kontrollera genom att lägga ihop dem."
+              },
+              "card": {
+                "heading": {
+                  "en": "Complete the turn",
+                  "sv": "Fyll resten av vinkeln"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "rails",
+                    "values": [
+                      65,
+                      3
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.parallel-rails-card5",
+          "skill": "geometry.angles.parallel",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                72,
+                3
+              ]
+            }
+          },
+          "type": "worked",
+          "steps": [
+            {
+              "show": {
+                "en": "The marks are still inside on the same side. The missing angle is 180° − 72° = …",
+                "sv": "Vinklarna ligger fortfarande innanför räckena på samma sida. Vinkeln som saknas är 180° − 72° = …"
+              },
+              "card": {
+                "heading": {
+                  "en": "Leave a gap",
+                  "sv": "Lämna en lucka"
+                },
+                "quickCheck": "confirm",
+                "visual": {
+                  "type": "geometry-diagram",
+                  "params": {
+                    "mode": "rails",
+                    "values": [
+                      72,
+                      3
+                    ]
+                  }
+                },
+                "example": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "geom.parallel-rails-explore",
+          "type": "tapReveal",
+          "skill": "geometry.angles.parallel",
+          "scene": {
+            "kit": "sentenceTiles"
+          },
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                60,
+                1
+              ],
+              "detail": "setup"
+            }
+          },
+          "uses": [
+            "transversal",
+            "corresponding",
+            "alternate",
+            "co-interior"
+          ],
+          "hotspots": [
+            {
+              "label": {
+                "en": "Switch sides",
+                "sv": "Byt sida"
+              },
+              "reveal": {
+                "en": "The green angle is across the crossing line, between the rails. The two angles match.",
+                "sv": "Den gröna vinkeln ligger på andra sidan linjen, mellan räckena. Vinklarna är lika stora."
+              }
+            },
+            {
+              "label": {
+                "en": "Slide down",
+                "sv": "Glid nedåt"
+              },
+              "reveal": {
+                "en": "Imagine the gold corner sliding down the crossing line. It fits the green corner exactly.",
+                "sv": "Tänk dig att det gula hörnet glider ned längs linjen. Det passar precis i det gröna hörnet."
+              }
+            }
+          ],
+          "text": {
+            "en": "Which angles are equal where a line crosses two parallel rails?",
+            "sv": "Vilka vinklar är lika stora när en linje skär två parallella rälssträngar?"
+          }
+        },
+        {
+          "id": "geom.parallel-rails-q1",
+          "skill": "geometry.angles.parallel",
+          "type": "check",
+          "uses": [
+            "transversal",
+            "corresponding",
+            "alternate",
+            "co-interior"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                72,
+                3
+              ],
+              "detail": "measure"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "One co-interior angle on parallel rails is 72°. How many degrees is the other?",
+              "sv": "Den ena av två ensidiga inre vinklar vid parallella räcken är 72°. Hur många grader är den andra?"
+            },
+            "kind": "number",
+            "answer": 108,
+            "hint": {
+              "en": "What do the two co-interior angles on parallel rails add up to?",
+              "sv": "Vilken summa har två ensidiga inre vinklar vid parallella räcken?"
+            }
+          },
+          "hints": [
+            {
+              "en": "Check which side each mark is on.",
+              "sv": "Se vilken sida varje markering ligger på."
+            },
+            {
+              "en": "Think of the gap in a half turn.",
+              "sv": "Tänk på vad som fattas till ett halvt varv."
+            },
+            {
+              "en": "The pair totals 180°, so 180 − 72 = 108°.",
+              "sv": "Summan är 180°, så 180 − 72 = 108°."
+            }
+          ],
+          "feedback": {
+            "en": "The pair totals 180°, so 180 − 72 = 108°.",
+            "sv": "Summan är 180°, så 180 − 72 = 108°."
+          }
+        },
+        {
+          "id": "geom.parallel-rails-q2",
+          "skill": "geometry.angles.parallel",
+          "type": "check",
+          "uses": [
+            "transversal",
+            "corresponding",
+            "alternate",
+            "co-interior"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                55,
+                2
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Which pair lies between parallel rails on opposite sides of the crossing line?",
+              "sv": "Vilket vinkelpar ligger mellan parallella räcken på var sin sida om den skärande linjen?"
+            },
+            "kind": "mcq",
+            "answer": 1,
+            "options": [
+              {
+                "en": "Corresponding angles",
+                "sv": "Likbelägna vinklar"
+              },
+              {
+                "en": "Alternate interior angles",
+                "sv": "Alternatvinklar"
+              },
+              {
+                "en": "Co-interior angles",
+                "sv": "Ensidiga inre vinklar"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Look only inside the rails.",
+              "sv": "Titta bara mellan räckena."
+            },
+            {
+              "en": "Trace a letter through the two corners.",
+              "sv": "Följ en bokstav genom de båda hörnen."
+            },
+            {
+              "en": "The Z marks alternate interior angles on opposite sides.",
+              "sv": "Ett Z visar alternatvinklar på var sin sida."
+            }
+          ],
+          "feedback": {
+            "en": "The Z marks alternate interior angles on opposite sides.",
+            "sv": "Ett Z visar alternatvinklar på var sin sida."
+          }
+        },
+        {
+          "id": "geom.parallel-rails-q3",
+          "skill": "geometry.angles.parallel",
+          "type": "check",
+          "uses": [
+            "transversal",
+            "corresponding",
+            "alternate",
+            "co-interior"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                55,
+                2
+              ],
+              "detail": "measure"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "One alternate interior angle on parallel rails is 55°. How many degrees is its partner?",
+              "sv": "En alternatvinkel vid parallella räcken är 55°. Hur många grader är den andra?"
+            },
+            "kind": "number",
+            "answer": 55,
+            "hint": {
+              "en": "Trace a Z between the parallel rails. Compare its two inside corners.",
+              "sv": "Följ ett Z mellan två parallella räcken. Jämför de två inre vinklarna."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check for a Z shape.",
+              "sv": "Leta efter ett Z."
+            },
+            {
+              "en": "Decide whether the corners match or complete a straight angle.",
+              "sv": "Avgör om hörnen passar ihop eller om vinklarna bildar en rak vinkel."
+            },
+            {
+              "en": "Alternate angles are equal, so both measure 55°.",
+              "sv": "Alternatvinklarna är lika stora, alltså 55° var."
+            }
+          ],
+          "feedback": {
+            "en": "Alternate angles are equal, so both measure 55°.",
+            "sv": "Alternatvinklarna är lika stora, alltså 55° var."
+          }
+        },
+        {
+          "id": "geom.parallel-rails-q4",
+          "skill": "geometry.angles.parallel",
+          "type": "check",
+          "uses": [
+            "transversal",
+            "corresponding",
+            "alternate",
+            "co-interior"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                68,
+                1
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Both marked angles are below parallel rails and left of the crossing line. What is this pair called?",
+              "sv": "Båda markerade vinklarna ligger under parallella räcken till vänster om linjen. Vad kallas paret?"
+            },
+            "kind": "mcq",
+            "answer": 2,
+            "options": [
+              {
+                "en": "Co-interior angles",
+                "sv": "Ensidiga inre vinklar"
+              },
+              {
+                "en": "Alternate interior angles",
+                "sv": "Alternatvinklar"
+              },
+              {
+                "en": "Corresponding angles",
+                "sv": "Likbelägna vinklar"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Check the position at each crossing.",
+              "sv": "Jämför läget vid varje skärning."
+            },
+            {
+              "en": "Imagine sliding one corner along the line without turning it.",
+              "sv": "Tänk dig att du skjuter ett hörn längs linjen utan att vrida det."
+            },
+            {
+              "en": "Matching positions give corresponding angles.",
+              "sv": "Samma läge vid båda skärningarna ger likbelägna vinklar."
+            }
+          ],
+          "feedback": {
+            "en": "Matching positions give corresponding angles.",
+            "sv": "Samma läge vid båda skärningarna ger likbelägna vinklar."
+          }
+        },
+        {
+          "id": "geom.parallel-rails-q5",
+          "skill": "geometry.angles.parallel",
+          "type": "check",
+          "uses": [
+            "transversal",
+            "corresponding",
+            "alternate",
+            "co-interior"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                68,
+                1
+              ],
+              "detail": "measure"
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "A line cuts parallel rails. One angle is 68°. How many degrees is its corresponding angle?",
+              "sv": "En linje skär parallella räcken. En vinkel är 68°. Hur många grader är den likbelägna vinkeln vid nästa skärning?"
+            },
+            "kind": "number",
+            "answer": 68,
+            "hint": {
+              "en": "Compare the two lower left corners.",
+              "sv": "Jämför de två nedre vänstra hörnen."
+            }
+          },
+          "hints": [
+            {
+              "en": "Compare the two lower left corners.",
+              "sv": "Jämför de två nedre vänstra hörnen."
+            },
+            {
+              "en": "Does sliding change the opening?",
+              "sv": "Ändras öppningen när du flyttar hörnet?"
+            },
+            {
+              "en": "The corners fit, so both angles measure 68°.",
+              "sv": "Hörnen passar ihop, så den andra vinkeln är också 68°."
+            }
+          ],
+          "feedback": {
+            "en": "The corners fit, so both angles measure 68°.",
+            "sv": "Hörnen passar ihop, så den andra vinkeln är också 68°."
+          }
+        },
+        {
+          "id": "geom.parallel-rails-q6",
+          "skill": "geometry.angles.parallel",
+          "type": "check",
+          "uses": [
+            "transversal",
+            "corresponding",
+            "alternate",
+            "co-interior"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                48,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "The gold angle is 48°. Which calculation gives the green co-interior angle on parallel rails?",
+              "sv": "Den gula vinkeln är 48°. Vilken beräkning ger den gröna ensidiga inre vinkeln vid parallella räcken?"
+            },
+            "kind": "mcq",
+            "answer": 0,
+            "options": [
+              {
+                "en": "180° − 48°",
+                "sv": "180 grader minus 48 grader"
+              },
+              {
+                "en": "360° − 48°",
+                "sv": "360 grader minus 48 grader"
+              },
+              {
+                "en": "48° + 48°",
+                "sv": "48 grader plus 48 grader"
+              }
+            ]
+          },
+          "hints": [
+            {
+              "en": "Check for a half turn or a full turn.",
+              "sv": "Är det ett halvt eller ett helt varv?"
+            },
+            {
+              "en": "Remove the known part of the turn.",
+              "sv": "Ta bort den kända delen av varvet."
+            },
+            {
+              "en": "A straight angle gives 180° − 48° = 132°.",
+              "sv": "En rak vinkel ger 180° − 48° = 132°."
+            }
+          ],
+          "feedback": {
+            "en": "A straight angle gives 180° − 48° = 132°.",
+            "sv": "En rak vinkel ger 180° − 48° = 132°."
+          }
+        },
+        {
+          "id": "geom.parallel-rails-q7",
+          "skill": "geometry.angles.parallel",
+          "type": "check",
+          "uses": [
+            "transversal",
+            "corresponding",
+            "alternate",
+            "co-interior"
+          ],
+          "visual": {
+            "type": "geometry-diagram",
+            "params": {
+              "mode": "rails",
+              "values": [
+                83,
+                3
+              ]
+            }
+          },
+          "question": {
+            "prompt": {
+              "en": "Parallel rails meet a crossing line. Both marks are inside on the left. Gold is 83°. How many degrees is green?",
+              "sv": "En linje skär parallella räcken. Båda markeringarna ligger mellan räckena till vänster. Den gula vinkeln är 83°. Hur många grader är den gröna?"
+            },
+            "kind": "number",
+            "answer": 97,
+            "hint": {
+              "en": "Check whether the marks switch sides.",
+              "sv": "Undersök om markeringarna byter sida."
+            }
+          },
+          "hints": [
+            {
+              "en": "Check whether the marks switch sides.",
+              "sv": "Undersök om markeringarna byter sida."
+            },
+            {
+              "en": "Use the total for two inside angles on one side.",
+              "sv": "Använd summan för två inre vinklar på samma sida."
+            },
+            {
+              "en": "These angles add to 180°, leaving 180° − 83° = 97°.",
+              "sv": "Vinklarna blir tillsammans 180°, så det återstår 180° − 83° = 97°."
+            }
+          ],
+          "feedback": {
+            "en": "These angles add to 180°, leaving 180° − 83° = 97°.",
+            "sv": "Vinklarna blir tillsammans 180°, så det återstår 180° − 83° = 97°."
+          }
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "mission": "178-1",
+      "lessons": [
+        "maths.geometry-ks3.parallel-rails.lesson"
+      ]
+    }
+  ],
+  "questionLinks": []
+}
