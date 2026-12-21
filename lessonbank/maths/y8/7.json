@@ -1,0 +1,240 @@
+{
+  "id": "maths.y8.estimation-and-rounding.007",
+  "subject": "maths",
+  "year": 8,
+  "unit": "estimation-and-rounding",
+  "order": 7,
+  "title": [
+    "Round decimals to significant figures",
+    "Avrunda decimaltal till värdesiffror"
+  ],
+  "prerequisites": [
+    "maths.y8.estimation-and-rounding.001",
+    "maths.y8.estimation-and-rounding.002",
+    "maths.y8.estimation-and-rounding.003",
+    "maths.y8.estimation-and-rounding.004",
+    "maths.y8.estimation-and-rounding.005",
+    "maths.y8.estimation-and-rounding.006"
+  ],
+  "oakLessonSlug": "rounding-decimals-to-significant-figures",
+  "status": "live",
+  "built": "2026-12-22",
+  "live": "2026-12-22",
+  "file": "y8/7.json",
+  "age": "12-13",
+  "keyStage": "ks3",
+  "unitTitle": "Estimation and rounding",
+  "unitOrder": 1,
+  "lessonOrder": 7,
+  "version": 1,
+  "difficulty": 8,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "rounding-decimals-to-significant-figures",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/rounding-decimals-to-significant-figures",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "3f5c378caf92ef8f63690586aa27a2356600846dc3475b95cfffe3504c6f882f"
+  },
+  "content": {
+    "slug": "rounding-decimals-to-significant-figures",
+    "title": [
+      "Round decimals to significant figures",
+      "Avrunda decimaltal till värdesiffror"
+    ],
+    "term": [
+      "Significant figure",
+      "Värdesiffra"
+    ],
+    "definition": [
+      "Significant figures are the digits that give accuracy. The first significant figure is the first non-zero digit. The digit after the last kept digit determines whether to round up.",
+      "Värdesiffror är siffrorna som ger noggrannhet. Den första värdesiffran är den första siffran som inte är noll. Siffran efter den sista värdesiffran du ska behålla avgör om du ska avrunda uppåt."
+    ],
+    "idea": [
+      "Below one, skip leading zeros after the point. Count from the first non-zero digit to the requested figure. If the next digit is 0-4, leave the last kept digit. If next digit is 5-9, round up. Remove later decimal digits. In 0.10 the final zero records the second significant figure.",
+      "Under ett hoppar du över inledande nollor efter kommat. Räkna från första siffran ≠ 0 till önskad värdesiffra. Är nästa siffra 0–4 behåller du den valda siffran. Är nästa 5–9 avrundar du uppåt. Ta bort senare decimaler. I 0,10 visar den sista nollan den andra värdesiffran."
+    ],
+    "example": [
+      "To two figures, 0.00682 gives 0.0068 since 2 < 5. In 5.18 the 8 raises 1 to 2, giving 5.2. In 0.00995 the 5 rounds up the second 9. Write 0 and carry 1 to the first 9. Repeat to get 0.0100. Drop the last zero to show just two figures, 0.010. Zeros between significant digits stay significant.",
+      "Med två värdesiffror blir 0,00682 ungefär 0,0068 då 2 < 5. I 5,18 höjer 8 ettan till 2, alltså 5,2. I 0,00995 höjer 5 den andra nian. Skriv 0 och för över 1 till första nian. Upprepa så får du 0,0100. Stryk sista nollan för att visa två värdesiffror, 0,010. Nollor mellan värdesiffror räknas."
+    ],
+    "uses": [
+      [
+        "If the next digit is 0-4, leave the last kept digit",
+        "skip leading zeros after the point",
+        "Count from the first non-zero digit",
+        "Remove later decimal digits"
+      ],
+      [
+        "If the next digit is 0-4, leave the last kept digit",
+        "Count from the first non-zero digit",
+        "Remove later decimal digits"
+      ],
+      [
+        "skip leading zeros after the point",
+        "first non-zero digit"
+      ],
+      [
+        "If next digit is 5-9, round up",
+        "Below one",
+        "skip leading zeros after the point",
+        "Count from the first non-zero digit",
+        "Remove later decimal digits"
+      ],
+      [
+        "If the next digit is 0-4",
+        "If next digit is 5-9, round up",
+        "Count from the first non-zero digit to the requested figure",
+        "Remove later decimal digits",
+        "8 raises 1 to 2"
+      ],
+      [
+        "Zeros between significant digits stay significant"
+      ],
+      [
+        "skip leading zeros after the point",
+        "If next digit is 5-9, round up",
+        "final zero records the second significant figure",
+        "Count from the first non-zero digit",
+        "Remove later decimal digits",
+        "In 0.00995 the 5 rounds up the second 9",
+        "carry 1 to the first 9",
+        "Repeat to get 0.0100",
+        "Drop the last zero to show just two figures, 0.010"
+      ],
+      [
+        "If next digit is 5-9, round up",
+        "Count from the first non-zero digit",
+        "Remove later decimal digits"
+      ]
+    ],
+    "questions": [
+      [
+        "What is 0.00683 rounded to 2 significant figures?",
+        "Vad blir 0,00683 avrundat till 2 värdesiffror?",
+        "0.0068",
+        "0,0068",
+        "0.0070",
+        "0,0070",
+        "0.0069",
+        "0,0069",
+        "Keep 6 and 8. Next digit 3 is less than five, so leave 0.0068.",
+        "Behåll 6 och 8. Nästa siffra 3 är mindre än fem, så behåll 0,0068."
+      ],
+      [
+        "What is 8.241 rounded to 3 significant figures?",
+        "Vad blir 8,241 avrundat till 3 värdesiffror?",
+        "8.24",
+        "8,24",
+        "8.25",
+        "8,25",
+        "8.20",
+        "8,20",
+        "Digits 8, 2, 4; next digit 1 is less than five, so leave 8.24.",
+        "Siffrorna 8, 2, 4; nästa siffra 1 är mindre än fem, så behåll 8,24."
+      ],
+      [
+        "Which digit is the first significant figure in 0.0705?",
+        "Vilken siffra är första värdesiffran i 0,0705?",
+        "7",
+        "7",
+        "0",
+        "0",
+        "5",
+        "5",
+        "Skip leading zeros after the point. The first non-zero digit is 7.",
+        "Hoppa över inledande nollor efter kommat. Den första siffran som inte är noll är 7."
+      ],
+      [
+        "What is 0.0581 rounded to 1 significant figure?",
+        "Vad blir 0,0581 avrundat till 1 värdesiffra?",
+        "0.06",
+        "0,06",
+        "0.05",
+        "0,05",
+        "0.058",
+        "0,058",
+        "Below one, first non-zero digit is 5. Next digit 8 is five or more, so round up to 0.06.",
+        "Femman är första värdesiffran. Åttan direkt efter är minst 5, så femman höjs till 6 och svaret blir 0,06."
+      ],
+      [
+        "Which measurement rounds to 3.6 m to two significant figures?",
+        "Vilket mått blir 3,6 m avrundat till två värdesiffror?",
+        "3.58 m",
+        "3,58 m",
+        "3.54 m",
+        "3,54 m",
+        "3.68 m",
+        "3,68 m",
+        "The 8 raises the 5 in 3.58 to 6. The other lengths round to 3.5 and 3.7 m.",
+        "I 3,58 höjer åttan femman till sex. De andra längderna avrundas till 3,5 och 3,7 m."
+      ],
+      [
+        "In 0.0705, is the zero between 7 and 5 significant?",
+        "I 0,0705, är nollan mellan 7 och 5 signifikant?",
+        "Yes",
+        "Ja",
+        "No",
+        "Nej",
+        "Only sometimes",
+        "Bara ibland",
+        "Zeros between significant digits stay significant.",
+        "Nollor mellan värdesiffror är signifikanta."
+      ],
+      [
+        "What is 0.0996 rounded to 2 significant figures?",
+        "Vad blir 0,0996 avrundat till 2 värdesiffror?",
+        "0.10",
+        "0,10",
+        "0.099",
+        "0,099",
+        "0.090",
+        "0,090",
+        "The 6 rounds up the second 9. Carry makes one tenth. The final zero in 0.10 records the second significant figure.",
+        "Sexan höjer andra nian. Växlingen ger en tiondel. Den sista nollan i 0,10 visar den andra värdesiffran."
+      ],
+      [
+        "What is 46.82 rounded to 2 significant figures?",
+        "Vad blir 46,82 avrundat till 2 värdesiffror?",
+        "47",
+        "47",
+        "46",
+        "46",
+        "50",
+        "50",
+        "For values above 1, digits 4 and 6; next digit 8 is five or more, so round up to 47.",
+        "Behåll 4 och 6. Nästa siffra är 8, alltså minst 5. Höj därför 6 till 7 så att svaret blir 47."
+      ]
+    ],
+    "scene": "process",
+    "labels": [
+      [
+        "leading zeros",
+        "inledande nollor"
+      ],
+      [
+        "first non-zero digit",
+        "första siffran ≠ 0"
+      ],
+      [
+        "next digit",
+        "nästa siffra"
+      ]
+    ]
+  }
+}

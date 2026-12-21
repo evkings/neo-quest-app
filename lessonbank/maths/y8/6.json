@@ -1,0 +1,242 @@
+{
+  "id": "maths.y8.estimation-and-rounding.006",
+  "subject": "maths",
+  "year": 8,
+  "unit": "estimation-and-rounding",
+  "order": 6,
+  "title": [
+    "Round integers to significant figures",
+    "Avrunda heltal till värdesiffror"
+  ],
+  "prerequisites": [
+    "maths.y8.estimation-and-rounding.001",
+    "maths.y8.estimation-and-rounding.002",
+    "maths.y8.estimation-and-rounding.003",
+    "maths.y8.estimation-and-rounding.004",
+    "maths.y8.estimation-and-rounding.005"
+  ],
+  "oakLessonSlug": "rounding-integers-to-significant-figures",
+  "status": "live",
+  "built": "2026-12-22",
+  "live": "2026-12-22",
+  "file": "y8/6.json",
+  "age": "12-13",
+  "keyStage": "ks3",
+  "unitTitle": "Estimation and rounding",
+  "unitOrder": 1,
+  "lessonOrder": 6,
+  "version": 1,
+  "difficulty": 8,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "rounding-integers-to-significant-figures",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/rounding-integers-to-significant-figures",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "86b3fce5fa2716c0d0106e9ef98e8e8cd3152ab128769f2813be50dd7036c49a"
+  },
+  "content": {
+    "slug": "rounding-integers-to-significant-figures",
+    "title": [
+      "Round integers to significant figures",
+      "Avrunda heltal till värdesiffror"
+    ],
+    "term": [
+      "Significant figures",
+      "Värdesiffror"
+    ],
+    "definition": [
+      "Significant figures are the digits that give a number its accuracy. The first significant figure is the first non-zero digit.",
+      "Värdesiffror är siffrorna som ger ett tal dess noggrannhet. Den första värdesiffran är den första siffran som inte är noll."
+    ],
+    "idea": [
+      "Find the first non-zero digit and mark it. Mark the last required significant digit too. Zeros between marked digits count as significant. Look at the next digit after the final mark. For 5 or more, increase the marked digit. For 4 or less, leave it. Replace later digits with zeros.",
+      "Markera första siffran ≠ 0. Markera även den sista värdesiffran du ska behålla. Nollor däremellan räknas. Titta på nästa siffra. Vid 5 eller mer ökar du den markerade siffran med ett. Vid 4 eller mindre behåller du den. Ersätt senare siffror med nollor."
+    ],
+    "example": [
+      "To two figures, 2734 becomes 2700 but 2764 becomes 2800 because 6 raises 7 to 8. In 5083 the zero is the second significant figure. For 999 to two figures, 9 tens round to 10 tens. 10 hundreds make 1000. Keep a trailing significant zero as in 1.0 × 10³ so two figures stay visible. 10³ means 1000.",
+      "Med två värdesiffror blir 2734 ungefär 2700 men 2764 blir 2800 eftersom 6 höjer 7 till 8. I 5083 är nollan andra värdesiffran. Avrunda 999 till två värdesiffror. 9 tiotal blir 10 tiotal, alltså ett hundratal till. 10 hundratal ger 1000. I 1,0 × 10³ visar nollan två värdesiffror. 10³ betyder 1000."
+    ],
+    "uses": [
+      [
+        "first non-zero digit",
+        "For 5 or more",
+        "Replace later digits with zeros",
+        "6 raises 7 to 8"
+      ],
+      [
+        "first non-zero digit",
+        "Mark the last required significant digit",
+        "next digit after the final mark",
+        "For 4 or less",
+        "Replace later digits with zeros"
+      ],
+      [
+        "first non-zero digit",
+        "significant figure"
+      ],
+      [
+        "Keep a trailing significant zero as in 1.0 × 10³",
+        "two figures stay visible",
+        "10³ means 1000"
+      ],
+      [
+        "first non-zero digit",
+        "Mark the last required significant digit",
+        "next digit after the final mark",
+        "For 5 or more",
+        "Replace later digits with zeros",
+        "6 raises 7 to 8"
+      ],
+      [
+        "last required significant digit",
+        "For 5 or more",
+        "For 4 or less",
+        "Replace later digits with zeros",
+        "6 raises 7 to 8"
+      ],
+      [
+        "last required significant digit",
+        "For 5 or more",
+        "9 tens round to 10 tens",
+        "10 hundreds make 1000",
+        "Replace later digits with zeros"
+      ],
+      [
+        "Zeros between marked digits count as significant",
+        "look at the next digit after the final mark",
+        "5083 the zero is the second significant figure",
+        "first non-zero digit",
+        "Mark the last required significant digit"
+      ]
+    ],
+    "questions": [
+      [
+        "What is 5621 rounded to 1 significant figure?",
+        "Vad blir 5621 avrundat till 1 värdesiffra?",
+        "6000",
+        "6000",
+        "5000",
+        "5000",
+        "5600",
+        "5600",
+        "Mark the first non-zero digit 5. Next digit 6 rounds up to 6000.",
+        "Markera 5. Nästa siffra är 6, så höj 5 till 6 och ersätt de tre sista siffrorna med nollor."
+      ],
+      [
+        "What is 3120 rounded to 2 significant figures?",
+        "Vad blir 3120 avrundat till 2 värdesiffror?",
+        "3100",
+        "3100",
+        "3200",
+        "3200",
+        "3000",
+        "3000",
+        "Move the mark to the second figure 1. Next digit 2 is 4 or less, so write 3100.",
+        "Flytta markeringen till andra siffran 1. Nästa siffra 2 är 4 eller mindre, skriv 3100."
+      ],
+      [
+        "Which digit is the first significant figure in 7095?",
+        "Vilken siffra är första värdesiffran i 7095?",
+        "7",
+        "7",
+        "0",
+        "0",
+        "9",
+        "9",
+        "The first non-zero digit is 7.",
+        "Den första siffran som inte är noll är 7."
+      ],
+      [
+        "Why keep a trailing zero in 1.0 × 10³ for two figures?",
+        "Varför behålla en avslutande nolla i 1,0 × 10³ för två värdesiffror?",
+        "The zero records precision",
+        "Nollan visar precisionen",
+        "Zeros never matter",
+        "Nollor spelar aldrig roll",
+        "Only the 1 counts",
+        "Bara ettan räknas",
+        "A trailing significant zero records that two figures are intended.",
+        "En avslutande signifikant nolla visar att två siffror avses."
+      ],
+      [
+        "What is 12890 rounded to 3 significant figures?",
+        "Vad blir 12890 avrundat till 3 värdesiffror?",
+        "12900",
+        "12900",
+        "12800",
+        "12800",
+        "13000",
+        "13000",
+        "Move the mark to the third figure 8. Next digit 9 rounds up to 12900.",
+        "Den tredje värdesiffran är 8. Nästa siffra är 9, så höj 8 till 9 och ersätt de två sista siffrorna med nollor."
+      ],
+      [
+        "Which number rounds to 4300 to two significant figures?",
+        "Vilket tal blir 4300 avrundat till två värdesiffror?",
+        "4281",
+        "4281",
+        "4241",
+        "4241",
+        "4381",
+        "4381",
+        "In 4281 the 8 raises 2 to 3. The other numbers round to 4200 and 4400.",
+        "I 4281 höjer åttan tvåan till en trea. De andra talen avrundas till 4200 och 4400."
+      ],
+      [
+        "What is 999 rounded to 2 significant figures?",
+        "Vad blir 999 avrundat till 2 värdesiffror?",
+        "1000",
+        "1000",
+        "990",
+        "990",
+        "900",
+        "900",
+        "The third 9 rounds the tens digit up, and that carry also raises the hundreds digit to make 1000.",
+        "Den tredje nian höjer tiotalssiffran, och växlingen höjer även hundratalssiffran så att svaret blir 1000."
+      ],
+      [
+        "After marking two figures in 5083, which digit decides rounding?",
+        "Efter markering av två siffror i 5083, vilken siffra avgör avrundningen?",
+        "8",
+        "8",
+        "5",
+        "5",
+        "3",
+        "3",
+        "The zero after 5 is significant as the second figure. The next digit 8 decides.",
+        "Nollan efter 5 är signifikant som andra siffra. Nästa siffra 8 avgör."
+      ]
+    ],
+    "scene": "process",
+    "labels": [
+      [
+        "first non-zero digit",
+        "första siffran ≠ 0"
+      ],
+      [
+        "Mark the last required",
+        "Markera även den sista"
+      ],
+      [
+        "next digit",
+        "nästa siffra"
+      ]
+    ]
+  }
+}
