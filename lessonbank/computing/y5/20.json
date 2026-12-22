@@ -1,0 +1,255 @@
+{
+  "id": "computing.y5.flat-file-databases.002",
+  "subject": "computing",
+  "year": 5,
+  "unit": "flat-file-databases",
+  "order": 20,
+  "title": [
+    "Exploring a computer database",
+    "Utforska en databas i datorn"
+  ],
+  "prerequisites": [
+    "computing.y5.flat-file-databases.001"
+  ],
+  "oakLessonSlug": "computer-databases",
+  "status": "live",
+  "built": "2026-12-22",
+  "live": "2026-12-22",
+  "file": "y5/20.json",
+  "age": "9-10",
+  "keyStage": "ks2",
+  "unitTitle": "Flat-file databases",
+  "unitOrder": 4,
+  "lessonOrder": 2,
+  "version": 1,
+  "difficulty": 5,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "computer-databases",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/computer-databases",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "2a745302b18325a4375ddcbe9763ab032ee2a129ac9ee4a21110179815fc57da"
+  },
+  "content": {
+    "slug": "computer-databases",
+    "title": [
+      "Exploring a computer database",
+      "Utforska en databas i datorn"
+    ],
+    "term": [
+      "Record",
+      "Post"
+    ],
+    "definition": [
+      "A record holds the facts about one item in a database.",
+      "En post samlar uppgifterna om ett föremål i en databas."
+    ],
+    "idea": [
+      "A field holds one detail. Table view shows records as rows and fields as columns. Card view shows one record at a time. Next opens the following record. Switching views keeps the data. Sorting moves whole rows by a chosen field.",
+      "Ett fält innehåller en uppgift. Tabellvyn visar poster som rader och fält som kolumner. Kortvyn visar en post i taget. Nästa öppnar följande post. Uppgifterna finns kvar vid vybyte. Vid sortering flyttas hela rader efter ett valt fält."
+    ],
+    "example": [
+      "A table lists a vase aged 9 years then a cup aged 3 years. Sort Age in ascending order, smallest first. The cup moves first with age 3. Open its card and choose Next. The vase appears with age 9.",
+      "En tabell visar en 9 år gammal vas och sedan en 3 år gammal kopp. Sortera Ålder i stigande ordning med minst först. Koppen hamnar först med åldern 3. Öppna koppens kort och välj Nästa. Vasen visas med åldern 9."
+    ],
+    "scene": "concept",
+    "labels": [
+      [
+        "record",
+        "post"
+      ],
+      [
+        "field",
+        "fält"
+      ],
+      [
+        "Table view",
+        "Tabellvyn"
+      ]
+    ],
+    "uses": [
+      [
+        "facts about one item",
+        "field holds one detail"
+      ],
+      [
+        "records as rows",
+        "fields as columns"
+      ],
+      [
+        "field holds one detail",
+        "fields as columns",
+        "Card view shows one record"
+      ],
+      [
+        "Table view shows records as rows",
+        "Card view shows one record"
+      ],
+      [
+        "Switching views keeps the data",
+        "Card view shows one record"
+      ],
+      [
+        "Next opens the following record",
+        "choose Next"
+      ],
+      [
+        "Sorting moves whole rows",
+        "ascending order, smallest first",
+        "cup moves first with age 3"
+      ],
+      [
+        "Sorting moves whole rows",
+        "ascending order, smallest first",
+        "Next opens the following record",
+        "Open its card and choose Next"
+      ]
+    ],
+    "questions": [
+      [
+        "Which entry is a complete record for a coin database storing metal and year?",
+        "Vilket alternativ är en hel post i en myntdatabas som lagrar metall och årtal?",
+        "Silver, 1980",
+        "Silver från 1980",
+        "The year 1980 alone",
+        "Bara årtalet 1980",
+        "The heading Metal",
+        "Rubriken Metall",
+        "One coin needs both details.",
+        "Ett mynt behöver båda uppgifterna.",
+        "The year is one field. Include the metal too.",
+        "Årtalet är ett fält. Ta med metallen också.",
+        "A heading names a field. Look for actual values.",
+        "En rubrik namnger ett fält. Leta efter värden."
+      ],
+      [
+        "What does one row represent in table view of a book database?",
+        "Vad motsvarar en rad i tabellvyn för en bokdatabas?",
+        "One book record",
+        "En bokpost",
+        "All book titles together",
+        "Alla boktitlar tillsammans",
+        "One field across all books",
+        "Ett fält för alla böcker",
+        "Read across a row for one book’s details.",
+        "Läs längs en rad för att se en boks uppgifter.",
+        "Titles run down a column. Read across instead.",
+        "Titlarna står i en kolumn. Läs vågrätt i stället.",
+        "A shared field forms a column. Look for one item.",
+        "Ett gemensamt fält bildar en kolumn. Leta efter en bok."
+      ],
+      [
+        "Where can a reader scan only the weights of all parcels in table view?",
+        "Var syns enbart vikterna för alla paket i tabellvyn?",
+        "Down the Weight column",
+        "I kolumnen Vikt",
+        "Across the first row",
+        "Längs första raden",
+        "Inside one parcel card",
+        "På ett paketkort",
+        "One column collects the same detail for every parcel.",
+        "En kolumn samlar samma uppgift för varje paket.",
+        "A row covers one parcel. Follow the weight heading downwards.",
+        "En rad gäller ett paket. Följ viktrubriken nedåt.",
+        "One card covers one parcel. Compare several rows.",
+        "Ett kort gäller ett paket. Jämför flera rader."
+      ],
+      [
+        "Which view shows just one museum object’s full record at a time?",
+        "Vilken vy visar hela posten för bara ett museiföremål i taget?",
+        "Card view",
+        "Kortvyn",
+        "Table view with every row visible",
+        "Tabellvyn med alla rader synliga",
+        "A single column of dates",
+        "En enda datumkolumn",
+        "A card focuses on one object.",
+        "Ett kort visar ett föremål i taget.",
+        "All rows show many objects. Focus on one record.",
+        "Alla rader visar många föremål. Välj en post.",
+        "Dates give one detail. Look for every field together.",
+        "Datum ger en uppgift. Sök alla fält tillsammans."
+      ],
+      [
+        "Only one of twelve records appears after switching to card view. What happened to the other eleven?",
+        "Bara en av tolv poster syns efter byte till kortvyn. Vad hände med övriga elva?",
+        "They remain stored",
+        "De finns kvar",
+        "They were deleted",
+        "De raderades",
+        "They merged into one record",
+        "De slogs ihop till en post",
+        "The view changes how many records appear together.",
+        "Vyn ändrar hur många poster som syns samtidigt.",
+        "Return to table view to see the other rows.",
+        "Gå tillbaka till tabellvyn för att se övriga rader.",
+        "Cards keep records separate. Open another card.",
+        "Korten håller isär posterna. Öppna ett annat kort."
+      ],
+      [
+        "Cards run in order from pen to ruler to brush. Which card follows one Next from the ruler?",
+        "Korten visar i ordning penna, linjal och pensel. Vilket kort visas efter ett tryck på Nästa från linjalen?",
+        "Brush",
+        "Pensel",
+        "Pen",
+        "Penna",
+        "Ruler",
+        "Linjal",
+        "Move forward one place from the ruler.",
+        "Gå ett steg framåt från linjalen.",
+        "The pen comes before the ruler. Move forward.",
+        "Pennan kommer före linjalen. Gå framåt.",
+        "The ruler is the starting card. Advance one place.",
+        "Linjalen är startkortet. Gå ett steg vidare."
+      ],
+      [
+        "A tin weighs 6 grams, a pin 2 and a lid 4. Which row leads after sorting weight in ascending order?",
+        "En burk väger 6 gram, en nål 2 och ett lock 4. Vilken rad kommer först vid stigande viktsortering?",
+        "Pin, 2 grams",
+        "Nål, 2 gram",
+        "Tin, 2 grams",
+        "Burk, 2 gram",
+        "Tin, 6 grams",
+        "Burk, 6 gram",
+        "Two is smallest and travels with the pin.",
+        "Två är minst och följer med nålen.",
+        "Keep the smallest weight with its original object.",
+        "Behåll den lägsta vikten hos rätt föremål.",
+        "Six is largest. Ascending starts with two.",
+        "Sex är störst. Stigande ordning börjar med två."
+      ],
+      [
+        "A map is 8 years old and a box 5. After sorting age ascending, what follows Next from the first card?",
+        "En karta är 8 år och en låda 5. Åldern sorteras stigande. Vad visas efter Nästa från första kortet?",
+        "Map, 8 years",
+        "Karta, 8 år",
+        "Box, 5 years",
+        "Låda, 5 år",
+        "Map, 5 years",
+        "Karta, 5 år",
+        "Five comes first. Next reaches eight.",
+        "Fem kommer först. Nästa leder till åtta.",
+        "The box starts the order. Advance one card.",
+        "Lådan är först. Gå ett kort framåt.",
+        "Sorting keeps age eight with the map.",
+        "Vid sortering behåller kartan åldern åtta."
+      ]
+    ]
+  }
+}

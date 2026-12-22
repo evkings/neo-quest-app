@@ -1,0 +1,268 @@
+{
+  "id": "computing.y6.using-variables-in-programming-to-develop-a-game.003",
+  "subject": "computing",
+  "year": 6,
+  "unit": "using-variables-in-programming-to-develop-a-game",
+  "order": 15,
+  "title": [
+    "Improving a game with variables",
+    "Förbättra ett spel med variabler"
+  ],
+  "prerequisites": [
+    "computing.y6.using-variables-in-programming-to-develop-a-game.001",
+    "computing.y6.using-variables-in-programming-to-develop-a-game.002"
+  ],
+  "oakLessonSlug": "improving-a-game",
+  "status": "live",
+  "built": "2026-12-22",
+  "live": "2026-12-22",
+  "file": "y6/15.json",
+  "age": "10-11",
+  "keyStage": "ks2",
+  "unitTitle": "Using variables in programming to develop a game",
+  "unitOrder": 3,
+  "lessonOrder": 3,
+  "version": 1,
+  "difficulty": 6,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "improving-a-game",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/improving-a-game",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "8646f434067822b14a933b76a28f4b9f08cdb725dc1289774b65b1f9f9b0a97c"
+  },
+  "content": {
+    "slug": "improving-a-game",
+    "title": [
+      "Improving a game with variables",
+      "Förbättra ett spel med variabler"
+    ],
+    "term": [
+      "Score variable",
+      "Poängvariabel"
+    ],
+    "definition": [
+      "A score variable remembers the current points so a game can reward progress.",
+      "En poängvariabel minns aktuella poäng så att spelet kan belöna framsteg."
+    ],
+    "idea": [
+      "An event triggers instructions. Set Score to zero at each new game. Add points once per catch. Show Score to give feedback. After each update, test whether Score has reached or passed the target. If yes, show Win. Otherwise play continues.",
+      "En händelse startar instruktioner. Sätt Poäng till noll vid varje nytt spel. Lägg till poäng en gång per fångst. Visa Poäng för att ge respons. Testa efter varje ändring om Poäng har nått eller passerat målet. Visa då Vinst. Annars fortsätter spelet."
+    ],
+    "example": [
+      "Target: 3. Each star gives 2 points. The first catch shows 0 + 2 = 2. Two is below 3, so play continues. The next catch shows 2 + 2 = 4. Four passes 3, so Win appears. A target of 4 also wins. A new game resets Score to 0. Adding twice on one catch gives 0 + 2 + 2 = 4. Adding nothing leaves 0.",
+      "Mål: 3. Varje stjärna ger 2 poäng. Första fångsten visar 0 + 2 = 2. Två är under 3 så spelet fortsätter. Nästa fångst visar 2 + 2 = 4. Fyra passerar 3 så Vinst visas. Målet 4 ger också vinst. Ett nytt spel nollställer Poäng. En fångst med två ökningar ger 0 + 2 + 2 = 4. Utan ökning står 0 kvar."
+    ],
+    "scene": "process",
+    "labels": [
+      [
+        "new game",
+        "nytt spel"
+      ],
+      [
+        "first catch",
+        "Första fångsten"
+      ],
+      [
+        "Win appears",
+        "Vinst visas"
+      ]
+    ],
+    "uses": [
+      [
+        "remembers the current points",
+        "Show Score to give feedback"
+      ],
+      [
+        "event triggers instructions",
+        "Set Score to zero at each new game",
+        "new game resets Score"
+      ],
+      [
+        "event triggers instructions",
+        "Add points once per catch",
+        "Each star gives 2 points"
+      ],
+      [
+        "Add points once per catch",
+        "first catch shows 0 + 2 = 2",
+        "Adding twice on one catch gives 0 + 2 + 2 = 4",
+        "Adding nothing leaves 0"
+      ],
+      [
+        "Add points once per catch",
+        "next catch shows 2 + 2 = 4",
+        "Show Score"
+      ],
+      [
+        "After each update",
+        "reached or passed the target",
+        "If yes, show Win",
+        "Add points once per catch",
+        "next catch shows",
+        "A target of 4",
+        "Set Score to zero at each new game"
+      ],
+      [
+        "reached or passed the target",
+        "Four passes 3",
+        "If yes, show Win"
+      ],
+      [
+        "After each update",
+        "Otherwise play continues",
+        "Two is below 3",
+        "Add points once per catch",
+        "Show Score",
+        "first catch shows",
+        "reached or passed the target"
+      ]
+    ],
+    "questions": [
+      [
+        "Players cannot tell how many points they have earned. Which change directly helps?",
+        "Spelare ser inte hur många poäng de har fått. Vilken ändring hjälper direkt?",
+        "Display the current score",
+        "Visa den aktuella poängen",
+        "Hide the score after each catch",
+        "Dölj poängen efter varje fångst",
+        "Show only the target",
+        "Visa bara målet",
+        "Showing the stored total makes progress visible.",
+        "Den lagrade summan gör framstegen synliga.",
+        "Hiding removes the clue players need. Keep points visible.",
+        "Dolda poäng tar bort ledtråden som behövs. Visa poängen.",
+        "The target shows the goal. Display earned points too.",
+        "Målet anger vad som krävs. Visa även intjänade poäng."
+      ],
+      [
+        "A new round should start fresh after a win. Which event should reset Score to zero?",
+        "En ny omgång ska börja från noll efter vinst. Vilken händelse ska nollställa Poäng?",
+        "Starting the new round",
+        "När den nya omgången startar",
+        "Catching every star",
+        "Vid varje stjärnfångst",
+        "Showing the current score",
+        "När aktuella poäng visas",
+        "Reset once at the start of play.",
+        "Nollställ en gång i början av spelet.",
+        "Resetting on catches erases progress. Reset before play instead.",
+        "Nollställning vid fångst raderar framsteg. Nollställ före spelet i stället.",
+        "Showing a score should preserve progress. Use the start event.",
+        "Poängvisning ska bevara framsteg. Använd starthändelsen."
+      ],
+      [
+        "A game rewards each caught gem with 2 points. Which event should add 2?",
+        "Ett spel ger 2 poäng per fångad ädelsten. Vilken händelse ska ge 2 poäng?",
+        "Catching a gem",
+        "Att fånga en ädelsten",
+        "A gem appearing",
+        "Att en ädelsten dyker upp",
+        "A gem escaping",
+        "Att en ädelsten försvinner utan fångst",
+        "The reward belongs to a successful catch.",
+        "Belöningen hör till en lyckad fångst.",
+        "A visible gem is still available. Wait for a catch.",
+        "En synlig ädelsten kan fortfarande fångas. Invänta fångsten.",
+        "An escaped gem was missed. Reward only catches.",
+        "En förlorad ädelsten missades. Belöna bara fångster."
+      ],
+      [
+        "One catch runs two identical add-2 instructions from zero. Which fix awards exactly 2 points per catch?",
+        "En fångst kör två likadana ökningar med 2 från noll. Vilken ändring ger exakt 2 poäng per fångst?",
+        "Keep just one add-2 instruction",
+        "Behåll bara en ökning med 2",
+        "Keep both increases",
+        "Behåll båda ökningarna",
+        "Remove both increases",
+        "Ta bort båda ökningarna",
+        "One catch should trigger one reward of two.",
+        "En fångst ska ge en belöning på två.",
+        "Two increases give four. Remove one increase.",
+        "Två ökningar ger fyra. Ta bort en ökning.",
+        "Removing both gives zero. Keep one reward.",
+        "Tar du bort båda blir det noll. Behåll en belöning."
+      ],
+      [
+        "Score is 5 before a catch worth 2 points. Which total should the game display after updating?",
+        "Poäng är 5 före en fångst värd 2 poäng. Vilken summa ska spelet visa efter ändringen?",
+        "7",
+        "7",
+        "2",
+        "2",
+        "5",
+        "5",
+        "Add the reward to the stored five to get seven.",
+        "Lägg belöningen till fem för att få sju.",
+        "Two is just the reward. Keep earlier points too.",
+        "Två är bara belöningen. Behåll tidigare poäng också.",
+        "Five was the old total. Include the latest catch.",
+        "Fem var förra summan. Ta med senaste fångsten."
+      ],
+      [
+        "Score is 3 with a target of 5. A catch adds 2. Which response follows the target check?",
+        "Poäng är 3 med målet 5. En fångst ger 2 till. Vad händer vid kontrollen av målet?",
+        "Show Win",
+        "Visa Vinst",
+        "Continue until Score exceeds 5",
+        "Fortsätt tills Poäng överstiger 5",
+        "Reset immediately without showing Win",
+        "Nollställ direkt utan att visa Vinst",
+        "Three plus two reaches five exactly. Reaching the target wins.",
+        "Tre plus två blir exakt fem. Det räcker att nå målet.",
+        "Passing is optional. Equality already meets the goal.",
+        "Målet behöver inte passeras. Lika räcker.",
+        "The target check calls for Win. Reset at a new start.",
+        "Målkontrollen ger Vinst. Nollställ vid en ny start."
+      ],
+      [
+        "A game misses wins when Score jumps from 4 to 6 past a target of 5. Which test fixes scoring?",
+        "Ett spel missar vinster när Poäng hoppar från 4 till 6 förbi målet 5. Vilket test löser problemet?",
+        "Score is at least 5",
+        "Poäng är minst 5",
+        "Score is exactly 5",
+        "Poäng är exakt 5",
+        "Score is less than 5",
+        "Poäng är mindre än 5",
+        "At least five includes both five and six.",
+        "Minst fem omfattar både fem och sex.",
+        "Exactly five misses six. Include higher totals.",
+        "Exakt fem missar sex. Ta med högre summor.",
+        "Less than five rewards unfinished play. Check upwards from five.",
+        "Mindre än fem belönar för tidigt. Kontrollera från fem och uppåt."
+      ],
+      [
+        "Score starts at 0 with a target of 6. A catch adds 2. What should players see next?",
+        "Poäng börjar på 0 med målet 6. En fångst ger 2 till. Vad ska spelarna se sedan?",
+        "Score 2 and continued play",
+        "Poäng 2 och fortsatt spel",
+        "Score 2 and Win",
+        "Poäng 2 och Vinst",
+        "Score 0 and continued play",
+        "Poäng 0 och fortsatt spel",
+        "Two is below six, so the game continues with two points.",
+        "Två är under sex så spelet fortsätter med två poäng.",
+        "The total is right. Compare two with six before awarding a win.",
+        "Summan stämmer. Jämför två med sex före vinst.",
+        "Play continues, but the catch counts. Display two points.",
+        "Spelet fortsätter men fångsten räknas. Visa två poäng."
+      ]
+    ]
+  }
+}

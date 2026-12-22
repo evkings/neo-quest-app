@@ -1,0 +1,251 @@
+{
+  "id": "computing.y6.using-variables-in-programming-to-develop-a-game.001",
+  "subject": "computing",
+  "year": 6,
+  "unit": "using-variables-in-programming-to-develop-a-game",
+  "order": 13,
+  "title": [
+    "Getting to know variables",
+    "Lär känna variabler"
+  ],
+  "prerequisites": [],
+  "oakLessonSlug": "introducing-variables",
+  "status": "live",
+  "built": "2026-12-22",
+  "live": "2026-12-22",
+  "file": "y6/13.json",
+  "age": "10-11",
+  "keyStage": "ks2",
+  "unitTitle": "Using variables in programming to develop a game",
+  "unitOrder": 3,
+  "lessonOrder": 1,
+  "version": 1,
+  "difficulty": 6,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "introducing-variables",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/introducing-variables",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "b3990bc8bcd92a5c47399288eb34fed13129381ce432bfdffb3f5fee088c83ca"
+  },
+  "content": {
+    "slug": "introducing-variables",
+    "title": [
+      "Getting to know variables",
+      "Lär känna variabler"
+    ],
+    "term": [
+      "Variable",
+      "Variabel"
+    ],
+    "definition": [
+      "A variable is a named space for a value that can change.",
+      "En variabel är en plats med ett namn där värdet kan ändras."
+    ],
+    "idea": [
+      "The name stays fixed when the value changes. A value can be a number or a letter. The programmer chooses which events change the value. Without a change instruction, the value stays the same.",
+      "Namnet är kvar när värdet ändras. Värdet kan vara ett tal eller en bokstav. Programmeraren väljer vilka händelser som ändrar värdet. Utan en instruktion om ändring är värdet kvar."
+    ],
+    "example": [
+      "A sign starts with B in the variable Letter. A tap sets Letter to D. A clap has no instruction. After a tap and a clap, the sign shows D. The name is still Letter. Score starts at 2. A tap sets Score to 6. The 6 replaces the 2, so the score is 6, not 8.",
+      "En skylt börjar med B i variabeln Bokstav. Ett tryck sätter Bokstav till D. En klapp har ingen instruktion. Efter ett tryck och en klapp visar skylten D. Namnet är fortfarande Bokstav. Poäng börjar på 2. Ett tryck sätter Poäng till 6. Talet 6 ersätter 2, så poängen blir 6, inte 8."
+    ],
+    "scene": "concept",
+    "labels": [
+      [
+        "Variable",
+        "Variabel"
+      ],
+      [
+        "name",
+        "namn"
+      ],
+      [
+        "value",
+        "värde"
+      ]
+    ],
+    "uses": [
+      [
+        "named space",
+        "value that can change"
+      ],
+      [
+        "name stays fixed",
+        "value changes"
+      ],
+      [
+        "number or a letter"
+      ],
+      [
+        "programmer chooses which events"
+      ],
+      [
+        "named space",
+        "number or a letter",
+        "B in the variable Letter"
+      ],
+      [
+        "events change the value",
+        "Score starts at 2",
+        "A tap sets Score to 6",
+        "6 replaces the 2"
+      ],
+      [
+        "Without a change instruction",
+        "A clap has no instruction"
+      ],
+      [
+        "events change the value",
+        "Without a change instruction",
+        "After a tap and a clap"
+      ]
+    ],
+    "questions": [
+      [
+        "Which description fits a variable?",
+        "Vilken beskrivning passar en variabel?",
+        "A named space with changeable contents",
+        "En namngiven plats med ändringsbart innehåll",
+        "A permanently fixed number",
+        "Ett tal som alltid är fast",
+        "An unnamed empty space",
+        "En tom plats utan namn",
+        "A name lets the program refer to a changing value.",
+        "Namnet låter programmet hänvisa till ett värde som kan ändras.",
+        "A fixed number cannot change. Look for room to change.",
+        "Ett fast tal kan inte ändras. Leta efter något som kan ändras.",
+        "Look for a name to identify the space.",
+        "Leta efter ett namn som pekar ut platsen."
+      ],
+      [
+        "Score changes from 2 to 6. What remains unchanged about the variable?",
+        "Poäng ändras från 2 till 6. Vad är oförändrat hos variabeln?",
+        "The name Score",
+        "Namnet Poäng",
+        "The stored number",
+        "Det lagrade talet",
+        "Both name and number",
+        "Både namn och tal",
+        "Score still names the same space.",
+        "Poäng är fortfarande namnet på samma plats.",
+        "Compare 2 with 6. The numbers differ.",
+        "Jämför 2 med 6. Talen skiljer sig.",
+        "Check each part separately. Only the name matches.",
+        "Jämför delarna var för sig. Bara namnet stämmer."
+      ],
+      [
+        "Which values could a variable store on separate occasions?",
+        "Vilka värden kan en variabel lagra vid olika tillfällen?",
+        "Both 7 and K",
+        "Både 7 och K",
+        "Only 7 because letters are forbidden",
+        "Bara 7 eftersom bokstäver är förbjudna",
+        "Only K because numbers are forbidden",
+        "Bara K eftersom tal är förbjudna",
+        "Seven is a number and K is a letter. Both work.",
+        "Sju är ett tal och K en bokstav. Båda fungerar.",
+        "K is a letter, a valid kind of value.",
+        "K är en bokstav och ett möjligt värde.",
+        "Seven is a number. Numbers work too.",
+        "Sju är ett tal. Tal fungerar också."
+      ],
+      [
+        "Who decides whether a clap changes a variable in a program?",
+        "Vem bestämmer om en klapp ändrar en variabel i ett program?",
+        "The programmer writing the rules",
+        "Programmeraren som skriver reglerna",
+        "The viewer watching the screen",
+        "Åskådaren som tittar på skärmen",
+        "The variable itself",
+        "Variabeln själv",
+        "The programmer links events to changes.",
+        "Programmeraren kopplar händelser till ändringar.",
+        "Watching alone creates no rule. Look for the rule writer.",
+        "Att titta skapar ingen regel. Leta efter den som skriver regeln.",
+        "A variable holds data. Look for the person who writes instructions.",
+        "En variabel lagrar data. Leta efter den som skriver instruktionerna."
+      ],
+      [
+        "A variable called Tile holds M. Which part is the value?",
+        "En variabel som heter Bricka innehåller M. Vilken del är värdet?",
+        "The letter M",
+        "Bokstaven M",
+        "The name Tile",
+        "Namnet Bricka",
+        "The word variable",
+        "Ordet variabel",
+        "M is the content of Tile.",
+        "M är innehållet i Bricka.",
+        "Tile identifies the space. Look inside the space.",
+        "Bricka anger platsen. Titta på innehållet.",
+        "Variable names the kind of storage. Find the stored letter.",
+        "Variabel anger typen av lagring. Hitta bokstaven som lagras."
+      ],
+      [
+        "Level starts at 1. A tap sets Level to 4. What value follows one tap?",
+        "Nivå börjar på 1. Ett tryck sätter Nivå till 4. Vilket värde följer efter ett tryck?",
+        "4",
+        "4",
+        "1",
+        "1",
+        "5",
+        "5",
+        "The tap sets the exact value 4.",
+        "Trycket ger exakt värdet 4.",
+        "One was the start. Follow the tap rule.",
+        "Ett var startvärdet. Följ regeln för trycket.",
+        "Setting replaces the old number. Do not add both numbers.",
+        "Det nya talet ersätter det gamla. Lägg inte ihop talen."
+      ],
+      [
+        "Code starts at P. Only a tap sets Code to Q. What does Code hold after just a clap?",
+        "Kod börjar på P. Bara ett tryck sätter Kod till Q. Vad innehåller Kod efter bara en klapp?",
+        "P",
+        "P",
+        "Q",
+        "Q",
+        "No value",
+        "Inget värde",
+        "A clap leaves P in place.",
+        "En klapp låter P stå kvar.",
+        "Q needs a tap. Check which event happened.",
+        "Q kräver ett tryck. Kontrollera vad som hände.",
+        "No rule clears Code. Keep the starting letter.",
+        "Ingen regel tömmer Kod. Behåll startbokstaven."
+      ],
+      [
+        "Badge starts at A. A clap sets Badge to C. A tap does nothing. What appears after clap then tap?",
+        "Märke börjar på A. En klapp sätter Märke till C. Ett tryck gör inget. Vad visas efter klapp följd av tryck?",
+        "C",
+        "C",
+        "A",
+        "A",
+        "An empty badge",
+        "Ett tomt märke",
+        "The clap writes C and the tap leaves C alone.",
+        "Klappen skriver C och trycket låter C stå kvar.",
+        "Apply the clap before checking the tap.",
+        "Följ regeln för klappen före trycket.",
+        "Doing nothing keeps the current letter. No clearing occurs.",
+        "När inget händer finns bokstaven kvar. Inget raderas."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "id": "computing.y8.developing-for-the-web.001",
+  "subject": "computing",
+  "year": 8,
+  "unit": "developing-for-the-web",
+  "order": 13,
+  "title": [
+    "Building a page with HTML",
+    "Bygg en sida med HTML"
+  ],
+  "prerequisites": [],
+  "oakLessonSlug": "website-building-blocks",
+  "status": "live",
+  "built": "2026-12-22",
+  "live": "2026-12-22",
+  "file": "y8/13.json",
+  "age": "12-13",
+  "keyStage": "ks3",
+  "unitTitle": "Developing for the Web",
+  "unitOrder": 3,
+  "lessonOrder": 1,
+  "version": 1,
+  "difficulty": 8,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "website-building-blocks",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/website-building-blocks",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "6eb70b92b535374ac3641acedc89eeeeb353ef359cea86cfa494e51f3ac2cbb2"
+  },
+  "content": {
+    "slug": "website-building-blocks",
+    "title": [
+      "Building a page with HTML",
+      "Bygg en sida med HTML"
+    ],
+    "term": [
+      "HTML code",
+      "HTML-kod"
+    ],
+    "definition": [
+      "HTML is a language that marks the role of each part of a web page. Browsers interpret tags without displaying their names.",
+      "HTML är ett språk som anger vilken uppgift varje del av en webbsida har. Webbläsare tolkar taggar utan att visa taggnamnen."
+    ],
+    "idea": [
+      "Paired tags surround text. The opening tag comes first and the closing tag comes last. A closing tag adds a slash before the tag name. Use <h1> for a main heading and <p> for a paragraph. Use <strong> for importance, usually shown in bold. Close an inner pair before the outer pair.",
+      "Ett par taggar omger texten. Starttaggen står först och sluttaggen sist. En sluttagg har ett snedstreck före taggnamnet. Använd <h1> för en huvudrubrik och <p> för ett stycke. Använd <strong> för viktigt innehåll som oftast visas i fetstil. Stäng det inre paret före det yttre."
+    ],
+    "example": [
+      "Start with <h1>Ice</h1><p>Thin ice</p>. Wrap just Thin in strong tags. Now <p><strong>Thin</strong> ice</p> shows a paragraph with only Thin marked important. The heading stays Ice. Now replace only Ice between the heading tags to get <h1>Snow</h1>.",
+      "Börja med <h1>Is</h1><p>Tunn is</p>. Omge bara Tunn med strong-taggar. Nu visar <p><strong>Tunn</strong> is</p> ett stycke där bara Tunn är markerat som viktigt. Rubriken är fortfarande Is. Byt nu bara ut Is mellan rubriktaggarna så får du <h1>Snö</h1>."
+    ],
+    "scene": "concept",
+    "labels": [
+      [
+        "main heading",
+        "huvudrubrik"
+      ],
+      [
+        "paragraph",
+        "stycke"
+      ],
+      [
+        "importance",
+        "viktigt innehåll"
+      ]
+    ],
+    "uses": [
+      [
+        "marks the role",
+        "<h1> for a main heading",
+        "<p> for a paragraph"
+      ],
+      [
+        "opening tag comes first and the closing tag comes last",
+        "<h1> for a main heading",
+        "<p> for a paragraph",
+        "<strong> for importance"
+      ],
+      [
+        "closing tag adds a slash before the tag name",
+        "<p> for a paragraph"
+      ],
+      [
+        "paired tags surround text",
+        "<p> for a paragraph",
+        "<h1> for a main heading",
+        "<h1>Ice</h1><p>Thin ice</p>"
+      ],
+      [
+        "Browsers interpret tags without displaying their names",
+        "<h1> for a main heading",
+        "<strong> for importance",
+        "usually shown in bold"
+      ],
+      [
+        "paired tags surround text",
+        "<strong> for importance",
+        "<p><strong>Thin</strong> ice</p>"
+      ],
+      [
+        "closing tag adds a slash",
+        "Close an inner pair before the outer pair",
+        "<p><strong>Thin</strong> ice</p>"
+      ],
+      [
+        "paired tags surround text",
+        "<h1> for a main heading",
+        "<p> for a paragraph",
+        "<h1>Ice</h1>",
+        "replace only Ice between the heading tags",
+        "<h1>Snow</h1>"
+      ]
+    ],
+    "questions": [
+      [
+        "What does HTML tell a browser about a heading and a paragraph?",
+        "Vad berättar HTML för en webbläsare om en rubrik och ett stycke?",
+        "Which role each part has",
+        "Vilken uppgift varje del har",
+        "Which writer typed faster",
+        "Vilken skribent som skrev snabbast",
+        "Which sentence is true",
+        "Vilken mening som är sann",
+        "Tags identify the function of text.",
+        "Taggar anger textens funktion.",
+        "A heading tag gives no typing speed. Look at structure.",
+        "Skrivhastigheten framgår inte av rubriktaggen. Titta på strukturen.",
+        "A paragraph can contain errors. Tags describe roles.",
+        "Ett stycke kan innehålla fel. Taggar beskriver funktioner."
+      ],
+      [
+        "Which opening tag gives Rain the role of main heading?",
+        "Vilken starttagg ger Regn rollen som huvudrubrik?",
+        "The tag <h1>",
+        "Taggen <h1>",
+        "The tag <p>",
+        "Taggen <p>",
+        "The tag <strong>",
+        "Taggen <strong>",
+        "Use h1 for the page’s main heading.",
+        "Använd h1 för sidans huvudrubrik.",
+        "A p tag starts a paragraph. Find the heading tag.",
+        "Taggen p inleder ett stycke. Sök rubriktaggen.",
+        "Importance alone gives no heading role. Choose h1.",
+        "Viktigt innehåll blir inte automatiskt en rubrik. Välj h1."
+      ],
+      [
+        "Which tag is the explicit closing tag for a paragraph opened with <p>?",
+        "Vilken tagg är den uttryckliga sluttaggen för ett stycke som börjar med <p>?",
+        "The tag </p>",
+        "Taggen </p>",
+        "The tag <p>",
+        "Taggen <p>",
+        "The tag </h1>",
+        "Taggen </h1>",
+        "Keep p and insert a slash before p.",
+        "Behåll p och sätt ett snedstreck före p.",
+        "Another <p> starts a new paragraph. Look for the slash that explicitly ends the first paragraph.",
+        "En ny <p> börjar ett nytt stycke. Leta efter snedstrecket som tydligt markerar slutet på det första stycket.",
+        "The slash is right. Match the opening name p.",
+        "Snedstrecket är rätt. Matcha starttaggens namn p."
+      ],
+      [
+        "Which code puts a paragraph after a main heading?",
+        "Vilken kod placerar ett stycke efter en huvudrubrik?",
+        "<h1>Sky</h1><p>Blue</p>",
+        "<h1>Himmel</h1><p>Blå</p>",
+        "<p>Sky</p><h1>Blue</h1>",
+        "<p>Himmel</p><h1>Blå</h1>",
+        "<h1>Sky</h1><h1>Blue</h1>",
+        "<h1>Himmel</h1><h1>Blå</h1>",
+        "Read the pairs in order, first h1 and then p.",
+        "Läs paren i ordning, först h1 och sedan p.",
+        "The paragraph comes first. Swap the complete pairs.",
+        "Stycket kommer först. Byt plats på hela paren.",
+        "Both pairs mark headings. Change the latter pair to p.",
+        "Båda paren anger rubriker. Byt det sista paret till p."
+      ],
+      [
+        "How does a browser usually display <strong>Stop</strong> without custom styling?",
+        "Hur visar en webbläsare oftast <strong>Stopp</strong> utan särskilda stilregler?",
+        "In bold",
+        "Med fetstil",
+        "As a main heading",
+        "Som huvudrubrik",
+        "As visible tag names only",
+        "Som enbart synliga taggnamn",
+        "Browsers usually give important text extra weight.",
+        "Webbläsare visar ofta viktig text med fetstil.",
+        "A main heading needs h1. Check the tag name.",
+        "En huvudrubrik kräver h1. Läs taggnamnet.",
+        "The browser interprets the tags. Read the word between them.",
+        "Webbläsaren tolkar taggarna. Läs ordet mellan dem."
+      ],
+      [
+        "Which word is marked important in <p>Keep <strong>left</strong> here</p>?",
+        "Vilket ord markeras som viktigt i <p>Håll <strong>vänster</strong> här</p>?",
+        "left",
+        "vänster",
+        "Keep",
+        "Håll",
+        "here",
+        "här",
+        "Only left sits inside the strong pair.",
+        "Bara vänster står inom strong-paret.",
+        "Keep comes before the opening strong tag.",
+        "Håll kommer före starttaggen strong.",
+        "Here follows the closing tag. Look before the slash tag.",
+        "Här följer efter sluttaggen. Titta före sluttaggen."
+      ],
+      [
+        "Which ending correctly completes <p><strong>Go with both pairs closed?",
+        "Vilken avslutning slutför <p><strong>Gå så att båda paren stängs rätt?",
+        "First </strong> then </p>",
+        "Först </strong> sedan </p>",
+        "First </p> then </strong>",
+        "Först </p> sedan </strong>",
+        "Only </strong>",
+        "Bara </strong>",
+        "Strong opened last, so strong closes first.",
+        "Strong öppnades sist och stängs därför först.",
+        "Closing p first crosses the pairs. Finish strong first.",
+        "Om p stängs först korsas paren. Avsluta strong först.",
+        "The inner pair is complete. Close p as well.",
+        "Det inre paret är klart. Stäng även p."
+      ],
+      [
+        "Which edit changes <h1>Fog</h1> to a main heading reading Mist?",
+        "Vilken ändring gör <h1>Dimma</h1> till en huvudrubrik med texten Dis?",
+        "<h1>Mist</h1>",
+        "<h1>Dis</h1>",
+        "<p>Mist</p>",
+        "<p>Dis</p>",
+        "<h1>Fog</h1>Mist",
+        "<h1>Dimma</h1>Dis",
+        "Replace only the text inside the heading pair.",
+        "Byt bara texten inom rubrikparet.",
+        "The new word is right. Keep the h1 tags.",
+        "Det nya ordet stämmer. Behåll h1-taggarna.",
+        "Mist falls outside the heading. Move the replacement inside.",
+        "Dis står utanför rubriken. Sätt ersättningsordet innanför."
+      ]
+    ]
+  }
+}

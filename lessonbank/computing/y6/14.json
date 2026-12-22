@@ -1,0 +1,259 @@
+{
+  "id": "computing.y6.using-variables-in-programming-to-develop-a-game.002",
+  "subject": "computing",
+  "year": 6,
+  "unit": "using-variables-in-programming-to-develop-a-game",
+  "order": 14,
+  "title": [
+    "Updating a stored value",
+    "Ändra ett lagrat värde"
+  ],
+  "prerequisites": [
+    "computing.y6.using-variables-in-programming-to-develop-a-game.001"
+  ],
+  "oakLessonSlug": "updating-and-changing-values-in-a-variable",
+  "status": "live",
+  "built": "2026-12-22",
+  "live": "2026-12-22",
+  "file": "y6/14.json",
+  "age": "10-11",
+  "keyStage": "ks2",
+  "unitTitle": "Using variables in programming to develop a game",
+  "unitOrder": 3,
+  "lessonOrder": 2,
+  "version": 1,
+  "difficulty": 6,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "updating-and-changing-values-in-a-variable",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/updating-and-changing-values-in-a-variable",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "d15c54cc6db7a338b9afea0611b177b3e5986af0b2a74de7bd4da9ac5e72988b"
+  },
+  "content": {
+    "slug": "updating-and-changing-values-in-a-variable",
+    "title": [
+      "Updating a stored value",
+      "Ändra ett lagrat värde"
+    ],
+    "term": [
+      "Program variable",
+      "Programvariabel"
+    ],
+    "definition": [
+      "A program variable is a named place in memory holding one current value.",
+      "En programvariabel är en namngiven plats i minnet med ett aktuellt värde i taget."
+    ],
+    "idea": [
+      "Use a variable to remember a result for later steps. Set replaces the value. Increase by adds to the current number and stores the result. Show displays the current value without changing the number.",
+      "Använd en variabel för att minnas ett resultat till senare steg. Sätt ersätter värdet. Instruktionen Öka med adderar ett tal till det aktuella värdet och sparar resultatet. Instruktionen Visa visar värdet utan att ändra talet."
+    ],
+    "example": [
+      "Set Beads to 3. Increase Beads by 2, giving 3 + 2 = 5. Show Beads displays 5. Increase by 1 from 5 to get 6. Set Beads to 0. Show Beads now displays 0.",
+      "Sätt Pärlor till 3. Öka Pärlor med 2 så att 3 + 2 = 5. Visa Pärlor ger 5. Öka med 1 från 5 till 6. Sätt Pärlor till 0. Visa Pärlor ger nu 0."
+    ],
+    "scene": "process",
+    "labels": [
+      [
+        "Set Beads",
+        "Sätt Pärlor"
+      ],
+      [
+        "Increase Beads",
+        "Öka Pärlor"
+      ],
+      [
+        "Show Beads",
+        "Visa Pärlor"
+      ]
+    ],
+    "uses": [
+      [
+        "named place in memory",
+        "one current value"
+      ],
+      [
+        "remember a result for later steps"
+      ],
+      [
+        "Set replaces the value",
+        "Set Beads to 0"
+      ],
+      [
+        "Increase by adds to the current number",
+        "stores the result",
+        "giving 3 + 2 = 5"
+      ],
+      [
+        "Show displays the current value",
+        "without changing the number",
+        "Show Beads displays 5"
+      ],
+      [
+        "Set replaces",
+        "Increase by adds",
+        "Show displays",
+        "Increase Beads by 2"
+      ],
+      [
+        "Increase by adds to the current number",
+        "stores the result",
+        "Increase by 1 from 5"
+      ],
+      [
+        "Set replaces",
+        "Increase by adds to the current number",
+        "Show displays",
+        "Increase Beads by 2",
+        "Set Beads to 0",
+        "Show Beads now displays 0"
+      ]
+    ],
+    "questions": [
+      [
+        "What can a single numeric variable hold at one moment?",
+        "Vad kan en enda talvariabel innehålla vid ett visst tillfälle?",
+        "One current number",
+        "Ett aktuellt tal",
+        "Every earlier number separately",
+        "Alla tidigare tal var för sig",
+        "Only a name without data",
+        "Bara ett namn utan data",
+        "One place holds the current number.",
+        "En plats innehåller det aktuella talet.",
+        "A history needs extra storage. Focus on the current value.",
+        "En historik kräver mer utrymme. Tänk på nuvärdet.",
+        "The name identifies a place. A number goes inside.",
+        "Namnet anger en plats. Där lagras ett tal."
+      ],
+      [
+        "Why store a running total in a variable during a survey?",
+        "Varför lagra en löpande summa i en variabel under en enkät?",
+        "To use the latest total for the next reply",
+        "För att använda senaste summan vid nästa svar",
+        "To keep the total fixed forever",
+        "För att låsa summan för alltid",
+        "To forget the total after each reply",
+        "För att glömma summan efter varje svar",
+        "Each step can use the result so far.",
+        "Varje steg kan använda resultatet hittills.",
+        "A running total must allow changes. Keep the latest value available.",
+        "En löpande summa måste kunna ändras. Behåll senaste värdet.",
+        "Forgetting loses earlier work. Remember the total instead.",
+        "Om summan glöms går tidigare arbete förlorat. Spara summan."
+      ],
+      [
+        "Seats holds 7. Set Seats to 2. Which number stays in memory?",
+        "Platser innehåller 7. Sätt Platser till 2. Vilket tal finns kvar i minnet?",
+        "2",
+        "2",
+        "9",
+        "9",
+        "7",
+        "7",
+        "Set writes 2 over 7.",
+        "Sätt skriver 2 över 7.",
+        "Nine adds both numbers. Set replaces instead.",
+        "Nio är summan. Sätt ersätter värdet.",
+        "Seven was stored before the new instruction.",
+        "Sju fanns där före den nya instruktionen."
+      ],
+      [
+        "Shells holds 4. Increase Shells by 3. What is stored now?",
+        "Snäckor innehåller 4. Öka Snäckor med 3. Vad lagras nu?",
+        "7",
+        "7",
+        "3",
+        "3",
+        "4",
+        "4",
+        "Start at 4 and add 3 to reach 7.",
+        "Börja på 4 och lägg till 3 för att nå 7.",
+        "Three is the increase. Include the starting four.",
+        "Tre är ökningen. Ta med de första fyra.",
+        "Four is the starting value. Apply the increase.",
+        "Fyra är startvärdet. Gör ökningen."
+      ],
+      [
+        "Pages holds 6. Show Pages runs twice. What appears on the second display?",
+        "Sidor innehåller 6. Visa Sidor körs två gånger. Vad visas andra gången?",
+        "6",
+        "6",
+        "12",
+        "12",
+        "0",
+        "0",
+        "Both displays read the same six.",
+        "Båda visningarna läser samma sexa.",
+        "Showing twice never adds the values. Read six again.",
+        "Två visningar lägger inte ihop värdena. Läs sex igen.",
+        "Show leaves the number in memory. Nothing clears Pages.",
+        "Visa lämnar talet i minnet. Inget tömmer Sidor."
+      ],
+      [
+        "A basket holds 5 apples. Two more arrive. Which instruction updates Apples from 5 to 7?",
+        "En korg innehåller 5 äpplen. Två till kommer. Vilken instruktion ändrar Äpplen från 5 till 7?",
+        "Increase Apples by 2",
+        "Öka Äpplen med 2",
+        "Set Apples to 2",
+        "Sätt Äpplen till 2",
+        "Show Apples",
+        "Visa Äpplen",
+        "Keep the first five and add two.",
+        "Behåll de första fem och lägg till två.",
+        "Setting two loses the first five. Increase instead.",
+        "Värdet två tar bort de första fem. Öka i stället.",
+        "Show reads five. Choose an instruction that changes five.",
+        "Visa läser fem. Välj en instruktion som ändrar fem."
+      ],
+      [
+        "Stars starts at 2. Increase by 3 then increase by 1. Which number starts the last increase?",
+        "Stjärnor börjar på 2. Öka med 3 och sedan med 1. Vilket tal utgår sista ökningen från?",
+        "5",
+        "5",
+        "2",
+        "2",
+        "6",
+        "6",
+        "The first update stores 2 + 3 = 5.",
+        "Första ändringen sparar 2 + 3 = 5.",
+        "Two starts the first step. Finish that step first.",
+        "Två inleder första steget. Gör klart det steget.",
+        "Six comes after adding one. Stop just before adding one.",
+        "Sex kommer efter ökningen med ett. Stanna precis före ökningen."
+      ],
+      [
+        "Votes starts at 4. Increase by 2, set Votes to 0, then show Votes. What appears?",
+        "Röster börjar på 4. Öka med 2, sätt Röster till 0 och visa sedan Röster. Vad visas?",
+        "0",
+        "0",
+        "6",
+        "6",
+        "2",
+        "2",
+        "Six is replaced by zero before display.",
+        "Sex ersätts av noll före visningen.",
+        "Six is an intermediate result. Apply the final set instruction.",
+        "Sex är ett mellanresultat. Följ sista instruktionen som sätter värdet.",
+        "Two was the increase. Read the last stored number.",
+        "Två var ökningen. Läs det senast lagrade talet."
+      ]
+    ]
+  }
+}

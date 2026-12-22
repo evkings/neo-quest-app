@@ -1,0 +1,270 @@
+{
+  "id": "computing.y8.developing-for-the-web.002",
+  "subject": "computing",
+  "year": 8,
+  "unit": "developing-for-the-web",
+  "order": 14,
+  "title": [
+    "Images on a web page",
+    "Bilder på en webbsida"
+  ],
+  "prerequisites": [
+    "computing.y8.developing-for-the-web.001"
+  ],
+  "oakLessonSlug": "adding-images-to-a-web-page",
+  "status": "live",
+  "built": "2026-12-22",
+  "live": "2026-12-22",
+  "file": "y8/14.json",
+  "age": "12-13",
+  "keyStage": "ks3",
+  "unitTitle": "Developing for the Web",
+  "unitOrder": 3,
+  "lessonOrder": 2,
+  "version": 1,
+  "difficulty": 8,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "adding-images-to-a-web-page",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/adding-images-to-a-web-page",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "e8243e7928dedc42159bbd145362de0e6d6521bbbe139974408d2ab3ad8d1bc5"
+  },
+  "content": {
+    "slug": "adding-images-to-a-web-page",
+    "title": [
+      "Images on a web page",
+      "Bilder på en webbsida"
+    ],
+    "term": [
+      "Image tag",
+      "Bildtagg"
+    ],
+    "definition": [
+      "The HTML tag <img> places an image at the tag’s position on a page. No closing tag is needed. The browser uses src to fetch a separately stored image file.",
+      "HTML-taggen <img> placerar en bild där taggen står på sidan. Ingen sluttagg behövs. Webbläsaren använder src för att hämta en separat lagrad bildfil."
+    ],
+    "idea": [
+      "An attribute gives a detail inside a tag. Write its name, an equals sign and a quoted value. The src attribute gives the file path. For an informative picture, alt gives a text alternative. Width sets the width in pixels, units of screen layout.",
+      "Ett attribut ger en uppgift i en tagg. Skriv namnet, ett likhetstecken och ett värde inom citattecken. Attributet src anger sökvägen till filen. För en informativ bild ger alt ett textalternativ. Width anger bredden i pixlar, enheter i sidans layout."
+    ],
+    "example": [
+      "A heading ends with </h1> and a paragraph begins with <p>. Between them put <img src=\"owl.jpg\" alt=\"Owl in flight\" width=\"200\">. The page shows the flying owl after the heading at a width of 200 pixels. Keep src and alt unchanged. Change width from 200 to 100. The same owl now appears narrower.",
+      "En rubrik slutar med </h1> och ett stycke börjar med <p>. Sätt <img src=\"owl.jpg\" alt=\"Flygande uggla\" width=\"200\"> mellan dem. Sidan visar den flygande ugglan efter rubriken med en bredd på 200 pixlar. Behåll src och alt. Ändra width från 200 till 100. Samma uggla visas nu smalare."
+    ],
+    "scene": "concept",
+    "labels": [
+      [
+        "file path",
+        "sökvägen"
+      ],
+      [
+        "text alternative",
+        "textalternativ"
+      ],
+      [
+        "width",
+        "bredden"
+      ]
+    ],
+    "uses": [
+      [
+        "HTML tag <img>",
+        "places an image",
+        "No closing tag",
+        "heading ends with </h1>",
+        "paragraph begins with <p>"
+      ],
+      [
+        "attribute gives a detail inside a tag",
+        "equals sign and a quoted value",
+        "width=\"200\""
+      ],
+      [
+        "src attribute gives the file path",
+        "alt gives a text alternative",
+        "Width sets the width",
+        "src=\"owl.jpg\"",
+        "browser uses src to fetch a separately stored image file"
+      ],
+      [
+        "informative picture",
+        "alt gives a text alternative",
+        "Owl in flight"
+      ],
+      [
+        "Width sets the width in pixels",
+        "width=\"200\"",
+        "width of 200 pixels"
+      ],
+      [
+        "tag’s position",
+        "heading ends with </h1>",
+        "paragraph begins with <p>",
+        "Between them put"
+      ],
+      [
+        "src attribute gives the file path",
+        "alt gives a text alternative",
+        "src=\"owl.jpg\"",
+        "Owl in flight",
+        "browser uses src to fetch a separately stored image file"
+      ],
+      [
+        "Width sets the width in pixels",
+        "src attribute gives the file path",
+        "alt gives a text alternative",
+        "width=\"200\"",
+        "Keep src and alt unchanged",
+        "Change width from 200 to 100",
+        "same owl now appears narrower"
+      ]
+    ],
+    "questions": [
+      [
+        "Which HTML tag places a picture without needing a closing partner?",
+        "Vilken HTML-tagg placerar en bild utan att behöva en sluttagg?",
+        "The img tag",
+        "Taggen img",
+        "The p tag",
+        "Taggen p",
+        "The h1 tag",
+        "Taggen h1",
+        "The img tag marks the picture’s position.",
+        "Taggen img anger bildens plats.",
+        "A p tag begins a paragraph. Look for an image tag.",
+        "Taggen p inleder ett stycke. Leta efter en bildtagg.",
+        "An h1 tag marks a heading. Choose img for a picture.",
+        "Taggen h1 anger en rubrik. Välj img för en bild."
+      ],
+      [
+        "Which width attribute follows the taught HTML pattern?",
+        "Vilket breddattribut följer HTML-mönstret i lektionen?",
+        "Use width=\"150\"",
+        "Använd width=\"150\"",
+        "Use width \"150\"",
+        "Använd width \"150\"",
+        "Use \"150\"=width",
+        "Använd \"150\"=width",
+        "Write the name first, then = and the quoted number.",
+        "Skriv namnet först, sedan = och talet inom citattecken.",
+        "Insert an equals sign between name and value.",
+        "Sätt ett likhetstecken mellan namn och värde.",
+        "Start with width. Put the value after the equals sign.",
+        "Börja med width. Sätt värdet efter likhetstecknet."
+      ],
+      [
+        "A photo file moves from lake.jpg to pond.jpg. Which attribute needs the new path?",
+        "En fotofil flyttas från lake.jpg till pond.jpg. Vilket attribut behöver den nya sökvägen?",
+        "The src attribute",
+        "Attributet src",
+        "The alt attribute",
+        "Attributet alt",
+        "The width attribute",
+        "Attributet width",
+        "The browser looks for the file using src.",
+        "Webbläsaren hittar filen med hjälp av src.",
+        "Alt supplies text. Find the file location attribute.",
+        "Alt ger text. Leta efter attributet för filens plats.",
+        "Width controls size. Change the path instead.",
+        "Width styr storleken. Ändra sökvägen i stället."
+      ],
+      [
+        "A photo shows a fox carrying food. Which alt text conveys the action?",
+        "Ett foto visar en räv som bär mat. Vilken alt-text beskriver handlingen?",
+        "Fox carrying food",
+        "Räv som bär mat",
+        "A photo",
+        "Ett foto",
+        "File fox.jpg",
+        "Filen fox.jpg",
+        "Name the animal and describe the action.",
+        "Ange djuret och beskriv handlingen.",
+        "“A photo” names the kind of image but leaves out the fox and what the fox is doing.",
+        "”Ett foto” säger inget om vad räven gör. Nämn räven och beskriv handlingen.",
+        "A file name locates the picture. Describe the action in words.",
+        "Filnamnet anger vilken fil som ska hämtas. Beskriv handlingen med ord."
+      ],
+      [
+        "What width does <img src=\"tree.jpg\" alt=\"Pine\" width=\"320\"> request in pixels?",
+        "Vilken bredd i pixlar anger <img src=\"tree.jpg\" alt=\"Tall\" width=\"320\">?",
+        "320 pixels",
+        "320 pixlar",
+        "32 pixels",
+        "32 pixlar",
+        "No width is given",
+        "Ingen bredd anges",
+        "Read all three digits after width.",
+        "Läs alla tre siffrorna efter width.",
+        "Keep the final zero in 320.",
+        "Behåll sista nollan i 320.",
+        "Look just before the closing angle bracket for width.",
+        "Leta efter width precis före det avslutande vinkeltecknet."
+      ],
+      [
+        "Where should an image tag go for a picture immediately after a heading but before a paragraph?",
+        "Var ska en bildtagg stå för en bild direkt efter en rubrik men före ett stycke?",
+        "Between </h1> and <p>",
+        "Mellan </h1> och <p>",
+        "Before the opening heading tag",
+        "Före rubrikens starttagg",
+        "After the whole paragraph",
+        "Efter hela stycket",
+        "Finish the heading, insert the image, then start the paragraph.",
+        "Avsluta rubriken, lägg in bilden och börja sedan stycket.",
+        "Before <h1>, the picture would appear before the heading. Place the picture after </h1>.",
+        "Före <h1> skulle bilden visas före rubriken. Placera bilden efter </h1>.",
+        "The picture would come too late. Find the paragraph start.",
+        "Bilden skulle komma för sent. Hitta styckets början."
+      ],
+      [
+        "Which pair loads boat.jpg and describes a red boat?",
+        "Vilket par laddar boat.jpg och beskriver en röd båt?",
+        "src=\"boat.jpg\" alt=\"Red boat\"",
+        "src=\"boat.jpg\" alt=\"Röd båt\"",
+        "src=\"Red boat\" alt=\"boat.jpg\"",
+        "src=\"Röd båt\" alt=\"boat.jpg\"",
+        "src=\"boat.jpg\" alt=\"Blue boat\"",
+        "src=\"boat.jpg\" alt=\"Blå båt\"",
+        "Put the file path in src and the accurate description in alt.",
+        "Ange sökvägen till filen i src och rätt beskrivning i alt.",
+        "The roles are reversed. Give src the file name.",
+        "Rollerna är ombytta. Ge src filnamnet.",
+        "The file matches. Correct the colour in alt.",
+        "Filen stämmer. Rätta färgen i alt."
+      ],
+      [
+        "Which edit narrows <img src=\"sun.jpg\" alt=\"Sun\" width=\"200\"> while keeping the file and description?",
+        "Vilken ändring gör <img src=\"sun.jpg\" alt=\"Sol\" width=\"200\"> smalare med samma fil och beskrivning?",
+        "Change width to \"100\"",
+        "Ändra width till \"100\"",
+        "Change width to \"400\"",
+        "Ändra width till \"400\"",
+        "Change src to \"100\"",
+        "Ändra src till \"100\"",
+        "A smaller width requests fewer pixels across.",
+        "En mindre bredd anger färre pixlar i sidled.",
+        "Four hundred makes the image wider. Choose fewer than 200 pixels.",
+        "Fyrahundra gör bilden bredare. Välj färre än 200 pixlar.",
+        "Changing src points elsewhere. Keep the path and edit width.",
+        "Ändrat src pekar någon annanstans. Behåll sökvägen och ändra width."
+      ]
+    ]
+  }
+}
