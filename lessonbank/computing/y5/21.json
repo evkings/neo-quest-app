@@ -1,0 +1,271 @@
+{
+  "id": "computing.y5.flat-file-databases.003",
+  "subject": "computing",
+  "year": 5,
+  "unit": "flat-file-databases",
+  "order": 21,
+  "title": [
+    "Finding answers in a database",
+    "Hitta svar i en databas"
+  ],
+  "prerequisites": [
+    "computing.y5.flat-file-databases.001",
+    "computing.y5.flat-file-databases.002"
+  ],
+  "oakLessonSlug": "using-a-database",
+  "status": "live",
+  "built": "2026-12-23",
+  "live": "2026-12-23",
+  "file": "y5/21.json",
+  "age": "9-10",
+  "keyStage": "ks2",
+  "unitTitle": "Flat-file databases",
+  "unitOrder": 4,
+  "lessonOrder": 3,
+  "version": 1,
+  "difficulty": 5,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "using-a-database",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/using-a-database",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "8b2801edfddb22ef31494ab9f40705fdac841a897e359af7c85d29c4b6745fe7"
+  },
+  "content": {
+    "slug": "using-a-database",
+    "title": [
+      "Finding answers in a database",
+      "Hitta svar i en databas"
+    ],
+    "term": [
+      "Search",
+      "Sökning"
+    ],
+    "definition": [
+      "A record holds details about one item. For example, one pen record has two fields. Colour is red and Price is 5 coins. A search groups records by showing only items that match a chosen field value.",
+      "En post innehåller uppgifter om en sak. En post för en penna har till exempel två fält. Färg är röd och Pris är 5 mynt. En sökning grupperar poster genom att bara visa sådant som har ett valt värde i ett fält."
+    ],
+    "idea": [
+      "A field is one detail, such as colour or price. First search for the required group. Then sort the matches by the detail being compared. For the lowest, put smaller numbers first. For the highest, put larger numbers first. Equal top values share first place.",
+      "Ett fält är en uppgift, som färg eller pris. Sök först fram rätt grupp. Sortera sedan träffarna efter uppgiften som ska jämföras. Sätt mindre tal först för att hitta lägst värde. Sätt större tal först för högst värde. Lika toppvärden delar förstaplatsen."
+    ],
+    "example": [
+      "Pen prices: red 5 and 3, blue 1. For the cheapest red pen, search Colour for red. Only 5 and 3 remain visible. Sort Price from low to high: 3 then 5. Reverse for the dearest red pen. Sort 24, 12, 24 to get 12, 24, 24. Sort high to low: 24, 24, 12. Count both 24s at the top. Two share first place.",
+      "Röda pennor kostar 5 och 3 mynt, en blå 1. Sök efter röd i Färg. Bara 5 och 3 syns. Sortera Pris stigande så kommer 3 före 5. Vänd på ordningen för att få den dyraste pennan först. Sortera 24, 12, 24 stigande (12, 24, 24), sedan fallande (24, 24, 12). Båda 24:orna delar förstaplatsen."
+    ],
+    "scene": "process",
+    "labels": [
+      [
+        "search Colour for red",
+        "Sök efter röd i Färg"
+      ],
+      [
+        "Sort Price",
+        "Sortera Pris"
+      ],
+      [
+        "3 then 5",
+        "3 före 5"
+      ]
+    ],
+    "uses": [
+      [
+        "record holds details about one item",
+        "one pen record has two fields",
+        "Colour is red and Price is 5 coins",
+        "field is one detail",
+        "match a chosen field value",
+        "search Colour for red"
+      ],
+      [
+        "record holds details about one item",
+        "one pen record has two fields",
+        "Colour is red and Price is 5 coins",
+        "field is one detail",
+        "showing only items that match",
+        "Only 5 and 3 remain visible"
+      ],
+      [
+        "search for the required group",
+        "sort the matches by the detail being compared",
+        "Sort Price"
+      ],
+      [
+        "For the lowest, put smaller numbers first",
+        "from low to high",
+        "Sort 24, 12, 24 to get 12, 24, 24"
+      ],
+      [
+        "For the highest, put larger numbers first",
+        "Reverse for the dearest red pen",
+        "Sort high to low: 24, 24, 12"
+      ],
+      [
+        "search for the required group",
+        "sort the matches",
+        "put smaller numbers first",
+        "cheapest red pen",
+        "3 then 5"
+      ],
+      [
+        "search for the required group",
+        "sort the matches by the detail being compared",
+        "put larger numbers first",
+        "Reverse for the dearest"
+      ],
+      [
+        "For the highest, put larger numbers first",
+        "Sort high to low: 24, 24, 12",
+        "Equal top values share first place",
+        "Count both 24s at the top",
+        "Two share first place"
+      ]
+    ],
+    "questions": [
+      [
+        "Which search finds all green bags regardless of price?",
+        "Vilken sökning hittar alla gröna väskor oavsett pris?",
+        "Colour equals green",
+        "Färg är grön",
+        "Price equals 5",
+        "Pris är 5",
+        "Colour equals blue",
+        "Färg är blå",
+        "Match the colour field to green.",
+        "Sök efter grön i färgfältet.",
+        "A price of 5 excludes other prices. Search by colour.",
+        "Priset 5 utesluter andra priser. Sök på färg.",
+        "The field fits. Replace blue with the requested colour.",
+        "Fältet stämmer. Byt blå mot den önskade färgen."
+      ],
+      [
+        "Wool hats cost 4 and 7 coins, cotton 5. Which prices remain visible after searching for wool?",
+        "Ullmössor kostar 4 och 7 mynt, en bomullsmössa 5. Vilka priser syns efter sökning på ull?",
+        "4 and 7",
+        "4 och 7",
+        "4, 5 and 7",
+        "4, 5 och 7",
+        "Only 4",
+        "Bara 4",
+        "Both wool hats match the search.",
+        "Båda ullmössorna matchar sökningen.",
+        "Five belongs to cotton. Exclude that record.",
+        "Fem hör till bomull. Uteslut den posten.",
+        "Seven also belongs to wool. Keep every match.",
+        "Sju hör också till ull. Behåll alla träffar."
+      ],
+      [
+        "After finding all wooden boxes, which field should be sorted to compare their weights?",
+        "Vilket fält ska sorteras för att jämföra vikterna när alla trälådor har hittats?",
+        "Weight",
+        "Vikt",
+        "Material",
+        "Materialtyp",
+        "Price",
+        "Pris",
+        "The comparison asks how heavy each box is.",
+        "Jämförelsen gäller hur tung varje låda är.",
+        "You already searched for wood in the Material field. Choose the measurement being compared.",
+        "Du har redan sökt efter trä i fältet Materialtyp. Välj måttet som ska jämföras.",
+        "Price compares cost. Look for weight instead.",
+        "Priset visar vad lådan kostar. Leta efter vikt i stället."
+      ],
+      [
+        "Matching books have 60, 25 and 40 pages. Which order puts the shortest book first and continues upwards?",
+        "Böckerna i sökresultatet har 60, 25 och 40 sidor. Vilken ordning går från lägst till högst sidantal?",
+        "25, 40, 60",
+        "25, 40, 60",
+        "60, 40, 25",
+        "60, 40, 25",
+        "25, 60, 40",
+        "25, 60, 40",
+        "Start at 25 and increase at every step.",
+        "Börja på 25 och öka vid varje steg.",
+        "Sixty is largest. Reverse the order.",
+        "Sextio är störst. Vänd ordningen.",
+        "Starting at 25 is right. The page count must keep rising, so 40 comes before 60 because 40 is smaller.",
+        "Det är rätt att börja med 25. Sidantalet ska öka hela vägen, så 40 kommer före 60 eftersom 40 är mindre."
+      ],
+      [
+        "A search returns three prices of 6, 8 and 2 coins. Which sort puts the dearest item first?",
+        "En sökning ger priserna 6, 8 och 2 mynt. Vilken sortering placerar den dyraste varan först?",
+        "8, 6, 2",
+        "8, 6, 2",
+        "2, 6, 8",
+        "2, 6, 8",
+        "6, 8, 2",
+        "6, 8, 2",
+        "Eight is highest, followed by six and two.",
+        "Åtta är högst, följt av sex och två.",
+        "Starting with 2 puts the cheapest item first. Reverse the direction.",
+        "Två ger billigast först. Vänd ordningen.",
+        "Six was listed first. Move the higher eight ahead.",
+        "Sex stod först i listan. Flytta fram det högre talet åtta."
+      ],
+      [
+        "Small pots cost 9 and 4 coins. A large pot costs 2. What is the lowest small-pot price?",
+        "Små krukor kostar 9 och 4 mynt. En stor kostar 2. Vilket är lägsta priset för en liten kruka?",
+        "4 coins",
+        "4 mynt",
+        "2 coins",
+        "2 mynt",
+        "9 coins",
+        "9 mynt",
+        "Keep small pots, then place 4 before 9.",
+        "Behåll små krukor och sätt sedan 4 före 9.",
+        "Two coins buy a large pot. Search for small pots first.",
+        "Den stora krukan kostar 2 mynt. Sök först efter små krukor.",
+        "Nine is the higher matching price. Start with the lower one.",
+        "Nio är det högre priset i gruppen. Börja med det lägre."
+      ],
+      [
+        "Which plan always puts the tallest oak first in a database containing several tree species?",
+        "Vilken plan placerar alltid den högsta eken först i en databas med flera trädslag?",
+        "Search for oak, then sort height highest first",
+        "Sök efter ek och sortera sedan efter höjd, från högst till lägst",
+        "Search for oak, then sort height lowest first",
+        "Sök efter ek och sortera sedan efter höjd, från lägst till högst",
+        "Sort all heights highest first and take the first tree",
+        "Sortera alla träd efter höjd, från högst till lägst, och välj det första trädet",
+        "Select oaks before comparing heights from greatest downwards.",
+        "Välj ekar innan du jämför höjder från högst till lägst.",
+        "The group fits. Reverse the sort to lead with tall trees.",
+        "Gruppen stämmer. Vänd sorteringen för att få höga träd först.",
+        "The tallest tree could be a pine. Restrict the group to oaks.",
+        "Högsta trädet kan vara en tall. Begränsa gruppen till ekar."
+      ],
+      [
+        "A search returns three jumps of 7, 5 and 7 metres. How many jumps share the highest result?",
+        "En sökning visar tre hopp på 7, 5 och 7 meter. Hur många hopp delar det högsta resultatet?",
+        "2",
+        "2",
+        "1",
+        "1",
+        "3",
+        "3",
+        "Seven leads and appears twice.",
+        "Sju är högst och förekommer två gånger.",
+        "One value is highest, but count both jumps at seven.",
+        "Ett värde är högst men räkna båda hoppen på sju.",
+        "Five is lower. Count only the top matches.",
+        "Fem är lägre. Räkna bara toppresultaten."
+      ]
+    ]
+  }
+}

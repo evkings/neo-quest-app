@@ -1,0 +1,271 @@
+{
+  "id": "computing.y8.computer-systems-and-data-science.002",
+  "subject": "computing",
+  "year": 8,
+  "unit": "computer-systems-and-data-science",
+  "order": 8,
+  "title": [
+    "Computer architecture",
+    "Datorarkitektur"
+  ],
+  "prerequisites": [
+    "computing.y8.computer-systems-and-data-science.001"
+  ],
+  "oakLessonSlug": "computer-architecture",
+  "status": "live",
+  "built": "2026-12-23",
+  "live": "2026-12-23",
+  "file": "y8/8.json",
+  "age": "12-13",
+  "keyStage": "ks3",
+  "unitTitle": "Computer systems and data science",
+  "unitOrder": 2,
+  "lessonOrder": 2,
+  "version": 1,
+  "difficulty": 8,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "computer-architecture",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/computer-architecture",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "b946abe56af806dbb51eec8c465a5b8210c4b100bd5b49bf55233442da77a87b"
+  },
+  "content": {
+    "slug": "computer-architecture",
+    "title": [
+      "Computer architecture",
+      "Datorarkitektur"
+    ],
+    "term": [
+      "processor",
+      "processorn"
+    ],
+    "scene": "process",
+    "labels": [
+      [
+        "Fetch",
+        "Hämta"
+      ],
+      [
+        "Decode",
+        "Avkoda"
+      ],
+      [
+        "Execute",
+        "Utför"
+      ]
+    ],
+    "definition": [
+      "The processor is the part that carries out instructions and makes decisions. The CPU is the processor. It controls other parts, for example by telling a screen to display a result.",
+      "Processorn är delen som utför instruktioner och fattar beslut. CPU är ett annat namn på processorn. Den styr andra delar genom att exempelvis få skärmen att visa ett resultat."
+    ],
+    "idea": [
+      "Input brings data in. Output presents results. RAM is temporary memory for data and instructions. RAM loses its contents without power. Storage keeps saved files without power. The CPU fetches an instruction from RAM, decodes its meaning and executes the command.",
+      "Inmatning för in data. Utmatning visar resultat. RAM är tillfälligt minne för data och instruktioner. RAM förlorar sitt innehåll utan ström. Lagring bevarar sparade filer utan ström. Processorn hämtar en instruktion ur RAM, avkodar vad den betyder och utför kommandot."
+    ],
+    "example": [
+      "A program instruction sits in RAM. Fetch: the processor collects that instruction. Decode: the processor works out the command add two values. Execute: the processor adds 4 and 5 and stores 9 in RAM. This example stores the result in RAM. The CPU tells the screen to show 9.",
+      "En programinstruktion ligger i RAM-minnet. Hämta: processorn hämtar instruktionen. Avkoda: processorn tar reda på kommandot att addera två värden. Utför: processorn adderar 4 och 5 och lagrar 9 i RAM-minnet. I detta exempel lagras resultatet i RAM-minnet. Processorn får skärmen att visa 9."
+    ],
+    "uses": [
+      [
+        "processor",
+        "carries out instructions and makes decisions",
+        "Storage keeps saved files without power",
+        "Output presents results"
+      ],
+      [
+        "CPU is the processor",
+        "RAM is temporary memory",
+        "Storage keeps saved files",
+        "CPU fetches an instruction from RAM"
+      ],
+      [
+        "RAM is temporary memory for data and instructions",
+        "RAM loses its contents without power",
+        "Storage keeps saved files without power"
+      ],
+      [
+        "RAM is temporary memory for data and instructions",
+        "RAM loses its contents without power",
+        "Storage keeps saved files without power",
+        "carries out instructions and makes decisions"
+      ],
+      [
+        "CPU fetches an instruction from RAM",
+        "decodes its meaning",
+        "executes the command",
+        "Fetch",
+        "Decode",
+        "Execute"
+      ],
+      [
+        "decodes its meaning",
+        "executes the command",
+        "Execute: the processor adds 4 and 5 and stores 9 in RAM",
+        "RAM loses its contents without power"
+      ],
+      [
+        "Fetch",
+        "collects that instruction",
+        "Decode",
+        "works out the command",
+        "Execute",
+        "adds 4 and 5 and stores 9 in RAM",
+        "This example stores the result in RAM"
+      ],
+      [
+        "Input brings data in",
+        "Output presents results",
+        "RAM is temporary memory",
+        "CPU tells the screen to show 9"
+      ]
+    ],
+    "questions": [
+      [
+        "What does the processor do?",
+        "Vad gör processorn?",
+        "Carries out instructions and makes decisions",
+        "Utför instruktioner och fattar beslut",
+        "Only stores files after the computer is off",
+        "Lagrar bara filer efter att datorn är avstängd",
+        "Only displays results on a screen",
+        "Visar bara resultat på en skärm",
+        "The processor is the part that carries out instructions and makes decisions.",
+        "Processorn är delen som utför instruktioner och fattar beslut.",
+        "Keeping files when the computer is off is storage. The processor carries out instructions.",
+        "Att behålla filer när datorn är av är lagring. Processorn utför instruktioner.",
+        "The screen displays results. The processor follows instructions to produce them.",
+        "Skärmen visar resultaten. Processorn följer instruktioner för att ta fram dem."
+      ],
+      [
+        "Which pair works together when the CPU collects a program instruction from temporary memory?",
+        "Vilka två delar samarbetar när processorn hämtar en programinstruktion ur tillfälligt minne?",
+        "Processor and RAM",
+        "Processorn och RAM-minnet",
+        "Processor and screen",
+        "Processorn och skärmen",
+        "Screen and file storage",
+        "Skärmen och fillagringen",
+        "The processor reads an instruction held in RAM.",
+        "Processorn läser en instruktion som finns i RAM-minnet.",
+        "The screen shows results. Find the part holding the instruction temporarily.",
+        "Skärmen visar resultat. Leta efter delen som håller instruktionen tillfälligt.",
+        "Storage keeps files. The CPU collects the current instruction from RAM.",
+        "Lagringen bevarar filer. Processorn hämtar den aktuella instruktionen ur RAM-minnet."
+      ],
+      [
+        "What does RAM hold?",
+        "Vad lagras i RAM-minnet?",
+        "Data and instructions for a short time",
+        "Data och instruktioner en kort tid",
+        "Files that must stay after the computer is off",
+        "Filer som måste finnas kvar efter att datorn är avstängd",
+        "Instructions alone, without any data",
+        "Enbart instruktioner, inga data",
+        "RAM holds data and instructions for a short time.",
+        "I RAM-minnet lagras data och instruktioner tillfälligt.",
+        "Files that stay after power off belong in storage. RAM is the short-time store.",
+        "Sparade filer finns kvar i lagringen efter avstängning. RAM är ett tillfälligt arbetsminne.",
+        "RAM holds instructions and the data they use. Include both.",
+        "RAM-minnet lagrar både instruktioner och de data som behövs. Ta med båda."
+      ],
+      [
+        "What does storage keep?",
+        "Vad finns kvar i lagringen?",
+        "Files even when the computer is off",
+        "Filer även när datorn är avstängd",
+        "Only data that vanishes as soon as power stops",
+        "Bara data som försvinner så fort strömmen tar slut",
+        "Only the decisions the processor makes",
+        "Bara besluten som processorn fattar",
+        "Storage keeps files even when the computer is off.",
+        "Lagring behåller filer även när datorn är avstängd.",
+        "Vanishing data sounds like RAM. Storage keeps files after the computer is off.",
+        "Data som försvinner låter som RAM-minne. Lagring behåller filer efter att datorn är avstängd.",
+        "Decisions are a processor job. Storage keeps files.",
+        "Beslut är ett processorjobb. Lagring behåller filer."
+      ],
+      [
+        "In which order does the processor handle an instruction?",
+        "I vilken ordning hanterar processorn en instruktion?",
+        "Fetch, then Decode, then Execute",
+        "Hämta, sedan Avkoda, sedan Utför",
+        "Execute, then Fetch, then Decode",
+        "Utför, sedan Hämta, sedan Avkoda",
+        "Decode only, with no Fetch or Execute",
+        "Bara Avkoda, utan Hämta eller Utför",
+        "The processor follows Fetch, then Decode, then Execute.",
+        "Processorn följer Hämta, sedan Avkoda, sedan Utför.",
+        "The processor cannot execute a command before it fetches and decodes the instruction.",
+        "Processorn kan inte utföra ett kommando innan den hämtar och avkodar instruktionen.",
+        "Decode is the middle step. The processor still needs Fetch first and Execute after.",
+        "Steget Avkoda kommer i mitten. Processorn behöver ändå steget Hämta först och steget Utför efteråt."
+      ],
+      [
+        "What does execute mean?",
+        "Vad betyder utföra?",
+        "To run the commands in a program",
+        "Att köra kommandona i ett program",
+        "To switch the computer off and delete RAM",
+        "Att stänga av datorn och radera RAM-minnet",
+        "To work out what a command means",
+        "Att ta reda på vad ett kommando betyder",
+        "Execute means to run the commands in a program.",
+        "Att utföra betyder att köra kommandona i ett program.",
+        "Switching off stops work. Execute is running the commands, not deleting RAM.",
+        "Att stänga av stoppar arbetet. Att utföra är att köra kommandona, inte att radera RAM-minnet.",
+        "Working out the meaning is decoding. Executing an addition means actually adding the numbers.",
+        "Att tolka kommandot är att avkoda det. Att utföra en addition innebär att faktiskt lägga ihop talen."
+      ],
+      [
+        "An instruction says add two values. After Fetch and Decode, what does Execute do with 4 and 5?",
+        "Instruktionen är att addera två värden. Processorn har redan hämtat och avkodat instruktionen. Vad gör processorn i steget Utför med 4 och 5?",
+        "Adds 4 and 5 and stores 9 in RAM",
+        "Adderar 4 och 5 och lagrar 9 i RAM-minnet",
+        "Fetches the instruction again and skips adding",
+        "Hämtar instruktionen igen och hoppar över additionen",
+        "Deletes storage and leaves no result",
+        "Raderar lagringen och lämnar inget resultat",
+        "Execute: the processor adds 4 and 5. This example stores the result in RAM.",
+        "I steget Utför adderar processorn 4 och 5. I detta exempel lagras resultatet i RAM-minnet.",
+        "Fetch already collected the instruction. Execute carries out the add, it does not start the cycle again.",
+        "Processorn har redan hämtat instruktionen. I steget Utför genomför processorn additionen och startar inte cykeln igen.",
+        "The decoded command is add. Execute produces 9. This example stores the result in RAM.",
+        "Det avkodade kommandot är addera. I steget Utför får processorn resultatet 9. I detta exempel lagras värdet i RAM-minnet."
+      ],
+      [
+        "A pupil enters 4 and 5. The CPU calculates 9. Which event is output?",
+        "En elev matar in 4 och 5. Processorn räknar ut 9. Vilken händelse är utmatning?",
+        "The screen displays 9",
+        "Skärmen visar 9",
+        "The pupil enters 5",
+        "Eleven matar in 5",
+        "The CPU stores 9 in RAM",
+        "Processorn lagrar 9 i RAM-minnet",
+        "Output presents the result to the pupil.",
+        "Utmatningen visar eleven resultatet.",
+        "Entering a value brings data in. Look for data shown to the pupil.",
+        "När eleven anger ett värde kommer data in. Leta efter det som visas för eleven.",
+        "RAM holds the result temporarily. The screen makes the result visible.",
+        "RAM lagrar resultatet tillfälligt. Skärmen gör resultatet synligt."
+      ]
+    ]
+  }
+}
