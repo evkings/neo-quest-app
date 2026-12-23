@@ -1,0 +1,260 @@
+{
+  "id": "computing.y5.using-selection-in-programming-to-develop-a-quiz.001",
+  "subject": "computing",
+  "year": 5,
+  "unit": "using-selection-in-programming-to-develop-a-quiz",
+  "order": 31,
+  "title": [
+    "How programs choose an action",
+    "Så väljer program en handling"
+  ],
+  "prerequisites": [],
+  "oakLessonSlug": "conditions-in-selection-statements",
+  "status": "live",
+  "built": "2026-12-23",
+  "live": "2026-12-23",
+  "file": "y5/31.json",
+  "age": "9-10",
+  "keyStage": "ks2",
+  "unitTitle": "Using selection in programming to develop a quiz",
+  "unitOrder": 6,
+  "lessonOrder": 1,
+  "version": 1,
+  "difficulty": 5,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "conditions-in-selection-statements",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/conditions-in-selection-statements",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "c15cdd2b758212549630b8adc299f6edf45a5e00e09b34d5bbbc634ba9e82ca6"
+  },
+  "content": {
+    "slug": "conditions-in-selection-statements",
+    "title": [
+      "How programs choose an action",
+      "Så väljer program en handling"
+    ],
+    "term": [
+      "Selection",
+      "Selektion"
+    ],
+    "scene": "process",
+    "labels": [
+      [
+        "condition",
+        "villkor"
+      ],
+      [
+        "true or false",
+        "sant eller falskt"
+      ],
+      [
+        "action",
+        "handling"
+      ]
+    ],
+    "definition": [
+      "Selection means a program uses a condition to choose an action. A condition is a test with a true or false result.",
+      "Selektion betyder att ett program använder ett villkor för att välja en handling. Ett villkor är ett test som ger svaret sant eller falskt."
+    ],
+    "idea": [
+      "An equals sign tests for an exact match. If the test is true, run the IF action only. If false, run the ELSE action instead. Without ELSE, a false test skips the IF action. A step after the whole choice runs either way.",
+      "Ett likhetstecken testar om två värden är lika. Om testet ger sant körs bara OM-delen av valet. Vid falskt körs i stället ANNARS-delen. Utan ANNARS hoppar programmet över OM-delen vid falskt. Ett steg efter hela valet körs oavsett svar."
+    ],
+    "example": [
+      "Start with 2 stars. IF stars = 3, show a crown. ELSE show a dot. After the choice, show a flag. Two differs from three, so the test is false. A dot appears, then a flag. Without ELSE, only the flag would appear. With 3 stars the test is true, so a crown appears, then a flag.",
+      "Börja med 2 stjärnor. OM antal stjärnor = 3, visa en krona. ANNARS visa en prick. Visa en flagga efter valet. Två skiljer sig från tre, så svaret är falskt. En prick syns före flaggan. Utan ANNARS syns bara flaggan. Med 3 stjärnor blir svaret sant. Då syns en krona följd av en flagga."
+    ],
+    "uses": [
+      [
+        "a test with a true or false result"
+      ],
+      [
+        "uses a condition to choose an action",
+        "a test with a true or false result"
+      ],
+      [
+        "tests for an exact match",
+        "a test with a true or false result"
+      ],
+      [
+        "tests for an exact match",
+        "If the test is true, run the IF action only",
+        "If false, run the ELSE action instead",
+        "With 3 stars the test is true"
+      ],
+      [
+        "tests for an exact match",
+        "If the test is true, run the IF action only",
+        "If false, run the ELSE action instead",
+        "Two differs from three"
+      ],
+      [
+        "tests for an exact match",
+        "Without ELSE, a false test skips the IF action",
+        "A step after the whole choice runs either way",
+        "only the flag would appear"
+      ],
+      [
+        "If the test is true, run the IF action only",
+        "If false, run the ELSE action instead",
+        "A step after the whole choice runs either way",
+        "A dot appears, then a flag"
+      ],
+      [
+        "tests for an exact match",
+        "If the test is true, run the IF action only",
+        "If false, run the ELSE action instead",
+        "A step after the whole choice runs either way",
+        "a crown appears, then a flag",
+        "A dot appears, then a flag"
+      ]
+    ],
+    "questions": [
+      [
+        "Which part of a game can serve as a condition?",
+        "Vilken del av ett spel kan fungera som ett villkor?",
+        "The door is open",
+        "Dörren är öppen",
+        "Show a door",
+        "Visa en dörr",
+        "The colour of the door",
+        "Dörrens färg",
+        "A door can be open or closed. The statement about being open can be true or false.",
+        "En dörr kan vara öppen eller stängd. Påståendet om att dörren är öppen kan vara sant eller falskt.",
+        "Showing a door is an action. Look for a claim the program can check.",
+        "Att visa en dörr är en handling. Leta efter ett påstående som programmet kan testa.",
+        "A colour is a value. To make a test, ask whether the door is blue.",
+        "En färg är ett värde. För att få ett test kan du fråga om dörren är blå."
+      ],
+      [
+        "Which game rule uses selection?",
+        "Vilken spelregel använder selektion?",
+        "Show a key only when the chest is open",
+        "Visa en nyckel bara när kistan är öppen",
+        "Always show a chest followed by a key",
+        "Visa alltid en kista och sedan en nyckel",
+        "Always show a key twice",
+        "Visa alltid en nyckel två gånger",
+        "The game checks whether the chest is open before deciding whether to show the key.",
+        "Spelet testar om kistan är öppen för att avgöra om nyckeln ska visas.",
+        "A fixed order tells us what comes first. Look for a test that controls an action.",
+        "En fast ordning säger vad som kommer först. Leta efter ett test som styr en handling.",
+        "Showing a key twice gives a count. Which rule lets the game decide whether to show a key at all?",
+        "Två gånger anger hur ofta nyckeln visas. Vilken regel låter spelet avgöra om nyckeln alls ska visas?"
+      ],
+      [
+        "A player has 5 coins. Which test gives a true result?",
+        "En spelare har 5 mynt. Vilket test ger svaret sant?",
+        "Coins = 5",
+        "Antal mynt = 5",
+        "Coins = 4",
+        "Antal mynt = 4",
+        "Coins = 6",
+        "Antal mynt = 6",
+        "The equals sign asks for the same number on both sides. Five matches five.",
+        "Likhetstecknet kräver samma tal på båda sidor. Fem är lika med fem.",
+        "Five is more than four. Passing four does not count as matching four.",
+        "Fem är mer än fyra. Att ha passerat fyra är inte samma sak som att ha fyra.",
+        "Six would match after one more coin. Check the current count of five.",
+        "Sex skulle stämma med ett mynt till. Utgå från de fem mynt som finns nu."
+      ],
+      [
+        "A robot has 4 lights. IF lights = 4, show a sun. ELSE show a moon. What appears?",
+        "En robot har 4 lampor. OM antal lampor = 4, visa en sol. ANNARS visa en måne. Vad syns?",
+        "Only a sun",
+        "Bara en sol",
+        "Only a moon",
+        "Bara en måne",
+        "A sun and a moon",
+        "En sol och en måne",
+        "Four matches four, so the robot takes the IF action and shows a sun.",
+        "Fyra är lika med fyra, så roboten kör OM-delen och visar en sol.",
+        "The moon belongs to ELSE. Compare four with four before choosing that path.",
+        "Månen hör till ANNARS. Jämför fyra med fyra innan du väljer den vägen.",
+        "The two actions are alternatives. Stop after the sun because the test was true.",
+        "Handlingarna är alternativ. Stanna efter solen eftersom testet gav sant."
+      ],
+      [
+        "IF shells = 2, show a pearl. ELSE show sand. Only sand appears. Which shell count is impossible?",
+        "OM antal snäckor = 2, visa en pärla. ANNARS visa sand. Bara sand syns. Vilket antal snäckor är omöjligt?",
+        "Two shells",
+        "Två snäckor",
+        "One shell",
+        "En snäcka",
+        "Three shells",
+        "Tre snäckor",
+        "Sand means the test was false. Exactly two shells would have produced a pearl.",
+        "Sand betyder att testet gav falskt. Exakt två snäckor skulle ha gett en pärla.",
+        "One differs from two, so one shell fits the sand result. Look for an exact match.",
+        "Ett skiljer sig från två, så en snäcka kan ge sand. Leta efter ett tal som är lika med två.",
+        "Three also differs from two. A larger count still sends the program to ELSE.",
+        "Tre skiljer sig också från två. Även ett större antal leder till ANNARS."
+      ],
+      [
+        "Start with 1 point. IF points = 3, show gold. No ELSE. After the choice, show scores. What appears?",
+        "Börja med 1 poäng. OM poäng = 3, visa guld. Ingen ANNARS-del. Visa poängen efter valet. Vad syns?",
+        "Only scores",
+        "Bara poängen",
+        "Gold followed by scores",
+        "Guld och sedan poängen",
+        "Nothing at all",
+        "Ingenting alls",
+        "One differs from three. The program skips gold and continues to the scores.",
+        "Ett skiljer sig från tre. Programmet hoppar över guldet och fortsätter till poängen.",
+        "Gold needs exactly three points. Compare the starting score with three.",
+        "Guld kräver exakt tre poäng. Jämför startpoängen med tre.",
+        "A false result skips only the IF action. The scores come after the choice.",
+        "Vid falskt hoppar programmet bara över OM-delen. Poängen visas efter valet."
+      ],
+      [
+        "A quiz should show a hint only when a test is false. Where should the hint go?",
+        "Ett frågespel ska visa en ledtråd bara när ett test ger falskt. Var ska ledtråden placeras?",
+        "In the ELSE part",
+        "I ANNARS-delen",
+        "In the IF part",
+        "I OM-delen",
+        "After the whole choice",
+        "Efter hela valet",
+        "ELSE gives the hint only on the false path.",
+        "ANNARS visar ledtråden bara när svaret är falskt.",
+        "The IF action runs for a true result. Choose the other path for a false result.",
+        "OM-delen körs vid sant. Välj den andra vägen för falskt.",
+        "A hint after the choice would appear for both results. Keep the hint inside the false path.",
+        "En ledtråd efter valet skulle synas vid båda svaren. Lägg ledtråden i delen för falskt."
+      ],
+      [
+        "IF keys = 1, show red. ELSE show blue. After the choice, show white. Which colour always appears last?",
+        "OM antal nycklar = 1, visa rött. ANNARS visa blått. Visa vitt efter valet. Vilken färg visas alltid sist?",
+        "White",
+        "Vitt",
+        "Red",
+        "Rött",
+        "Blue",
+        "Blått",
+        "Both paths lead to the same final step. White follows either red or blue.",
+        "Båda vägarna leder till samma sista steg. Vitt följer efter rött eller blått.",
+        "Red appears for one key. Follow the program one step further to find the last colour.",
+        "Rött visas vid en nyckel. Följ programmet ett steg till för att hitta den sista färgen.",
+        "Blue ends the ELSE part. Look for the step outside the choice that follows blue.",
+        "Blått avslutar ANNARS-delen. Leta efter steget utanför valet som följer efter blått."
+      ]
+    ]
+  }
+}
