@@ -1,0 +1,256 @@
+{
+  "id": "computing.y7.using-fundamental-programming-constructs-in-a-block-based-language.001",
+  "subject": "computing",
+  "year": 7,
+  "unit": "using-fundamental-programming-constructs-in-a-block-based-language",
+  "order": 19,
+  "title": [
+    "Sequence",
+    "Sekvens"
+  ],
+  "prerequisites": [],
+  "oakLessonSlug": "sequence",
+  "status": "live",
+  "built": "2026-12-23",
+  "live": "2026-12-23",
+  "file": "y7/19.json",
+  "age": "11-12",
+  "keyStage": "ks3",
+  "unitTitle": "Using fundamental programming constructs in a block-based language",
+  "unitOrder": 4,
+  "lessonOrder": 1,
+  "version": 1,
+  "difficulty": 7,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "sequence",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/sequence",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "a57c87ec0319aa6a7cf154a661ba453d9f17632163819695e4595de7361d1184"
+  },
+  "content": {
+    "slug": "sequence",
+    "title": [
+      "Sequence",
+      "Sekvens"
+    ],
+    "term": [
+      "sequence",
+      "sekvens"
+    ],
+    "scene": "process",
+    "labels": [
+      [
+        "moves 10 steps north",
+        "går 10 steg norrut"
+      ],
+      [
+        "turns right 90 degrees",
+        "svänger höger 90°"
+      ],
+      [
+        "moves 5 steps east",
+        "går 5 steg österut"
+      ]
+    ],
+    "definition": [
+      "A sequence is a set of commands that run in a fixed order, one after another.",
+      "En sekvens är en mängd kommandon som körs i en bestämd ordning, ett efter ett."
+    ],
+    "idea": [
+      "A computer follows only the commands it is given. Each command must be precise. Joined commands make a longer sequence. A subroutine is a named group of commands. A descriptive name tells readers what the group does. Each call runs the group again.",
+      "En dator följer bara de kommandon som den får. Varje kommando måste vara precist. Sammankopplade kommandon bildar en längre sekvens. En subrutin är en namngiven grupp av kommandon. Ett beskrivande namn visar vad gruppen gör. Varje anrop kör gruppen på nytt."
+    ],
+    "example": [
+      "A Scratch sprite faces north. Call the subroutine WalkCorner. The sprite moves 10 steps north, turns right 90 degrees to face east, then moves 5 steps east. A second call starts with 10 steps in the new direction, east.",
+      "En figur i Scratch är vänd mot norr. Anropa subrutinen GåRuntHörnet. Figuren går 10 steg norrut, svänger höger 90° mot öster och går 5 steg österut. Vid nästa anrop går figuren först 10 steg i den nya riktningen, österut."
+    ],
+    "uses": [
+      [
+        "sequence",
+        "fixed order",
+        "one after another"
+      ],
+      [
+        "follows only the commands",
+        "must be precise"
+      ],
+      [
+        "Joined commands",
+        "longer sequence"
+      ],
+      [
+        "subroutine",
+        "named group of commands",
+        "Each call runs the group again"
+      ],
+      [
+        "fixed order",
+        "moves 10 steps north",
+        "turns right 90 degrees",
+        "moves 5 steps east"
+      ],
+      [
+        "descriptive name tells readers what the group does",
+        "Each call runs the group again"
+      ],
+      [
+        "Each call runs the group again",
+        "Call the subroutine WalkCorner",
+        "A second call"
+      ],
+      [
+        "fixed order",
+        "faces north",
+        "turns right 90 degrees to face east",
+        "10 steps in the new direction"
+      ]
+    ],
+    "questions": [
+      [
+        "What is a sequence in a program?",
+        "Vad är en sekvens i ett program?",
+        "Commands that run in a fixed order",
+        "Kommandon som körs i en bestämd ordning",
+        "A random mix of unused pictures",
+        "En slumpmässig blandning av oanvända bilder",
+        "A single colour with no commands",
+        "En enda färg utan kommandon",
+        "A sequence is a set of commands that run in a fixed order, one after another.",
+        "En sekvens är en mängd kommandon som körs i en bestämd ordning, ett efter ett.",
+        "Pictures are not the sequence. Look for commands that run one after another.",
+        "Bilder är inte sekvensen. Leta efter kommandon som körs ett efter ett.",
+        "A colour does not run steps. A sequence needs commands in a fixed order.",
+        "En färg kör inga steg. En sekvens behöver kommandon i en bestämd ordning."
+      ],
+      [
+        "Why must each command given to a computer be precise?",
+        "Varför måste varje kommando som ges till en dator vara precist?",
+        "The computer follows only the commands it is given",
+        "Datorn följer bara de kommandon som den får",
+        "The computer guesses any missing detail",
+        "Datorn gissar varje saknad detalj",
+        "The computer ignores the order of steps",
+        "Datorn struntar i stegens ordning",
+        "A computer follows only the commands it is given, so each command must be precise.",
+        "En dator följer bara de kommandon som den får, så varje kommando måste vara precist.",
+        "A computer does not fill gaps by guessing. Write the exact command you want run.",
+        "En dator fyller inte luckor genom att gissa. Skriv det exakta kommandot som ska köras.",
+        "Order still matters in a sequence. Precise commands also need to sit in the right place.",
+        "Ordningen spelar fortfarande roll i en sekvens. Precisa kommandon måste också sitta på rätt plats."
+      ],
+      [
+        "What happens when commands are joined together?",
+        "Vad händer när kommandon kopplas samman?",
+        "They make a longer sequence",
+        "De bildar en längre sekvens",
+        "They erase the whole program",
+        "De raderar hela programmet",
+        "They run in a random order",
+        "De körs i slumpmässig ordning",
+        "Joined commands make a longer sequence, so several steps can run toward one outcome.",
+        "Sammankopplade kommandon bildar en längre sekvens, så flera steg kan köras mot ett resultat.",
+        "Joining adds steps. It does not erase the program.",
+        "Att koppla samman lägger till steg. Det raderar inte programmet.",
+        "Joined commands still follow a fixed order. They do not become random.",
+        "Sammankopplade kommandon följer fortfarande en bestämd ordning. De blir inte slumpmässiga."
+      ],
+      [
+        "What is a subroutine?",
+        "Vad är en subrutin?",
+        "A named group of commands that can be used again",
+        "En namngiven grupp av kommandon som kan användas igen",
+        "A command that must never be named",
+        "Ett kommando som aldrig får namnges",
+        "A picture that replaces every command",
+        "En bild som ersätter varje kommando",
+        "A subroutine is a named group of commands that can be used again in a program.",
+        "En subrutin är en namngiven grupp av kommandon som kan användas igen i ett program.",
+        "The name is useful. A subroutine is a named group, not an unnamed command.",
+        "Namnet är användbart. En subrutin är en namngiven grupp, inte ett namnlöst kommando.",
+        "A picture is not a group of commands. A subroutine holds commands that can run again.",
+        "En bild är ingen grupp av kommandon. En subrutin håller kommandon som kan köras igen."
+      ],
+      [
+        "A sprite moves 10 steps, turns right 90 degrees, then moves 5 steps. Which command runs second?",
+        "En figur går 10 steg, svänger 90 grader åt höger och går 5 steg. Vilket kommando körs som nummer två?",
+        "Turn right 90 degrees",
+        "Sväng 90 grader åt höger",
+        "Move 10 steps",
+        "Gå 10 steg",
+        "Move 5 steps",
+        "Gå 5 steg",
+        "The turn comes between the two moves.",
+        "Svängen kommer mellan de två förflyttningarna.",
+        "The ten steps come first. Read the next command.",
+        "De tio stegen kommer först. Läs nästa kommando.",
+        "The five steps come last. Look just before them.",
+        "De fem stegen kommer sist. Titta precis före dem."
+      ],
+      [
+        "Why do named groups help other people read a program?",
+        "Varför hjälper namngivna grupper andra att läsa ett program?",
+        "A clear name tells readers what the commands do",
+        "Ett tydligt namn visar vad kommandona gör",
+        "They hide every command from readers",
+        "De döljer varje kommando för läsare",
+        "They force the computer to skip steps",
+        "De tvingar datorn att hoppa över steg",
+        "Named groups help other people understand a program because a clear name shows what the group does.",
+        "Namngivna grupper hjälper andra att förstå ett program eftersom ett tydligt namn visar vad gruppen gör.",
+        "Names should make steps clearer, not hidden. Use a name that matches the group of commands.",
+        "Namn ska göra steg tydligare, inte dolda. Använd ett namn som passar gruppen av kommandon.",
+        "Calling the group still runs its commands. The name describes their purpose.",
+        "När gruppen anropas körs kommandona som vanligt. Namnet beskriver vad de gör."
+      ],
+      [
+        "A subroutine moves a sprite 10 steps and turns right 90 degrees. How can the sprite repeat both actions?",
+        "En subrutin flyttar en figur 10 steg och svänger 90 grader åt höger. Hur kan figuren upprepa båda rörelserna?",
+        "Call the subroutine again",
+        "Anropa subrutinen igen",
+        "Rename the subroutine",
+        "Byt namn på subrutinen",
+        "Repeat only the move command",
+        "Upprepa bara kommandot för att gå",
+        "Each call runs both commands in order.",
+        "Vid varje anrop körs båda kommandona i ordning.",
+        "A name describes the group. A call starts the commands.",
+        "Namnet beskriver gruppen. Ett anrop startar kommandona.",
+        "Repeating the move leaves out the turn. Call the whole group.",
+        "Om bara förflyttningen upprepas uteblir svängen. Anropa hela gruppen."
+      ],
+      [
+        "A sprite faces north, turns right 90 degrees and moves 10 steps. Which way does the sprite travel?",
+        "En figur är vänd mot norr, svänger 90 grader åt höger och går 10 steg. Åt vilket håll går figuren?",
+        "East",
+        "Österut",
+        "North",
+        "Norrut",
+        "West",
+        "Västerut",
+        "The turn comes first. The sprite now faces east and walks east.",
+        "Svängen kommer först. Figuren är nu vänd mot öster och går österut.",
+        "North was the starting direction. Apply the turn before moving.",
+        "Norr var startriktningen. Gör svängen före förflyttningen.",
+        "West would follow a left turn from north. The command says right.",
+        "En vänstersväng från norr leder västerut. Kommandot säger höger."
+      ]
+    ]
+  }
+}

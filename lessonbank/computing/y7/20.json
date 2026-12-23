@@ -1,0 +1,259 @@
+{
+  "id": "computing.y7.using-fundamental-programming-constructs-in-a-block-based-language.002",
+  "subject": "computing",
+  "year": 7,
+  "unit": "using-fundamental-programming-constructs-in-a-block-based-language",
+  "order": 20,
+  "title": [
+    "Program variables",
+    "Programvariabler"
+  ],
+  "prerequisites": [
+    "computing.y7.using-fundamental-programming-constructs-in-a-block-based-language.001"
+  ],
+  "oakLessonSlug": "variables-23785",
+  "status": "live",
+  "built": "2026-12-23",
+  "live": "2026-12-23",
+  "file": "y7/20.json",
+  "age": "11-12",
+  "keyStage": "ks3",
+  "unitTitle": "Using fundamental programming constructs in a block-based language",
+  "unitOrder": 4,
+  "lessonOrder": 2,
+  "version": 1,
+  "difficulty": 7,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "variables-23785",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/variables-23785",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "fb671d1a9845a6049a9b2c752e963abd0f2b49de94417f681a8aab9bf1fdfc5e"
+  },
+  "content": {
+    "slug": "variables-23785",
+    "title": [
+      "Program variables",
+      "Programvariabler"
+    ],
+    "term": [
+      "variable",
+      "variabel"
+    ],
+    "scene": "process",
+    "labels": [
+      [
+        "sets score to 0",
+        "sätter poäng till 0"
+      ],
+      [
+        "adds 2",
+        "lägger till 2"
+      ],
+      [
+        "sets score to 7",
+        "sätter poäng till 7"
+      ]
+    ],
+    "definition": [
+      "A variable is a named store in a program that holds one value at a time.",
+      "En variabel är en namngiven lagringsplats i ett program. Den rymmer ett värde i taget."
+    ],
+    "idea": [
+      "An assignment stores a value in a variable. The first value stored is the initial value. An update writes a new value and replaces the old one. Tracing means writing down the value after each step. The latest value is the one later commands will use.",
+      "En tilldelning lagrar ett värde i en variabel. Det första värdet som lagras är startvärdet. En uppdatering skriver ett nytt värde och ersätter det gamla. Spårning innebär att skriva ned värdet efter varje steg. Senare kommandon använder det senaste värdet."
+    ],
+    "example": [
+      "A program sets score to 0. Then it adds 2, so score becomes 2. Next it sets score to 7, replacing 2. A trace shows 0, then 2, then 7.",
+      "Ett program sätter poäng till 0. Programmet lägger till 2, så poäng blir 2. Programmet sätter poäng till 7 och ersätter därmed 2. Spårningen visar 0, sedan 2, sedan 7."
+    ],
+    "uses": [
+      [
+        "variable",
+        "named store",
+        "one value at a time"
+      ],
+      [
+        "assignment stores a value",
+        "first value stored is the initial value",
+        "sets score to 0"
+      ],
+      [
+        "update writes a new value",
+        "replaces the old one"
+      ],
+      [
+        "Tracing",
+        "value after each step"
+      ],
+      [
+        "adds 2",
+        "score becomes 2",
+        "latest value"
+      ],
+      [
+        "one value at a time",
+        "replaces the old one",
+        "sets score to 7, replacing 2"
+      ],
+      [
+        "Tracing means writing down the value after each step",
+        "sets score to 0",
+        "adds 2",
+        "sets score to 7, replacing 2"
+      ],
+      [
+        "latest value",
+        "later commands will use",
+        "sets score to 7, replacing 2",
+        "adds 2"
+      ]
+    ],
+    "questions": [
+      [
+        "What does a variable hold in a program?",
+        "Vad lagrar en variabel i ett program?",
+        "One value at a time in a named store",
+        "Ett värde i taget på en namngiven lagringsplats",
+        "Every old value at once with no name",
+        "Varje gammalt värde samtidigt utan namn",
+        "Only a picture of the program window",
+        "Bara en bild av programfönstret",
+        "A variable is a named store that holds one value at a time.",
+        "En variabel är en namngiven lagringsplats som rymmer ett värde i taget.",
+        "Old values are replaced. The store keeps the current value under one name.",
+        "Gamla värden ersätts. På lagringsplatsen finns det aktuella värdet.",
+        "A window picture is not the store. A variable holds a value such as a score.",
+        "En bild av ett fönster är ingen lagringsplats. En variabel kan till exempel lagra poäng."
+      ],
+      [
+        "A program begins by setting score to 0. Which part is the assignment?",
+        "Ett program börjar med att sätta poäng till 0. Vilken del är tilldelningen?",
+        "The action of storing 0 in score",
+        "Att lagra 0 i variabeln poäng",
+        "The number 0 alone",
+        "Bara talet 0",
+        "The name score alone",
+        "Bara namnet poäng",
+        "The assignment puts a value into a named place.",
+        "Tilldelningen lägger ett värde på en namngiven plats.",
+        "Zero is the initial value. Look for the action that stores zero.",
+        "Noll är startvärdet. Leta efter handlingen som lagrar noll.",
+        "The name identifies where to store the number. Look for the action too.",
+        "Namnet visar var talet ska lagras. Leta också efter vad programmet gör."
+      ],
+      [
+        "What does an update do to a variable?",
+        "Vad gör en uppdatering med en variabel?",
+        "Writes a new value and replaces the old one",
+        "Skriver ett nytt värde och ersätter det gamla",
+        "Keeps every old value in a visible list",
+        "Behåller varje gammalt värde i en synlig lista",
+        "Deletes the variable name forever",
+        "Raderar variabelnamnet för alltid",
+        "An update writes a new value and replaces the old one, so only the new value stays.",
+        "En uppdatering skriver ett nytt värde och ersätter det gamla, så bara det nya värdet finns kvar.",
+        "The old value does not stay beside the new one. An update replaces it.",
+        "Det gamla värdet stannar inte bredvid det nya. En uppdatering ersätter det.",
+        "The name remains. The update changes the stored value.",
+        "Namnet finns kvar. Uppdateringen ändrar det lagrade värdet."
+      ],
+      [
+        "What does tracing a variable mean?",
+        "Vad betyder det att spåra en variabel?",
+        "Writing down the value after each step",
+        "Att skriva ned värdet efter varje steg",
+        "Guessing the value without reading steps",
+        "Att gissa värdet utan att läsa stegen",
+        "Changing the program title only",
+        "Att bara ändra programmets titel",
+        "Tracing means writing down the value after each step, so the changes can be followed.",
+        "Spårning betyder att värdet skrivs ned efter varje steg, så att ändringarna kan följas.",
+        "A guess skips the steps. Tracing records each value in order.",
+        "En gissning hoppar över stegen. Spårning antecknar varje värde i ordning.",
+        "A title change does not show values. Tracing follows the stored value through the steps.",
+        "En titeländring visar inga värden. Spårning följer det lagrade värdet genom stegen."
+      ],
+      [
+        "A game sets score to 3 and adds 2. What is the new score?",
+        "Ett spel sätter poäng till 3 och lägger till 2. Vad blir den nya poängen?",
+        "5",
+        "5",
+        "3",
+        "3",
+        "2",
+        "2",
+        "Adding two to three gives five.",
+        "Tre plus två blir fem.",
+        "Three is the initial value. Include the two extra points.",
+        "Tre är startvärdet. Räkna med de två extra poängen.",
+        "Two is the increase. Add two to the stored three.",
+        "Två är ökningen. Lägg till två till de tre poängen."
+      ],
+      [
+        "Score holds 2. What happens when a command sets score to 7?",
+        "Variabeln poäng har värdet 2. Vad händer när ett kommando sätter poäng till 7?",
+        "7 replaces the earlier value 2",
+        "7 ersätter det tidigare värdet 2",
+        "2 and 7 are both kept as score",
+        "2 och 7 behålls båda som poäng",
+        "Score increases to 9",
+        "Poängen ökar till 9",
+        "The program sets score to 7, replacing 2, so the stored value becomes 7.",
+        "Programmet sätter poäng till 7 och ersätter 2, så det lagrade värdet blir 7.",
+        "A variable holds one value at a time. Setting 7 replaces 2.",
+        "En variabel håller ett värde i taget. När poäng sätts till 7 ersätts det gamla värdet 2.",
+        "Adding seven would give nine. Setting score to seven replaces the two.",
+        "En ökning med sju skulle ge nio. Den senare tilldelningen ersätter två med sju."
+      ],
+      [
+        "Set score to 0, add 2, then set score to 7. Which trace records every step?",
+        "Sätt poäng till 0, lägg till 2 och sätt sedan poäng till 7. Vilken spårning visar varje steg?",
+        "0, then 2, then 7",
+        "0, sedan 2, sedan 7",
+        "7, then 2, then 0",
+        "7, sedan 2, sedan 0",
+        "2, then 0, then 2",
+        "2, sedan 0, sedan 2",
+        "A trace shows 0, then 2, then 7, following the start, the add, and the later set.",
+        "Spårningen visar 0, sedan 2 och sist 7 efter den senare tilldelningen.",
+        "7 is last, not first. Write the values in the order the steps run.",
+        "7 kommer sist, inte först. Skriv värdena i den ordning stegen körs.",
+        "The start is 0, not 2. Follow each step before writing the next value.",
+        "Starten är 0, inte 2. Följ varje steg innan nästa värde skrivs."
+      ],
+      [
+        "Set stars to 6, set stars to 1, then add 2. Which value will the next command read?",
+        "Sätt stjärnor till 6, sätt sedan stjärnor till 1 och lägg till 2. Vilket värde läser nästa kommando?",
+        "3",
+        "3",
+        "8",
+        "8",
+        "1",
+        "1",
+        "One replaces six. Adding two to one gives three.",
+        "Ett ersätter sex. Ett plus två blir tre.",
+        "Eight uses the old six. Start the addition from one.",
+        "Åtta bygger på det gamla värdet sex. Börja additionen från ett.",
+        "One is the value before the addition. Include the final two stars.",
+        "Ett är värdet före additionen. Räkna med de två sista stjärnorna."
+      ]
+    ]
+  }
+}

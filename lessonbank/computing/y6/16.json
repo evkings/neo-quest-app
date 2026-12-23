@@ -1,0 +1,262 @@
+{
+  "id": "computing.y6.using-variables-in-programming-to-develop-a-game.004",
+  "subject": "computing",
+  "year": 6,
+  "unit": "using-variables-in-programming-to-develop-a-game",
+  "order": 16,
+  "title": [
+    "Design a game that uses variables",
+    "Designa ett spel som använder variabler"
+  ],
+  "prerequisites": [
+    "computing.y6.using-variables-in-programming-to-develop-a-game.001",
+    "computing.y6.using-variables-in-programming-to-develop-a-game.002",
+    "computing.y6.using-variables-in-programming-to-develop-a-game.003"
+  ],
+  "oakLessonSlug": "design-a-game-that-uses-variables",
+  "status": "live",
+  "built": "2026-12-23",
+  "live": "2026-12-23",
+  "file": "y6/16.json",
+  "age": "10-11",
+  "keyStage": "ks2",
+  "unitTitle": "Using variables in programming to develop a game",
+  "unitOrder": 3,
+  "lessonOrder": 4,
+  "version": 1,
+  "difficulty": 6,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "design-a-game-that-uses-variables",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/design-a-game-that-uses-variables",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "b58ef91fb1d2a3ba4f464c5cded7687ccb566600734f0485b3e59cdb895c9558"
+  },
+  "content": {
+    "slug": "design-a-game-that-uses-variables",
+    "title": [
+      "Design a game that uses variables",
+      "Designa ett spel som använder variabler"
+    ],
+    "term": [
+      "variable",
+      "variabel"
+    ],
+    "scene": "concept",
+    "labels": [
+      [
+        "given example",
+        "givet exempel"
+      ],
+      [
+        "algorithm",
+        "algoritm"
+      ],
+      [
+        "Design choices",
+        "Designval"
+      ]
+    ],
+    "definition": [
+      "A variable is a named place that stores a value, such as a score, that a game can change.",
+      "En variabel är en namngiven plats som lagrar ett värde, till exempel en poängsumma, som ett spel kan ändra."
+    ],
+    "idea": [
+      "Artwork is the pictures and colours a player sees. An algorithm is a step-by-step plan for how the game works. Design choices explain why a rule, picture or variable was chosen. A new project can build on a given example by changing some parts and keeping others.",
+      "Spelgrafik är de bilder och färger som en spelare ser. En algoritm är en stegvis plan för hur spelet fungerar. Designval förklarar varför en regel, bild eller variabel valdes. Ett nytt projekt kan bygga på ett givet exempel genom att ändra vissa delar och behålla andra."
+    ],
+    "example": [
+      "A cat game starts with 3 lives. A fox replaces the cat to suit a forest setting. Keep the lives variable and add a score variable to track points. Start lives at 3. Lose 1 life when hit, so 3 becomes 2. Stop at 0.",
+      "I ett kattspel har spelaren först 3 liv. En räv ersätter katten för att passa i skogen. Behåll variabeln liv och lägg till en variabel för att hålla reda på poängen. Börja med 3 liv. Vid en träff förlorar spelaren 1 liv och har då 2 kvar. Spelet slutar vid 0 liv."
+    ],
+    "uses": [
+      [
+        "variable",
+        "named place",
+        "stores a value"
+      ],
+      [
+        "Artwork",
+        "pictures and colours"
+      ],
+      [
+        "algorithm",
+        "step-by-step plan"
+      ],
+      [
+        "Artwork is the pictures and colours",
+        "Design choices",
+        "explain why",
+        "to suit a forest setting"
+      ],
+      [
+        "lives variable",
+        "Lose 1 life when hit",
+        "3 becomes 2"
+      ],
+      [
+        "changing some parts and keeping others",
+        "Keep the lives variable",
+        "add a score variable to track points"
+      ],
+      [
+        "Artwork",
+        "pictures and colours",
+        "Start lives at 3",
+        "Stop at 0",
+        "A fox replaces the cat"
+      ],
+      [
+        "algorithm",
+        "Lose 1 life when hit",
+        "Stop at 0"
+      ]
+    ],
+    "questions": [
+      [
+        "What does a variable do in a game design?",
+        "Vad gör en variabel i en speldesign?",
+        "Stores a value in a named place",
+        "Lagrar ett värde på en namngiven plats",
+        "Draws every picture on the screen",
+        "Ritar varje bild på skärmen",
+        "Chooses the player's favourite colour only",
+        "Väljer bara spelarens favoritfärg",
+        "A variable is a named place that stores a value, such as a score, that a game can change.",
+        "En variabel är en namngiven plats som lagrar ett värde, till exempel en poängsumma, som ett spel kan ändra.",
+        "Pictures are artwork, not the store. A variable holds a value such as lives or score.",
+        "Spelaren ser bilderna som spelgrafik. En variabel lagrar ett värde som liv eller poäng.",
+        "A favourite colour is a preference. A variable stores a named value such as a score.",
+        "Spelaren väljer en favoritfärg. En variabel lagrar ett namngivet värde, till exempel en poängsumma."
+      ],
+      [
+        "What is artwork in a game project?",
+        "Vad är spelgrafik i ett spelprojekt?",
+        "The pictures and colours a player sees",
+        "Bilderna och färgerna som en spelare ser",
+        "The hidden score stored in a variable",
+        "Den dolda poängen som lagras i en variabel",
+        "The written plan of every game step",
+        "Den skrivna planen för varje spelsteg",
+        "Artwork is the pictures and colours a player sees, not the stored values or the step plan.",
+        "Spelgrafik är de bilder och färger som en spelare ser, inte de lagrade värdena eller den stegvisa planen.",
+        "A score is a variable value. Artwork is what the player sees on screen.",
+        "En poäng är ett variabelvärde. Spelgrafik är det spelaren ser på skärmen.",
+        "A step plan is an algorithm. Artwork is the pictures and colours.",
+        "En stegvis plan är en algoritm. Spelgrafik är bilderna och färgerna."
+      ],
+      [
+        "What is an algorithm in a game design?",
+        "Vad är en algoritm i en speldesign?",
+        "A step-by-step plan for how the game works",
+        "En stegvis plan för hur spelet fungerar",
+        "A single unused picture of a fox",
+        "En enda oanvänd bild av en räv",
+        "A random colour with no game rule",
+        "En slumpmässig färg utan spelregel",
+        "An algorithm is a step-by-step plan for how the game works, such as when lives change.",
+        "En algoritm är en stegvis plan för hur spelet fungerar, till exempel när liv ändras.",
+        "A fox picture is artwork. The algorithm is the plan of steps the game follows.",
+        "En rävbild är spelgrafik. Algoritmen är planen med steg som spelet följer.",
+        "A colour alone is not a plan. Write the steps that say how the game works.",
+        "En färg ensam är ingen plan. Skriv stegen som säger hur spelet fungerar."
+      ],
+      [
+        "Which note explains a choice of game artwork?",
+        "Vilken anteckning förklarar valet av spelgrafik?",
+        "A crab fits the beach setting",
+        "En krabba passar på stranden",
+        "The game shows a crab",
+        "Spelet visar en krabba",
+        "The crab picture is red",
+        "Krabban på bilden är röd",
+        "The beach gives a reason for choosing a crab.",
+        "Stranden ger en anledning att välja en krabba.",
+        "Naming the animal leaves out why the designer chose a crab.",
+        "Djurets namn säger inget om varför just en krabba valdes.",
+        "Red describes the picture. What makes the animal suit the scene?",
+        "Röd beskriver bilden. Vad gör att djuret passar i miljön?"
+      ],
+      [
+        "A shield game starts with 4 lives and removes one per hit. What should the lives variable show after one hit?",
+        "Ett spel med sköldar börjar med 4 liv. Varje träff kostar ett liv. Vad ska variabeln liv visa efter en träff?",
+        "3",
+        "3",
+        "4",
+        "4",
+        "1",
+        "1",
+        "Subtract one life from four to leave three.",
+        "Ta bort ett liv från fyra så återstår tre.",
+        "Four is the starting value. Apply the hit rule once.",
+        "Fyra är startvärdet. Använd regeln för en träff.",
+        "One counts the lives lost. The variable tracks how many remain.",
+        "Ett är antalet förlorade liv. Variabeln visar hur många som finns kvar."
+      ],
+      [
+        "A game tracks lives. Which redesign keeps lives and also counts points?",
+        "Ett spel håller reda på liv. Vilken ändring gör att spelet också räknar poäng och behåller liv?",
+        "Add a separate score variable",
+        "Lägg till en separat poängvariabel",
+        "Replace lives with score",
+        "Byt ut liv mot poäng",
+        "Keep lives and change the player’s picture",
+        "Behåll liv och byt bild på spelarens figur",
+        "Two variables let the game track both totals separately.",
+        "Med två variabler kan spelet hålla reda på båda antalen var för sig.",
+        "Replacing lives removes the place that held the remaining lives.",
+        "Om du ersätter variabeln liv försvinner platsen där antalet liv sparades.",
+        "Changing the character leaves the game without a place to store points.",
+        "Ett byte av figur ger ingen plats att lagra poängen på."
+      ],
+      [
+        "Which change gives a space game new artwork while keeping the rules?",
+        "Vilken ändring ger ett rymdspel ny spelgrafik men behåller reglerna?",
+        "Replace a rocket picture with a comet",
+        "Byt ut bilden av en raket mot en komet",
+        "Start with an extra life",
+        "Börja med ett extra liv",
+        "End play after one hit",
+        "Avsluta spelet efter en träff",
+        "Changing the picture changes what players see.",
+        "När bilden byts ut ändras det som spelarna ser.",
+        "An extra life changes the starting value. Look for a picture change.",
+        "Ett extra liv ändrar startvärdet. Leta efter ett bildbyte.",
+        "Ending play changes a rule. The artwork can stay the same.",
+        "När spelet slutar styrs av en regel. Spelgrafiken kan vara densamma."
+      ],
+      [
+        "A fox loses one life per hit and stops at zero. Which steps handle a hit with one life left?",
+        "En räv förlorar ett liv per träff och stannar vid noll. Vilka steg krävs vid en träff med ett liv kvar?",
+        "Subtract one, then end play",
+        "Dra av ett och avsluta spelet",
+        "Subtract one, then keep playing",
+        "Dra av ett och fortsätt spela",
+        "End play with one life still showing",
+        "Avsluta spelet medan ett liv fortfarande visas",
+        "One minus one gives zero, so the stop rule applies.",
+        "Ett minus ett blir noll, så stoppregeln gäller.",
+        "Check the new value. Zero lives means play ends.",
+        "Kontrollera det nya värdet. Vid noll liv är spelet slut.",
+        "Record the lost life before checking for zero.",
+        "Räkna bort det förlorade livet innan du kontrollerar om värdet är noll."
+      ]
+    ]
+  }
+}

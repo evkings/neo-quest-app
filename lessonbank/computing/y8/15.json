@@ -1,0 +1,267 @@
+{
+  "id": "computing.y8.developing-for-the-web.003",
+  "subject": "computing",
+  "year": 8,
+  "unit": "developing-for-the-web",
+  "order": 15,
+  "title": [
+    "Introduction to CSS",
+    "Introduktion till CSS"
+  ],
+  "prerequisites": [
+    "computing.y8.developing-for-the-web.001",
+    "computing.y8.developing-for-the-web.002"
+  ],
+  "oakLessonSlug": "introduction-to-css",
+  "status": "live",
+  "built": "2026-12-23",
+  "live": "2026-12-23",
+  "file": "y8/15.json",
+  "age": "12-13",
+  "keyStage": "ks3",
+  "unitTitle": "Developing for the Web",
+  "unitOrder": 3,
+  "lessonOrder": 3,
+  "version": 1,
+  "difficulty": 8,
+  "ncStatements": [],
+  "minutes": 10,
+  "source": {
+    "oakLessonSlug": "introduction-to-css",
+    "oakUrl": "https://www.thenational.academy/teachers/lessons/introduction-to-css",
+    "attribution": "Based on curriculum structure from Oak National Academy, licensed under the Open Government Licence v3.0"
+  },
+  "checks": [
+    "correct",
+    "taught",
+    "standalone",
+    "bilingual",
+    "age",
+    "fun",
+    "safe",
+    "places",
+    "original",
+    "untimed"
+  ],
+  "review": {
+    "verdict": "approved",
+    "digest": "4f712fd83f051e16359e4bc0e9d8ed2bf859513ee8db27e5e52789f67767b80c"
+  },
+  "content": {
+    "slug": "introduction-to-css",
+    "title": [
+      "Introduction to CSS",
+      "Introduktion till CSS"
+    ],
+    "term": [
+      "CSS",
+      "CSS-stilmallar"
+    ],
+    "scene": "concept",
+    "labels": [
+      [
+        "Inline styling",
+        "Inline-stil"
+      ],
+      [
+        "CSS rule",
+        "CSS-regel"
+      ],
+      [
+        "matching element",
+        "matchande element"
+      ]
+    ],
+    "definition": [
+      "CSS is a set of rules that control colours, fonts and layout across a web page.",
+      "CSS är en uppsättning regler som styr färger, typsnitt och layout på en webbsida."
+    ],
+    "idea": [
+      "HTML tags like <h1> and </h1> mark an element such as a heading. Inline styling targets one HTML element. A CSS rule can use a tag name without angle brackets to style every matching element. Editing many individual elements takes longer. Central rules keep pages consistent and easier to update.",
+      "HTML-taggar som <h1> och </h1> markerar ett element, här en rubrik. Inline-stil gäller ett HTML-element. En CSS-regel kan formatera alla matchande element med taggnamnet utan vinkelparenteser. Enskilda ändringar tar längre tid. Gemensamma regler ger enhetlig stil och enklare uppdateringar."
+    ],
+    "example": [
+      "Start with <h1>News</h1> and <h1>Sport</h1>. Try <h1 style=\"color: navy;\">News</h1>. Only News turns navy. Instead, h1 { color: navy; } uses braces { } and turns every h1 navy. Two pages share one stylesheet, so one rule styles both. Replace navy with green to turn both headings green.",
+      "Börja med <h1>News</h1> och <h1>Sport</h1>. Prova <h1 style=\"color: navy;\">News</h1>. Bara News blir marinblå. Regeln h1 { color: navy; } har klammerparenteser { } och gör alla h1 marinblå i stället. Två sidor delar en stilmall. Byt navy mot green så blir rubrikerna på båda sidorna gröna."
+    ],
+    "uses": [
+      [
+        "CSS",
+        "colours, fonts and layout"
+      ],
+      [
+        "Inline styling",
+        "one HTML element",
+        "<h1 style=\"color: navy;\">News</h1>"
+      ],
+      [
+        "HTML tags",
+        "braces { }",
+        "tag name without angle brackets",
+        "h1 { color: navy; }"
+      ],
+      [
+        "h1 { color: navy; }",
+        "every h1 navy"
+      ],
+      [
+        "Inline styling targets one HTML element",
+        "<h1 style=\"color: navy;\">News</h1>",
+        "Only News turns navy",
+        "every h1 navy"
+      ],
+      [
+        "Central rules",
+        "easier to update",
+        "consistent",
+        "share one stylesheet",
+        "Editing many individual elements takes longer"
+      ],
+      [
+        "tag name without angle brackets",
+        "every matching element",
+        "h1 { color: navy; }"
+      ],
+      [
+        "Central rules",
+        "easier to update",
+        "share one stylesheet",
+        "one rule styles both",
+        "h1 { color: navy; }",
+        "every h1 navy",
+        "Replace navy with green",
+        "Inline styling targets one HTML element"
+      ]
+    ],
+    "questions": [
+      [
+        "What does CSS control on a web page?",
+        "Vad styr CSS på en webbsida?",
+        "Colours, fonts and layout",
+        "Färger, typsnitt och layout",
+        "Only the hidden search index",
+        "Bara det dolda sökindexet",
+        "The computer power cable",
+        "Datorns strömkabel",
+        "CSS is a set of rules that control colours, fonts and layout across a web page.",
+        "CSS är en uppsättning regler som styr färger, typsnitt och layout på en webbsida.",
+        "A search index is not CSS. CSS rules change how a page looks.",
+        "Ett sökindex är inte CSS. CSS-regler ändrar hur en sida ser ut.",
+        "A power cable is hardware. CSS is about page appearance, such as colour and layout.",
+        "En strömkabel är hårdvara. CSS handlar om sidans utseende, som färg och layout."
+      ],
+      [
+        "Where is an inline style specified?",
+        "Var anges en inline-stil?",
+        "On one HTML element",
+        "På ett HTML-element",
+        "In one shared rule for every matching tag",
+        "I en gemensam regel för varje matchande tagg",
+        "Only inside a search engine index",
+        "Bara inne i ett sökmotorindex",
+        "Inline styling writes a style on one HTML element, so the change stays local to that element.",
+        "En inline-stil anges direkt i ett HTML-element och gäller bara det elementet.",
+        "A shared rule for matching tags is central CSS. Inline styling sits on one element.",
+        "En gemensam regel för matchande taggar är central CSS. Inline-stil sitter på ett element.",
+        "A search index stores pages. Inline styling is a way to format one HTML element.",
+        "Ett sökindex lagrar sidor. Inline-stil är ett sätt att formatera ett HTML-element."
+      ],
+      [
+        "How does a CSS rule select by tag name in h1 { color: navy; }?",
+        "Hur väljer CSS-regeln h1 { color: navy; } element efter taggnamn?",
+        "By writing h1 alone before the braces",
+        "Med enbart h1 före klammerparenteserna",
+        "By writing <h1> before the braces",
+        "Med <h1> före klammerparenteserna",
+        "By writing </h1> after the braces",
+        "Med </h1> efter klammerparenteserna",
+        "The tag name h1 identifies the headings to format.",
+        "Taggnamnet h1 anger vilka rubriker som ska formateras.",
+        "Angle brackets belong to the opening HTML tag. Use just the name here.",
+        "Vinkelparenteserna hör till starttaggen i HTML. Använd bara namnet här.",
+        "The closing tag ends an HTML element. Look for the tag name before the braces.",
+        "Sluttaggen avslutar ett HTML-element. Leta efter taggnamnet före klammerparenteserna."
+      ],
+      [
+        "A page contains <h1>News</h1> and <h1>Sport</h1>. What does h1 { color: navy; } do?",
+        "En sida innehåller <h1>News</h1> och <h1>Sport</h1>. Vad gör h1 { color: navy; }?",
+        "Turns every h1 navy",
+        "Gör varje h1 marinblå",
+        "Deletes every heading on the page",
+        "Raderar varje rubrik på sidan",
+        "Changes only the word News into a picture",
+        "Ändrar bara ordet News till en bild",
+        "Both headings match h1, so both turn navy.",
+        "Båda rubrikerna matchar h1 och blir därför marinblå.",
+        "The rule sets colour. It does not delete headings.",
+        "Regeln sätter färg. Den raderar inte rubriker.",
+        "The heading text can stay News. The rule changes the h1 colour to navy.",
+        "Rubriktexten kan förbli News. Regeln ändrar h1-färgen till marinblå."
+      ],
+      [
+        "A page has <h1>News</h1> and <h1>Sport</h1>. Which change makes only News navy?",
+        "En sida har <h1>News</h1> och <h1>Sport</h1>. Vilken ändring gör bara News marinblå?",
+        "Use <h1 style=\"color: navy;\">News</h1>",
+        "Använd <h1 style=\"color: navy;\">News</h1>",
+        "Add h1 { color: navy; }",
+        "Lägg till h1 { color: navy; }",
+        "Use <h1 style=\"color: navy;\">Sport</h1>",
+        "Använd <h1 style=\"color: navy;\">Sport</h1>",
+        "The inline style belongs to the heading containing News.",
+        "Inline-stilen gäller rubriken som innehåller News.",
+        "Both headings match h1. The shared rule colours both.",
+        "Båda rubrikerna matchar h1. Den gemensamma regeln färgar båda.",
+        "Read the text inside the styled element. Sport would change colour.",
+        "Läs texten i elementet med inline-stil. Sport skulle byta färg."
+      ],
+      [
+        "Why are central CSS rules useful when many pages share a look?",
+        "Varför är centrala CSS-regler användbara när många sidor delar ett utseende?",
+        "They keep pages consistent and easier to update",
+        "De ger sidorna ett enhetligt utseende och gör dem lättare att uppdatera",
+        "They force every page to use inline styling",
+        "De tvingar varje sida att använda inline-stil",
+        "They hide all colours from the browser",
+        "De döljer alla färger för webbläsaren",
+        "Central rules keep pages consistent and easier to update, because one change can restyle matching elements.",
+        "Gemensamma regler gör sidor lättare att uppdatera. En enda ändring kan formatera om alla matchande element.",
+        "Inline styling edits one element at a time. Editing many individual elements takes longer than one shared rule.",
+        "Inline-stil ändrar ett element i taget. Många enskilda ändringar tar längre tid än en gemensam regel.",
+        "CSS sets colours. It does not hide them. Shared rules make updates simpler.",
+        "CSS sätter färger. Den döljer dem inte. Delade regler gör uppdateringar enklare."
+      ],
+      [
+        "Which CSS rule would style every element that uses the tag p?",
+        "Vilken CSS-regel skulle formatera alla p-element?",
+        "A rule starting with p without angle brackets",
+        "En regel som börjar med p och saknar vinkelparenteser",
+        "A rule that copies the HTML tag with brackets",
+        "En regel som kopierar HTML-taggen med vinkelparenteser",
+        "The heading rule that starts with h1",
+        "Rubrikregeln som börjar med h1",
+        "Use the tag name p alone before the braces to select every p element.",
+        "Skriv bara taggnamnet p före klammerparenteserna för att formatera alla p-element.",
+        "HTML uses brackets, but a CSS rule writes the tag name alone. Copying the p tag with brackets mixes the two languages.",
+        "HTML använder vinkelparenteser, men en CSS-regel skriver taggnamnet ensamt. Att kopiera p-taggen med vinkelparenteser blandar de två språken.",
+        "An h1 rule matches headings, not p elements. Write the tag that should be styled.",
+        "En h1-regel matchar rubriker, inte p-element. Skriv taggen som ska få stilen."
+      ],
+      [
+        "Ten pages share one stylesheet with h1 { color: navy; }. All headings are h1. Which edit turns all headings green?",
+        "Tio sidor delar en stilmall med h1 { color: navy; }. Alla rubriker är h1. Vilken ändring gör alla rubriker gröna?",
+        "Change the shared rule to h1 { color: green; }",
+        "Ändra den delade regeln till h1 { color: green; }",
+        "Add an inline green style to one heading only",
+        "Lägg till en grön inline-stil på bara en rubrik",
+        "Rewrite the heading words on all ten pages",
+        "Skriv om rubrikorden på alla tio sidorna",
+        "One shared colour rule styles every matching heading, so a single edit turns them green.",
+        "En delad färgregel formaterar varje matchande rubrik, så en ändring gör dem gröna.",
+        "An inline style on one heading leaves the other headings navy.",
+        "En inline-stil på en rubrik lämnar de andra rubrikerna marinblå.",
+        "The colour rule does not rewrite heading text. Change the shared colour value.",
+        "Färgregeln skriver inte om rubriktexten. Ändra det delade färgvärdet."
+      ]
+    ]
+  }
+}
